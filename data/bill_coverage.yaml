@@ -1,0 +1,30 @@
+# What SB 27, AB 1 and SAFE AI cover. Section numbers refer to each bill's own text.
+- bill: SB 27
+  author: Becker
+  url: >-
+    https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure
+  models: >-
+    Foundation models trained with more than 10^25 operations, counting fine-tuning, RL and other modifications
+    (§22757.11(l)).
+  developers: >-
+    "Very large frontier developers": trained a frontier model and spent more than $1B on frontier R&D
+    in the past 12 months, counting equity pay and compute (§22757.11(v)). About five labs.
+- bill: AB 1
+  author: Bauer-Kahan
+  url: >-
+    https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
+  models: >-
+    More than 10^25 operations, also counting compute for synthetic training data, or any model that possesses
+    or is reasonably likely to possess dangerous capabilities regardless of compute (§22757.11(m)).
+  developers: >-
+    Frontier developers with more than $10M of frontier R&D spend; "large" frontier developers above $100M
+    (§22757.11(l), (n)).
+- bill: SAFE AI
+  author: Beyer, Jacobs, Maloy (discussion draft)
+  url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+  models: >-
+    At least 10^26 operations, cumulative across fine-tuning and RL, adjusted every year (§4(a), §6(1));
+    capability-based criteria by rule within 2 years (§6(3)); modified models presumed frontier (§4(a)(3)).
+  developers: >-
+    Trained a frontier model and spent at least $100M on training in the past 12 months (§4(b)(1)); developers
+    of modified models at $10M (§4(b)(4)); anti-evasion clause (§4(c)(2)).

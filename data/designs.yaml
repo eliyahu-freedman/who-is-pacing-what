@@ -1,0 +1,221 @@
+# Pacing designs (how a limit is drawn). bills: what SB 27, AB 1 and SAFE AI actually do; quotes verbatim from the bill text.
+- key: compute_cap
+  name: Compute cap
+  rule: You can't do training runs bigger than this.
+  aka: training-compute cap; FLOP cap
+  definition: >-
+    An upper limit on the compute used for a single training run or by a single entity.
+  theories:
+    pretraining: 'yes'
+    rl: partly
+    rsi: weakly
+  levers:
+  - compute_cap
+  - training_gate
+  bills:
+  - bill: SB 27
+    status: power_only
+    section: §22757.22(a)(2)(B)
+    quote: >-
+      Limit the amount or proportion of computing power used for research and development of frontier
+      models
+    url: >-
+      https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure
+  - bill: AB 1
+    status: notice
+    section: §22757.12.7(a)(1)
+    quote: ''
+    url: >-
+      https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
+  - bill: SAFE AI
+    status: power_only
+    section: §203(b)(1)
+    quote: >-
+      bounds on the rate of growth in capabilities or on inputs to the development of frontier models
+    url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+- key: allocation
+  name: Compute allocation floor
+  rule: >-
+    Most of your compute has to go to customers or safety, not to building the next model.
+  aka: compute reallocation; R&D compute cap; compute shares
+  definition: >-
+    A cap on the share of a lab's compute used for capabilities R&D, which is the same rule as a floor
+    on the share for serving customers and safety.
+  theories:
+    pretraining: 'yes'
+    rl: 'yes'
+    rsi: 'yes'
+  levers:
+  - compute_cap
+  - internal_ai_rd
+  bills:
+  - bill: SB 27
+    status: statute
+    section: §22757.22(a)(1)
+    quote: >-
+      a very large frontier developer shall not use more than ____ percent of the total computing power
+    url: >-
+      https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure
+  - bill: AB 1
+    status: disclosure_only
+    section: §22757.12(c)
+    quote: dedicated to evaluating or mitigating catastrophic risks
+    url: >-
+      https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
+  - bill: SAFE AI
+    status: disclosure_only
+    section: §501(l)(3)(B)
+    quote: >-
+      the amounts and percentages of that total used for covered activities and for automated AI research
+      and development
+    url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+- key: deployment_gap
+  name: Internal deployment gap
+  rule: You can't use a new model for AI R&D for n days.
+  aka: waiting period; lag rule; R&D lag
+  definition: A delay between finishing a model and using it to build the next one.
+  theories:
+    pretraining: 'no'
+    rl: 'no'
+    rsi: 'yes'
+  levers:
+  - internal_ai_rd
+  bills:
+  - bill: SB 27
+    status: statute
+    section: §22757.22(b)
+    quote: during the first ____ days after its model weights were last changed
+    url: >-
+      https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure
+  - bill: AB 1
+    status: none
+    section: §22757.12.7(d)(4)
+    quote: ''
+    url: >-
+      https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
+  - bill: SAFE AI
+    status: notice
+    section: §301(f)(3)
+    quote: >-
+      may not deploy the model, or begin the activity, before the applicable notice period
+    url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+- key: loss_floor
+  name: Loss floor
+  rule: You can't train anything this good at the general task of compressing data.
+  aka: perplexity limit; pretraining-loss limit
+  definition: A limit on how low a model's pretraining loss (perplexity) may go.
+  theories:
+    pretraining: 'yes'
+    rl: 'no'
+    rsi: 'no'
+  levers:
+  - training_gate
+  bills:
+  - bill: SB 27
+    status: none
+    section: ''
+    quote: ''
+    url: >-
+      https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure
+  - bill: AB 1
+    status: none
+    section: ''
+    quote: ''
+    url: >-
+      https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
+  - bill: SAFE AI
+    status: none
+    section: §205(b)(1)
+    quote: rather than proxy measures
+    url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+- key: capability_ceiling
+  name: Capabilities ceiling
+  rule: You can't train or deploy anything this good at a specific dangerous task.
+  aka: red lines; capability thresholds; if-then commitments
+  definition: >-
+    Capability or risk thresholds that, once crossed, require stopping or holding a model back.
+  theories:
+    pretraining: depends
+    rl: depends
+    rsi: 'yes'
+  levers:
+  - halt_pause
+  - deployment_limit
+  bills:
+  - bill: SB 27
+    status: power_only
+    section: §22757.22(a)(2)(A)
+    quote: Limit the level or rate of advancement of frontier model capabilities
+    url: >-
+      https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure
+  - bill: AB 1
+    status: statute
+    section: §22757.12.3(b)(4)
+    quote: Promptly suspend the use and release of a frontier model
+    url: >-
+      https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
+  - bill: SAFE AI
+    status: statute
+    section: §205(b)(5)
+    quote: the conditions and methods under which the covered developer will halt
+    url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+- key: growth_rate
+  name: Growth-rate bound
+  rule: Your capabilities can't grow faster than this.
+  aka: speed limit; rate bound; breakout-time limit
+  definition: >-
+    A limit on how fast capabilities may improve, rather than on how high they may go.
+  theories:
+    pretraining: 'yes'
+    rl: 'yes'
+    rsi: 'yes'
+  levers:
+  - compute_cap
+  - halt_pause
+  bills:
+  - bill: SB 27
+    status: power_only
+    section: §22757.22(a)(2)(A)
+    quote: Limit the level or rate of advancement
+    url: >-
+      https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure
+  - bill: AB 1
+    status: none
+    section: ''
+    quote: ''
+    url: >-
+      https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
+  - bill: SAFE AI
+    status: power_only
+    section: §203(b)(1)
+    quote: bounds on the rate of growth in capabilities
+    url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+- key: oversight_floor
+  name: Human-oversight floor
+  rule: Automated R&D may only run under this much human oversight.
+  aka: meaningful human oversight; ban on unsupervised RSI
+  definition: A minimum level of human supervision over AI systems doing AI research.
+  theories:
+    pretraining: 'no'
+    rl: 'no'
+    rsi: 'yes'
+  levers:
+  - internal_ai_rd
+  bills:
+  - bill: SB 27
+    status: disclosure_only
+    section: §22757.20(a)(1)(C)(ii)
+    quote: without human direction or approval for that specific activity
+    url: >-
+      https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure
+  - bill: AB 1
+    status: statute
+    section: §22757.12.3(b)(2)
+    quote: Maintain active and continuous human oversight of the frontier model
+    url: >-
+      https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
+  - bill: SAFE AI
+    status: power_only
+    section: §203(b)(2)
+    quote: maintain specified levels of meaningful human oversight
+    url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf

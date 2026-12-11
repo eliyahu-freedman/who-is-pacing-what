@@ -17378,5 +17378,719 @@
   "states-ca-ab-1-assure-act-bauer-kahan",
   "states-ca-keeping-human-control-of-ai-act-becker",
   "states-me-ld-307-data-center-moratorium"
+ ],
+ "designs": [
+  {
+   "key": "compute_cap",
+   "name": "Compute cap",
+   "rule": "You can't do training runs bigger than this.",
+   "aka": "training-compute cap; FLOP cap",
+   "definition": "An upper limit on the compute used for a single training run or by a single entity.",
+   "theories": {
+    "pretraining": "yes",
+    "rl": "partly",
+    "rsi": "weakly"
+   },
+   "levers": [
+    "compute_cap",
+    "training_gate"
+   ],
+   "bills": [
+    {
+     "bill": "SB 27",
+     "status": "power_only",
+     "section": "§22757.22(a)(2)(B)",
+     "quote": "Limit the amount or proportion of computing power used for research and development of frontier models",
+     "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
+    },
+    {
+     "bill": "AB 1",
+     "status": "notice",
+     "section": "§22757.12.7(a)(1)",
+     "quote": "",
+     "url": "https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act"
+    },
+    {
+     "bill": "SAFE AI",
+     "status": "power_only",
+     "section": "§203(b)(1)",
+     "quote": "bounds on the rate of growth in capabilities or on inputs to the development of frontier models",
+     "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+    }
+   ]
+  },
+  {
+   "key": "allocation",
+   "name": "Compute allocation floor",
+   "rule": "Most of your compute has to go to customers or safety, not to building the next model.",
+   "aka": "compute reallocation; R&D compute cap; compute shares",
+   "definition": "A cap on the share of a lab's compute used for capabilities R&D, which is the same rule as a floor on the share for serving customers and safety.",
+   "theories": {
+    "pretraining": "yes",
+    "rl": "yes",
+    "rsi": "yes"
+   },
+   "levers": [
+    "compute_cap",
+    "internal_ai_rd"
+   ],
+   "bills": [
+    {
+     "bill": "SB 27",
+     "status": "statute",
+     "section": "§22757.22(a)(1)",
+     "quote": "a very large frontier developer shall not use more than ____ percent of the total computing power",
+     "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
+    },
+    {
+     "bill": "AB 1",
+     "status": "disclosure_only",
+     "section": "§22757.12(c)",
+     "quote": "dedicated to evaluating or mitigating catastrophic risks",
+     "url": "https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act"
+    },
+    {
+     "bill": "SAFE AI",
+     "status": "disclosure_only",
+     "section": "§501(l)(3)(B)",
+     "quote": "the amounts and percentages of that total used for covered activities and for automated AI research and development",
+     "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+    }
+   ]
+  },
+  {
+   "key": "deployment_gap",
+   "name": "Internal deployment gap",
+   "rule": "You can't use a new model for AI R&D for n days.",
+   "aka": "waiting period; lag rule; R&D lag",
+   "definition": "A delay between finishing a model and using it to build the next one.",
+   "theories": {
+    "pretraining": "no",
+    "rl": "no",
+    "rsi": "yes"
+   },
+   "levers": [
+    "internal_ai_rd"
+   ],
+   "bills": [
+    {
+     "bill": "SB 27",
+     "status": "statute",
+     "section": "§22757.22(b)",
+     "quote": "during the first ____ days after its model weights were last changed",
+     "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
+    },
+    {
+     "bill": "AB 1",
+     "status": "none",
+     "section": "§22757.12.7(d)(4)",
+     "quote": "",
+     "url": "https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act"
+    },
+    {
+     "bill": "SAFE AI",
+     "status": "notice",
+     "section": "§301(f)(3)",
+     "quote": "may not deploy the model, or begin the activity, before the applicable notice period",
+     "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+    }
+   ]
+  },
+  {
+   "key": "loss_floor",
+   "name": "Loss floor",
+   "rule": "You can't train anything this good at the general task of compressing data.",
+   "aka": "perplexity limit; pretraining-loss limit",
+   "definition": "A limit on how low a model's pretraining loss (perplexity) may go.",
+   "theories": {
+    "pretraining": "yes",
+    "rl": "no",
+    "rsi": "no"
+   },
+   "levers": [
+    "training_gate"
+   ],
+   "bills": [
+    {
+     "bill": "SB 27",
+     "status": "none",
+     "section": "",
+     "quote": "",
+     "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
+    },
+    {
+     "bill": "AB 1",
+     "status": "none",
+     "section": "",
+     "quote": "",
+     "url": "https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act"
+    },
+    {
+     "bill": "SAFE AI",
+     "status": "none",
+     "section": "§205(b)(1)",
+     "quote": "rather than proxy measures",
+     "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+    }
+   ]
+  },
+  {
+   "key": "capability_ceiling",
+   "name": "Capabilities ceiling",
+   "rule": "You can't train or deploy anything this good at a specific dangerous task.",
+   "aka": "red lines; capability thresholds; if-then commitments",
+   "definition": "Capability or risk thresholds that, once crossed, require stopping or holding a model back.",
+   "theories": {
+    "pretraining": "depends",
+    "rl": "depends",
+    "rsi": "yes"
+   },
+   "levers": [
+    "halt_pause",
+    "deployment_limit"
+   ],
+   "bills": [
+    {
+     "bill": "SB 27",
+     "status": "power_only",
+     "section": "§22757.22(a)(2)(A)",
+     "quote": "Limit the level or rate of advancement of frontier model capabilities",
+     "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
+    },
+    {
+     "bill": "AB 1",
+     "status": "statute",
+     "section": "§22757.12.3(b)(4)",
+     "quote": "Promptly suspend the use and release of a frontier model",
+     "url": "https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act"
+    },
+    {
+     "bill": "SAFE AI",
+     "status": "statute",
+     "section": "§205(b)(5)",
+     "quote": "the conditions and methods under which the covered developer will halt",
+     "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+    }
+   ]
+  },
+  {
+   "key": "growth_rate",
+   "name": "Growth-rate bound",
+   "rule": "Your capabilities can't grow faster than this.",
+   "aka": "speed limit; rate bound; breakout-time limit",
+   "definition": "A limit on how fast capabilities may improve, rather than on how high they may go.",
+   "theories": {
+    "pretraining": "yes",
+    "rl": "yes",
+    "rsi": "yes"
+   },
+   "levers": [
+    "compute_cap",
+    "halt_pause"
+   ],
+   "bills": [
+    {
+     "bill": "SB 27",
+     "status": "power_only",
+     "section": "§22757.22(a)(2)(A)",
+     "quote": "Limit the level or rate of advancement",
+     "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
+    },
+    {
+     "bill": "AB 1",
+     "status": "none",
+     "section": "",
+     "quote": "",
+     "url": "https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act"
+    },
+    {
+     "bill": "SAFE AI",
+     "status": "power_only",
+     "section": "§203(b)(1)",
+     "quote": "bounds on the rate of growth in capabilities",
+     "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+    }
+   ]
+  },
+  {
+   "key": "oversight_floor",
+   "name": "Human-oversight floor",
+   "rule": "Automated R&D may only run under this much human oversight.",
+   "aka": "meaningful human oversight; ban on unsupervised RSI",
+   "definition": "A minimum level of human supervision over AI systems doing AI research.",
+   "theories": {
+    "pretraining": "no",
+    "rl": "no",
+    "rsi": "yes"
+   },
+   "levers": [
+    "internal_ai_rd"
+   ],
+   "bills": [
+    {
+     "bill": "SB 27",
+     "status": "disclosure_only",
+     "section": "§22757.20(a)(1)(C)(ii)",
+     "quote": "without human direction or approval for that specific activity",
+     "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
+    },
+    {
+     "bill": "AB 1",
+     "status": "statute",
+     "section": "§22757.12.3(b)(2)",
+     "quote": "Maintain active and continuous human oversight of the frontier model",
+     "url": "https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act"
+    },
+    {
+     "bill": "SAFE AI",
+     "status": "power_only",
+     "section": "§203(b)(2)",
+     "quote": "maintain specified levels of meaningful human oversight",
+     "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+    }
+   ]
+  }
+ ],
+ "endorsements": [
+  {
+   "who": "MIRI Technical Governance Team",
+   "type": "research",
+   "design": "compute_cap",
+   "stance": "proposes",
+   "specifics": "International agreement: monitoring from about 10^22 operations, a cap around 10^24; unmonitored facilities limited to 16 H100-equivalents",
+   "date": "2026-05",
+   "url": "https://techgov.intelligence.org/blog/new-report-an-international-agreement-to-prevent-the-premature-creation-of-artificial-superintelligence",
+   "row": "proposals-miri-tgt-international-asi-agreement"
+  },
+  {
+   "who": "Sanders–Casar (Ban Artificial Superintelligence Act)",
+   "type": "congress",
+   "design": "compute_cap",
+   "stance": "proposes",
+   "specifics": "Compute cap and training gate; MIRI endorsed it Sept 23 and added chip tracking",
+   "date": "2026-09-23",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10538ih/html/BILLS-119hr10538ih.htm",
+   "row": "congress-ban-artificial-superintelligence-act-h-r-10538-s"
+  },
+  {
+   "who": "Wiener–Rutinel (Reps.-elect)",
+   "type": "congress",
+   "design": "compute_cap",
+   "stance": "proposes",
+   "specifics": "A cap on compute for AI R&D and training; announced, no text yet",
+   "date": "2026-12-01",
+   "url": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+   "row": "congress-compute-cap-bill-reps-elect-wiener-rutinel"
+  },
+  {
+   "who": "Wiener–Rutinel (Reps.-elect)",
+   "type": "congress",
+   "design": "allocation",
+   "stance": "proposes",
+   "specifics": "Same announced cap, read as a cap on R&D compute",
+   "date": "2026-12-01",
+   "url": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+   "row": "congress-compute-cap-bill-reps-elect-wiener-rutinel"
+  },
+  {
+   "who": "Corvino (Carnegie)",
+   "type": "writer",
+   "design": "compute_cap",
+   "stance": "proposes",
+   "specifics": "Favours compute caps among other measures",
+   "date": "2026-12-03",
+   "url": "https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens",
+   "row": "proposals-corvino-carnegie-if-us-ai-slows-down-what-happen"
+  },
+  {
+   "who": "Corvino (Carnegie)",
+   "type": "writer",
+   "design": "allocation",
+   "stance": "proposes",
+   "specifics": "A 70% inference share, but not caps as low as 1%",
+   "date": "2026-12-03",
+   "url": "https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens",
+   "row": "proposals-corvino-carnegie-if-us-ai-slows-down-what-happen"
+  },
+  {
+   "who": "Corvino (Carnegie)",
+   "type": "writer",
+   "design": "deployment_gap",
+   "stance": "proposes",
+   "specifics": "About a 9-month lag, citing AI Futures Project",
+   "date": "2026-12-03",
+   "url": "https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens",
+   "row": "proposals-corvino-carnegie-if-us-ai-slows-down-what-happen"
+  },
+  {
+   "who": "Hardwired Pause working group (Fithian, Holliday et al.)",
+   "type": "research",
+   "design": "compute_cap",
+   "stance": "proposes",
+   "specifics": "Related idea: stop producing training-capable chips rather than capping runs; a verified pause of \"a decade or longer\"",
+   "date": "2026-10-09",
+   "url": "https://hardwired-pause.ai/",
+   "row": "verification-hardware-throttles"
+  },
+  {
+   "who": "AI Futures Project (Larsen & Dean)",
+   "type": "research",
+   "design": "allocation",
+   "stance": "proposes",
+   "specifics": "Capabilities compute capped at 15% from Jan 2027, voluntary at first for the top 2 then top 5 US labs",
+   "date": "2026-11-18",
+   "url": "https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation",
+   "row": "proposals-ai-futures-project-larsen-dean-pacing-ai-via-com"
+  },
+  {
+   "who": "AI Futures Project (\"How to Pace the US Frontier\")",
+   "type": "research",
+   "design": "allocation",
+   "stance": "proposes",
+   "specifics": "One of four federal options: about 70% inference and 25% safety",
+   "date": "2026-08-05",
+   "url": "https://blog.aifutures.org/p/how-to-pace-the-us-frontier",
+   "row": "proposals-ai-futures-project-how-to-pace-the-us-frontier"
+  },
+  {
+   "who": "AI Futures Project (Lifland, VCAD)",
+   "type": "research",
+   "design": "allocation",
+   "stance": "proposes",
+   "specifics": "Verified compute-allocation disclosures as the basis for reallocation, R&D caps and lags",
+   "date": "2026-11-10",
+   "url": "https://blog.aifutures.org/p/verified-compute-allocation-disclosures",
+   "row": "proposals-ai-futures-project-lifland-verified-compute-allo"
+  },
+  {
+   "who": "Westover & Sheffield (Redwood)",
+   "type": "research",
+   "design": "allocation",
+   "stance": "proposes",
+   "specifics": "All compute counts as capabilities by default except a closed list; stop-gap: AI R&D compute capped at 0% or 10% of end-2026 spend",
+   "date": "2026-11-17",
+   "url": "https://blog.redwoodresearch.org/p/how-should-we-define-capabilities",
+   "row": "proposals-westover-sheffield-redwood-how-should-we-define"
+  },
+  {
+   "who": "Wildeford (The Power Law)",
+   "type": "writer",
+   "design": "allocation",
+   "stance": "proposes",
+   "specifics": "A share of compute for safety, e.g. 20% or 50%",
+   "date": "2026-07-31",
+   "url": "https://blog.peterwildeford.com/p/pacing-the-frontier",
+   "row": "proposals-wildeford-pacing-the-frontier-the-power-law"
+  },
+  {
+   "who": "Hastings-Woodhouse",
+   "type": "writer",
+   "design": "allocation",
+   "stance": "proposes",
+   "specifics": "Caps on compute for autonomous R&D",
+   "date": "2026-10-02",
+   "url": "https://www.lesswrong.com/posts/ZT2rKu3Z6RaargYYF/what-is-recursive-self-improvement-and-what-would-it-mean-to",
+   "row": "proposals-hastings-woodhouse-what-would-it-mean-to-ban-rsi"
+  },
+  {
+   "who": "California GovOps report",
+   "type": "gov_report",
+   "design": "allocation",
+   "stance": "power_only",
+   "specifics": "\"Standby authority\" to cap the share of compute devoted to automating AI R&D; advises against an immediate cap",
+   "date": "2026-11-16",
+   "url": "https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf",
+   "row": "states-nov-16-released-nov-18-2026"
+  },
+  {
+   "who": "Anthropic",
+   "type": "lab",
+   "design": "deployment_gap",
+   "stance": "proposes",
+   "specifics": "Voluntary: no use of a new frontier-advancing model to improve future models for its first 14 days; safety work exempt",
+   "date": "2026-11-30",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre"
+  },
+  {
+   "who": "Dario Amodei (Part 2)",
+   "type": "lab",
+   "design": "deployment_gap",
+   "stance": "proposes",
+   "specifics": "Statutory \"waiting period\" set at \"perhaps 60 to 90 days initially\", which a qualified agency could increase",
+   "date": "2026-11-30",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre"
+  },
+  {
+   "who": "AI Futures Project (\"How to Pace the US Frontier\")",
+   "type": "research",
+   "design": "deployment_gap",
+   "stance": "proposes",
+   "specifics": "A 9-month lag rule for AI R&D",
+   "date": "2026-08-05",
+   "url": "https://blog.aifutures.org/p/how-to-pace-the-us-frontier",
+   "row": "proposals-ai-futures-project-how-to-pace-the-us-frontier"
+  },
+  {
+   "who": "AI Futures Project (perplexity analysis)",
+   "type": "research",
+   "design": "deployment_gap",
+   "stance": "models",
+   "specifics": "An 18-month deployment lag modelled as an alternative",
+   "date": "2026-12-02",
+   "url": "https://blog.aifutures.org/p/analysis-of-limiting-pre-training",
+   "row": "proposals-ai-futures-project-larsen-lifland-westover-analy"
+  },
+  {
+   "who": "AI Futures Project (Lifland, reaction to Part 2)",
+   "type": "research",
+   "design": "deployment_gap",
+   "stance": "proposes",
+   "specifics": "60–90 days is \"a good first step\" but too short",
+   "date": "2026-12-01",
+   "url": "https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the",
+   "row": "proposals-ai-futures-project-lifland-reacting-to-dario-s-w"
+  },
+  {
+   "who": "Westover & Sheffield",
+   "type": "research",
+   "design": "deployment_gap",
+   "stance": "proposes",
+   "specifics": "Stop-gaps: a 6-month lag before AI R&D use; no AI R&D use of models made after Jan 2026",
+   "date": "2026-11-30",
+   "url": "https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the",
+   "row": "proposals-westover-sheffield-safety-case-based-pacing-is-n"
+  },
+  {
+   "who": "Dwarkesh Patel",
+   "type": "writer",
+   "design": "deployment_gap",
+   "stance": "proposes",
+   "specifics": "No model can be used to build its successor until it has been public for at least 90 days",
+   "date": "2026-12-02",
+   "url": "https://www.dwarkesh.com/no-internal-external-gap",
+   "row": "proposals-dwarkesh-patel-anthropic-openai-should-release-t"
+  },
+  {
+   "who": "Hastings-Woodhouse",
+   "type": "writer",
+   "design": "deployment_gap",
+   "stance": "proposes",
+   "specifics": "About a 9-month lag, citing AI Futures Project",
+   "date": "2026-10-02",
+   "url": "https://www.lesswrong.com/posts/ZT2rKu3Z6RaargYYF/what-is-recursive-self-improvement-and-what-would-it-mean-to",
+   "row": "proposals-hastings-woodhouse-what-would-it-mean-to-ban-rsi"
+  },
+  {
+   "who": "IAPS",
+   "type": "research",
+   "design": "deployment_gap",
+   "stance": "proposes",
+   "specifics": "Prior federal approval before internal use of automated R&D agents above 10^25 FLOP: an approval gate, not a fixed lag",
+   "date": "2026-11-23",
+   "url": "https://www.iaps.ai/research/ensure-oversight-of-high-risk-ai-development",
+   "row": "proposals-iaps-ensure-oversight-of-high-risk-ai-developmen"
+  },
+  {
+   "who": "Gould & Bostock",
+   "type": "research",
+   "design": "deployment_gap",
+   "stance": "models",
+   "specifics": "A 60-day wait delays ASI by about 126 days; a 14-day wait by about 37",
+   "date": "2026-12-02",
+   "url": "https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days",
+   "row": "proposals-gould-bostock-a-60-day-waiting-period-would-dela"
+  },
+  {
+   "who": "OpenAI (Pachocki)",
+   "type": "lab",
+   "design": "loss_floor",
+   "stance": "proposes",
+   "specifics": "\"Common limits, based on perplexity and other measurements, that developers are committed to not crossing\"; published its internal pretraining loss",
+   "date": "2026-11-22",
+   "url": "https://openai.com/index/perplexity-and-intelligence/",
+   "row": "labs-openai-preparedness-framework-no-v3-found-restru"
+  },
+  {
+   "who": "AI Futures Project (perplexity analysis)",
+   "type": "research",
+   "design": "loss_floor",
+   "stance": "models",
+   "specifics": "Assesses the perplexity limit: \"would be good, but less good than other pacing proposals\"",
+   "date": "2026-12-02",
+   "url": "https://blog.aifutures.org/p/analysis-of-limiting-pre-training",
+   "row": "proposals-ai-futures-project-larsen-lifland-westover-analy"
+  },
+  {
+   "who": "Human Control Over AI Act (Khanna)",
+   "type": "congress",
+   "design": "capability_ceiling",
+   "stance": "proposes",
+   "specifics": "AI that recursively self-improves or changes its own objectives, containment or shutdown barred until a new agency licenses it",
+   "date": "2026-09-28",
+   "url": "https://thenextweb.com/news/human-control-over-ai-act-khanna-self-improving-ai",
+   "row": "congress-human-control-over-ai-act-khanna"
+  },
+  {
+   "who": "Sanders–Casar (Ban Artificial Superintelligence Act)",
+   "type": "congress",
+   "design": "capability_ceiling",
+   "stance": "proposes",
+   "specifics": "Bans superintelligence; pauses systems above 10^25 operations until the new department is running",
+   "date": "2026-09-23",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10538ih/html/BILLS-119hr10538ih.htm",
+   "row": "congress-ban-artificial-superintelligence-act-h-r-10538-s"
+  },
+  {
+   "who": "MONITOR Act (Schiff)",
+   "type": "congress",
+   "design": "capability_ceiling",
+   "stance": "proposes",
+   "specifics": "Release needs approval; testing covers CBRN, cyber, automated AI research and loss of control",
+   "date": "2026-12-03",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5856is/html/BILLS-119s5856is.htm",
+   "row": "congress-monitor-act-s-5856-schiff"
+  },
+  {
+   "who": "FLI (Aguirre)",
+   "type": "advocacy",
+   "design": "capability_ceiling",
+   "stance": "proposes",
+   "specifics": "Licensing, and \"halt the most hazardous capabilities, esp. self-improving systems\"",
+   "date": "2026-09-24",
+   "url": "https://futureoflife.org/statement/statement-world-leaders-at-the-un-call-to-rein-in-superintelligence-race/",
+   "row": "proposals-fli-aguirre-on-guterres-s-responsible-pacing-cal"
+  },
+  {
+   "who": "Microsoft (\"Humanist AI\" code)",
+   "type": "lab",
+   "design": "capability_ceiling",
+   "stance": "proposes",
+   "specifics": "For its own MAI models: models \"never resist human interruption, correction, or shutdown\"",
+   "date": "2026-09-14",
+   "url": "https://microsoft.ai/news/mai-code-of-conduct/",
+   "row": "labs-microsoft-humanist-ai-code-sept-14-human-control"
+  },
+  {
+   "who": "AI Futures Project (\"How to Pace the US Frontier\")",
+   "type": "research",
+   "design": "capability_ceiling",
+   "stance": "proposes",
+   "specifics": "A risk cap of about 1% a month set by the government, with third parties assessing risk against it",
+   "date": "2026-08-05",
+   "url": "https://blog.aifutures.org/p/how-to-pace-the-us-frontier",
+   "row": "proposals-ai-futures-project-how-to-pace-the-us-frontier"
+  },
+  {
+   "who": "Anthropic",
+   "type": "lab",
+   "design": "capability_ceiling",
+   "stance": "proposes",
+   "specifics": "Its own capability thresholds (Responsible Scaling Policy)",
+   "date": "2026-07-08",
+   "url": "https://www.governance.ai/analysis/anthropics-rsp-v3-0-how-it-works-whats-changed-and-some-reflections",
+   "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre"
+  },
+  {
+   "who": "OpenAI",
+   "type": "lab",
+   "design": "capability_ceiling",
+   "stance": "proposes",
+   "specifics": "Its own capability thresholds (Preparedness Framework); will \"pause training or withhold release\" until safety-case requirements are met",
+   "date": "2026-11-18",
+   "url": "https://openai.com/index/managing-frontier-ai-risk/",
+   "row": "labs-openai-preparedness-framework-no-v3-found-restru"
+  },
+  {
+   "who": "Hastings-Woodhouse",
+   "type": "writer",
+   "design": "oversight_floor",
+   "stance": "proposes",
+   "specifics": "Caps on autonomous agent-hours",
+   "date": "2026-10-02",
+   "url": "https://www.lesswrong.com/posts/ZT2rKu3Z6RaargYYF/what-is-recursive-self-improvement-and-what-would-it-mean-to",
+   "row": "proposals-hastings-woodhouse-what-would-it-mean-to-ban-rsi"
+  },
+  {
+   "who": "Cambridge CASP",
+   "type": "research",
+   "design": "oversight_floor",
+   "stance": "proposes",
+   "specifics": "Embedded auditors, mandatory reporting of R&D-automation indicators, monitoring that can shut down",
+   "date": "2026-09-28",
+   "url": "https://casp.ac/reports/intelligence-explosion",
+   "row": "proposals-cambridge-casp-chan-pachocki-hinton-bengio-clark"
+  },
+  {
+   "who": "Connor Williams",
+   "type": "writer",
+   "design": "compute_cap",
+   "stance": "proposes",
+   "specifics": "Per-entity compute caps, lowered if someone releases over-threshold open weights",
+   "date": "2026-09-05",
+   "url": "https://www.lesswrong.com/posts/BWDdSLbntJeQtZQxb/ai-breakout-time-a-mechanism-for-an-enforceable-ai-pause"
+  },
+  {
+   "who": "Connor Williams",
+   "type": "writer",
+   "design": "growth_rate",
+   "stance": "proposes",
+   "specifics": "Keep the \"breakout time\" to dangerous capabilities at two to three years at minimum",
+   "date": "2026-09-05",
+   "url": "https://www.lesswrong.com/posts/BWDdSLbntJeQtZQxb/ai-breakout-time-a-mechanism-for-an-enforceable-ai-pause"
+  },
+  {
+   "who": "Felix Moses",
+   "type": "writer",
+   "design": "allocation",
+   "stance": "against",
+   "specifics": "\"Against Compute Reallocation\"; the post was later updated: \"I now think that Compute Reallocation is better than a Compute Cap\"",
+   "date": "2026-11-20",
+   "url": "https://www.lesswrong.com/posts/TCvngNB5eSJ8jkEtQ/against-compute-reallocation"
+  },
+  {
+   "who": "Microsoft AI (Suleyman)",
+   "type": "lab",
+   "design": "loss_floor",
+   "stance": "proposes",
+   "specifics": "Backed OpenAI's initiative and published MAI-2 Base log-perplexity of 0.819 on OpenAI's evaluation set",
+   "date": "2026-11-22",
+   "url": "https://x.com/mustafasuleyman/status/2124663594449318173",
+   "row": "labs-microsoft-humanist-ai-code-sept-14-human-control"
+  },
+  {
+   "who": "Institute for Progress (Fist, Khan et al.)",
+   "type": "research",
+   "design": "capability_ceiling",
+   "stance": "proposes",
+   "specifics": "CAISI guidelines with unacceptable-risk thresholds and \"if-then\" commitments; crossing them would trigger shifting resources away from automated AI R&D",
+   "date": "2026-08-06",
+   "url": "https://ifp.org/preparing-for-ai-research-automation/",
+   "row": "proposals-institute-for-progress-23-recommendations"
+  }
+ ],
+ "bill_coverage": [
+  {
+   "bill": "SB 27",
+   "author": "Becker",
+   "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure",
+   "models": "Foundation models trained with more than 10^25 operations, counting fine-tuning, RL and other modifications (§22757.11(l)).",
+   "developers": "\"Very large frontier developers\": trained a frontier model and spent more than $1B on frontier R&D in the past 12 months, counting equity pay and compute (§22757.11(v)). About five labs."
+  },
+  {
+   "bill": "AB 1",
+   "author": "Bauer-Kahan",
+   "url": "https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act",
+   "models": "More than 10^25 operations, also counting compute for synthetic training data, or any model that possesses or is reasonably likely to possess dangerous capabilities regardless of compute (§22757.11(m)).",
+   "developers": "Frontier developers with more than $10M of frontier R&D spend; \"large\" frontier developers above $100M (§22757.11(l), (n))."
+  },
+  {
+   "bill": "SAFE AI",
+   "author": "Beyer, Jacobs, Maloy (discussion draft)",
+   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "models": "At least 10^26 operations, cumulative across fine-tuning and RL, adjusted every year (§4(a), §6(1)); capability-based criteria by rule within 2 years (§6(3)); modified models presumed frontier (§4(a)(3)).",
+   "developers": "Trained a frontier model and spent at least $100M on training in the past 12 months (§4(b)(1)); developers of modified models at $10M (§4(b)(4)); anti-evasion clause (§4(c)(2))."
+  }
  ]
 }

@@ -133,7 +133,7 @@ details.defs dt{font-weight:600;font-size:14px}
 details.defs dd{margin:2px 0 0;font-size:13.5px;color:var(--ink2);line-height:1.45}
 
 /* tables */
-.tw{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+.tw{position:relative;overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
 table{border-collapse:collapse;width:100%;font-size:13.5px;line-height:1.45}
 th,td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
 thead th{background:var(--panel);font-weight:600;font-size:12px;letter-spacing:.03em;color:var(--muted);border-bottom:1px solid var(--ink);vertical-align:bottom}
@@ -213,7 +213,7 @@ figure.fig figcaption{font-size:12.5px;color:var(--muted);margin-top:10px;line-h
 .seg{display:inline-flex;border:1px solid var(--line2);border-radius:999px;padding:2px;background:var(--panel)}
 .seg button{border:0;background:none;padding:5px 12px;border-radius:999px;font-size:13px;cursor:pointer;color:var(--ink2)}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
-.mx-wrap{display:grid;gap:16px;align-items:start}
+.mx-wrap{display:grid;gap:16px;align-items:start;grid-template-columns:minmax(0,1fr)}
 @media (min-width:1060px){.mx-wrap{grid-template-columns:minmax(0,1fr) 320px}}
 table.mx td.c{padding:2px}
 table.mx tr.grp>*{border-bottom:1px solid var(--line)}
@@ -293,8 +293,97 @@ th[aria-sort] .sort{color:var(--ink)}
 .box ol li{margin:5px 0;line-height:1.4}
 .box ol small{color:var(--muted);display:block}
 
+/* pacing designs */
+.dcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(232px,1fr));gap:12px;margin:18px 0 0}
+.dcard{padding:12px 14px}
+.dcard .t{font-size:16.5px}
+.rule{font:italic 14.5px/1.4 var(--serif);color:var(--ink2);margin:6px 0 0}
+.dcard .aka{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.35}
+.dcard .m{align-items:flex-end;flex-wrap:wrap}
+.chip.r-bill{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:600}
+.chip.r-power{background:var(--accent-soft);border-color:var(--accent-mid);color:var(--ink)}
+.chip.r-model{border-style:dashed}
+.chip.wrap{white-space:normal;border-radius:10px;margin:0}
+.fbar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:0 0 10px;font-size:13px}
+.fbar .grp{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.fbar .lbl{color:var(--muted);font-weight:600;font-size:12px;letter-spacing:.03em}
+.fchip{border:1px solid var(--line2);background:var(--panel);border-radius:999px;padding:4px 11px;font-size:13px;cursor:pointer;color:var(--muted)}
+.fchip[aria-pressed=true]{background:var(--accent-soft);border-color:var(--accent);color:var(--ink);font-weight:600}
+.fchip[aria-pressed=false]{text-decoration:line-through;text-decoration-color:var(--line2)}
+.fchip.tog[aria-pressed=false]{text-decoration:none}
+.dkeys{margin:0 0 8px}
+.dkeys .legend{margin:3px 0}
+.dkeys .legend b{font-weight:600;color:var(--muted);font-size:12px;letter-spacing:.03em}
+.gd{stroke:var(--line2);stroke-width:1.8;stroke-linecap:round;fill:none}
+.g1.dot{stroke-dasharray:.1 3.3;stroke-linecap:round;stroke-width:2}
+table.dm thead th:not(:first-child){min-width:82px}
+table.dm tbody th[scope=row]{font-weight:400;font-size:13px;max-width:270px;vertical-align:middle}
+table.dm td.c{padding:2px}
+table.dm tr.band>*{background:var(--accent-soft);border-bottom:0;padding:7px 10px 2px}
+table.dm tr.band th{font:600 11.5px/1.3 var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--accent);white-space:nowrap}
+table.dm tr.bill>*{background:var(--accent-soft);border-bottom-color:var(--accent-mid)}
+table.dm tr.bill th[scope=row]{font-weight:700;font-size:13.5px}
+table.dm tr.bill th small{display:block;font-weight:400;color:var(--muted);font-size:11.5px}
+table.dm tr.bill.last>*{border-bottom:1px solid var(--ink)}
+table.dm tr.grp>*{background:var(--sunk)}
+table.dm tr.grp th{padding:2px 10px;white-space:nowrap}
+table.dm .exp{padding:7px 0 7px 18px;font-size:13.5px}
+table.dm .exp small{display:inline;margin-left:8px}
+table.dm tfoot>tr>*{border-top:1px solid var(--ink);border-bottom:0;font-weight:700;font-variant-numeric:tabular-nums;vertical-align:middle;padding:9px 4px}
+table.dm tfoot th{padding-left:10px;font-size:12.5px}
+table.dm tfoot small{display:block;font-weight:400;color:var(--muted);font-size:11.5px}
+table.dm .hlc{background:var(--hl)!important}
+table.dm thead th.hlc{box-shadow:inset 0 3px 0 var(--accent)}
+table.dm .dimc svg{opacity:.16}
+table.dm td.msg{color:var(--muted);padding:18px 10px;font-weight:400}
+.bc{display:inline-flex;flex-direction:column;align-items:center;gap:2px;min-width:44px;min-height:44px;justify-content:center;border:0;background:none;border-radius:8px;cursor:pointer;padding:4px 6px;font-size:11px;line-height:1.2;color:var(--ink2);white-space:nowrap}
+.bc:hover{background:color-mix(in srgb,var(--panel) 70%,transparent)}
+.bc[aria-pressed=true]{background:var(--panel);box-shadow:inset 0 0 0 2px var(--accent)}
+span.bc{cursor:default;color:var(--muted)}
+span.bc:hover{background:none}
+.dm-panel{position:relative}
+.dm-panel .x{position:absolute;right:8px;top:8px;width:28px;height:28px;border:0;background:none;cursor:pointer;font-size:18px;line-height:1;color:var(--muted);border-radius:6px}
+.dm-panel .x:hover{background:var(--sunk);color:var(--ink)}
+.dm-panel h3{margin-right:28px}
+.dm-panel blockquote{margin:0 0 10px;padding-left:10px;border-left:3px solid var(--accent-mid);font-family:var(--serif);font-size:15px;line-height:1.45}
+.dm-panel p{margin:0 0 10px}
+.dm-panel .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0}
+@media (min-width:1060px){.dm-panel{position:sticky;top:118px;max-height:calc(100vh - 140px);overflow:auto}}
+@media (max-width:1059px){.dm-panel{position:sticky;bottom:8px;z-index:5;max-height:46vh;overflow:auto;box-shadow:var(--shadow);border-color:var(--line2)}.dm-panel.idle{display:none}}
+@media (max-width:759px){
+  table.dm thead th:not(:first-child){min-width:40px}
+  table.dm .bc{font-size:0;gap:0;padding:0;min-width:38px}
+  table.dm tbody th[scope=row]{max-width:150px}
+  table.dm .exp small{display:block;margin:0}
+  .dcards{display:flex;overflow-x:auto;margin:18px -16px 0;padding:0 16px 8px;scroll-snap-type:x proximity}
+  .dcards .dcard{flex:0 0 236px;scroll-snap-align:start}
+}
+.cov{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.cov .box h3{font:700 19px/1.25 var(--serif);letter-spacing:-.01em;text-transform:none;color:var(--ink);margin:0}
+.cov .box .by{color:var(--muted);font-size:12.5px;margin:2px 0 0}
+.cov .box .arrow{display:inline-block;margin-top:12px}
+table.th3{width:auto;min-width:min(100%,680px)}
+table.th3 thead th:not(:first-child){min-width:120px}
+table.th3 thead th small{display:block;font-weight:400;letter-spacing:0}
+table.th3 td.c{vertical-align:middle;white-space:nowrap}
+table.th3 td.c .gl{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink2)}
+.dz{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:2px solid var(--ink);margin-top:14px}
+.dz a{display:flex;flex-direction:column;gap:6px;padding:10px 12px 12px 0;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line);min-width:0}
+.dz a+a{padding-left:12px;border-left:1px solid var(--line)}
+.dz a:hover{background:var(--panel)}
+.dz a:hover .t{color:var(--accent);text-decoration:underline}
+.dz .t{font:700 15.5px/1.25 var(--serif)}
+.dz .rule{font-size:13px;margin:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden}
+.dz .dots{display:flex;flex-wrap:wrap;gap:3px;margin-top:auto;padding-top:4px}
+.dz .dots i{width:8px;height:8px;border-radius:50%;background:var(--s-on)}
+.dz .dots i.z{background:none;border:1.5px solid var(--line2)}
+.dz .n{font-size:12px;color:var(--muted)}
+.dz .chip{align-self:flex-start}
+.dzsum{font:18px/1.5 var(--serif);max-width:44em;margin:0 0 4px}
+@media (max-width:1059px){.dz{display:flex;overflow-x:auto;margin-right:-16px}.dz a{flex:0 0 158px}}
+
 /* tooltip + popover */
-#tip{position:fixed;z-index:100;max-width:min(320px,calc(100vw - 16px));background:var(--ink);color:var(--bg);font-size:12.5px;line-height:1.4;padding:8px 10px;border-radius:6px;pointer-events:none;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .12s}
+#tip{position:fixed;z-index:100;max-width:min(320px,calc(100vw - 16px));background:var(--ink);color:var(--bg);font-size:12.5px;line-height:1.4;padding:8px 10px;border-radius:6px;pointer-events:none;white-space:pre-line;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .12s}
 #tip.show{opacity:1;visibility:visible}
 #tip b{display:block;font-size:13px}
 #tip i{display:block;font-style:normal;opacity:.72;font-size:11.5px;margin-top:3px}
@@ -378,7 +467,7 @@ function leverTable(label, rows, nameKey, D, id){
 }
 function leverDefs(D, idx, open){
   const defs = D.lever_defs || {};
-  return `<details class="defs"${open?" open":""}><summary>What the levers mean</summary><dl>` + D.levers.map((k,i) => {
+  return `<details class="defs" id="lever-defs"${open?" open":""}><summary>What the levers mean</summary><dl>` + D.levers.map((k,i) => {
     const d = defs[k] || {}; const ex = d.example && idx[d.example];
     return `<div><dt>${esc(d.name || D.lever_names[i])}</dt><dd>${esc(d.definition || "")}${ex ? ` <a href="${ex.s.page}#${esc(d.example)}" title="${esc(plain(ex.r.title))}">Example →</a>` : ""}</dd></div>`;
   }).join("") + `</dl></details>`;
@@ -695,6 +784,170 @@ function setupPopover(){
   document.addEventListener("keydown", e => { if (e.key === "Escape") close(true); });
 }
 
+/* ---------- pacing designs ---------- */
+const DSHORT = {allocation:"Allocation floor", deployment_gap:"Deployment gap", capability_ceiling:"Capability ceiling", growth_rate:"Growth-rate bound", oversight_floor:"Oversight floor"};
+const dShort = d => DSHORT[d.key] || d.name;
+const ETYPES = [["lab","Labs"],["congress","Congress"],["state_bill","State bills"],["gov_report","Government reports"],["research","Research groups"],["writer","Writers"],["advocacy","Advocacy"]];
+const STANCE = {proposes:["●","proposes it"], power_only:["◐","backs the power to impose it, not the limit itself"], disclosure_only:["◐","backs disclosure only"], models:["○","models it, without advocating it"], against:["✕","argues against it"]};
+const BST = {statute:["law text","the limit is written into the bill text"], notice:["notice","a notice or waiting period before the activity"], power_only:["power to","gives a regulator the power to impose it"], disclosure_only:["disclose","requires disclosure only"], none:["none","not in the bill"]};
+const THEORIES = [["pretraining","Pretraining","general capability"],["rl","RL","persistence and coherence"],["rsi","RSI","multiplier and loss of oversight"]];
+const rmQ = s => String(s||"").replace(/^["“]|["”]$/g,"");
+function billGlyph(s){
+  const g = s === "statute" ? `<rect class="g3" x="2" y="2" width="14" height="14" rx="2"/>`
+    : s === "notice" ? `<path class="g3" d="M3 2H6.2L9 6.6 11.800 2H15a1 1 0 0 1 1 1V15a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Z"/>`
+    : s === "power_only" ? `<rect class="g1" x="2.8" y="2.8" width="12.4" height="12.400" rx="2"/>`
+    : s === "disclosure_only" ? `<rect class="g1 dot" x="2.8" y="2.8" width="12.4" height="12.400" rx="2"/>`
+    : `<path class="gd" d="M5.5 9H12.5"/>`;
+  return `<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">${g}</svg>`;
+}
+function designReach(d, E){
+  const by = ss => (d.bills||[]).filter(b => ss.includes(b.status)).map(b => b.bill);
+  const st = by(["statute"]), pw = by(["power_only","notice"]);
+  if (st.length) return {k:"bill", label:"in a bill: " + st.join(", ")};
+  if (pw.length) return {k:"power", label:"power in a bill: " + pw.join(", ")};
+  if (E.some(e => e.design === d.key && e.stance === "proposes")) return {k:"proposed", label:"proposed"};
+  return {k:"model", label:"modelled only"};
+}
+function designStats(D){
+  const E = D.endorsements || [];
+  return (D.designs || []).map(d => {
+    const es = E.filter(e => e.design === d.key), u = f => new Set(es.filter(f).map(e => e.who)).size;
+    return {d, prop: u(e => e.stance === "proposes"), end: u(e => e.stance !== "models" && e.stance !== "against"), mod: u(e => e.stance === "models"), ag: u(e => e.stance === "against"), reach: designReach(d, E)};
+  });
+}
+const reachChip = (r, cls) => `<span class="chip r-${r.k} ${cls||""}">${esc(r.label)}</span>`;
+const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
+function theoryLine(d){
+  const w = v => v === "yes" ? "✔" : v === "no" ? "✕" : (v || "?");
+  return "assumes: " + THEORIES.map(([k,n]) => `${k === "pretraining" ? "pretraining" : n} ${w((d.theories||{})[k])}`).join(" · ");
+}
+function leverNames(D, d){ return (d.levers||[]).map(k => ((D.lever_defs||{})[k]||{}).name || D.lever_names[D.levers.indexOf(k)] || k); }
+function designsTeaser(D){
+  const S = designStats(D); if (!S.length) return "";
+  const hard = S.filter(s => s.d.bills.some(b => b.status === "statute"));
+  const list = hard.map(s => `${esc(s.d.name)} (${esc(s.d.bills.filter(b => b.status === "statute").map(b => b.bill).join(", "))})`).join("; ");
+  const sum = hard.length ? `${hard.length} of ${S.length} designs ${hard.length === 1 ? "is" : "are"} in a bill as a hard limit: ${list}.` : `None of the ${S.length} designs is in a bill as a hard limit.`;
+  return `<section class="block" aria-labelledby="h-dz"><p class="eyebrow">Designs</p><h2 id="h-dz">Who endorses which pacing design</h2><p class="dzsum">${sum}</p><p class="dek">Each dot is one person, group or bill that proposes the design.</p><div class="dz">` +
+    S.map(s => `<a href="designs.html#${esc(s.d.key)}" title="${esc(s.d.name)}: “${esc(rmQ(s.d.rule))}”"><span class="t">${esc(dShort(s.d))}</span><span class="rule">“${esc(rmQ(s.d.rule))}”</span><span class="dots" aria-hidden="true">${s.prop ? "<i></i>".repeat(s.prop) : `<i class="z"></i>`}</span><span class="n">${s.prop} proposing</span>${reachChip(s.reach, "wrap")}</a>`).join("") +
+    `</div><p class="more"><a href="designs.html">See who endorses what →</a></p></section>`;
+}
+function designWho(D){
+  const by = new Map();
+  for (const e of D.endorsements || []){
+    let w = by.get(e.who); if (!w){ w = {who: e.who, type: e.type, cells: {}, n: 0, np: 0}; by.set(e.who, w); }
+    if (!w.cells[e.design]){ w.cells[e.design] = e; if (e.stance !== "against") w.n++; if (e.stance === "proposes") w.np++; }
+  }
+  return [...by.values()];
+}
+function renderDesigns(D){
+  const S = designStats(D), DS = D.designs || [];
+  let h = `<p class="crumbs"><a href="index.html">Home</a> / Pacing designs</p><h1>Pacing designs: who endorses what</h1>` +
+    `<p class="lede">Seven ways to draw a pacing limit, who has proposed each, and what the three leading bills — California’s SB 27 and AB 1 and the federal SAFE AI draft — actually do.</p>` +
+    `<p class="note">Levers (on the front page) say <em>what</em> a measure touches; designs say <em>how</em> the limit is drawn. <a href="about.html#lever-defs">What the levers mean →</a></p>`;
+  if (!DS.length) return h + `<div class="empty"><p>No designs have been recorded yet.</p></div>`;
+  h += `<div class="dcards" role="list" aria-label="The ${DS.length} designs">` + S.map(s => {
+    const extra = [s.mod ? `${s.mod} ${s.mod === 1 ? "models" : "model"} it` : "", s.ag ? `${s.ag} against` : ""].filter(Boolean).join(" · ");
+    return `<a class="card dcard" role="listitem" href="designs.html#${esc(s.d.key)}"><div class="t">${esc(s.d.name)}</div><p class="rule">“${esc(rmQ(s.d.rule))}”</p>${s.d.aka ? `<div class="aka">Also called: ${esc(s.d.aka)}</div>` : ""}<div class="m"><span><strong style="color:var(--ink)">${plural(s.end, "endorser")}</strong>${extra ? `<br>${esc(extra)}` : ""}</span><span title="How far has it got?">${reachChip(s.reach, "wrap")}</span></div></a>`;
+  }).join("") + `</div>`;
+  const present = ETYPES.filter(([k]) => (D.endorsements||[]).some(e => e.type === k));
+  h += `<h2 id="h-dm">Who endorses which design</h2><p class="dek">One row per bill, person or group; one column per design. Select any mark for the details and the source.</p>`;
+  h += `<div class="fbar"><div class="grp" role="group" aria-label="Show endorser types"><span class="lbl">Show</span>${present.map(([k,n]) => `<button type="button" class="fchip" data-type="${k}" aria-pressed="true">${n}</button>`).join("")}</div>` +
+    `<div class="grp"><button type="button" class="fchip tog" id="dm-prop" aria-pressed="false">Proposes only</button></div>` +
+    `<div class="grp"><span class="lbl" id="dm-sl">Sort</span><div class="seg" role="group" aria-labelledby="dm-sl"><button type="button" data-sort="type" aria-pressed="true">By type</button><button type="button" data-sort="n" aria-pressed="false">By number of designs backed</button></div></div></div>`;
+  h += `<div class="dkeys"><ul class="legend" aria-label="Key to the bill rows"><li><b>Bills</b></li>${["statute","notice","power_only","disclosure_only","none"].map(k => `<li>${billGlyph(k)}${k === "none" ? "not in the bill" : `“${BST[k][0]}”: ${BST[k][1]}`}</li>`).join("")}</ul>` +
+    `<ul class="legend" aria-label="Key to the endorser rows"><li><b>Endorsers</b></li><li>${glyph("●",6)}proposes</li><li>${glyph("◐",6)}power or disclosure only</li><li>${glyph("○",6)}models it</li><li>${glyph("✕",6)}against</li></ul></div>`;
+  h += `<div class="mx-wrap"><div class="tw" id="dm-tw"><table class="dm lv" id="dm"><caption class="sr">Bills and endorsers by pacing design. Select a cell for details.</caption><thead><tr><th scope="col">Who</th>` +
+    DS.map(d => `<th scope="col" id="${esc(d.key)}" data-d="${esc(d.key)}"><button type="button" class="lh" data-tip-title="${esc(d.name)}" data-tip="${esc(`${d.definition}\n“${rmQ(d.rule)}”\n${theoryLine(d)}`)}" data-tip-meta="${esc("Levers: " + leverNames(D, d).join(", "))}">${esc(dShort(d))}</button></th>`).join("") +
+    `</tr></thead><tbody id="dm-body"></tbody><tfoot id="dm-foot"></tfoot></table></div><aside class="mx-panel dm-panel idle" id="dmp" aria-live="polite" aria-label="Details of the selected cell" tabindex="-1"></aside></div>`;
+  if ((D.bill_coverage||[]).length) h += `<h2 id="h-cov">What the three bills cover</h2><div class="cov">` + D.bill_coverage.map(b => `<div class="box"><h3>${esc(b.bill)}</h3><p class="by">${esc(b.author||"")}</p><dl><dt>Models</dt><dd>${inline(b.models)}</dd><dt>Developers</dt><dd>${inline(b.developers)}</dd></dl>${b.url ? `<a class="arrow" href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.bill)} source ↗</a>` : ""}</div>`).join("") + `</div>`;
+  h += `<h2 id="h-th">Which risk theory each design assumes</h2><p class="dek">A design only helps if the risk it targets is the one that matters. Filled means the design bites on that theory; a cross means it does not.</p><div class="tw"><table class="th3"><thead><tr><th scope="col">Design</th>${THEORIES.map(([k,n,sub]) => `<th scope="col" class="c">${n}<small>→ ${sub}</small></th>`).join("")}</tr></thead><tbody>` +
+    DS.map(d => `<tr><th scope="row">${esc(d.name)}</th>` + THEORIES.map(([k]) => { const v = (d.theories||{})[k] || ""; const g = v === "yes" ? "●" : v === "no" ? "✕" : v ? "◐" : ""; return `<td class="c"><span class="gl">${glyph(g, 6.5)}${v === "yes" || v === "no" || !v ? `<span class="sr">${v || "not recorded"}</span>` : esc(v)}</span></td>`; }).join("") + `</tr>`).join("") + `</tbody></table></div>`;
+  h += `<p class="note" style="margin-top:36px">Compiled from public statements, papers and bill text; each entry links its source. “Models it” means the author modelled the design without advocating it.</p>`;
+  return h;
+}
+function mountDesigns(D, idx){
+  const tb = $("dm-body"); if (!tb) return;
+  const DS = D.designs, WHO = designWho(D), panel = $("dmp"), table = $("dm"), foot = $("dm-foot");
+  const BILLS = [...new Set(DS.flatMap(d => (d.bills||[]).map(b => b.bill)))];
+  const cov = Object.fromEntries((D.bill_coverage||[]).map(b => [b.bill, b]));
+  const st = {types: new Set(ETYPES.map(t => t[0])), prop: false, sort: "type", closed: new Set(), hl: null, sel: null};
+  const hl = k => st.hl === k ? " hlc" : "";
+  const row = w => `<tr><th scope="row">${esc(w.who)}</th>` + DS.map(d => {
+    const e = w.cells[d.key];
+    if (!e) return `<td class="c st-0${hl(d.key)}">${glyph("")}<span class="sr">no position recorded</span></td>`;
+    const s = STANCE[e.stance] || ["○", e.stance], id = `e|${WHO.indexOf(w)}|${d.key}`;
+    return `<td class="c${hl(d.key)}"><button type="button" class="mc${st.prop && e.stance !== "proposes" ? " dimc" : ""}" data-sel="${esc(id)}" aria-pressed="${st.sel === id}" aria-label="${esc(`${w.who}, ${d.name}: ${s[1]}`)}" data-tip-title="${esc(`${w.who} · ${dShort(d)}`)}" data-tip="${esc(s[1])}">${glyph(s[0], 7)}</button></td>`;
+  }).join("") + `</tr>`;
+  function draw(){
+    const n = DS.length;
+    let h = `<tr class="band"><th scope="row">In the bills</th><td colspan="${n}"></td></tr>`;
+    BILLS.forEach((bn, bi) => {
+      h += `<tr class="bill${bi === BILLS.length - 1 ? " last" : ""}"><th scope="row">${esc(bn)}${cov[bn] && cov[bn].author ? `<small>${esc(cov[bn].author.replace(/\s*\(.*\)$/, ""))}</small>` : ""}</th>` + DS.map(d => {
+        const b = (d.bills||[]).find(x => x.bill === bn), s = (b && BST[b.status]) ? b.status : "none", id = `b|${bn}|${d.key}`;
+        if (s === "none") return `<td class="c${hl(d.key)}"><span class="bc">${billGlyph(s)}<span class="sr">not in the bill</span></span></td>`;
+        return `<td class="c${hl(d.key)}"><button type="button" class="bc" data-sel="${esc(id)}" aria-pressed="${st.sel === id}" aria-label="${esc(`${bn}, ${d.name}: ${BST[s][1]}`)}" data-tip-title="${esc(`${bn} · ${dShort(d)}`)}" data-tip="${esc(BST[s][1])}">${billGlyph(s)}<span>${BST[s][0]}</span></button></td>`;
+      }).join("") + `</tr>`;
+    });
+    const rows = WHO.filter(w => st.types.has(w.type) && (!st.prop || w.np));
+    if (!rows.length) h += `<tr><td class="msg" colspan="${n+1}">No endorsers match these filters.</td></tr>`;
+    else if (st.sort === "n"){
+      h += `<tr class="grp"><th scope="row"><span class="noexp" style="font-size:13.5px;padding-left:0">All endorsers, most designs first</span></th><td colspan="${n}"></td></tr>`;
+      h += rows.slice().sort((a,b) => b.n - a.n || b.np - a.np || a.who.localeCompare(b.who)).map(row).join("");
+    } else for (const [k, name] of ETYPES){
+      const g = rows.filter(w => w.type === k); if (!g.length) continue;
+      const open = !st.closed.has(k);
+      h += `<tr class="grp"><th scope="row"><button type="button" class="exp" aria-expanded="${open}" data-grp="${k}"><span class="chev" aria-hidden="true"></span>${name}<small>${g.length}</small></button></th><td colspan="${n}"></td></tr>`;
+      if (open) h += g.map(row).join("");
+    }
+    tb.innerHTML = h;
+    foot.innerHTML = `<tr><th scope="row">Proposing<small>endorsers shown</small></th>` + DS.map(d => `<td class="c${hl(d.key)}">${WHO.filter(w => st.types.has(w.type) && w.cells[d.key] && w.cells[d.key].stance === "proposes").length}</td>`).join("") + `</tr>`;
+    table.querySelectorAll("thead th[data-d]").forEach(th => th.classList.toggle("hlc", th.dataset.d === st.hl));
+  }
+  function show(id){
+    const [kind, a, dk] = id.split("|"), d = DS.find(x => x.key === dk); if (!d) return;
+    let h = `<button type="button" class="x" aria-label="Close">×</button>`;
+    if (kind === "b"){
+      const b = d.bills.find(x => x.bill === a); if (!b) return;
+      h += `<h3>${esc(a)} · ${esc(d.name)}</h3><p class="sum">${billGlyph(b.status).replace("<svg", `<svg style="display:inline-block;vertical-align:-4px;margin-right:6px"`)}${esc(BST[b.status][1].replace(/^./, c => c.toUpperCase()))}${b.section ? ` · ${esc(b.section)}` : ""}</p>` +
+        (b.quote ? `<blockquote>“${esc(rmQ(b.quote))}”</blockquote>` : `<p class="hint">No passage is quoted for this entry; see the section cited.</p>`) +
+        `<p class="def">The design: <em>“${esc(rmQ(d.rule))}”</em></p><p class="links">${b.url ? `<a class="arrow" href="${esc(b.url)}" target="_blank" rel="noopener">${esc(a)} source ↗</a>` : ""}</p>`;
+    } else {
+      const w = WHO[+a], e = w && w.cells[dk]; if (!e) return;
+      const s = STANCE[e.stance] || ["○", e.stance], tr = e.row ? rowHref(idx, e.row) : null;
+      h += `<h3>${esc(w.who)}</h3><p class="sum">${glyph(s[0], 6).replace("<svg", `<svg style="display:inline-block;vertical-align:-4px;margin-right:6px"`)}${esc(d.name)} · ${esc(s[1])}</p>` +
+        `<p>${inline(e.specifics || "")}</p><p class="def">${e.date ? esc(fmtDate(e.date)) + " · " : ""}The design: <em>“${esc(rmQ(d.rule))}”</em></p>` +
+        `<p class="links">${e.url ? `<a class="arrow" href="${esc(e.url)}" target="_blank" rel="noopener">Source ↗</a>` : ""}${tr ? `<a class="arrow" href="${tr}">In the tracker →</a>` : ""}</p>`;
+    }
+    panel.innerHTML = h; panel.classList.remove("idle");
+  }
+  function idle(){ st.sel = null; panel.classList.add("idle"); panel.innerHTML = `<p class="hint">Select a mark to see who said what, when, and the source. Select a design’s name for its definition.</p>`; }
+  function close(){ const sel = st.sel; idle(); draw(); const b = sel && [...tb.querySelectorAll("[data-sel]")].find(x => x.dataset.sel === sel); if (b) b.focus(); }
+  idle(); draw();
+  table.addEventListener("click", ev => {
+    const ex = ev.target.closest(".exp");
+    if (ex){ const k = ex.dataset.grp; st.closed.has(k) ? st.closed.delete(k) : st.closed.add(k); draw(); const nb = tb.querySelector(`.exp[data-grp="${k}"]`); if (nb) nb.focus(); return; }
+    const b = ev.target.closest("button[data-sel]"); if (!b) return;
+    if (st.sel === b.dataset.sel){ close(); return; }
+    tb.querySelectorAll("[aria-pressed=true]").forEach(o => o.setAttribute("aria-pressed","false"));
+    b.setAttribute("aria-pressed","true"); st.sel = b.dataset.sel; show(st.sel);
+  });
+  panel.addEventListener("click", ev => { if (ev.target.closest(".x")) close(); });
+  document.addEventListener("keydown", ev => { if (ev.key === "Escape" && st.sel && $("pop").hidden) close(); });
+  main.querySelector(".fbar").addEventListener("click", ev => {
+    const b = ev.target.closest("button"); if (!b) return;
+    if (b.dataset.type){ const k = b.dataset.type, on = !st.types.has(k); on ? st.types.add(k) : st.types.delete(k); b.setAttribute("aria-pressed", on); }
+    else if (b.id === "dm-prop"){ st.prop = !st.prop; b.setAttribute("aria-pressed", st.prop); }
+    else if (b.dataset.sort){ st.sort = b.dataset.sort; b.parentNode.querySelectorAll("button").forEach(o => o.setAttribute("aria-pressed", o === b)); }
+    draw();
+  });
+  const fromHash = () => {
+    let k = ""; try { k = decodeURIComponent(location.hash.slice(1)); } catch (e) {}
+    st.hl = DS.some(d => d.key === k) ? k : null; draw();
+    if (st.hl){ const th = $(k), tw = $("dm-tw"), first = table.querySelector("thead th"); tw.scrollLeft = Math.max(0, th.offsetLeft - first.offsetWidth - 8); }
+  };
+  fromHash(); addEventListener("hashchange", fromHash);
+}
+
 /* ---------- pages ---------- */
 function renderHome(D, idx, A){
   const S = D.stats || {}, v = String(D.verdict || "").trim(), m = /^(.{3,90}?[.!?])\s+([\s\S]+)$/.exec(v);
@@ -711,6 +964,7 @@ function renderHome(D, idx, A){
       stat(S.proposals, "outside proposals") + `</ul></section>`;
   h += `<section class="block" aria-labelledby="tl-h"><p class="eyebrow">Timeline</p><h2 id="tl-h">Pacing that happened in 2026</h2><p class="dek">Every recorded time a training run was paused, a model was held back or limited, a government told or asked a lab to wait, or a state paused data-center growth.</p>${timeline(D, idx)}</section>`;
   h += `<section class="block" aria-labelledby="mx-h"><p class="eyebrow">Levers</p><h2 id="mx-h">Who is pacing what</h2><p class="dek">Eight groups of actors against the eight levers that can pace the frontier. The fill shows the strongest status any of a group’s measures has reached; the size shows how many measures use that lever.</p>${matrix(D)}${leverDefs(D, idx)}</section>`;
+  h += designsTeaser(D);
   if ((D.new||[]).length){
     h += `<section class="block" aria-labelledby="h-new"><p class="eyebrow">Latest</p><h2 id="h-new">New</h2><div class="grid">` + D.new.map(n => card(D, idx, A, n.row, n.change ? esc(n.change) : "", "", n.date)).join("") + `</div>`;
     h += `<p class="more"><a href="changes.html">${D.new_total > D.new.length ? `All ${esc(D.new_total)} recent changes and additions` : "What changed"} →</a></p></section>`;
@@ -858,12 +1112,13 @@ Promise.all(need).then(([D, AN]) => {
   CRIT = (D.scores && D.scores.criteria) || [];
   for (const it of (D.scores && D.scores.items) || []) SCORES[it.row] = it;
   const nav = D.sections.map(s => `<a href="${s.page}" class="${PAGE==="section:"+s.page?"on":""}"${PAGE==="section:"+s.page?` aria-current="page"`:""} title="${esc(s.title)}">${esc(s.order)}. ${esc(s.title.split(/[,:]/)[0])}</a>`).join("");
-  const extra = [["top","top-proposals.html","Top proposals"],["changes","changes.html","What changed"],["sources","sources.html","Sources"],["about","about.html","Why this tracker"]];
+  const extra = [["top","top-proposals.html","Top proposals"],["designs","designs.html","Pacing designs"],["changes","changes.html","What changed"],["sources","sources.html","Sources"],["about","about.html","Why this tracker"]];
   $("secnav").innerHTML = nav + `<span class="sep" aria-hidden="true"></span>` + extra.map(([p,u,n]) => `<a href="${u}" class="${PAGE===p?"on":""}"${PAGE===p?` aria-current="page"`:""}>${n}</a>`).join("");
   const on = $("secnav").querySelector(".on"); if (on && on.scrollIntoView) on.scrollIntoView({block:"nearest", inline:"center"});
   let h = "";
   if (PAGE === "home") h = renderHome(D, idx, A);
   else if (PAGE === "top") h = renderTop(D);
+  else if (PAGE === "designs") h = renderDesigns(D);
   else if (PAGE === "sources") h = renderSources(D);
   else if (PAGE === "changes") h = renderChanges(D, idx);
   else if (PAGE === "about") h = renderAbout(D, idx);
@@ -873,6 +1128,7 @@ Promise.all(need).then(([D, AN]) => {
   $("foot").innerHTML = `Updated daily by an AI agent (Claude); a change merges only when each cited quote is found on its source page. The lede, introduction and picks are written by hand. Data and text CC BY 4.0. <a href="${esc(D.repo)}">Source, data and history on GitHub</a> · <a href="${esc(D.repo)}/issues/new">Report an error</a> · <a href="changes.html">What changed</a> · <a href="top-proposals.html">Top proposals</a> · <a href="data.json">data.json</a>`;
   if (PAGE === "home"){ mountMatrix(D); const sc = $("tl-scroll"); if (sc && sc.scrollWidth > sc.clientWidth + 4){ sc.scrollLeft = Math.max(0, +sc.dataset.today - sc.clientWidth + Math.min(150, sc.clientWidth*.3)); const hint = $("tl-hint"); if (hint) hint.hidden = false; } }
   if (PAGE === "top") mountTop(D, idx, A);
+  if (PAGE === "designs") mountDesigns(D, idx);
   setupSearch(D, idx); setupTips(); setupPopover();
   goHash(); addEventListener("hashchange", goHash);
 }).catch(err => {
