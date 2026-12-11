@@ -1,0 +1,60 @@
+url: https://blog.aifutures.org/p/analysis-of-limiting-pre-training
+quotes:
+  ? >-
+    And there are some worlds where we never launch through the overhang because the limitations are durable
+    or we only gradually lift them.
+  : >-
+    hang is only net bad if the effect of faster capability progress later outweighs the additional serial
+    time bought by delaying capabilities progress. and there are some worlds where we never launch through
+    the overhang because the limitations are durable or we only gradually lift them. gameability. the
+    hope is that this would establish a baseline standard that could be iteratively amended over time.
+    we think egregious gaming would m
+  Here, we’ll analyze how good a simple version of this proposal: >-
+    ne...". slowing down/pacing fundamental capabilities advances is extremely necessary and urgent, for
+    many reasons (see our recent timelines update ). here, we'll analyze how good a simple version of
+    this proposal (don't train models with lower perplexity for at least the next few months) is as a
+    pacing proposal. we'll argue that this proposal would be good, bu
+  ? >-
+    Jakub proposes establishing “…common limits, based on perplexity and other measurements, that developers
+    are committed to not crossing
+  : >-
+    nai's chief scientist, jakub pachocki, released a graph of pre-training loss over time, which shows
+    remarkable acceleration over the past year or so. jakub proposes establishing "...common limits, based
+    on perplexity and other measurements, that developers are committed to not crossing until our ability
+    to understand and monitor ai behavior achieves a certain concrete milestone...". slowing down/pacing
+    fundamental capabilities advan
+  ? >-
+    That means either we are relying on good faith from the AI companies, or we need competent technical
+    auditors to check for attacks.
+  : >-
+    ever outputs z will have infinite perplexity. this attack in particular would be quite obvious, but
+    there are likely subtler versions of this attack. that means either we are relying on good faith from
+    the ai companies, or we need competent technical auditors to check for attacks. those auditors would
+    do things like read the pre-training algorithms and datasets to check whether anything silly like
+    this attack is going on, and p
+  "if adjudicated by a reasonable third party (Jakub’s post doesn’t specify an adjudicator).": ' proposal
+    even just as stated: we think it would be helpful if frontier ai companies adopted a standard with
+    limitations on pre-training performance, if adjudicated by a reasonable third party (jakub''s post
+    doesn''t specify an adjudicator). we would be much more in favor of this proposal if it also included
+    measures to restrict the buildup of unused algorithmic progress. one obvious exte'
+  if implemented in January 2027 and never lifted.: >-
+    wing down pre-training progress slows down ai capabilities progress as a whole. here are the basic
+    capability trajectories for each of the proposals, if implemented in january 2027 and never lifted.
+    5 open in an interactive explorer as discussed above, building up a software/algorithmic progress
+    overhang is undesirable in part because it allows c
+  ? >-
+    it seems plausible to us that we have good enough pretrains already that just doing post-training
+    can get us to a Superhuman AI researcher (SAR) relatively efficiently
+  : "\"not accounting for advances outside of pretraining\": it's unclear to what extent better pretrains\
+    \ are needed for further post-training progress, but it seems plausible to us that we have good enough\
+    \ pretrains already that just doing post-training can get us to a superhuman ai researcher (sar) relatively\
+    \ efficiently, which can then most likely build even smarter ais despite a perplexity cap. in order\
+    \ for a slowdown to be durable, we think it will ultimately need "
+  "we think a reasonable third party could pretty easily make a shared dataset for evaluating all frontier AI companies.": "o\
+    \ be durable, we think it will ultimately need to include things other than perplexity limits. the\
+    \ other issues he brings up seem not very bad to us: we think a reasonable third party could pretty\
+    \ easily make a shared dataset for evaluating all frontier ai companies. items 2 and 4 (detachment\
+    \ from actionable evaluations, and unknown floor) are problems for when we should apply this as a\
+    \ method to slow down. these "
+fetched: '2026-12-11'
+fetched_by: script

@@ -1,0 +1,66 @@
+url: https://secureaiproject.org/california-policy/pacing-the-frontier/
+quotes:
+  ? >-
+    Cal OES could limit the fraction of frontier AI computational power that AI companies devote to training
+    new models (as opposed to running existing models) or to running models it is using to perform AI
+    research and development.
+  : >-
+    al reserve sets interest rates in order to control hyperinflation. the best idea we know of for doing
+    this is compute-based limitations. for example, cal oes could limit the fraction of frontier ai computational
+    power that ai companies devote to training new models (as opposed to running existing models) or to
+    running models it is using to perform ai research and development. this would have the effect of controlling
+    the rate of ai progress, and cal oes should set these limits to avoid the rate eclipsing its current
+    safe l
+  Compliance with compute limitations would be verified by IVOs.: >-
+    nical limitations should likely not be spelled out in statute to avoid them getting out of date too
+    quickly, but rather through a regulatory process. compliance with compute limitations would be verified
+    by ivos. this provision should not be used to target any one particular company; if one or multiple
+    specific companies are creating serious risks, this should
+  For this purpose, we recommend: >-
+    ive self-improvement, where ai automates the development of ai r&d to such an extent that progress
+    in ai development becomes far too rapid to manage. for this purpose, we recommend that the governor's
+    office of emergency services (cal oes) be given a mandate to (1) measure ai progress, (2) determine
+    a maximum safe rate of progre
+  The determination would include a cost-benefit analysis: >-
+    der the latest science of ai safety and estimate the highest rate of ai progress that would not create
+    unreasonable catastrophic risks to the public. the determination would include a cost-benefit analysis
+    and would include factors such as the possibility that pacing could reduce the lead of california
+    companies in comparison to foreign companies that m
+  "The exact specifics of the technical limitations should likely not be spelled out in statute": >-
+    would have the effect of controlling the rate of ai progress, and cal oes should set these limits
+    to avoid the rate eclipsing its current safe limit. the exact specifics of the technical limitations
+    should likely not be spelled out in statute to avoid them getting out of date too quickly, but rather
+    through a regulatory process. compliance with compute limitations would be verified by ivos
+  ? >-
+    The exact specifics of the technical limitations should likely not be spelled out in statute to avoid
+    them getting out of date too quickly, but rather through a regulatory process.
+  : >-
+    would have the effect of controlling the rate of ai progress, and cal oes should set these limits
+    to avoid the rate eclipsing its current safe limit. the exact specifics of the technical limitations
+    should likely not be spelled out in statute to avoid them getting out of date too quickly, but rather
+    through a regulatory process. compliance with compute limitations would be verified by ivos. this
+    provision should not be used to target any one particular company; if one or mult
+  This pacing provision should apply to all frontier AI developers at once.: >-
+    us risks, this should be dealt with by giving cal oes the power to issue orders to cease that activity,
+    as detailed in our recommendation on orders . this pacing provision should apply to all frontier ai
+    developers at once. part of: how california can meet the moment on frontier ai safety related explainers
+    california audits and evaluations in ai safety updated 9 october
+  ? >-
+    we recommend that the Governor’s Office of Emergency Services (Cal OES) be given a mandate to (1)
+    measure AI progress, (2) determine a maximum safe rate of progress, and (3) limit AI company computation
+  : >-
+    nt, where ai automates the development of ai r&d to such an extent that progress in ai development
+    becomes far too rapid to manage. for this purpose, we recommend that the governor's office of emergency
+    services (cal oes) be given a mandate to (1) measure ai progress, (2) determine a maximum safe rate
+    of progress, and (3) limit ai company computation for certain tasks to keep progress within that safe
+    rate. measurement of ai progress cal oes will have to measure the rate of ai progress in order to
+  ? >-
+    would include factors such as the possibility that pacing could reduce the lead of California companies
+    in comparison to foreign companies that may not comply with California law.
+  : ' rate of ai progress that would not create unreasonable catastrophic risks to the public. the determination
+    would include a cost-benefit analysis and would include factors such as the possibility that pacing
+    could reduce the lead of california companies in comparison to foreign companies that may not comply
+    with california law. compute limitations to keep progress at a safe rate once cal oes has a way to
+    measure the rate of ai progress and has determined (at least preliminar'
+fetched: '2026-12-11'
+fetched_by: script

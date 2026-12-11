@@ -1,0 +1,14 @@
+url: >-
+  https://www.govinfosecurity.com/california-weighs-state-power-to-ration-frontier-ai-compute-a-33651
+quotes:
+  ? >-
+    the California Governor's Office of Emergency Services could hold back labs from deploying new frontier
+    models internally to automate AI research, cap the compute they spend on frontier development
+  : >-
+    ral rob bonta - comes weeks before gov.-elect xavier becerra, who has pledged to toughen the state's
+    frontier ai rules, takes office. under the bill, the california governor's office of emergency services
+    could hold back labs from deploying new frontier models internally to automate ai research, cap the
+    compute they spend on frontier development and order them to reserve a fixed share of that compute
+    for safety work. the agency could also choose to step in when it finds developers can no long
+fetched: '2026-12-11'
+fetched_by: script

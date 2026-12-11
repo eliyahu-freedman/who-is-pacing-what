@@ -1,0 +1,74 @@
+url: >-
+  https://www.governance.ai/analysis/verifying-frontier-ai-pause-claims-through-embedded-assessments
+quotes:
+  ? >-
+    Companies could help address this by publishing more detailed information about their pauses. This
+    could include which models and workloads were paused, how the pause was enforced, and the criteria
+    for lifting the pause
+  : "paused as they claimed. from the public announcements, it is unclear exactly what companies paused\
+    \ and whether the pauses were implemented as stated. companies could help address this by publishing\
+    \ more detailed information about their pauses. this could include which models and workloads were\
+    \ paused, how the pause was enforced, and the criteria for lifting the pause, alongside supporting\
+    \ technical evidence. 1 however, in the absence of independent assessments, the evidence offered to\
+    \ demonstrate that pauses have "
+  "Frontier AI companies should invite embedded evaluators onsite to verify their pause claims.": "itors,\
+    \ have no way of verifying whether these pauses were implemented as claimed or whether the decisions\
+    \ to pause or resume training were justified. frontier ai companies should invite embedded evaluators\
+    \ onsite to verify their pause claims. this would help build trust among policymakers, investors,\
+    \ and the public, and make competitors more willing to pause when needed. these assessments "
+  "Frontier AI companies should let independent evaluators verify which activities they paused and for how long.": ' assessments
+    | govai about research opportunities team analysis alumni updates donate verifying frontier ai pause
+    claims through embedded assessments frontier ai companies should let independent evaluators verify
+    which activities they paused and for how long. by jacob charnock commentary november 24, 2026 summary
+    in recent months, both openai and anthropic have said that they paused certain frontier traini'
+  ? >-
+    Ideally, pause assessments would go further and examine whether companies’ reasons for pausing and
+    resuming were justified and whether their processes for deciding when and how to pause are effective.
+  : "ployee-like access to verify pause claims. at minimum, evaluators could examine whether companies\
+    \ implemented previously announced pauses as claimed. ideally, pause assessments would go further\
+    \ and examine whether companies' reasons for pausing and resuming were justified and whether their\
+    \ processes for deciding when and how to pause are effective. these assessments could reassure competitors\
+    \ considering whether to pause their own model development that their competitors won't renege on\
+    \ pledges "
+  ? >-
+    It still relies on trusting the company, since the company could alter these records, for example
+    by deleting log entries for paused activities.
+  : >-
+    covered. this could show how the pause worked in practice, including gaps that written records might
+    miss. note that this evidence is not conclusive. it still relies on trusting the company, since the
+    company could alter these records, for example by deleting log entries for paused activities. ↩ even
+    non-sensitive data such as summary statistics or aggregate training reward plots may be informative.
+    ↩ why might companies be reluctant to hav
+  ? >-
+    OpenAI and Anthropic have already announced embedded assessment arrangements with external evaluators,
+    but these arrangements do not currently focus on pause claims.
+  : >-
+    draw on multiple sources as appropriate to inform their assessments. in an embedded assessment, evaluators
+    have employee-like access and work onsite. openai and anthropic have already announced embedded assessment
+    arrangements with external evaluators, but these arrangements do not currently focus on pause claims.
+    assessing companies' pause claims would require similarly deep internal access, such as to compute
+    records, job logs, and internal communications. em
+  ? >-
+    This post explains why embedded evaluators should verify pause claims, which claims evaluators should
+    assess, how they should verify them, and how to mitigate company concerns with such assessments.
+  : >-
+    s for verifying compliance with future potential pacing commitments, including voluntary standards
+    or legislation that paces frontier ai development. this post explains why embedded evaluators should
+    verify pause claims, which claims evaluators should assess, how they should verify them, and how to
+    mitigate company concerns with such assessments. why should embedded evaluators verify pause claims?
+    external assessments of frontier companies' pause claims and processes offer three main benefits.
+  ? >-
+    Verifying whether pauses were implemented as claimed would be relatively straightforward, as pauses
+    leave technical and operational evidence that evaluators can check
+  : >-
+    ssessments could also show whether companies' processes for pausing are effective and help establish
+    methods for verifying future pacing commitments. verifying whether pauses were implemented as claimed
+    would be relatively straightforward, as pauses leave technical and operational evidence that evaluators
+    can check, such as compute usage records, logs and transcripts, and internal communications. assessing
+    whether companies' decisions to pause and resume were ju
+  we expect the additional work to be modest: "panies can agree in advance upon the scope and a timeline\
+    \ for the review. some demands on staff time are unavoidable during external assessments, but we expect\
+    \ the additional work to be modest, especially for companies such as openai and anthropic , which\
+    \ already have procedures for onboarding external evaluators with employee-like access. "
+fetched: '2026-12-11'
+fetched_by: script

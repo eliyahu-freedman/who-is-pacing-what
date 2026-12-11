@@ -74,9 +74,45 @@ Setup: `pip install -q pyyaml requests` (and `poppler-utils` if you need PDFs).
   table row(s) it supports. The `for:` links are what put numbered source links on each row of
   the site; check.py rejects ids that don't exist.
 
+## Events, analyses and scores
+
+- **Events** (`data/events.yaml`, the "Pacing that happened" timeline): when a pause, withheld or
+  limited release, government directive or request, or data-center pause **actually happens**
+  (not a proposal), add an entry: `start`/`end` (YYYY-MM-DD, or YYYY-MM if the day is unknown;
+  leave `end` out if open), `lane` (labs | federal | states | international), `kind`
+  (training_pause | release_withheld | release_limited | government_directive |
+  government_request | data_center_pause), `actor`, a one-sentence factual `summary`, and `row`
+  (the tracker row it belongs to, which must already carry its sources). Update `end` when
+  something ends.
+- **Analyses** (`data/analyses/<row-id>.md`): for each **new** table row you add, write an
+  analysis page. Front matter: `row`, `written` (today), `model`, `basis`. Body sections, in
+  order: `## What it is`, `## What it would pace` (or `## What it paces`), `## How it compares`
+  (2–4 related tracker rows, linked as `<section>.html#<row-id>`), `## What to watch`.
+  Rules:
+  - Every fact must come from the row, its sources or the linked rows; link the source the
+    first time you use it.
+  - Describe, compare and say what to watch; don't recommend or praise or blame.
+  - Say plainly when something rests only on secondary sources.
+  - 250–450 words.
+  The page is labelled "Analysis by Claude · AI-generated".
+- **Scores** (`data/scores.yaml`): when you add a **concrete pacing proposal or bill**, score it
+  on the megapaper rubric. Every numeric score needs a verbatim quote (≤40 words) from the
+  primary text and its URL, run through `scripts/fetch_source.py`. Use "?" when the text is
+  silent. Re-date readiness (R1–R3) when a bill's status changes.
+  - **D1–D7 (design):**
+    - D1 acts on AI-driven AI R&D;
+    - D2 independent of the lab;
+    - D3 verifiable without lab judgment;
+    - D4 hard to evade;
+    - D5 checks on the pacer;
+    - D6 exit and costs;
+    - D7 low cost and legible.
+  - **R1–R3 (readiness):** binding status, political vehicle, time to start.
+  - Use the 0/1/2 anchors in `RUBRIC.md`.
+
 ## Never
 
-- Edit `content/` (the maintainer's own writing: lede, introduction, picks), the scripts, the workflows or this file.
+- Edit `content/` (the maintainer's own writing: lede, introduction, verdict, lever definitions, picks), the scripts, the workflows or this file.
 - Delete a row. If a row is wrong or obsolete, change its stage/status text (with a source) or
   write a lead to the inbox. (Deletions block auto-merge and wait for the maintainer.)
 - Put unconfirmed leads, private notes, people's contact details or anything from the inbox in

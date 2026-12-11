@@ -1,0 +1,1 @@
+Partly, and mostly by choice. In 2026 labs paused training runs and held back models several times, and a Commerce directive led Anthropic to take two models offline for 18 days. But no law yet caps compute or makes a pause mandatory: the bills that would are still bills.

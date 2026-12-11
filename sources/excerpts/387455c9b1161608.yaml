@@ -1,0 +1,59 @@
+url: >-
+  https://www.kob.com/wp-content/uploads/2026/10/Frontier_AI_Safety_Act_Summary.pdf
+quotes:
+  58th Legislature, State of New Mexico, First Session, 2027: >-
+    bill overview frontier artificial intelligence safety and accountability act 58th legislature, state
+    of new mexico, first session, 2027 the frontier artificial intelligence safety and accountability
+    act creates a state framework for assessing, disclosing, and mitigating catastrophic r
+  ? >-
+    A developer must demonstrate a working shutdown capability for a model already involved in a loss-of-control
+    incident before continuing to run it autonomously.
+  : >-
+    ise. 3. incident response. a tiered reporting duty applies: 24 hours for a loss-of-control incident,
+    72 hours for any other critical safety incident. a developer must demonstrate a working shutdown capability
+    for a model already involved in a loss-of-control incident before continuing to run it autonomously.
+    a large in-state data center must also verify large customers against an objective capacity threshold
+    and flag anomalous usage patterns, with liabili
+  "State-approved independent auditors may examine a large developer’s risk-assessment methodology and results": >-
+    j 30 days before beginning a training run expected to produce a frontier model. 2. verification of,
+    and accountability for, a developer's own claims. state-approved independent auditors may examine
+    a large developer's risk-assessment methodology and results for three risk categories: autonomous
+    loss of control, autonomous replication, and autonomous cyber-offense, using evaluation methods designed
+    to cat
+  The act is effective July 1, 2027.: >-
+    serves any existing common-law claim, including for personal injury or property damage, regardless
+    of whether the same conduct also violates the act. the act is effective july 1, 2027.
+  The act is enforced exclusively by the Attorney General through the NMDOJ: >-
+    dent, rather than general policy findings, is a more targeted approach than either sister state's
+    legislative history. enforcement and effective date the act is enforced exclusively by the attorney
+    general through the nmdoj of the online safety monitor. it creates no new private right of action
+    to enforce its compliance duties, but expressly preserves any existing common
+  ? >-
+    The act works in four layers, all enforced by the Office of the Online Safety Monitor within the New
+    Mexico Department of Justice
+  : "dent from a frontier ai lab, and to a related incident in which an ai agent attempted to breach a\
+    \ university of new mexico system. what the bill does the act works in four layers, all enforced by\
+    \ the office of the online safety monitor within the new mexico department of justice (nmdoj). 1.\
+    \ baseline transparency and risk assessment. every frontier developer must publish a transparency\
+    \ report before releasing a model. a large "
+  "a steeper, culpability-graduated penalty applies to a loss-of-control-related reporting or remediation failure": " rather\
+    \ than what it should have guessed about a customer's intent. 4. consequences. standard civil penalties\
+    \ apply to compliance failures generally; a steeper, culpability-graduated penalty applies to a loss-of-control-related\
+    \ reporting or remediation failure. the state may recover, on a strict-liability basis, whatever it\
+    \ costs to respond to a critical safety incident. the attorney general may also bring "
+  "for three risk categories: autonomous loss of control, autonomous replication, and autonomous cyber-offense": >-
+    untability for, a developer's own claims. state-approved independent auditors may examine a large
+    developer's risk-assessment methodology and results for three risk categories: autonomous loss of
+    control, autonomous replication, and autonomous cyber-offense, using evaluation methods designed to
+    catch a model that behaves differently under test than it does in the real world. a developer's own
+    published s
+  ? >-
+    if a developer says it will implement a specific safeguard once a model crosses a specific capability
+    line, failing to do so once that line is crossed is an enforceable violation
+  : "model that behaves differently under test than it does in the real world. a developer's own published\
+    \ safety commitments also become legally binding: if a developer says it will implement a specific\
+    \ safeguard once a model crosses a specific capability line, failing to do so once that line is crossed\
+    \ is an enforceable violation, not merely a broken promise. 3. incident response. a tiered reporting\
+    \ duty applies: 24 hours for a loss-of-control incident, 72 hours for any other "
+fetched: '2026-12-11'
+fetched_by: script

@@ -1,0 +1,50 @@
+url: https://blog.aifutures.org/p/verified-compute-allocation-disclosures
+quotes:
+  'Confidence level: Medium.': " step toward pacing the frontier eli lifland nov 10, 2026 67 11 4 share\
+    \ thanks to page hedley, thomas larsen, and others for feedback and discussion. confidence level:\
+    \ medium. we have thought about these arguments substantially but wouldn't be surprised if we were\
+    \ missing important considerations. we think that frontier ai "
+  Developing this process could take time, so starting the process is urgent.: >-
+    teed. furthermore, pacing is more likely to happen if there is an existing vcad process that a company
+    can follow that is trusted by external actors. developing this process could take time, so starting
+    the process is urgent. 1 e.g., disclosures must be signed by the board and ceo and reported to congress,
+    and the intelligence community could help verify redacted evidence.
+  So a cap works best as a persistent or gradually relaxed restriction.: >-
+    are overhang, but not a compute overhang: if the cap is later relaxed quickly, the compute that was
+    diverted to inference returns to r&d all at once. so a cap works best as a persistent or gradually
+    relaxed restriction. 3 beyond delaying ai r&d acceleration, it's possible that the "much more effective"
+    claim might not hold up in literally every circumstance; for exam
+  "These reports should be verified by third-party auditors, ideally with government support.": >-
+    ompanies should regularly report how their compute is used, for example by classifying compute used
+    for ai r&d vs. safety r&d vs. external inference. these reports should be verified by third-party
+    auditors, ideally with government support. 1 once vcad has been set up, companies have the ability
+    to credibly demonstrate things about their workloads, such as what percentage of their comput
+  'VCAD could facilitate pacing in two ways: voluntarily and by mandate.': >-
+    ere . how vcad could lead to pacing our current top pacing proposal is directly enabled by vcad: reallocating
+    compute from ai r&d to other use cases. vcad could facilitate pacing in two ways: voluntarily and
+    by mandate. voluntary. ai companies are in a collective action problem: they are proceeding faster
+    than they believe optimal. vcad supplies two elements that can
+  "Verifying there aren’t hidden compute uses outside of what they have visibility into.": "ocation disclosures\
+    \ will have two structural components: verifying that the compute the auditors have visibility into\
+    \ follows the claimed allocation. verifying there aren't hidden compute uses outside of what they\
+    \ have visibility into. an attack on essentially any pacing regime is to trick the auditors into believing\
+    \ the wrong claimed allocation (subverting (1)) or to do prohibited "
+  ? >-
+    companies should regularly report how their compute is used, for example by classifying compute used
+    for AI R&D vs. safety R&D vs. external inference.
+  : >-
+    time at which ais at a given capability level are developed. our proposed first step toward pacing
+    is verified compute allocation disclosures (vcad): companies should regularly report how their compute
+    is used, for example by classifying compute used for ai r&d vs. safety r&d vs. external inference.
+    these reports should be verified by third-party auditors, ideally with government support. 1 once
+    vcad has been set up, companies have the ability to
+  ? >-
+    records classifying how a company’s compute is used (for example, AI R&D vs. safety R&D vs. external
+    inference) that are verified by third-party auditors.
+  : "and highly desirable for all proposals. why vcad is crucial for nearly all pacing proposals by vcad,\
+    \ we mean verified compute allocation disclosures: records classifying how a company's compute is\
+    \ used (for example, ai r&d vs. safety r&d vs. external inference) that are verified by third-party\
+    \ auditors. ideally there are public disclosures of the compute allocations, but this isn't as necessary\
+    \ (so the required part is technically more like vca, but "
+fetched: '2026-12-11'
+fetched_by: script

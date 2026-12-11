@@ -1,0 +1,64 @@
+url: https://arxiv.org/abs/2607.16224
+quotes:
+  "We hope to illustrate the considerations that would likely go into an international agreement to limit AI.": >-
+    eriod specifies conditions that address when ai development can be safely conducted, with a possibility
+    of withdrawal in extraordinary circumstances. we hope to illustrate the considerations that would
+    likely go into an international agreement to limit ai. subjects: computers and society (cs.cy) ; artificial
+    intelligence (cs.ai) cite as: arxiv:2607.16224 [cs.cy] (or arxiv:2607.16224v1 [cs.cy] for this v
+  ? >-
+    We recommend a fixed time period after which a new organization established at the start of the period
+    specifies conditions that address when AI development can be safely conducted
+  : >-
+    s, outline what properties appropriate conditions should satisfy, list possible conditions, and finally
+    give a recommendation in an example scenario. we recommend a fixed time period after which a new organization
+    established at the start of the period specifies conditions that address when ai development can be
+    safely conducted, with a possibility of withdrawal in extraordinary circumstances. we hope to illustrate
+    the considerations that would likely go into an international
+  ? >-
+    A fixed time-limit expiry ending with a conference where the signatories vote on an extension may
+    be a simple solution. Its main advantages are trivially high verifiability, feasibility, and good
+    precedent.
+  : "ld provide yet higher accuracy. precedent and preservation of sovereignty are low, while verifiability\
+    \ is by construction high. 4.2. fixed time limit a fixed time-limit expiry ending with a conference\
+    \ where the signatories vote on an extension may be a simple solution. its main advantages are trivially\
+    \ high verifiability, feasibility, and good precedent. furthermore, it could be used as a stopgap\
+    \ measure while more nuanced relaxation conditions are developed. assuming ai developers are confident\
+    \ that "
+  "As current efforts to establish an international agreement are still in very early stages": >-
+    eeping the agreement in force. an overview of our judgment for each relaxation condition type on each
+    desideratum is given in table 1. 5. future work as current efforts to establish an international agreement
+    are still in very early stages, we are tempted to recommend var- ious lines of future work. we limit
+    ourselves to mentioning only those that we expect to be immediately useful give
+  ? >-
+    The agreement should end after 5 years, during which time the organization determining satisfaction
+    of the relaxation conditions should be established.
+  : >-
+    ernational coordination would be highly promising in general. 6. conclusion we give a recommendation
+    for relaxation conditions based on our analysis. the agreement should end after 5 years, during which
+    time the organization determining satisfaction of the relaxation conditions should be established.
+    this organization pro- poses the relaxation conditions, and if the parties cannot agree to them after
+    5 years, they may agree to extend the agreement
+  ? >-
+    The great powers that enter into the agreement would then be bound by only minor material factors,
+    and instead the main reason to comply is the reputational cost of a violation.
+  : ' do not have the capacity 1 arxiv:2607.16224v1 [cs.cy] 19 jun 2026 international agreements to limit
+    frontier ai to unilaterally halt ai development. the great powers that enter into the agreement would
+    then be bound by only minor material factors, and instead the main reason to comply is the reputational
+    cost of a violation. reputation is especially valuable if there are continued gains from trade between
+    states with and without advanced ai, which is uncertain. the settin'
+  "We further assume that the agreement is signed by the NATO member states and China": >-
+    han what is commonly used, because other factors like training data quality and algo- rithmic improvements
+    will lead to further improvements overall. we further assume that the agreement is signed by the nato
+    member states and china, but that there may remain non- signatory states with much less but non-negligible
+    capability to develop frontier ai. note that we understand the imp
+  ? >-
+    if the parties cannot agree to them after 5 years, they may agree to extend the agreement by another
+    2 years, or terminate it.
+  : >-
+    organization determining satisfaction of the relaxation conditions should be established. this organization
+    pro- poses the relaxation conditions, and if the parties cannot agree to them after 5 years, they
+    may agree to extend the agreement by another 2 years, or terminate it. the accepted relaxation conditions
+    must address preparedness for the pos- sibility of rogue ai, catastrophic misuse, and catastrophic
+    societal develo
+fetched: '2026-12-11'
+fetched_by: script

@@ -58,8 +58,19 @@ def row_title(t, r):
 
 def row_date(t, r):
     for c in t["columns"]:
-        if c.lower().startswith("date"):
+        if c.lower() == "date":
             return r["cells"][c]
+    return ""
+
+
+def row_blurb(t, r):
+    """A one-line detail for cards: the first substantive column that isn't the title or a date."""
+    title = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", row_title(t, r))
+    for c in t["columns"][1:]:
+        v = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", r["cells"].get(c) or "")
+        if c.lower() == "date" or len(v) < 25 or v[:40] in title or re.match(r"(?i)none (named|found|recorded)", v):
+            continue
+        return clip(v, 200)
     return ""
 
 
@@ -273,7 +284,7 @@ def site_payload(d, fns, new, total_new):
         for t in s["tables"]:
             t2 = dict(t)
             if t.get("kind") != "levers":
-                t2["rows"] = [dict(r, fn=fns.get(r["id"], []), title=row_title(t, r), date=row_date(t, r))
+                t2["rows"] = [dict(r, fn=fns.get(r["id"], []), title=row_title(t, r), date=row_date(t, r), blurb=row_blurb(t, r))
                               for r in t["rows"]]
             s2["tables"].append(t2)
         sections.append(s2)
@@ -290,7 +301,55 @@ def site_payload(d, fns, new, total_new):
         "sources": [d["sources"][k] for k in SOURCE_GROUPS if k in d["sources"]],
         "changelog": d["changelog"],
         "repo": REPO,
+        "verdict": d["verdict"],
+        "lever_defs": {l["key"]: l for l in d["levers"]},
+        "events": d["events"],
+        "scores": scores_payload(d),
+        "stats": stats(d),
+        "analysed": sorted(d["analyses"]),
     }
+
+
+CRIT = [("D1", "Acts on AI-driven AI R&D"), ("D2", "Independent of the lab"),
+        ("D3", "Verifiable without lab judgment"), ("D4", "Hard to evade"), ("D5", "Checks on the pacer"),
+        ("D6", "Exit and costs"), ("D7", "Low cost and legible"), ("R1", "Binding status"),
+        ("R2", "Political vehicle"), ("R3", "Time to start")]
+
+
+def scores_payload(d):
+    rows = {r["id"]: (s, t, r) for s, t, r in all_table_rows(d)}
+    out = []
+    for sc in d["scores"]:
+        if sc["row"] not in rows:
+            continue
+        s, t, r = rows[sc["row"]]
+        vals = sc["scores"]
+        num = lambda keys: sum(v["score"] for k, v in vals.items() if k in keys and isinstance(v["score"], int))
+        out.append({**sc, "title": row_title(t, r), "section": s["title"], "page": page_of(s),
+                    "design": num({"D1", "D2", "D3", "D4", "D5", "D6", "D7"}),
+                    "readiness": num({"R1", "R2", "R3"}),
+                    "unknown": sum(1 for v in vals.values() if v["score"] == "?")})
+    out.sort(key=lambda x: (-x["design"], -x["readiness"], x["title"]))
+    return {"criteria": CRIT, "items": out}
+
+
+def stats(d):
+    ev = d["events"]
+    labs = [e for e in ev if e["lane"] == "labs"]
+    gov = [e for e in ev if e["lane"] in ("federal", "international")]
+    dc = [e for e in ev if e["kind"] == "data_center_pause"]
+    state_rows = next(t for s in d["sections"] if s["file"].startswith("01-") for t in s["tables"]
+                      if t.get("kind") != "levers")["rows"]
+    enacted = sum(1 for r in state_rows if r["cells"].get("Stage", "").lower().startswith("enacted"))
+    pending_states = sum(1 for r in state_rows if not re.match(r"(?i)enacted|vetoed|stricken", r["cells"].get("Stage", "")))
+    congress = sum(len(t["rows"]) for s in d["sections"] if s["file"].startswith("05-") for t in s["tables"]
+                   if t.get("kind") != "levers")
+    proposals = sum(len(t["rows"]) for s in d["sections"] if s["file"].startswith("06-") for t in s["tables"]
+                    if t.get("kind") != "levers")
+    return {"lab_actions": len(labs), "lab_pauses": sum(1 for e in labs if e["kind"] == "training_pause"),
+            "gov_actions": len(gov), "data_center_pauses": len(dc), "state_laws_enacted": enacted,
+            "state_bills_pending": pending_states, "congress_items": congress, "proposals": proposals,
+            "rows": sum(1 for _ in all_table_rows(d))}
 
 
 def write_pages(payload):
@@ -304,11 +363,22 @@ def write_pages(payload):
              ("sources.html", "sources", "Sources · Who Is Pacing What?"),
              ("changes.html", "changes", "What changed · Who Is Pacing What?"),
              ("about.html", "about", "Why this tracker · Who Is Pacing What?")]
+    pages += [("top-proposals.html", "top", "Top proposals · Who Is Pacing What?")]
     pages += [(s["page"], "section:" + s["page"], f"{s['order']}. {s['title']} · Who Is Pacing What?")
               for s in payload["sections"]]
+    titles = {r["id"]: r["title"] for s in payload["sections"] for t in s["tables"] if t.get("kind") != "levers"
+              for r in t["rows"]}
+    def atitle(aid):
+        return "Analysis: " + clip(titles.get(aid, aid), 90) + " · Who Is Pacing What?"
+    pages += [(f"analysis/{aid}.html", "analysis:" + aid, atitle(aid)) for aid in payload["analysed"]]
+    adir = docs / "analysis"
+    adir.mkdir(exist_ok=True)
+    for old in adir.glob("*.html"):
+        old.unlink()
     for fname, page, title in pages:
+        base = "../" if "/" in fname else ""
         html_ = (tpl.replace("{{page}}", page).replace("{{title}}", html.escape(title))
-                 .replace("{{as_of}}", html.escape(payload["as_of"])))
+                 .replace("{{base}}", base).replace("{{as_of}}", html.escape(payload["as_of"])))
         (docs / fname).write_text(html_)
     return len(pages)
 
@@ -327,6 +397,7 @@ def main():
     (tdir / "sources.md").write_text(sources_md(d))
     (ROOT / "README.md").write_text(readme(d, fns, new, total_new))
     n = write_pages(site_payload(d, fns, new, total_new))
+    (ROOT / "docs" / "analyses.json").write_text(json.dumps(d["analyses"], ensure_ascii=False, indent=1))
     print(f"built README.md, {len(d['sections']) + 1} tables, {n} pages")
 
 

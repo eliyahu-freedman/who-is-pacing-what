@@ -1,0 +1,42 @@
+url: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+quotes:
+  ? >-
+    For the first 14 days after training each model that advances the frontier of capabilities, we will
+    not apply that model to research aimed at improving the capabilities of future AI models
+  : >-
+    ds a speed limit to prevent full rsi, anthropic will adopt, as an experiment, a short waiting period
+    of the type we proposed in the previous section. for the first 14 days after training each model that
+    advances the frontier of capabilities, we will not apply that model to research aimed at improving
+    the capabilities of future ai models 7 7 once we have determined a model is safe for any internal
+    use, we do think it should be swiftly deployed for security, alignment, and other square
+  "I intend to make it one of my top priorities as Anthropic’s CEO to advocate for passing as much of items 1-5 as possible": "s\
+    \ such as aviation or pharmaceuticals, and ai should be no different. i do not yet know what will\
+    \ ultimately turn out to be politically feasible, but i intend to make it one of my top priorities\
+    \ as anthropic's ceo to advocate for passing as much of items 1-5 as possible, ideally at the federal\
+    \ level, with states largely free to adopt stronger protections. voluntary actions taken by anthropic\
+    \ towards these principles "
+  "These requirements should be strengthened and should also cover deployment and training of models within AI companies": ' long
+    advocated for risk assessment requirements on commercially released models. some of these have been
+    implemented in state laws in 2025 and 2026. these requirements should be strengthened and should also
+    cover deployment and training of models within ai companies, since internal models can cause alignment
+    incidents - or be stolen and misused - just as easily as externally released ones. companies should
+    be req'
+  ? >-
+    a “waiting period” — set at perhaps 60 to 90 days initially, with discretion for a qualified agency
+    (see below) to increase it substantially — during which a frontier AI model with significantly greater
+    capabilities cannot be used
+  : >-
+    ai company to do it. what we need is a principled way to draw a line somewhere between these extremes.
+    a promising proposal for doing so is to impose a "waiting period" - set at perhaps 60 to 90 days initially,
+    with discretion for a qualified agency (see below) to increase it substantially - during which a frontier
+    ai model with significantly greater capabilities cannot be used to enhance the capabilities of future
+    frontier ai models 3 3 there should likely be exceptions for ai alignment, security, and safety testing,
+    becaus
+  "such decisions should be subject to a well-defined administrative process to avoid arbitrary, secretive judgement calls.": >-
+    ility to block both commercial model releases and internal frontier training/deployments if they present
+    an unacceptable risk to the public, although such decisions should be subject to a well-defined administrative
+    process to avoid arbitrary, secretive judgement calls. included in this testing and auditing should
+    be red teaming (that is, strong adversarial testing) of companies' protection of model weights and
+    algor
+fetched: '2026-12-11'
+fetched_by: script

@@ -1,0 +1,48 @@
+# Definitions shown when you hover a lever name. Written by hand (draft by Claude, Dec 11, for the maintainer to edit).
+# The daily agent never edits this file. `example` is a row id from data/*.yaml.
+- key: compute_cap
+  name: Compute cap
+  definition: >-
+    A limit on how much computing power can be used: for one training run, by one company, or for a
+    purpose such as AI-driven AI research.
+  example: congress-compute-cap-bill-reps-elect-wiener-rutinel
+- key: training_gate
+  name: Training gate
+  definition: >-
+    A requirement to give notice, run tests or get approval before a large training run starts or
+    continues.
+  example: states-nm-frontier-ai-safety-and-accountability-act-ag
+- key: deployment_limit
+  name: Deployment limit
+  definition: >-
+    A limit on releasing or serving a model: holding it back, restricting who can use it, or requiring
+    approval before release.
+  example: congress-monitor-act-s-5856-schiff
+- key: internal_ai_rd
+  name: Internal AI R&D
+  definition: >-
+    Limits on, or reporting about, a company using its own models to do AI research, such as a waiting
+    period before a new model can be used to build the next one.
+  example: labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
+- key: evals_audits
+  name: Evals or audits
+  definition: >-
+    Testing or auditing of models by the company or by outsiders, including embedded evaluators and
+    registries of approved auditors.
+  example: states-ca-sb-813-ab-1405-verification-organizations-and
+- key: incident_reports
+  name: Incident reports
+  definition: >-
+    A duty to report safety incidents to a government body within a set time.
+  example: states-nov-10-2026-gov-hochul-ny-dfs-digit
+- key: halt_pause
+  name: Halt or pause
+  definition: >-
+    A power or commitment to stop training or deployment: a pause, a kill switch or an emergency order.
+  example: congress-ai-kill-switch-act-h-r-9917-lieu-moran
+- key: chips_data_centers
+  name: Chips and data centers
+  definition: >-
+    Controls on the physical inputs: chip exports and chip tracking, and permits or moratoria for new
+    data centers.
+  example: states-jul-14-2026-gov-hochul-ny
