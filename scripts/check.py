@@ -99,7 +99,7 @@ def schema(d):
             err(f"{tag}: needs a summary")
         if not ev.get("plain_actor") or not ev.get("plain_summary"):
             err(f"{tag}: needs plain_actor and plain_summary (everyday words, for the front page)")
-    crit = ["D1", "D2", "D3", "D4", "D5", "D6", "D7", "R1", "R2", "R3"]
+    crit = ["D1", "D2", "D3", "D4", "D5", "D6", "D7", "D8", "D9", "D10", "D11", "R1", "R2", "R3"]
     seen_scores = set()
     for sc in d["scores"]:
         rid = sc.get("row")
@@ -136,6 +136,20 @@ def schema(d):
             err(f"{tag}: date must be YYYY-MM-DD or YYYY-MM")
         if x.get("row") and x["row"] not in table_ids:
             err(f"{tag}: row {x['row']} is not a table row id")
+    b = d.get("builder") or {}
+    qkeys = {q["key"] for q in b.get("questions", [])}
+    for pr in b.get("presets", []):
+        for k in (pr.get("values") or {}):
+            if k not in qkeys:
+                err(f"builder.yaml preset {pr.get('key')}: unknown question {k}")
+        if pr.get("row") and pr["row"] not in table_ids:
+            err(f"builder.yaml preset {pr.get('key')}: row {pr['row']} is not a table row id")
+    for q in b.get("questions", []):
+        if q.get("design") and q["design"] not in dkeys:
+            err(f"builder.yaml question {q['key']}: unknown design {q['design']}")
+    for i, x in enumerate(d.get("estimates") or []):
+        if not (x.get("quote") and str(x.get("url", "")).startswith("http")):
+            err(f"estimates.yaml #{i + 1}: needs a verbatim quote and url")
     for aid, a in d["analyses"].items():
         if aid not in table_ids:
             err(f"data/analyses/{aid}.md: file name must be a table row id")
@@ -144,6 +158,8 @@ def schema(d):
     for e in d["changelog"]:
         if not ISO.match(str(e.get("date", ""))) or not e.get("change"):
             err(f"changelog entry needs date and change: {e}")
+        if e.get("kind", "news") not in ("news", "correction"):
+            err(f"changelog kind must be news or correction: {e}")
     if not ISO.match(str(d["meta"].get("last_sweep", ""))):
         err("data/meta.yaml: last_sweep must be YYYY-MM-DD")
     return ids

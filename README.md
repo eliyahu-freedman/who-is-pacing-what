@@ -6,15 +6,15 @@ New pacing proposals are being published everyday. Here is a guide to keep track
 
 ## New
 
-- **CA: SB 27, Keeping Human Control of AI Act (Becker; co-sponsored by AG Bonta)** (US states). Added the bill number: SB 27 (Legislature bill text; GovInfoSecurity).. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-ca-keeping-human-control-of-ai-act-becker)
-- **CA: AB 1, ASSURE Act (Bauer-Kahan)** (US states). Added CA AB 1 (ASSURE Act, Bauer-Kahan), introduced Dec 7.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-ca-ab-1-assure-act-bauer-kahan)
-- **ME: LD 307, data-center moratorium** (US states). Maine LD 307 veto override confirmed failed on the Legislature's site (House vote Apr 29).. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-me-ld-307-data-center-moratorium)
-- **Alabama AG Marshall: Subpoena to OpenAI over the Hugging Face incident** (US states). Alabama AG subpoena to OpenAI confirmed by the AG's Aug 24 release; no longer single-source.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-aug-24-2026-alabama-ag-marshall)
-- **Gov. Abbott, TX: ERCOT/PUCT audit of data centers in the interconnection queue; large-load energization…** (US states). ERCOT published the Batch Zero eligibility verification report Dec 10 (234 of 252 large loads qualified).. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-aug-3-nov-13-2026)
+- **CA: AB 1, ASSURE Act (Bauer-Kahan)** (US states). California AB 1, the ASSURE Act, was introduced on Dec 7.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-ca-ab-1-assure-act-bauer-kahan)
+- **CA: SB 27, Keeping Human Control of AI Act (Becker; co-sponsored by AG Bonta)** (US states). California SB 27, the Keeping Human Control of AI Act, was introduced on Dec 7.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-ca-keeping-human-control-of-ai-act-becker)
+- **Gov. Abbott, TX: ERCOT/PUCT audit of data centers in the interconnection queue; large-load energization…** (US states). Texas's grid operator reported on Dec 10 that 234 of 252 proposed large data centers qualify to connect; regulators discuss it on Dec 17.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-aug-3-nov-13-2026)
 - **Gould & Bostock, “A 60-day waiting period would delay ASI by only 126 days,” LessWrong** (Non-governmental proposals). Added in the Dec 6, 2026 update. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/proposals.html#proposals-gould-bostock-a-60-day-waiting-period-would-dela)
 - **MONITOR Act, S.5856 (Schiff)** (Congress). Added in the Dec 6, 2026 update. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-monitor-act-s-5856-schiff)
 - **DeepSeek: Risk-management framework (Dec 3), the first from a Chinese developer: three tiers per…** (Frontier AI companies). Added in the Dec 6, 2026 update. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/labs.html#labs-deepseek-risk-management-framework-dec-3-the-fir)
-- …and 51 more: [what changed](https://eliyahu-freedman.github.io/who-is-pacing-what/changes.html)
+- **TX: HB 1201 (Bhojani), “rogue artificial intelligence incidents” reporting** (US states). Added in the Dec 6, 2026 update. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-tx-hb-1201-bhojani-rogue-artificial-intelligence)
+- **UK: AI Security Institute letter to PM Burnham; PM statement to the Liaison Committee** (International). Added in the Dec 6, 2026 update. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/international.html#international-uk-nov-29-30-2026)
+- …and 49 more: [what changed](https://eliyahu-freedman.github.io/who-is-pacing-what/changes.html)
 
 ## Who holds which pacing levers
 

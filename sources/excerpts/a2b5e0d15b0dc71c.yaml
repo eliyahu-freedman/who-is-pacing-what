@@ -46,5 +46,22 @@ quotes:
     \ used (for example, ai r&d vs. safety r&d vs. external inference) that are verified by third-party\
     \ auditors. ideally there are public disclosures of the compute allocations, but this isn't as necessary\
     \ (so the required part is technically more like vca, but "
+  "Given that VCAD is a crucial part of nearly all pacing proposals, battle-testing it inside AI companies is urgent.": "es\
+    \ are barreling toward highly capable ais. pacing might be incredibly urgent in order to avoid having\
+    \ a misaligned ai do recursive self-improvement. given that vcad is a crucial part of nearly all pacing\
+    \ proposals, battle-testing it inside ai companies is urgent. while it's possible that we will be\
+    \ able to figure it out at the last minute, that's not guaranteed. furthermore, pacing is more likely\
+    \ to happen if "
+  "Our proposed first step toward pacing is verified compute allocation disclosures (VCAD)": >-
+    ies should begin pacing as soon as possible; by pacing, we mean intervening to delay the time at which
+    ais at a given capability level are developed. our proposed first step toward pacing is verified compute
+    allocation disclosures (vcad): companies should regularly report how their compute is used, for example
+    by classifying compute used for ai r&d vs. safety r&d vs. external inferenc
+  "The dynamic does not depend on, and should not involve, agreement among companies on allocation levels.": >-
+    t do, spurring a race to the top. each reallocation would be a unilateral response to, among other
+    things, public demand based on a public benchmark. the dynamic does not depend on, and should not
+    involve, agreement among companies on allocation levels. mandatory. we hope that some jurisdiction
+    eventually mandates some form of pacing. most candidate forms - caps, floors, cap-and-trade, conditional
+    re
 fetched: '2026-12-11'
-fetched_by: script
+fetched_by: script or saved copy

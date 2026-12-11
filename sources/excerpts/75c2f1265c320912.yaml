@@ -70,5 +70,14 @@ quotes:
     \ for the review. some demands on staff time are unavoidable during external assessments, but we expect\
     \ the additional work to be modest, especially for companies such as openai and anthropic , which\
     \ already have procedures for onboarding external evaluators with employee-like access. "
+  ? >-
+    This could be mitigated by allowing companies to clarify which activities the claim covers and correct
+    any inaccuracies in the original announcement before the assessment begins.
+  : >-
+    ause claims already tend to be high-level and lack specific details, so the main risk is likely to
+    be that companies delay or withhold announcements. this could be mitigated by allowing companies to
+    clarify which activities the claim covers and correct any inaccuracies in the original announcement
+    before the assessment begins. conclusion to build trust in pause claims among external stakeholders
+    and make competitors more willing to pause when needed, frontier ai companies s
 fetched: '2026-12-11'
-fetched_by: script
+fetched_by: script or saved copy

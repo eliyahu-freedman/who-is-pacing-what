@@ -72,5 +72,75 @@ quotes:
     or mitigate the critical safety incident or harms associated with the critical safety incident pursuant
     to article 13 (commencing with section 11460.10) of chapter 4.5 of part 1 of division 3 of title 2
     of the government code, notwithstanding s
+  ? >-
+    Monitor and record any actions initiated or executed by the frontier model, including, but not limited
+    to, any interactions with external tools, systems, services, or other artificial intelligence systems.
+  : ' this, which under current wording looks like rip zero data retention policies on anything agentic,
+    including all tool calls. </p><blockquote><p>​(3) monitor and record any actions initiated or executed
+    by the frontier model, including, but not limited to, any interactions with external tools, systems,
+    services, or other artificial intelligence systems. the record shall be both of the following:</p><p>(a)
+    sufficiently detailed to enable the developer or an embedded evaluator to reconstruct the full s'
+  Retained for at least five years after the record is generated: >-
+    iciently detailed to enable the developer or an embedded evaluator to reconstruct the full sequence
+    of actions taken by the frontier model.</p><p>(b) retained for at least five years after the record
+    is generated or, if the record is relevant to a critical safety incident, for at least five years
+    after the completion of any investigation of the incident by the
+  ? >-
+    The foundation model possesses, or is reasonably likely to possess, one or more dangerous capabilities
+    regardless of the quantity of computing power used to train the model.
+  : >-
+    ations the developer applies to the foundation model, and computing power for generating synthetic
+    data used to train the foundation model.</p><p>(2) the foundation model possesses, or is reasonably
+    likely to possess, one or more dangerous capabilities regardless of the quantity of computing power
+    used to train the model.</p><p><em>(n)</em> "large frontier developer" means a frontier developer
+    that, collectively with its affiliates, incurred more than one hundred milli
+  ? >-
+    A large frontier developer shall not use or release a frontier model in a manner that could foreseeably
+    affect a third party until an embedded evaluator has completed an evaluation and submitted a report
+    pursuant to this subdivision.
+  : >-
+    ision, an embedded evaluator shall submit an unredacted report detailing the evaluation to the office
+    within 15 days of completing the evaluation. (4)a large frontier developer shall not use or release
+    a frontier model in a manner that could foreseeably affect a third party until an embedded evaluator
+    has completed an evaluation and submitted a report pursuant to this subdivision. (5)an embedded evaluator
+    shall, on or before april 1, 2027, and at intervals not exceeding 90 days thereafter, submit an unredacted
+    report to the lar
+  ? >-
+    An embedded evaluator shall assess its assigned large frontier developer’s compliance with this chapter
+    and Chapter 5.1 (commencing with Section 1107) of Part 3 of Division 2 of the Labor Code on an ongoing
+    basis.
+  : >-
+    rmation identified in the request for five years or until the office determines that preservation
+    is no longer necessary, whichever is earlier. (c)(1)an embedded evaluator shall assess its assigned
+    large frontier developer's compliance with this chapter and chapter 5.1 (commencing with section 1107)
+    of part 3 of division 2 of the labor code on an ongoing basis. (2)an embedded evaluator shall annually
+    submit an unredacted report detailing the large frontier developer's compliance to the large frontier
+    develop
+  ? >-
+    An embedded evaluator shall, on or before April 1, 2027, and at intervals not exceeding 90 days thereafter,
+    submit an unredacted report to the large frontier developer and the office
+  : >-
+    ould foreseeably affect a third party until an embedded evaluator has completed an evaluation and
+    submitted a report pursuant to this subdivision. (5)an embedded evaluator shall, on or before april
+    1, 2027, and at intervals not exceeding 90 days thereafter, submit an unredacted report to the large
+    frontier developer and the office that assesses the catastrophic risks posed by its assigned large
+    frontier developer's frontier models. the report shall include all of the following:
+  ? >-
+    does not exceed the greater of one million dollars ($1,000,000) or ____ percent of the frontier developer’s
+    global annual revenue in the most recent fiscal year, per violation per day
+  : "r developer that fails to comply with this chapter shall be subject to a civil penalty in an amount\
+    \ dependent upon the severity of the violation that does not exceed the greater of one million dollars\
+    \ ($1,000,000) or ____ percent of the frontier developer's global annual revenue in the most recent\
+    \ fiscal year, per violation per day that the violation occurs. (b)each subsequent violation by a\
+    \ frontier developer subjects the frontier developer to a civil penalty in an amount that "
+  ? >-
+    refrain from using or releasing the frontier model in a manner that could foreseeably affect a third
+    party until adequate mitigations have been implemented.
+  : >-
+    mptly suspend the use and release of a frontier model upon discovering that the likelihood of a catastrophic
+    risk materializing is not negligible and refrain from using or releasing the frontier model in a manner
+    that could foreseeably affect a third party until adequate mitigations have been implemented. sec.
+    5. section 22757.12.7 is added to the business and professions code , to read: 22757.12.7. (a)(1)a
+    large frontier developer shall notify the off
 fetched: '2026-12-11'
-fetched_by: file
+fetched_by: script or saved copy

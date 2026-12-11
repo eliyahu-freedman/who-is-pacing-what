@@ -9,7 +9,7 @@
 <meta name="description" content="A daily-updated record of efforts to slow down or put limits on the most advanced AI systems: what has happened, what is proposed, and who supports what.">
 <script>
 var PAGE = "section:executive.html";
-document.documentElement.className = PAGE === "home" ? "is-home" : "is-inner";
+document.documentElement.className = PAGE === "home" ? "is-home" : PAGE === "builder" ? "is-inner is-builder" : "is-inner";
 </script>
 <style>
 :root{--bg:#fbf8f2;--panel:#fff;--ink:#1c1915;--ink2:#4a443b;--rule:#d8d0c2;--grid:#ebe6dc;--accent:#1c5a45;--tint:#f3eee4;--hit:#fdf0c4;
@@ -362,6 +362,13 @@ tbody th{font-weight:700}
 .sum{margin:0 0 10px;max-width:33em}
 .formal{font:17px/1.5 var(--ui);color:var(--ink2);margin:0 0 10px;max-width:42em}
 .kind{font:700 15.5px/1.5 var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);margin:0 0 2px}
+.flags{list-style:none;margin:0 0 10px;padding:0;font:16px/1.5 var(--ui);color:var(--ink2);max-width:41em}
+.flags li{margin:0}
+.flags b{font-weight:600;color:var(--ink)}
+.b-flags{list-style:none;margin:6px 0 0;padding:0}
+.b-flags li{margin:0 0 6px}
+.b-note{font:16px/1.5 var(--ui);color:var(--ink2);margin:2px 0 6px;padding-left:12px;border-left:3px solid var(--rule)}
+.b-c .linkbtn{min-height:0;display:inline;font-size:17px}
 .bars-note{font:16px/1.5 var(--ui);color:var(--ink2);margin:0 0 10px;max-width:41em}
 .banner{font:600 17px/1.5 var(--ui);padding:10px 14px;border:1.5px solid var(--ink2);border-radius:4px;background:#fff;margin:4px 0 12px;max-width:38em}
 .answer.two{font-size:27px;line-height:1.3}
@@ -375,6 +382,115 @@ tbody th{font-weight:700}
 .backs .b p{margin:0 0 6px}
 .backs .b p a{display:inline-block;padding:4px 0}
 h3.sub{font-size:24px;margin:30px 0 4px}
+
+/* ---- workbench: design a proposal ---- */
+.is-builder{--page:1240px}
+.subnav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 26px;font:600 17px/1.2 var(--ui);border-bottom:1px solid var(--rule)}
+.subnav a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-decoration:none}
+.subnav a:hover{text-decoration:underline;text-underline-offset:5px}
+.subnav a[aria-current]{color:var(--accent);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.b-lead{max-width:860px}
+.b-how{margin:10px 0 0;max-width:42em}
+.b-how .defs dt{font-size:20px}
+.b-how .defs dd{font:17px/1.55 var(--ui)}
+.b-how .defs dd b{color:var(--accent)}
+.b-presets{margin-top:30px;border-top:1.5px solid var(--ink);padding-top:16px}
+.b-h{font:700 15.5px/1.5 var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);margin:0 0 10px}
+.b-pbtns{display:flex;flex-wrap:wrap;gap:10px}
+.b-pbtns .btn{min-height:48px;text-align:left;line-height:1.25;padding:6px 16px}
+.b-pnote{margin:16px 0 0;padding:16px 20px 10px;background:var(--tint);border-left:5px solid var(--accent);font:18px/1.5 var(--ui)}
+.b-pnote h3{font-size:23px;margin:0 0 6px}
+.b-pnote p{margin:0 0 8px;max-width:50em}
+.b-pnote a{display:inline-block;padding:5px 0;overflow-wrap:anywhere}
+.b-pnote .chg{font-weight:600}
+.b-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;margin-top:34px;align-items:start}
+.b-ctl-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;margin:0 0 14px}
+.b-ctl-top h2,.b-result h2{font-size:28px}
+.b-part{border-top:1.5px solid var(--ink);padding:16px 0 10px}
+.b-part>h3{font-size:25px;margin:0 0 4px}
+.b-role{font:700 15.5px/1.5 var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin:0 0 2px}
+.b-q{border:0;margin:0;padding:12px 0 10px;border-top:1px solid var(--rule);min-width:0;font-family:var(--ui)}
+.b-part>.b-q:first-of-type{border-top:0}
+.b-q legend,.b-lbl{font:700 18px/1.35 var(--ui);padding:0;margin:0 0 4px}
+.b-q legend{float:left;width:100%}
+.b-q legend+*{clear:both}
+.b-opt{display:flex;align-items:flex-start;gap:12px;min-height:44px;padding:9px 0;font:18px/1.4 var(--ui);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.b-opt input{flex:none;width:24px;height:24px;margin:1px 0 0;accent-color:var(--accent);cursor:pointer}
+.b-opt:hover span{text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:4px}
+.b-inc>span,.b-sw>span{font-weight:700}
+.b-sw>span{flex:1}
+.b-sw input{-webkit-appearance:none;appearance:none;width:48px;height:28px;margin:-1px 0 0;border:1.5px solid var(--ink2);border-radius:14px;background:#fff;position:relative;transition:background .12s}
+.b-sw input::after{content:"";position:absolute;left:3px;top:3px;width:19px;height:19px;border-radius:50%;background:var(--ink2);transition:transform .12s}
+.b-sw input:checked{background:var(--accent);border-color:var(--accent)}
+.b-sw input:checked::after{background:#fff;transform:translateX(20px)}
+.b-yn{flex:none;min-width:2.2em;text-align:right;font:600 17px/1.5 var(--ui);color:var(--ink2)}
+.b-sw input:checked~.b-yn{color:var(--accent)}
+.b-sub{margin:0 0 4px 36px}
+.b-sub fieldset{border:0;margin:0;padding:0;min-width:0}
+.b-sub legend.vh{max-width:1px;padding:0;float:left}
+.b-dep{margin-left:36px}
+.b-hint{font:600 16px/1.5 var(--ui);color:#8a1c1c;margin:0 0 6px}
+.b-num{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+.b-num input[type=range]{flex:1 1 170px;min-width:0;height:44px;margin:0;accent-color:var(--accent);cursor:pointer}
+.b-num input[type=number]{width:92px;height:46px;padding:0 8px 0 12px;font:600 18px var(--ui);color:var(--ink);border:1.5px solid var(--ink2);border-radius:4px;background:#fff}
+.b-num .u{font:17px/1.3 var(--ui);color:var(--ink2)}
+.b-result{background:var(--panel);border:1px solid var(--rule);border-top:5px solid var(--accent);border-radius:0 0 6px 6px;padding:22px 28px 20px;font:18px/1.5 var(--ui);scroll-margin-top:8px}
+.b-result p{margin:0 0 8px}
+.b-sec{border-top:1.5px solid var(--ink);margin-top:22px;padding-top:18px}
+.b-sec:first-child{border-top:0;margin-top:0;padding-top:0}
+.b-sec>h2{margin:0 0 8px}
+.b-sec>h3{font-size:22px;margin:16px 0 4px}
+.b-total{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:0 0 6px}
+.b-total .n{font:700 68px/1 var(--serif);color:var(--accent)}
+.b-total .of{font:600 20px/1.3 var(--ui)}
+.b-meter{display:block;height:16px;background:var(--grid);border:1px solid var(--rule);border-radius:3px;overflow:hidden;margin:0 0 10px;max-width:420px}
+.b-meter b{display:block;height:100%;background:var(--accent);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.b-c{padding:11px 0 7px;border-top:1px solid var(--rule)}
+.b-c p{margin:0}
+.b-c .nm{font-weight:700;font-size:19px}
+.b-c .sc b{color:var(--accent)}
+.b-c .det{color:var(--ink2);font-size:17px}
+.b-pips{display:inline-flex;gap:3px;margin-right:9px;vertical-align:-1px}
+.b-pips i{width:13px;height:13px;border:1.5px solid var(--accent);border-radius:2px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.b-pips i.f{background:var(--accent)}
+.b-pips.q i{border-style:dashed;border-color:var(--ink2)}
+.b-small{font:17px/1.5 var(--ui);color:var(--ink2)}
+.b-loop{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:8px;list-style:none;padding:0;margin:10px 0 12px}
+.b-loop li{border:1.5px solid var(--accent);border-radius:4px;padding:9px 6px;text-align:center;font:700 17px/1.3 var(--ui);background:var(--accent);color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.b-loop li span{display:block;font-weight:600;font-size:15.5px}
+.b-loop li.off{border:1.5px dashed var(--ink2);background:var(--bg);color:var(--ink)}
+.b-list{list-style:none;margin:0 0 8px;padding:0}
+.b-list li{padding:7px 0;border-top:1px solid var(--rule)}
+.b-list li:first-child{border-top:0}
+.b-list a{display:inline-block;padding:3px 0}
+.b-sec a{overflow-wrap:anywhere}
+.b-sec details{margin:4px 0 0}
+.b-est{padding:12px 0 6px;border-top:1px solid var(--rule)}
+.b-est blockquote{margin:6px 0;padding:0 0 0 16px;border-left:3px solid var(--rule);font:italic 18px/1.5 var(--serif)}
+.b-est .warn{font-weight:600;padding:8px 12px;border:1.5px solid var(--ink2);border-radius:4px;background:var(--bg);margin:8px 0}
+.b-para{font:20px/1.6 var(--serif);margin:0 0 10px}
+.b-acts{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0}
+.b-status{font:600 17px/1.5 var(--ui);color:var(--accent);margin:8px 0 0;min-height:1.5em}
+.b-choices{font-size:16px}
+.b-choices th,.b-choices td{padding:8px 10px}
+.b-fn{margin-top:48px;border-top:1px solid var(--rule);padding-top:14px;font:17px/1.55 var(--ui);color:var(--ink2);max-width:46em}
+.b-bar{display:none}
+@media (min-width:1000px){
+  .b-grid{grid-template-columns:minmax(0,10fr) minmax(0,12fr);gap:44px}
+  .b-result{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow-y:auto;overscroll-behavior:contain}
+}
+@media (max-width:999px){
+  .b-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:15;align-items:center;justify-content:space-between;gap:12px;padding:8px 16px calc(8px + env(safe-area-inset-bottom));background:#fff;border-top:1.5px solid var(--ink);font:600 17px/1.3 var(--ui)}
+  .b-bar b{color:var(--accent);white-space:nowrap}
+  .is-builder .foot{padding-bottom:110px}
+}
+@media (max-width:600px){
+  .b-result{padding:18px 16px 16px;margin:0 -8px}
+  .b-pnote{padding:14px 14px 8px}
+  .b-sub,.b-dep{margin-left:14px}
+  .b-total .n{font-size:56px}
+}
+@media (prefers-reduced-motion:reduce){.b-sw input,.b-sw input::after{transition:none}}
 
 /* ---- footer ---- */
 .foot-links{display:flex;flex-wrap:wrap;gap:0 30px;list-style:none;margin:0 0 10px;padding:0}
@@ -416,7 +532,15 @@ h3.sub{font-size:24px;margin:30px 0 4px}
 @media print{
   @page{margin:18mm}
   html,body{background:#fff!important;color:#000!important;font-size:12pt}
-  .hdr-nav,.search,.mbtns,.skip,.d-nav,.linkbtn,.chart-sub .tap,.toolbar .btn,.pn,.scrollhint,.noprint{display:none!important}
+  .hdr-nav,.search,.mbtns,.skip,.d-nav,.linkbtn,.chart-sub .tap,.toolbar .btn,.pn,.scrollhint,.noprint,.subnav,.b-pbtns,.b-h,.b-controls,.b-acts,.b-status,.b-bar,.b-how>summary{display:none!important}
+  .b-grid{display:block}
+  .b-result{position:static!important;max-height:none!important;overflow:visible!important;border:0!important;padding:0!important}
+  .b-presets{border:0;margin:0;padding:0}
+  .b-loop li{background:#fff!important;border:1.5px solid #000!important}
+  .b-loop li.off{border-style:dashed!important}
+  .b-pips i.f,.b-meter b{background:#000!important}
+  .b-pips i{border-color:#000!important}
+  .b-c,.b-est,.b-list li{break-inside:avoid}
   *{color:#000!important;box-shadow:none!important}
   a{text-decoration:none}
   a[data-d]::after{content:" [" attr(data-d) "]";font-size:.85em;font-weight:400}
@@ -463,6 +587,7 @@ h3.sub{font-size:24px;margin:30px 0 4px}
 <div class="hdr-nav"><nav class="nav" id="nav" aria-label="Main">
 <a href="index.html" data-p="home">Overview</a><a href="happened.html" data-p="happened">What has happened</a><a href="top-proposals.html" data-p="top">Proposals</a><a href="designs.html" data-p="designs">Who supports what</a><a href="tracker.html" data-p="tracker">Full tracker</a>
 </nav></div>
+<nav class="subnav" id="subnav" aria-label="Proposals" hidden><a href="top-proposals.html" data-s="top">Ranked proposals</a><a href="builder.html" data-s="builder">Design a proposal</a></nav>
 </div></header>
 <main id="main" class="wrap" tabindex="-1"><p class="small" style="padding:48px 0">Loading the tracker…</p></main>
 <footer class="foot"><div class="wrap">
@@ -581,14 +706,18 @@ const leverName = (D,k) => ((D.lever_defs||{})[k]||{}).name || (D.lever_names||[
 const CRIT_PLAIN = {
   D1:["Acts on AI being used to build AI","Does it directly limit or delay AI companies using their own AI systems to do AI research and development (R&D), the step many fear could make progress run away?"],
   D2:["Independent of the company","Is the decision to slow down or pause made by someone outside the company, such as a government body, a regulator or a court?"],
-  D3:["Can be checked without trusting the company","Can outsiders check that the rule is being followed from hard facts, such as computing power used, dates and logs, without taking the company’s word for it?"],
-  D4:["Hard to evade","Does it close the obvious loopholes (sister companies, in-house use, later changes to a model) and carry penalties that can be enforced?"],
+  D3:["Can be checked without trusting the company","Can outsiders check that the rule is being followed, either from hard facts such as computing power used, dates and logs, or through independent evaluators who make the judgment calls, without relying on the company’s own assessment?"],
+  D4:["Hard to evade","Does it close the obvious loopholes (sister companies, in-house use, later changes to a model, models just under a size threshold) and carry rules that can be enforced? Judged at the proposed setting: the stricter the limit, the stronger the pull to get around it."],
   D5:["Checks on whoever holds the brake","Are there limits on the body that can order a slowdown: fair process, review by a court or independent body, or an end date?"],
-  D6:["A way out, and the costs","Does it say when the pause or limit ends and work may resume, and does it deal with what pausing costs?"],
-  D7:["Simple and cheap","Is it simple, cheap and easy to understand and put into practice?"],
+  D6:["A defined way out","Does it say what conditions end or relax the limit, and who confirms they have been met? An end date alone, or conditions with no one to confirm them, counts as “Partly”."],
+  D7:["Easy to understand, with low side costs","Is it simple to understand and run, with little burden on activities that pose no risk? A plan is not marked down for being costly to the frontier companies it targets."],
+  D8:["A real slowdown","How much, and how lastingly, would it delay AI that can automate AI research, and not just the next model? A published estimate of more than about 6 months scores highest; less than a month scores lowest."],
+  D9:["What happens to held-back progress","During and after the limit, does unused progress pile up and arrive all at once, or leak out? One point each, up to 2, for: holding back algorithmic progress too, relaxing gradually, pairing the limit with security against theft, and closing routes around it."],
+  D10:["Few harmful side effects","Does it avoid these problems: squeezing safety research or leaving a loophole for anything labelled safety, rewarding rushed releases, pushing work toward less visible or riskier training, concentrating power over AI without checks, and heavily burdening harmless uses? None scores highest; two or more scores lowest."],
+  D11:["Enforcement with teeth","Are the penalties large enough to deter frontier companies (fines scaled to revenue, court orders, criminal liability for deliberate violations), with independent checking that starts within about a year?"],
   R1:["Binding today","Is it binding now? A rule in force scores highest, an introduced bill or formal proposal in the middle, an essay or unintroduced draft lowest."],
   R2:["A route to adoption","Is there a real route to adoption that is likely to move, such as a bill with momentum or an agency that already has the power?"],
-  R3:["Time to start","How soon could it start once adopted? Within about 6 months scores highest; more than 2 years, or needing a treaty, lowest."]
+  R3:["In time","Could it take effect soon enough? Binding within about 6 months of adoption, or open to voluntary adoption now, scores highest; later than about 18 months, or needing a treaty first, lowest. Published estimates put a real chance on AI that can automate AI research arriving in 2027."]
 };
 const SCORE_WORD = {2:"Strong", 1:"Partly", 0:"No"};
 const ETYPES = [["lab","AI companies"],["congress","Members of Congress"],["state_bill","State lawmakers"],["gov_report","Government reports"],["research","Research groups"],["writer","Writers"],["advocacy","Advocacy groups"]];
@@ -620,7 +749,10 @@ function toggler(btn,panel,focusSel){
 }
 toggler(byId("b-menu"), byId("nav")); toggler(byId("b-search"), byId("search"), "input");
 function setNav(p){ $$("#nav a").forEach(a => { if (a.dataset.p === p) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); }); }
-setNav(["home","happened","top","designs"].includes(PAGE) ? PAGE : "tracker");
+setNav(["home","happened","top","designs"].includes(PAGE) ? PAGE : PAGE === "builder" ? "top" : "tracker");
+/* The Proposals area has two pages; a second row of links shows on both, and on the analysis of a scored proposal. */
+function setSub(p){ const n = byId("subnav"); if (!n) return; n.hidden = false; $$("a", n).forEach(a => { if (a.dataset.s === p) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); }); }
+if (PAGE === "top" || PAGE === "builder") setSub(PAGE);
 
 function setupSearch(idx){
   const q = byId("q"), res = byId("res"); if (!q) return;
@@ -796,9 +928,12 @@ function renderHome(D, idx, A, AN){
     '<li class="door"><a href="designs.html"><span><b>Who supports what</b><span class="d">The ' + (D.designs||[]).length + " main ways to draw a limit, explained in a sentence each, and which companies, lawmakers and researchers back each one.</span></span></a></li></ul></section>";
   const items = (D.new || []).filter(n => idx[n.row]).slice(0,5);
   if (items.length) h += '<section class="sec" aria-labelledby="h-new"><h2 id="h-new">Recently added or updated</h2><ul class="news">' + items.map(n => {
-    const r = idx[n.row].r, t = head(r), an = A.has(n.row), txt = newText(n, r, A, AN), upd = n.change ? plain(n.change) : "";
-    const date = r.date ? r.date : "Added " + fd(r.added || n.date);
-    return '<li><h3><a href="' + bestHref(idx,A,n.row) + '">' + esc(t) + "</a></h3>" + (txt ? "<p>" + esc(txt) + "</p>" : "") + (upd && upd !== txt ? '<p class="small">Update, ' + esc(fd(n.date)) + ": " + esc(upd) + "</p>" : "") +
+    const r = idx[n.row].r, t = head(r), an = A.has(n.row), isNew = n.status !== "updated";
+    // New items: what it is. Updates: what changed, dated by the update, with the original action's date for context.
+    const txt = isNew ? newText(n, r, A, AN) : plain(n.change || "");
+    const date = isNew ? "New · " + (r.date ? r.date : "added " + fd(r.added || n.date))
+                       : "Updated " + fd(n.date) + (r.date ? " · original action " + r.date : "");
+    return '<li><h3><a href="' + bestHref(idx,A,n.row) + '">' + esc(t) + "</a></h3>" + (txt ? "<p>" + esc(txt) + "</p>" : "") +
       '<p class="meta">' + esc(date) + '<span class="sep"> · </span><a href="' + bestHref(idx,A,n.row) + '" aria-label="' + (an ? "Read the analysis of " : "Read more about ") + esc(t) + '">' + (an ? "Read the analysis" : "Read more") + "</a></p></li>";
   }).join("") + '</ul><p class="more"><a href="changes.html">See everything that changed</a></p></section>';
   return h;
@@ -842,11 +977,20 @@ function renderHappened(D, idx){
 }
 
 /* ----- proposals ----- */
-let CRIT = [], SCORES = {};
+let CRIT = [], SCORES = {}, DMAX = 22, RMAX = 6;
+const critCodes = p => (CRIT.length ? CRIT.map(c => c[0]) : Object.keys(CRIT_PLAIN)).filter(c => !p || c[0] === p);
+/* Proposals still waiting to be rescored on the questions added in version 2. */
+const v2Pending = it => critCodes("D").some(c => !((it && it.scores) || {})[c]);
+const yesNo = b => b === true ? "yes" : b === false ? "no" : "not yet assessed";
+const LEAD_WORD = {"may shrink":"may shrink", "unclear":"unclear", "holds or grows":"holds or grows (it is paired with security)"};
+function flagsHTML(it){
+  const f = (it && it.flags) || {}, china = f.needs_china_cooperation !== undefined ? f.needs_china_cooperation : f.needs_china, lead = String(f.us_lead_effect || "").replace(/\s*\(.*$/, "");
+  return '<ul class="flags"><li><b>Needs China’s cooperation:</b> ' + yesNo(china) + '</li><li><b>Effect on the US lead over China:</b> ' + esc(LEAD_WORD[lead] || lead || "not yet assessed") + '</li><li><b>Needs companies to coordinate with each other (an antitrust risk):</b> ' + yesNo(f.antitrust_exposure) + "</li></ul>";
+}
 const critLabel = c => (CRIT_PLAIN[c] || [(CRIT.find(x => x[0] === c) || [c,c])[1].replace(/\bthe lab\b/g,"the company").replace(/\blab\b/g,"company"), ""]);
 function barHTML(label, v, max){ return '<div class="bar"><span class="k">' + esc(label) + " <b>" + v + " of " + max + '</b></span><i aria-hidden="true"><b style="width:' + Math.max(0, Math.min(100, v / max * 100)).toFixed(0) + '%"></b></i></div>'; }
-const BARS_NOTE = '<p class="bars-note"><strong>Design:</strong> is it well built to actually slow AI safely? <strong>Readiness:</strong> is it binding, does it have a path to adoption, how soon could it start?</p>';
-function barsHTML(it){ return '<div class="bars">' + barHTML("How well designed:", it.design, 14) + barHTML("How ready to happen:", it.readiness, 6) + "</div>" + BARS_NOTE; }
+const BARS_NOTE = '<p class="bars-note"><strong>Design:</strong> is it well built to actually slow AI safely? <strong>Readiness:</strong> is it binding, does it have a path to adoption, could it take effect in time?</p>';
+function barsHTML(it){ return '<div class="bars">' + barHTML("How well designed:", it.design, DMAX) + barHTML("How ready to happen:", it.readiness, RMAX) + "</div>" + BARS_NOTE + flagsHTML(it) + (v2Pending(it) ? '<p class="bars-note">Not yet rescored on the questions added in version 2 of the rubric; those earn no points for now.</p>' : ""); }
 /* Are the quotes behind an item's scores taken from news summaries rather than the official text? */
 function secInfo(it){ const q = Object.keys((it && it.scores) || {}).map(k => it.scores[k]).filter(s => s && s.quote), n = q.filter(s => s.secondary).length; return {any: n > 0, all: q.length > 0 && n === q.length}; }
 const SEC_BANNER = '<p class="banner">Official text not yet published; quotes are from summaries.</p>';
@@ -855,14 +999,14 @@ function critHTML(it, hTag){
   const grp = (p, title, sub) => {
     const cs = codes.filter(c => c[0] === p); if (!cs.length) return "";
     return "<" + hTag + ">" + title + "</" + hTag + '><p class="c-exp" style="font:17px/1.5 var(--ui);margin:4px 0 0">' + sub + "</p>" + cs.map(c => {
-      const s = (it.scores || {})[c] || {score:"?"}, L = critLabel(c), w = SCORE_WORD[s.score];
+      const has = !!(it.scores || {})[c], s = (it.scores || {})[c] || {score:"?"}, L = critLabel(c), w = SCORE_WORD[s.score];
       return '<div class="c"><p class="c-name">' + esc(L[0]) + "</p>" + (L[1] ? '<p class="c-exp">' + esc(L[1]) + "</p>" : "") +
-        '<p class="c-score"><b>' + (w ? w + "</b> (" + s.score + " of 2)" : "Not stated</b> (the text is silent; no points)") + (s.note ? ". " + inline(s.note) : "") + "</p>" +
+        '<p class="c-score"><b>' + (w ? w + "</b> (" + s.score + " of 2)" : has ? "Not stated</b> (the text is silent; no points)" : "Not yet scored</b> (added in version 2 of the rubric; no points for now)") + (s.note ? ". " + inline(s.note) : "") + "</p>" +
         (s.quote ? "<blockquote>“" + esc(rmQ(s.quote)) + "”</blockquote>" : "") +
         (s.url || (s.secondary && s.quote) ? '<p class="c-src">' + (s.secondary ? "Quoted in a news summary, not the official text. " : "") + (s.url ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + (s.secondary ? "Read the summary" : "Source of this quote") + "</a>" : "") + "</p>" : "") + "</div>";
     }).join("");
   };
-  return grp("D", "How well designed: " + it.design + " of 14", "7 questions, up to 2 points each.") + grp("R", "How ready to happen: " + it.readiness + " of 6", "3 questions, up to 2 points each.");
+  return grp("D", "How well designed: " + it.design + " of " + DMAX, critCodes("D").length + " questions, up to 2 points each.") + grp("R", "How ready to happen: " + it.readiness + " of " + RMAX, critCodes("R").length + " questions, up to 2 points each.");
 }
 function shortTitle(t){ t = plain(t); let a = t.split(" (")[0]; const b = a.split(", ")[0]; if (b.length >= 10) a = b; return clip(a.length >= 8 ? a : t, 36); }
 const lcFirst = s => { s = String(s || ""); return /^[A-Z][a-z]/.test(s) ? s[0].toLowerCase() + s.slice(1) : s; };
@@ -871,28 +1015,29 @@ function renderTop(D, idx, A){
   let h = '<section class="lead"><p class="kicker">Proposals · ' + esc(D.as_of) + "</p><h1>What is being proposed, and how the proposals compare</h1>";
   if (!items.length) return h + '<p class="rest">No proposals have been scored yet. <a href="proposals.html">See the list of proposals</a>.</p></section>';
   const top = items[0], ready = items.slice().sort((a,b) => b.readiness - a.readiness || b.design - a.design)[0];
-  const nForce = items.filter(it => ((it.scores||{}).R1||{}).score === 2).length;
-  h += '<p class="answer two"><span>Best designed: <a href="' + SELF + "#p-" + esc(top.row) + '">' + esc(itHead(idx,top)) + "</a> (" + (top.kind ? esc(lcFirst(top.kind)) + ", " : "") + top.design + "/14).</span>" +
-    '<span>Closest to happening: <a href="' + SELF + "#p-" + esc(ready.row) + '">' + esc(itHead(idx,ready)) + "</a> (" + ready.readiness + "/6).</span></p>" +
+  const nForce = items.filter(it => ((it.scores||{}).R1||{}).score === 2).length, nPend = items.filter(v2Pending).length, NQ = critCodes().length;
+  h += '<p class="answer two"><span>Best designed: <a href="' + SELF + "#p-" + esc(top.row) + '">' + esc(itHead(idx,top)) + "</a> (" + (top.kind ? esc(lcFirst(top.kind)) + ", " : "") + top.design + " of " + DMAX + ").</span>" +
+    '<span>Closest to happening: <a href="' + SELF + "#p-" + esc(ready.row) + '">' + esc(itHead(idx,ready)) + "</a> (" + ready.readiness + " of " + RMAX + ").</span></p>" +
     '<p class="rest">The tracker follows ' + esc(S.congress_items) + " bills, hearings and drafts in Congress, " + esc(S.state_bills_pending) + " pending state bills and " + esc(S.proposals) + " proposals from researchers and advocates. " +
-    items.length + " of the most detailed have been scored on two questions: how well designed is the plan, and how ready is it to happen? " + (nForce ? nForce + " of the " + items.length + " are binding today." : "None of the " + items.length + " is binding yet.") + "</p></section>";
-  h += '<section class="sec" aria-labelledby="h-how"><h2 id="h-how">How we scored</h2><div class="measure"><p><strong>Design</strong> asks 7 questions about the plan itself, for example: who decides when to slow down, can outsiders check it, and is there a way out? Each answer earns 0, 1 or 2 points, so the most a plan can get is 14.</p>' +
-    "<p><strong>Readiness</strong> asks 3 questions about how close the plan is to taking effect: is it binding, is there a route to adopting it, and how soon could it start? The most a plan can get is 6.</p>" +
+    items.length + " of the most detailed have been scored on two questions: how well designed is the plan, and how ready is it to happen? " + (nForce ? nForce + " of the " + items.length + " are binding today." : "None of the " + items.length + " is binding yet.") + '</p><p class="more">Try your own: <a href="builder.html">Design a proposal →</a></p></section>';
+  h += '<section class="sec" aria-labelledby="h-how"><h2 id="h-how">How we scored</h2><div class="measure"><p><strong>Design</strong> asks ' + critCodes("D").length + ' questions about the plan itself, for example: who decides when to slow down, can outsiders check it, would it really slow things down, and is there a way out? Each answer earns 0, 1 or 2 points, so the most a plan can get is ' + DMAX + '.</p>' +
+    "<p><strong>Readiness</strong> asks 3 questions about how close the plan is to taking effect: is it binding, is there a route to adopting it, and could it take effect in time? The most a plan can get is " + RMAX + ".</p>" +
+    (nPend ? "<p>The rubric moved to version 2 on Dec 11, 2026, adding four design questions. " + (nPend === items.length ? "The " + items.length + " proposals are" : nPend + " of the " + items.length + " proposals " + (nPend === 1 ? "is" : "are")) + " still being rescored on the new questions; until then " + (nPend === 1 && nPend !== items.length ? "it earns" : "they earn") + " no points for them, so " + (nPend === 1 && nPend !== items.length ? "its total is" : "their totals are") + " lower than " + (nPend === 1 && nPend !== items.length ? "it" : "they") + " will be.</p>" : "") +
     '<p class="note">Scores by Claude, an AI system, using a published rubric; every score cites its source. Where a text says nothing on a question, it is marked “Not stated” and earns no points. Read <a href="about.html#rubric">the rubric</a>.</p></div></section>';
   const FIRST = 10;
   h += '<section class="sec" aria-labelledby="h-rank"><h2 id="h-rank">The ' + items.length + ' scored proposals, best designed first</h2><p class="note" style="margin:-8px 0 18px">Ordered by design score; ties are ordered by readiness.</p><ol class="plist" id="plist">' + items.map((it,i) => {
     const x = idx[it.row], t = itHead(idx,it), sm = it.plain_summary || (x && x.r.summary ? plain(x.r.summary) : ""), blurb = x ? x.r.blurb : "", from = fromName(it.section || (x ? secShort(x.s) : ""));
     return '<li class="prop" id="p-' + esc(it.row) + '"' + (i >= FIRST ? " hidden" : "") + '><span class="rank" aria-hidden="true">' + (i+1) + "</span><div>" + (it.kind ? '<p class="kind">' + esc(it.kind) + "</p>" : "") + '<h3><span class="vh">Number ' + (i+1) + ": </span>" + esc(t) + "</h3>" + (from ? '<p class="from">From: ' + esc(from) + "</p>" : "") +
       (sm ? '<p class="blurb"><strong>What it would do:</strong> ' + esc(sm) + "</p>" : blurb && !/…$/.test(blurb) ? '<p class="blurb">' + esc(blurb) + "</p>" : "") + barsHTML(it) + (secInfo(it).all ? SEC_BANNER : "") +
-      '<div class="acts"><button type="button" class="linkbtn" data-crit="' + esc(it.row) + '" aria-expanded="false" aria-controls="c-' + esc(it.row) + '">Show the 10 scores and the evidence<span class="vh"> for ' + esc(t) + "</span></button>" +
+      '<div class="acts"><button type="button" class="linkbtn" data-crit="' + esc(it.row) + '" aria-expanded="false" aria-controls="c-' + esc(it.row) + '">Show the ' + NQ + ' scores and the evidence<span class="vh"> for ' + esc(t) + "</span></button>" +
       (A.has(it.row) ? '<a href="analysis/' + esc(it.row) + '.html" aria-label="Read the analysis of ' + esc(t) + '">Read the analysis</a>' : "") +
       (x ? '<a href="' + rowHref(idx,it.row) + '" aria-label="See ' + esc(t) + ' in the tracker">See it in the tracker</a>' : "") + "</div>" +
       '<div class="crit" id="c-' + esc(it.row) + '" hidden></div></div></li>';
   }).join("") + "</ol>" + (items.length > FIRST ? '<p style="margin:18px 0 0"><button type="button" class="btn" id="p-all">Show the other ' + (items.length - FIRST) + " proposals</button></p>" : "") + "</section>";
-  const both = items.filter(it => it.design >= 10 && it.readiness >= 4).length;
+  const HI_D = Math.ceil(DMAX * 5 / 7), HI_R = Math.ceil(RMAX * 2 / 3), both = items.filter(it => it.design >= HI_D && it.readiness >= HI_R).length;
   h += '<section class="sec" aria-labelledby="h-sc"><h2 id="h-sc">Design and readiness together</h2><div class="panel"><figure class="chart" aria-labelledby="sc-title"><h3 class="chart-title" id="sc-title">' +
     (both ? plural(both,"proposal scores","proposals score") + " high on both design and readiness" : "No proposal scores high on both design and readiness") + "</h3>" +
-    '<p class="chart-sub">Each dot is a proposal, or several with the same two scores. Further right is better designed; higher up is closer to happening. ' + (both ? "" : "None reaches 10 of 14 on design together with 4 of 6 on readiness. ") + '<span class="tap">Select a dot to see what it stands for.</span></p>' +
+    '<p class="chart-sub">Each dot is a proposal, or several with the same two scores. Further right is better designed; higher up is closer to happening. ' + (both ? "" : "None reaches " + HI_D + " of " + DMAX + " on design together with " + HI_R + " of " + RMAX + " on readiness. ") + '<span class="tap">Select a dot to see what it stands for.</span></p>' +
     '<div id="scatter"></div><p class="scrollhint" id="sc-hint" hidden>Slide the chart sideways to see all of it. It opens on the selected dot.</p><div class="detail" id="sc-detail" aria-live="polite"></div>' +
     '<p class="chart-note">A number inside a dot means that many proposals share the same two scores.</p><p class="source">Source: Who Is Pacing What tracker. ' + items.length + ' proposals. Scores by Claude, an AI system, using a published rubric; every score cites its source.</p></figure></div></section>';
   return h;
@@ -908,7 +1053,7 @@ function mountTop(D, idx, A){
     if (fresh) box.innerHTML = critHTML(SCORES[b.dataset.crit], "h4");
     box.hidden = !open; b.setAttribute("aria-expanded", open);
     if (fresh){ glossarize(box); decorate(box); }
-    b.firstChild.nodeValue = open ? "Hide the 10 scores and the evidence" : "Show the 10 scores and the evidence";
+    const NQ = critCodes().length; b.firstChild.nodeValue = open ? "Hide the " + NQ + " scores and the evidence" : "Show the " + NQ + " scores and the evidence";
   });
   window.__reveal = id => { if (/^p-/.test(id)) revealAll(); };
   window.addEventListener("beforeprint", revealAll);
@@ -917,8 +1062,8 @@ function mountTop(D, idx, A){
   const cells = {}; items.forEach((it,i) => { const k = it.design + "," + it.readiness; (cells[k] = cells[k] || {k, d:it.design, r:it.readiness, items:[]}).items.push({it, rank:i+1}); });
   const list = Object.keys(cells).map(k => cells[k]);
   const ready = items.slice().sort((a,b) => b.readiness - a.readiness || b.design - a.design)[0];
-  const bothIt = items.slice().sort((a,b) => (b.design/14 + b.readiness/6) - (a.design/14 + a.readiness/6))[0];
-  const bySum = items.slice().sort((a,b) => (b.design/14 + b.readiness/6) - (a.design/14 + a.readiness/6));
+  const bothIt = items.slice().sort((a,b) => (b.design/DMAX + b.readiness/RMAX) - (a.design/DMAX + a.readiness/RMAX))[0];
+  const bySum = items.slice().sort((a,b) => (b.design/DMAX + b.readiness/RMAX) - (a.design/DMAX + a.readiness/RMAX));
   const labelKeys = []; [items[0], ready, bySum[0], bySum[1], bySum[2], bySum[3]].forEach(it => { if (!it || labelKeys.length >= 3) return; const k = it.design + "," + it.readiness; if (!labelKeys.includes(k)) labelKeys.push(k); });
 
   host.innerHTML = '<div class="sc-scroll" tabindex="0" role="group" aria-label="Chart of design score against readiness score. The same information is in the ranked list above."><div class="sc"></div></div>';
@@ -927,16 +1072,16 @@ function mountTop(D, idx, A){
   const size = n => n === 1 ? 18 : Math.min(40, 22 + 5 * n);
   function draw(){
     /* Fits the screen when there is room; on a phone it stays wide enough to read and opens on the selected dot. */
-    const W = Math.max(600, scroll.clientWidth), Ht = 440, L = 44, R = 30, T = 52, B = 78;
+    const W = Math.max(680, scroll.clientWidth), Ht = 440, L = 44, R = 30, T = 52, B = 78;
     if (!scroll.clientWidth) return;
-    const X = d => L + d / 14 * (W - L - R), Y = r => T + (1 - r / 6) * (Ht - T - B);
+    const X = d => L + d / DMAX * (W - L - R), Y = r => T + (1 - r / RMAX) * (Ht - T - B);
     let svg = '<svg width="' + W + '" height="' + Ht + '" aria-hidden="true" focusable="false">';
-    for (let r = 0; r <= 6; r++) svg += '<line x1="' + L + '" x2="' + (W-R) + '" y1="' + Y(r) + '" y2="' + Y(r) + '" stroke="' + (r ? "#ebe6dc" : "#1c1915") + '" stroke-width="' + (r ? 1 : 1.5) + '"/><text x="' + (L-12) + '" y="' + (Y(r)+5) + '" text-anchor="end" font-size="16" fill="#4a443b">' + r + "</text>";
-    for (let d = 0; d <= 14; d += 2) svg += '<line x1="' + X(d) + '" x2="' + X(d) + '" y1="' + T + '" y2="' + Y(0) + '" stroke="#ebe6dc"/><text x="' + X(d) + '" y="' + (Y(0)+24) + '" text-anchor="middle" font-size="16" fill="#4a443b">' + d + "</text>";
+    for (let r = 0; r <= RMAX; r++) svg += '<line x1="' + L + '" x2="' + (W-R) + '" y1="' + Y(r) + '" y2="' + Y(r) + '" stroke="' + (r ? "#ebe6dc" : "#1c1915") + '" stroke-width="' + (r ? 1 : 1.5) + '"/><text x="' + (L-12) + '" y="' + (Y(r)+5) + '" text-anchor="end" font-size="16" fill="#4a443b">' + r + "</text>";
+    for (let d = 0; d <= DMAX; d += 2) svg += '<line x1="' + X(d) + '" x2="' + X(d) + '" y1="' + T + '" y2="' + Y(0) + '" stroke="#ebe6dc"/><text x="' + X(d) + '" y="' + (Y(0)+24) + '" text-anchor="middle" font-size="16" fill="#4a443b">' + d + "</text>";
     svg += "</svg>";
-    let h = svg + '<span class="ax" style="left:0;top:6px">↑ How ready to happen (points out of 6)</span><span class="ax" style="right:' + R + "px;top:" + (Y(0)+38) + 'px">How well designed (points out of 14) →</span>';
+    let h = svg + '<span class="ax" style="left:0;top:6px">↑ How ready to happen (points out of ' + RMAX + ')</span><span class="ax" style="right:' + R + "px;top:" + (Y(0)+38) + 'px">How well designed (points out of ' + DMAX + ') →</span>';
     list.forEach(c => { const n = c.items.length, s = size(n);
-      h += '<button type="button" class="sc-pt" data-k="' + c.k + '" aria-pressed="' + (c.k === cur) + '" style="left:' + (X(c.d)-22).toFixed(1) + "px;top:" + (Y(c.r)-22).toFixed(1) + 'px" aria-label="' + esc(plural(n,"proposal") + " with " + c.d + " of 14 for design and " + c.r + " of 6 for readiness. Show " + (n === 1 ? "it" : "them") + ".") + '"><span style="width:' + s + "px;height:" + s + 'px">' + (n > 1 ? n : "") + "</span></button>"; });
+      h += '<button type="button" class="sc-pt" data-k="' + c.k + '" aria-pressed="' + (c.k === cur) + '" style="left:' + (X(c.d)-22).toFixed(1) + "px;top:" + (Y(c.r)-22).toFixed(1) + 'px" aria-label="' + esc(plural(n,"proposal") + " with " + c.d + " of " + DMAX + " for design and " + c.r + " of " + RMAX + " for readiness. Show " + (n === 1 ? "it" : "them") + ".") + '"><span style="width:' + s + "px;height:" + s + 'px">' + (n > 1 ? n : "") + "</span></button>"; });
     labelKeys.forEach(k => { const c = cells[k]; h += '<span class="sc-lbl" data-k="' + k + '">' + esc(shortTitle(itHead(idx,c.items[0].it))) + (c.items.length > 1 ? " and " + (c.items.length - 1) + " more" : "") + "</span>"; });
     sc.style.width = W + "px"; sc.style.height = Ht + "px"; sc.innerHTML = h;
     byId("sc-hint").hidden = W <= scroll.clientWidth + 4;
@@ -955,7 +1100,7 @@ function mountTop(D, idx, A){
   function show(k){
     cur = k; const c = cells[k]; if (!c) return;
     $$(".sc-pt",sc).forEach(b => b.setAttribute("aria-pressed", b.dataset.k === k));
-    panel.innerHTML = '<p class="d-kicker">' + plural(c.items.length,"proposal") + ' at this point</p><p class="d-head">Design ' + c.d + " of 14 <span>·</span> Readiness " + c.r + " of 6</p><ul>" +
+    panel.innerHTML = '<p class="d-kicker">' + plural(c.items.length,"proposal") + ' at this point</p><p class="d-head">Design ' + c.d + " of " + DMAX + " <span>·</span> Readiness " + c.r + " of " + RMAX + "</p><ul>" +
       c.items.map(x => '<li><a href="' + SELF + "#p-" + esc(x.it.row) + '">Number ' + x.rank + ": " + esc(itHead(idx,x.it)) + "</a></li>").join("") + "</ul>";
   }
   draw(); show(cur); reveal();
@@ -1050,6 +1195,425 @@ function backersHTML(D, idx, id){
       (sup.length ? GR.map(g => { const ps = sup.filter(e => g[1].includes(e.type) || (g[0][0] === "R" && !known.includes(e.type))); return ps.length ? "<p><strong>" + g[0] + ":</strong> " + ps.map(link).join(", ") + "</p>" : ""; }).join("") : "<p>No one in the tracker has proposed it outright.</p>") +
       "<p><strong>Concerns or opposition:</strong> " + (ag.length ? ag.map(link).join(", ") : "none recorded") + '</p><p class="more" style="margin:0"><a href="designs.html#' + esc(d.key) + '" aria-label="See everyone who supports this approach: ' + esc(dName(d)) + '">See everyone →</a></p></div>';
   }).join("") + "</section>";
+}
+
+/* ----- workbench: design a pacing proposal -----
+   No model and no forecast. The score comes from the fixed rules in data.json (builder.rules); everything else is a lookup in the tracker. */
+const sup = s => esc(s).replace(/10\^(\d+)/g, "10<sup>$1</sup>");
+const B_LIMITS = ["compute_cap","allocation","deployment_gap","full_pause","loss_floor","capability_ceiling","growth_rate","oversight_floor"];
+const B_LNAME = {compute_cap:"a cap on the size of training runs", allocation:"a cap on the share of computing power", deployment_gap:"a wait before a model builds the next", full_pause:"a fixed pause",
+  loss_floor:"a pretraining-loss limit", capability_ceiling:"a stop at dangerous abilities", growth_rate:"a growth-rate limit", oversight_floor:"required human oversight"};
+const B_ROLE = {limit:"the limit", gauge:"the gauge", brake:"the brake", referee:"the referee", exit:"the exit"};
+const B_PSHORT = {sb27:"SB 27", ab1:"AB 1", safe_ai:"SAFE AI draft", aifp_reallocation:"AI Futures compute reallocation", amodei_wait:"Amodei’s waiting period"};
+const B_CODES = ["D1","D2","D3","D4","D5","D6","D7","D8","D9","D10","D11"], B_MAX = B_CODES.length * 2;
+const B_FORCED = "Contested: AI Futures Project sees public release as building awareness; Zvi Mowshowitz warns it aids distillation and racing.";
+const bLc = s => { s = String(s || ""); return /^[A-Z](?![A-Z])/.test(s) ? s[0].toLowerCase() + s.slice(1) : s; };
+const B_WORD = s => SCORE_WORD[s] || "Not stated";
+const B_BINDING = ["executive_action","state_law","federal_law","international"];
+const ordinal = n => n + (n % 100 >= 11 && n % 100 <= 13 ? "th" : ({1:"st",2:"nd",3:"rd"}[n % 10] || "th"));
+const bUnit = (n, u) => { u = String(u || ""); if (!u) return String(n); if (u[0] === "%") return n + u; return n + " " + (n === 1 ? u.replace(/^(day|month|year)s\b/, "$1") : u); };
+const bOpt = (q, val) => { const o = ((q && q.options) || []).find(o => o.value === val); return o ? o.label : String(val == null ? "" : val); };
+const bOn = (v, k) => v[k] != null && v[k] !== false && !(Array.isArray(v[k]) && !v[k].length);
+function bDefaults(B){
+  const v = {};
+  for (const q of B.questions) v[q.key] = /^optional_/.test(q.type) ? null : q.default !== undefined ? q.default : q.type === "bool" ? false : q.type === "number" ? (q.min || 0) : (q.options && q.options[0] ? q.options[0].value : null);
+  return v;
+}
+function bClean(q, x){
+  const opts = (q.options || []).map(o => o.value);
+  const num = n => { if (n === "" || n === null || n === true) return null; n = Number(n); if (!isFinite(n)) return null; const st = q.step || 1; n = Math.round(n / st) * st; if (q.min != null) n = Math.max(q.min, n); if (q.max != null) n = Math.min(q.max, n); return +n.toFixed(6); };
+  if (q.type === "bool") return x === true || x === 1 || x === "1";
+  if (q.type === "choice") return opts.includes(x) ? x : undefined;
+  if (q.type === "number"){ const n = num(x); return n == null ? undefined : n; }
+  if (q.type === "optional_number") return x == null || x === false ? null : num(x);
+  if (q.type === "optional_choice") return opts.includes(x) ? x : null;
+  if (q.type === "optional_multi") return Array.isArray(x) ? opts.filter(o => x.includes(o)) : null;
+  return undefined;
+}
+function bApply(B, vals){
+  const v = bDefaults(B);
+  for (const q of B.questions) if (vals && vals[q.key] !== undefined){ const c = bClean(q, vals[q.key]); if (c !== undefined) v[q.key] = c; }
+  return v;
+}
+const bFirst = q => q.type === "optional_number" ? (q.example != null ? q.example : (q.min || 0)) : q.type === "optional_multi" ? (q.options && q.options[0] ? [q.options[0].value] : []) : (q.example != null ? q.example : (q.options && q.options[0] ? q.options[0].value : null));
+const bSame = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+/* The design is kept in the address, in readable form, so that a copied link reproduces it. */
+function bEncode(B, st){
+  const p = [];
+  if (st.preset) p.push("p=" + encodeURIComponent(st.preset));
+  for (const q of B.questions){
+    const x = st.v[q.key]; if (x == null) continue;
+    p.push(q.key + "=" + encodeURIComponent(q.type === "bool" ? (x ? 1 : 0) : Array.isArray(x) ? x.join(",") : x));
+  }
+  return "design?" + p.join("&");
+}
+function bDecode(B, hash){
+  const m = /^#?design\?(.*)$/.exec(hash || ""); if (!m) return null;
+  let sp; try { sp = new URLSearchParams(m[1]); } catch (e) { return null; }
+  const vals = {};
+  /* A link that names a preset but carries no settings (e.g. #design?p=sb27) loads that preset's values. */
+  const pk0 = sp.get("p"), pre = (B.presets || []).find(p => p.key === pk0);
+  const onlyPreset = pre && B.questions.every(q => !sp.has(q.key));
+  if (onlyPreset){
+    for (const q of B.questions) vals[q.key] = Object.prototype.hasOwnProperty.call(pre.values || {}, q.key) ? pre.values[q.key] : (/^optional_/.test(q.type) ? null : q.default);
+    return {v:bApply(B, vals), preset:pk0};
+  }
+  for (const q of B.questions){
+    if (!sp.has(q.key)){ if (/^optional_/.test(q.type)) vals[q.key] = null; continue; }
+    const x = sp.get(q.key);
+    vals[q.key] = q.type === "optional_multi" ? x.split(",").filter(Boolean) : x;
+  }
+  const pk = sp.get("p");
+  return {v:bApply(B, vals), preset:(B.presets || []).some(p => p.key === pk) ? pk : null};
+}
+/* The fixed rules. Each result carries the score, and a plain note on which of the choices produced it. */
+function bScore(B, v){
+  const QK = {}; for (const q of B.questions) QK[q.key] = q;
+  const on = k => bOn(v, k), L = B_LIMITS.filter(on), cc = on("capability_ceiling") ? v.capability_ceiling : [];
+  const names = ks => listWords(ks.map(k => B_LNAME[k]));
+  const out = {L, s:{}, det:{}};
+  /* D1 */
+  const d1two = ["allocation","deployment_gap","full_pause","growth_rate","oversight_floor"].filter(on), aiRd = cc.includes("ai_rd");
+  if (d1two.length || aiRd){ out.s.D1 = 2; out.det.D1 = "Your design has " + listWords(d1two.map(k => B_LNAME[k]).concat(aiRd ? ["a stop when models can do AI research by themselves"] : [])) + "."; }
+  else if (on("compute_cap") || cc.length || v.reporting !== "none"){ out.s.D1 = 1; out.det.D1 = "Your design has " + listWords([].concat(on("compute_cap") ? [B_LNAME.compute_cap] : [], cc.length ? ["limits on other dangerous abilities"] : [], v.reporting !== "none" ? ["reporting on computing power"] : [])) + "."; }
+  else { out.s.D1 = 0; out.det.D1 = on("loss_floor") ? "A pretraining-loss limit alone is not counted here." : ""; }
+  /* D2 */
+  const outside = v.verifier !== "self";
+  out.s.D2 = ["regulator","court","international"].includes(v.who_decides) ? 2 : (v.who_decides === "lab_with_review" || outside) ? 1 : 0;
+  out.det.D2 = "Decided by: " + bLc(bOpt(QK.who_decides, v.who_decides)) + ". Checked by: " + bLc(bOpt(QK.verifier, v.verifier)) + ".";
+  /* D3 */
+  const objs = ["compute_cap","allocation","deployment_gap","full_pause","loss_floor"].filter(on), inside = ["embedded","government"].includes(v.verifier), binding = B_BINDING.includes(v.vehicle);
+  out.s.D3 = (objs.length && outside) || inside ? 2 : (objs.length || outside) ? 1 : 0;
+  out.det.D3 = "Objective limit: " + (objs.length ? "yes (" + names(objs) + ")" : "no") + ". Checked by: " + bLc(bOpt(QK.verifier, v.verifier)) + ".";
+  /* D4 */
+  const d4 = [["covers internal use", v.covers_internal_use === true], ["counts fine-tuning and reinforcement learning", v.counts_finetune_rl === true], ["closes routes around it", v.closes_routes === true], ["is binding with penalties", binding && v.penalties !== "none"]];
+  const d4y = d4.filter(x => x[1]).map(x => x[0]), d4n = d4.filter(x => !x[1]).map(x => x[0]);
+  out.s.D4 = d4y.length === 4 ? 2 : d4y.length >= 2 ? 1 : 0;
+  out.det.D4 = d4y.length + " of 4" + (d4y.length ? ": " + listWords(d4y) : "") + "." + (d4n.length ? " Missing: " + listWords(d4n) + "." : "");
+  /* D5 */
+  const d5 = [["court appeal", v.judicial_review === true], ["orders that expire", v.time_limit_on_orders === true], ["published reasons", v.findings_required === true], ["a sunset", on("sunset")], ["a bar on commercial favouritism", v.anti_capture === true]];
+  const d5y = d5.filter(x => x[1]).map(x => x[0]), d5n = d5.filter(x => !x[1]).map(x => x[0]);
+  out.s.D5 = d5y.length >= 3 ? 2 : d5y.length >= 1 ? 1 : 0;
+  out.det.D5 = d5y.length + " of 5" + (d5y.length ? ": " + listWords(d5y) : "") + "." + (d5n.length ? " Missing: " + listWords(d5n) + "." : "");
+  /* D6 */
+  out.s.D6 = v.resumption === "verified" || (v.resumption === "stated" && on("sunset")) ? 2 : (v.resumption === "stated" || on("sunset")) ? 1 : "?";
+  out.det.D6 = "Ending: " + bLc(bOpt(QK.resumption, v.resumption)) + ". Sunset: " + (on("sunset") ? "after " + bUnit(v.sunset, "years") : "none") + ".";
+  /* D7 */
+  const cx = [[L.length, plural(L.length, "limit")], [inside ? 1 : 0, "1 for evaluators or examiners inside companies"], [v.reporting === "monthly" ? 1 : 0, "1 for monthly reporting"], [v.vehicle === "international" ? 2 : 0, "2 for an international agreement"]];
+  const cn = cx.reduce((a, x) => a + x[0], 0), d7base = cn <= 2 ? 2 : cn <= 4 ? 1 : 0;
+  out.complexity = cn;
+  out.s.D7 = v.burdens_unrelated === true ? Math.min(d7base, 1) : d7base;
+  out.det.D7 = "Complexity count: " + cn + " (" + cx.filter((x, i) => i === 0 || x[0]).map(x => x[1]).join(", plus ") + "). Large burden on harmless uses: " + (v.burdens_unrelated === true ? "yes" + (d7base === 2 ? ", so the score is held to 1" : "") : "no") + ".";
+  /* D8 */
+  const dialUp = [].concat(v.slows_rate === true ? ["it slows the rate of progress"] : [], v.emergency_halt !== "none" ? ["an emergency halt can be ordered"] : [], on("full_pause") ? ["it includes a full pause"] : []);
+  out.s.D8 = ["gt12","6to12"].includes(v.delay_estimate) ? 2 : v.delay_estimate === "1to6" ? (dialUp.length ? 2 : 1) : v.delay_estimate === "lt1" ? 0 : "?";
+  out.det.D8 = "Expected delay: " + bLc(bOpt(QK.delay_estimate, v.delay_estimate)) + "." + (v.delay_estimate === "1to6" ? (dialUp.length ? " Raised to 2 because " + listWords(dialUp) + "." : " It does not slow the rate of progress and cannot be turned up to a full stop.") : "");
+  /* D9 */
+  const d9 = [["holds back algorithmic progress", v.algorithmic_progress === true], [v.exit_style === "persistent" ? "is meant to stay" : "relaxes gradually", ["gradual","persistent"].includes(v.exit_style)], ["is paired with security", v.security_pairing === true], ["closes routes around it", v.closes_routes === true]];
+  const d9y = d9.filter(x => x[1]).map(x => x[0]), d9n = d9.filter(x => !x[1]).map(x => x[0]);
+  out.s.D9 = Math.min(2, d9y.length);
+  out.det.D9 = d9y.length + " of 4" + (d9y.length ? ": " + listWords(d9y) : "") + "." + (d9n.length ? " Missing: " + listWords(d9n) + "." : "");
+  /* D10 */
+  const squeezes = v.safety_carveout === "none" && ["allocation","full_pause","compute_cap"].some(on);
+  const d10 = [].concat(squeezes ? ["safety work counts against the limit, with no exemption"] : v.safety_carveout === "broad" ? ["a broad exemption for anything called safety work"] : [],
+    v.riskier_training === true ? ["it could push effort toward less visible or riskier training"] : [], v.burdens_unrelated === true ? ["a large burden on uses that pose no risk"] : [],
+    (v.emergency_halt !== "none" || ["regulator","international"].includes(v.who_decides)) && out.s.D5 === 0 ? ["a brake held by " + (v.who_decides === "international" ? "an international body" : "a regulator") + " with no checks on it"] : []);
+  out.problems = d10;
+  out.s.D10 = d10.length === 0 ? 2 : d10.length === 1 ? 1 : 0;
+  out.det.D10 = d10.length ? plural(d10.length, "problem") + ": " + d10.join("; ") + "." : "None of the listed problems applies.";
+  /* D11 */
+  const late = ["2y","later"].includes(v.verification_start), strong = ["civil_large","criminal"].includes(v.penalties);
+  out.s.D11 = v.penalties === "none" ? 0 : v.penalties === "civil_small" ? 1 : (!outside || late) ? 1 : 2;
+  out.det.D11 = "Penalties: " + bLc(bOpt(QK.penalties, v.penalties)) + "." + (strong ? (!outside ? " Held to 1 because the company checks itself." : late ? " Held to 1 because outside checking begins " + bLc(bOpt(QK.verification_start, v.verification_start)) + "." : " Checked by " + bLc(bOpt(QK.verifier, v.verifier)) + ", " + bLc(bOpt(QK.verification_start, v.verification_start)) + ".") : "");
+  /* R3 */
+  const months = Number(v.start_months) || 0;
+  out.months = months;
+  out.s.R3 = v.vehicle === "international" && v.voluntary_now !== true ? 0 : v.voluntary_now === true ? 2 : months <= 6 ? 2 : months <= 18 ? 1 : 0;
+  out.det.R3 = v.vehicle === "international" && v.voluntary_now !== true ? "It needs an international agreement first." : v.voluntary_now === true ? "Companies could adopt it voluntarily now." : "Limits start " + bUnit(months, "months") + " after adoption.";
+  /* Not scored: the three flags */
+  out.flags = {china:v.vehicle === "international", security:v.security_pairing === true, antitrust:v.vehicle === "voluntary_coalition"};
+  out.total = B_CODES.reduce((a, c) => a + (typeof out.s[c] === "number" ? out.s[c] : 0), 0);
+  return out;
+}
+const bRuleText = (R, c, s) => { const r = (R || {})[c] || {}; return (s === 2 ? r.two : s === 1 ? r.one : s === 0 ? r.zero : r.unknown) || ""; };
+/* What the choices say, sentence by sentence. Plain text; "10^26" is turned into a superscript where it is shown as HTML. */
+function bSummary(B, v){
+  const QK = {}; for (const q of B.questions) QK[q.key] = q;
+  const on = k => bOn(v, k), S = [];
+  const model = {capability:"any model with dangerous capabilities, whatever its size", both:"models trained with more than 10^25 operations, or with dangerous capabilities"}[v.model_threshold] || "models trained with more than " + String(v.model_threshold).replace(/^1e(\d+)$/, "10^$1") + " operations";
+  const dev = {all:"any developer", "10M":"developers spending over $10 million a year on frontier development", "100M":"developers spending over $100 million a year", "1B":"developers spending over $1 billion a year"}[v.developer_threshold] || bLc(bOpt(QK.developer_threshold, v.developer_threshold));
+  S.push("Covers " + model + " at " + dev + ".");
+  S.push("Fine-tuning and reinforcement learning " + (v.counts_finetune_rl ? "count" : "do not count") + " toward the threshold, and a company’s internal use of its own models is " + (v.covers_internal_use ? "covered" : "not covered") + "." + (v.closes_routes ? " It closes routes around it, such as smaller models, outsourcing and distillation." : ""));
+  const lim = [];
+  if (on("compute_cap")) lim.push("Caps any single training run at " + bOpt(QK.compute_cap, v.compute_cap) + ".");
+  if (on("allocation")) lim.push("Caps the share of a company’s computing power used to build more capable AI at " + v.allocation + "%.");
+  if (on("deployment_gap")) lim.push("Makes a new model wait " + bUnit(v.deployment_gap, "days") + " before it can be used to build the next one; the wait " + (v.gap_restarts ? "restarts every time the model is changed" : "does not restart when the model is changed") + ", and customers " + (v.gap_allows_customers ? "may" : "may not") + " use the model meanwhile.");
+  if (on("full_pause")) lim.push("Pauses all frontier training for " + bUnit(v.full_pause, "months") + ".");
+  if (on("loss_floor")) lim.push("Limits how good a model may get at predicting text (a pretraining-loss limit).");
+  if (on("capability_ceiling")) lim.push("Stops or holds back models that reach these abilities: " + v.capability_ceiling.map(x => bLc(bOpt(QK.capability_ceiling, x))).join("; ") + ".");
+  if (on("growth_rate")) lim.push("Limits how fast capabilities may grow.");
+  if (on("oversight_floor")) lim.push("Requires humans to oversee AI that does AI research.");
+  S.push(lim.length ? lim.join(" ") : "Sets no limit of its own.");
+  if (v.delay_estimate && v.delay_estimate !== "unknown") S.push("Expected delay to AI that can automate AI research: " + bLc(bOpt(QK.delay_estimate, v.delay_estimate)) + ".");
+  S.push({narrow:"A narrow, defined list of safety work is exempt.", none:"Safety work is not exempt.", broad:"Anything called safety work is exempt."}[v.safety_carveout]);
+  if (v.forced_release) S.push("A model must be released publicly before it can be used to build the next.");
+  S.push(v.reporting === "none" ? "Requires no reporting on computing power." : "Companies report how they use their computing power " + {annual:"once a year", quarterly:"every quarter", monthly:"every month"}[v.reporting] + ".");
+  S.push(v.verifier === "self" ? "The company itself checks that the rules are followed." : "Checked by " + bLc(bOpt(QK.verifier, v.verifier)) + ", " + {now:"from the start", "1y":"within a year", "2y":"after one to two years", later:"later than two years after adoption"}[v.verification_start] + ".");
+  S.push({lab:"The company", lab_with_review:"The company, with mandatory outside review,", regulator:"A government regulator", court:"A court", international:"An international body"}[v.who_decides] + " decides whether a limit applies or a halt is needed.");
+  S.push({none:"Nothing is required before a covered model is released or used.", notice:"Before a covered model is released or used, the government must be given notice, followed by a waiting period.", outside_review:"Before a covered model is released or used, an outside evaluator’s report must be filed.", approval:"A covered model needs government approval before it is released or used."}[v.release_gate]);
+  S.push({none:"No one can order an emergency halt.", regulator_order:"A regulator can order an emergency halt.", court_order:"Only a court can order an emergency halt."}[v.emergency_halt]);
+  S.push({none:"There are no penalties; compliance is voluntary.", civil_small:"Breaking the rules brings small civil fines.", civil_large:"Breaking the rules brings large fines scaled to revenue, or court orders.", criminal:"Deliberately breaking the rules brings criminal penalties."}[v.penalties]);
+  const ch = [].concat(v.judicial_review ? ["companies can appeal to a court"] : [], v.time_limit_on_orders ? ["emergency orders expire unless renewed"] : [], v.findings_required ? ["the decider must publish its reasons and evidence"] : [],
+    on("sunset") ? ["the whole regime expires after " + bUnit(v.sunset, "years") + " unless renewed"] : [], v.anti_capture ? ["the powers may not be used to give any company a commercial advantage"] : []);
+  S.push(ch.length ? "Checks on the decider: " + listWords(ch) + "." : "It sets no checks on whoever decides.");
+  S.push({none:"It does not say how a limit or pause ends", stated:"Conditions for lifting a limit are stated", verified:"Conditions for lifting a limit are stated, and an outside body must confirm they are met"}[v.resumption] + ". " + {abrupt:"When it ends, it ends all at once.", gradual:"When it ends, it is relaxed gradually.", persistent:"It is meant to stay.", tied_to_deal:"Its end is tied to an international agreement."}[v.exit_style] + (v.security_pairing ? " It is paired with security against theft of banked progress or model weights." : ""));
+  S.push("Takes effect as " + bLc(bOpt(QK.vehicle, v.vehicle)) + ", with limits starting " + (Number(v.start_months) ? bUnit(Number(v.start_months), "months") + " after adoption." : "on adoption.") + (v.voluntary_now ? " Companies could adopt it voluntarily now." : ""));
+  return S.filter(Boolean);
+}
+function bChoiceText(q, v){
+  const x = v[q.key];
+  if (q.type === "bool") return x ? "Yes" : "No";
+  if (q.type === "choice") return bOpt(q, x);
+  if (q.type === "number") return bUnit(x, q.unit);
+  if (!bOn(v, q.key)) return "Not included";
+  if (q.type === "optional_number") return bUnit(x, q.unit);
+  if (q.type === "optional_choice") return bOpt(q, x);
+  return x.map(y => bOpt(q, y)).join("; ");
+}
+const bChoices = (B, v) => B.questions.filter(q => !q.show_if || bOn(v, q.show_if)).map(q => [(B.parts.find(p => p.key === q.part) || {}).name || "", q.label, bChoiceText(q, v)]);
+function bRankHTML(D, idx, total){
+  const items = ((D.scores && D.scores.items) || []).filter(i => typeof i.design === "number"); if (!items.length) return "";
+  const link = it => '<a href="top-proposals.html#p-' + esc(it.row) + '">' + esc(shortTitle(itHead(idx, it))) + "</a>";
+  const some = (a, n) => { const s = a.slice(0, n).map(link); return a.length > n ? s.join(", ") + " and " + plural(a.length - n, "other") : listWords(s); };
+  const above = items.filter(i => i.design > total), tie = items.filter(i => i.design === total), below = items.filter(i => i.design < total);
+  const pend = items.filter(v2Pending).length;
+  let h = "<p>At " + total + " of " + B_MAX + ", your design would rank <strong>" + ordinal(above.length + 1) + "</strong> among the " + items.length + ' <a href="top-proposals.html">scored proposals</a>' + (tie.length ? ", level with " + (tie.length > 2 ? plural(tie.length, "proposal") + " at " + total + " of " + B_MAX + ", including " + some(tie, 2) : some(tie, 2)) : "") + ".";
+  if (above.length){ const nx = Math.min.apply(null, above.map(i => i.design)), g = above.filter(i => i.design === nx); h += " Next above: " + some(g, 2) + " (" + nx + ")."; }
+  else h += " None of them scores higher" + (tie.length ? "." : "; the best is " + link(items.slice().sort((a, b) => b.design - a.design)[0]) + " (" + Math.max.apply(null, items.map(i => i.design)) + ").");
+  if (below.length && above.length){ const nx = Math.max.apply(null, below.map(i => i.design)), g = below.filter(i => i.design === nx); h += " Next below: " + some(g, 2) + " (" + nx + ")."; }
+  return h + '</p><p class="b-small">A rough comparison. The scored proposals were scored by reading their full texts; the workbench applies the short rules to your choices only, and counts only design, not readiness.' + (pend ? " " + (pend === items.length ? "The scored proposals have" : pend + " of the " + items.length + " scored proposals have") + " not yet been rescored on the four questions added in version 2, so for now their totals are lower than they will be." : "") + "</p>";
+}
+function bResultHTML(D, idx, B, st){
+  const v = st.v, R = B.rules || {}, sc = bScore(B, v), QK = {}; for (const q of B.questions) QK[q.key] = q;
+  const on = k => bOn(v, k), L = sc.L;
+  const pips = s => '<span class="b-pips' + (s === "?" ? " q" : "") + '" aria-hidden="true"><i' + (s >= 1 ? ' class="f"' : "") + "></i><i" + (s >= 2 ? ' class="f"' : "") + "></i></span>";
+  const EST = (D.estimates || []).filter(e => e && typeof e === "object");
+  const match = EST.map(e => [e, L.find(k => e.design === k || (QK[k] && QK[k].design && e.design === QK[k].design))]).filter(x => x[1]);
+  const d8more = '<p class="det">' + (match.length ? '<button type="button" class="linkbtn" data-goto="b-h4">See the ' + plural(match.length, "published estimate") + " for the limits you chose</button>, and set the expected delay to match." : L.length ? "The tracker has no published estimate for the limits you chose. " + '<button type="button" class="linkbtn" data-goto="b-h4">See “What research estimates”</button>.' : '<button type="button" class="linkbtn" data-goto="b-h4">Published estimates</button> appear below once you switch on a limit.') + "</p>";
+  const crit = c => { const s = sc.s[c], r = R[c] || {}, why = bRuleText(R, c, s); return '<div class="b-c"><p class="nm">' + esc(r.name || critLabel(c)[0]) + '</p><p class="sc">' + pips(s) + "<b>" + B_WORD(s) + "</b> (" + (s === "?" ? "no points" : s + " of 2") + ")" + (why ? ", because: " + sup(bLc(why)) : ".") + "</p>" + (sc.det[c] ? '<p class="det">' + sup(sc.det[c]) + "</p>" : "") + (c === "D8" ? d8more : "") + "</div>"; };
+  const F = sc.flags, R3n = (R.R3 || {}).name || "In time";
+  /* 1. report card */
+  let h = '<section class="b-sec" aria-labelledby="b-h1"><h2 id="b-h1">Report card</h2><p class="b-total"><span class="n">' + sc.total + '</span><span class="of">of ' + B_MAX + ' on design</span></p><span class="b-meter" aria-hidden="true"><b style="width:' + (sc.total / B_MAX * 100).toFixed(0) + '%"></b></span>' +
+    '<p class="b-small">' + B_CODES.length + ' criteria, up to 2 points each, from fixed rules (rubric version 2). Not a forecast.</p>' + B_CODES.map(crit).join("") +
+    "<h3>" + esc(R3n) + '</h3><div class="b-c" style="border-top:0;padding-top:0">' + '<p class="sc">' + pips(sc.s.R3) + "<b>" + B_WORD(sc.s.R3) + "</b> (" + sc.s.R3 + " of 2, not part of the " + B_MAX + "), because: " + esc(bLc(bRuleText(R, "R3", sc.s.R3))) + '</p><p class="det">' + esc(sc.det.R3) + "</p></div>" +
+    (R.readiness_note ? '<p class="b-small" style="margin-top:8px">' + esc(R.readiness_note) + "</p>" : "") +
+    '<h3>Noted, not scored</h3><ul class="b-flags"><li><strong>Needs China’s cooperation: ' + (F.china ? "yes.</strong> It takes effect through an international agreement." : "no.</strong>") + "</li>" +
+    "<li><strong>Effect on the US lead over China: " + (F.security ? "Paired with security.</strong>" : "Depends on security: pair it with security measures.</strong>") + "</li>" +
+    "<li><strong>Antitrust exposure: " + (F.antitrust ? "yes.</strong> A voluntary agreement among companies needs them to coordinate with each other." : "no.</strong>") + "</li>" +
+    (v.forced_release === true ? "<li><strong>Requires public release before a model builds the next.</strong> " + B_FORCED + "</li>" : "") + "</ul>" +
+    "<h3>Where your design would rank</h3>" + (bRankHTML(D, idx, sc.total) || '<p class="b-small">No proposals have been scored yet.</p>') + "</section>";
+  /* 2. the loop */
+  const rep = {annual:"reporting once a year", quarterly:"reporting every quarter", monthly:"reporting every month"}[v.reporting];
+  const loop = [
+    ["Gauge", [].concat(rep ? [rep] : [], v.verifier !== "self" ? ["checking by " + bLc(bOpt(QK.verifier, v.verifier))] : []), "Nobody outside the company measures what is happening, so no one can tell whether a limit is being kept or is needed."],
+    ["Limit", L.map(k => B_LNAME[k]), "Nothing is capped, delayed or stopped. The design watches but does not slow anything."],
+    ["Brake", [].concat(v.emergency_halt === "regulator_order" ? ["a regulator can order a halt"] : v.emergency_halt === "court_order" ? ["a court can order a halt"] : [], v.release_gate === "approval" ? ["government approval before release"] : [], on("full_pause") ? ["a fixed pause"] : []), "No one can stop work or hold back a release when the gauge shows trouble."],
+    ["Referee", v.who_decides !== "lab" ? [bLc(bOpt(QK.who_decides, v.who_decides)) + " decides"] : [], "The company judges its own case: it alone decides whether a limit applies to it."],
+    ["Exit", [].concat(v.resumption !== "none" ? [bLc(bOpt(QK.resumption, v.resumption))] : [], on("sunset") ? ["the regime expires after " + bUnit(v.sunset, "years") + " unless renewed"] : []), "Nothing says when a limit or pause ends, so it could last indefinitely or be dropped at will."]];
+  const nOn = loop.filter(x => x[1].length).length;
+  h += '<section class="b-sec" aria-labelledby="b-h2"><h2 id="b-h2">The full loop</h2><p>' + (nOn === 5 ? "All 5 parts of a working loop are present." : nOn + " of the 5 parts of a working loop are present; " + listWords(loop.filter(x => !x[1].length).map(x => "the " + x[0].toLowerCase())) + (5 - nOn === 1 ? " is" : " are") + " missing.") + "</p>" +
+    '<ol class="b-loop">' + loop.map(x => "<li" + (x[1].length ? "" : ' class="off"') + ">" + x[0] + "<span>" + (x[1].length ? "Present" : "Missing") + "</span></li>").join("") + '</ol><ul class="b-list">' +
+    loop.map(x => "<li><strong>" + x[0] + ": " + (x[1].length ? "present.</strong> " + esc(x[1].join("; ").replace(/^./, c => c.toUpperCase())) + "." : "missing.</strong> " + x[2]) + "</li>").join("") + "</ul></section>";
+  /* 3. who already does this */
+  const DS = D.designs || [], E = D.endorsements || [];
+  h += '<section class="b-sec" aria-labelledby="b-h3"><h2 id="b-h3">Who already does this</h2>';
+  if (!L.length) h += '<p class="b-small">Switch on a limit under “What it limits” to see which bills contain it and who supports it.</p>';
+  for (const k of L){
+    const q = QK[k] || {}, d = q.design ? DS.find(x => x.key === q.design) : null;
+    h += "<h3>" + sup(d ? dName(d) : q.label || k) + "</h3>";
+    if (!d){ h += k === "full_pause" ? '<p>No bill in the tracker sets a fixed pause; see <a href="top-proposals.html">the proposals page</a>.</p>' : '<p class="b-small">The tracker has no entry for this kind of limit.</p>'; continue; }
+    const bills = d.bills || [];
+    h += bills.length ? '<ul class="b-list">' + bills.map(b => { const hr = rowHref(idx, b.row); return "<li>" + (hr ? '<a href="' + hr + '">' + esc(b.bill) + "</a>" : b.url ? '<a href="' + esc(b.url) + '" target="_blank" rel="noopener">' + esc(b.bill) + "</a>" : "<strong>" + esc(b.bill) + "</strong>") + " " + (BILL_DOES[b.status] || esc(b.status || "")) + (b.section ? " (" + esc(b.section) + ")" : "") + ".</li>"; }).join("") + "</ul>" : "";
+    const es = E.filter(e => e.design === d.key).sort((a, b) => STANCE_ORDER.indexOf(a.stance) - STANCE_ORDER.indexOf(b.stance));
+    const eli = e => "<li>" + (e.url ? '<a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + esc(e.who) + "</a>" : "<strong>" + esc(e.who) + "</strong>") + (e.work ? ", <em>" + esc(e.work) + "</em>" : "") + ". " + esc((STANCE[e.stance] || ["", e.stance || ""])[1]) + (e.specifics ? ": " + sup(bLc(e.specifics)).replace(/\.$/, "") : "") + "." + (e.date ? ' <span class="b-small">' + esc(fd(e.date)) + "</span>" : "") + "</li>";
+    const FIRST = 3;
+    h += es.length ? '<p style="margin:6px 0 0"><strong>' + plural(es.length, "person or group", "people or groups") + " in the tracker " + (es.length === 1 ? "has" : "have") + ' taken a position on it:</strong></p><ul class="b-list">' + es.slice(0, FIRST).map(eli).join("") + "</ul>" +
+      (es.length > FIRST ? '<details id="b-more-' + esc(k) + '"><summary>Show the other ' + (es.length - FIRST) + '</summary><ul class="b-list">' + es.slice(FIRST).map(eli).join("") + "</ul></details>" : "") : '<p class="b-small">No one in the tracker has taken a position on it.</p>';
+    h += '<p style="margin:2px 0 0"><a href="designs.html#' + esc(d.key) + '">See it on “Who supports what” →</a></p>';
+  }
+  h += "</section>";
+  /* 4. published estimates */
+  h += '<section class="b-sec" aria-labelledby="b-h4" tabindex="-1"><h2 id="b-h4">What research estimates</h2><p><strong>Published estimates, quoted. This page doesn’t forecast.</strong></p>';
+  if (!EST.length) h += '<p class="b-small">No published estimates have been added to the tracker yet. When they are, the ones that match your limits will be quoted here with their sources.</p>';
+  else if (!L.length) h += '<p class="b-small">Switch on a limit to see the published estimates for it. The tracker holds ' + plural(EST.length, "estimate") + ".</p>";
+  else if (!match.length) h += '<p class="b-small">None of the ' + plural(EST.length, "published estimate") + " in the tracker is about the limits you chose.</p>";
+  const unitWord = s => String(s || "").trim().toLowerCase().replace(/^%/, "percent ").split(/\s+/)[0].replace(/s$/, "");
+  const pTxt = (n, u) => u === "percent" ? n + "%" : u === "x" ? n + "x" : bUnit(n, u);
+  /* How an estimate's own setting compares with the user's: 0 the same, 1 a different value in the same unit, 2 not comparable. */
+  const compare = (e, k) => {
+    const q = QK[k], u = v[k], P = e.parameter && typeof e.parameter === "object" && e.parameter.value != null ? e.parameter : null;
+    if (!P) return {rank:2, html:""};
+    const nm = P.name ? " (" + bLc(P.name) + ")" : "";
+    if (typeof u !== "number" && typeof u !== "string") return {rank:2, html:'<p class="b-small">This estimate assumes ' + sup(pTxt(P.value, P.unit)) + esc(nm) + ".</p>"};
+    const utxt = typeof u === "number" ? bUnit(u, q.unit) : bOpt(q, u);
+    if (typeof u === "number" && P.unit && unitWord(P.unit) !== unitWord(q.unit)) return {rank:2, html:'<p class="warn">This estimate is for ' + sup(pTxt(P.value, P.unit)) + esc(nm) + "; you chose " + sup(utxt) + ". We don’t convert or extrapolate.</p>"};
+    const rg = typeof u === "number" ? /(\d+(?:\.\d+)?)\s*(?:-|–|to)\s*(\d+(?:\.\d+)?)[\s-]*(?:day|week|month|year|percent|%)/i.exec(e.measure || "") : null;
+    if (rg && Number(rg[1]) === Number(P.value) && Number(rg[2]) > Number(rg[1])){
+      const lo = Number(rg[1]), hi = Number(rg[2]), span = lo + " to " + pTxt(hi, P.unit);
+      return u >= lo && u <= hi ? {rank:0, html:'<p class="b-small">This estimate is for a range, ' + esc(span) + ", which includes the " + sup(utxt) + " you chose. Check its other assumptions above.</p>"} :
+        {rank:1, dist:Math.min(Math.abs(u - lo), Math.abs(u - hi)), html:'<p class="warn">This estimate is for ' + esc(span) + esc(nm) + "; you chose " + sup(utxt) + ". We don’t extrapolate.</p>"};
+    }
+    const same = String(P.value) === String(u) || (isFinite(Number(P.value)) && isFinite(Number(u)) && Number(P.value) === Number(u));
+    return same ? {rank:0, html:'<p class="b-small">This estimate’s main setting matches yours (' + sup(utxt) + "). Check its other assumptions above.</p>"} :
+      {rank:1, dist:Math.abs(Number(P.value) - Number(u)) || 0, html:'<p class="warn">This estimate is for ' + sup(typeof u === "number" ? pTxt(P.value, P.unit) : bOpt(q, String(P.value))) + esc(nm) + "; you chose " + sup(utxt) + ". We don’t extrapolate.</p>"};
+  };
+  const dot = s => { s = String(s || "").trim(); return s && !/[.!?]$/.test(s) ? s + "." : s; };
+  const estHTML = (e, k, c) => '<div class="b-est"><p><strong>' + sup(String(e.measure || B_LNAME[k]).replace(/^./, x => x.toUpperCase())) + "</strong></p>" +
+    (e.effect ? "<p><strong>Estimated effect:</strong> " + sup(dot(e.effect)) + (e.outcome_measured ? ' <span class="b-small">Measured: ' + sup(dot(bLc(e.outcome_measured))) + "</span>" : "") + "</p>" : "") +
+    (e.quote ? "<blockquote>“" + esc(rmQ(e.quote)) + "”</blockquote>" : "") +
+    '<p class="b-small">' + (e.url ? '<a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + esc(e.source || "Source") + "</a>" : esc(e.source || "")) + (e.date ? ", " + esc(fd(e.date)) : "") + "." + (e.model_note ? " How it was estimated: " + sup(dot(bLc(e.model_note))) : "") + "</p>" + c.html + "</div>";
+  for (const k of L){
+    const g = match.filter(x => x[1] === k).map(x => [x[0], compare(x[0], k)]); if (!g.length) continue;
+    g.sort((a, b) => a[1].rank - b[1].rank || (a[1].dist || 0) - (b[1].dist || 0));
+    const q = QK[k], d = q.design ? DS.find(x => x.key === q.design) : null, FIRST = 2;
+    h += "<h3>" + sup(d ? dName(d) : q.label) + '</h3><p class="b-small">' + plural(g.length, "published estimate") + (g.length > 1 ? ", closest to your setting first." : ".") + "</p>" + g.slice(0, FIRST).map(x => estHTML(x[0], k, x[1])).join("") +
+      (g.length > FIRST ? '<details id="b-est-' + esc(k) + '"><summary>Show the other ' + plural(g.length - FIRST, "estimate") + "</summary>" + g.slice(FIRST).map(x => estHTML(x[0], k, x[1])).join("") + "</details>" : "");
+  }
+  if (EST.length && L.length){ const none = L.filter(k => !match.some(x => x[1] === k)); if (match.length && none.length) h += '<p class="b-small" style="margin-top:12px">No published estimate in the tracker for: ' + esc(listWords(none.map(k => B_LNAME[k]))) + ".</p>"; }
+  h += "</section>";
+  /* 5. one paragraph */
+  h += '<section class="b-sec" aria-labelledby="b-h5"><h2 id="b-h5">Your proposal in one paragraph</h2><p class="b-para">' + sup(bSummary(B, v).join(" ")) + "</p>" +
+    '<details id="b-all"><summary>Show every choice as a table</summary><div class="tbox"><table class="b-choices"><thead><tr><th scope="col">Question</th><th scope="col">Choice</th></tr></thead><tbody>' + bChoices(B, v).map(c => "<tr><td>" + sup(c[1]) + "</td><td>" + sup(c[2]) + "</td></tr>").join("") + "</tbody></table></div></details></section>";
+  return {html:h, sc};
+}
+function bMarkdown(D, B, st, link){
+  const v = st.v, R = B.rules || {}, sc = bScore(B, v), cellMd = s => String(s == null ? "" : s).replace(/\|/g, "\\|").replace(/\s+/g, " ").trim();
+  const p = (B.presets || []).find(x => x.key === st.preset), base = p ? bApply(B, p.values) : null, nch = base ? B.questions.filter(q => !bSame(base[q.key], v[q.key])).length : 0;
+  let m = "## Pacing proposal design" + (p ? " (from the preset: " + p.name + (nch ? ", with " + plural(nch, "change") : "") + ")" : "") + "\n\n" + bSummary(B, v).join(" ") + "\n\n" +
+    "Design score: **" + sc.total + " of " + B_MAX + "**. Scored by the fixed rules of the Who Is Pacing What workbench, rubric version 2 (tracker data as of " + D.as_of + "); not a forecast.\n" + (link ? "Link to this design: " + link + "\n" : "") + "\n" +
+    "| Criterion | Score | Rule that applied | In this design |\n|---|---|---|---|\n";
+  for (const c of B_CODES){ const s = sc.s[c]; m += "| " + cellMd((R[c] || {}).name || c) + " | " + (s === "?" ? "? (Not stated)" : s + " (" + B_WORD(s) + ")") + " | " + cellMd(bRuleText(R, c, s)) + " | " + cellMd(sc.det[c]) + " |\n"; }
+  m += "| **Design total** | **" + sc.total + " of " + B_MAX + "** | | |\n| " + cellMd((R.R3 || {}).name || "In time") + " (not in the total) | " + sc.s.R3 + " (" + B_WORD(sc.s.R3) + ") | " + cellMd(bRuleText(R, "R3", sc.s.R3)) + " | " + cellMd(sc.det.R3) + " |\n\n";
+  m += "Not scored: needs China’s cooperation: " + (sc.flags.china ? "yes" : "no") + "; effect on the US lead over China: " + (sc.flags.security ? "paired with security" : "depends on security (pair it with security measures)") + "; antitrust exposure: " + (sc.flags.antitrust ? "yes" : "no") + "." + (v.forced_release === true ? " Requires public release before a model builds the next. " + B_FORCED : "") + "\n\n";
+  m += "| Part | Question | Choice |\n|---|---|---|\n" + bChoices(B, v).map(c => "| " + c.map(cellMd).join(" | ") + " |").join("\n") + "\n";
+  return m;
+}
+function bControlsHTML(B, v){
+  const radios = (q, cur) => q.options.map(o => '<label class="b-opt"><input type="radio" name="b-' + esc(q.key) + '" data-k="' + esc(q.key) + '" data-role="radio" value="' + esc(o.value) + '"' + (cur === o.value ? " checked" : "") + "><span>" + sup(o.label) + "</span></label>").join("");
+  const num = (q, cur) => { const a = ' data-k="' + esc(q.key) + '" min="' + (q.min != null ? q.min : 0) + '" max="' + (q.max != null ? q.max : 100) + '" step="' + (q.step || 1) + '" value="' + esc(cur) + '"';
+    return '<div class="b-num"><input type="range" data-role="range"' + a + ' aria-label="' + esc(q.label) + '"><input type="number" inputmode="decimal" data-role="num"' + a + ' aria-label="' + esc(q.label + (q.unit ? ", in " + q.unit : "")) + '"><span class="u">' + esc(q.unit || "") + "</span></div>"; };
+  const qHTML = q => {
+    const k = esc(q.key), x = v[q.key], lab = sup(q.label), dep = q.show_if ? ' data-showif="' + esc(q.show_if) + '"' + (bOn(v, q.show_if) ? "" : " hidden") : "", cls = "b-q" + (q.show_if ? " b-dep" : "");
+    if (q.type === "choice") return '<fieldset class="' + cls + '"' + dep + "><legend>" + lab + "</legend>" + radios(q, x) + "</fieldset>";
+    if (q.type === "bool" && B_LIMITS.includes(q.key)) return '<div class="' + cls + '"' + dep + '><label class="b-opt b-inc"><input type="checkbox" data-k="' + k + '" data-role="bool"' + (x ? " checked" : "") + "><span>" + lab + "</span></label></div>";
+    if (q.type === "bool") return '<div class="' + cls + '"' + dep + '><label class="b-opt b-sw"><input type="checkbox" role="switch" data-k="' + k + '" data-role="bool"' + (x ? " checked" : "") + "><span>" + lab + '</span><b class="b-yn" aria-hidden="true">' + (x ? "Yes" : "No") + "</b></label>" + (q.key === "forced_release" ? '<p class="b-note" data-fnote' + (x ? "" : " hidden") + ">" + B_FORCED + "</p>" : "") + "</div>";
+    if (q.type === "number") return '<div class="' + cls + '"' + dep + '><p class="b-lbl">' + lab + "</p>" + num(q, x) + "</div>";
+    const isOn = x != null, cur = isOn ? x : bFirst(q);
+    let inner = "";
+    if (q.type === "optional_number") inner = num(q, cur);
+    else if (q.type === "optional_choice") inner = '<fieldset><legend class="vh">' + lab + "</legend>" + radios(q, cur) + "</fieldset>";
+    else if (q.type === "optional_multi") inner = '<fieldset><legend class="vh">' + lab + '</legend><p class="b-hint" data-empty="' + k + '"' + (isOn && !x.length ? "" : " hidden") + ">Choose at least one, or this limit is not counted.</p>" + q.options.map(o => '<label class="b-opt"><input type="checkbox" data-k="' + k + '" data-role="multi" value="' + esc(o.value) + '"' + (cur.includes(o.value) ? " checked" : "") + "><span>" + sup(o.label) + "</span></label>").join("") + "</fieldset>";
+    return '<div class="' + cls + '"' + dep + '><label class="b-opt b-inc"><input type="checkbox" data-k="' + k + '" data-role="opt"' + (isOn ? " checked" : "") + ' aria-controls="b-sub-' + k + '" aria-expanded="' + isOn + '"><span>' + lab + '</span></label><div class="b-sub" id="b-sub-' + k + '"' + (isOn ? "" : " hidden") + ">" + inner + "</div></div>";
+  };
+  return B.parts.map((p, i) => '<section class="b-part" aria-labelledby="b-p-' + esc(p.key) + '"><p class="b-role">Part ' + (i + 1) + " of " + B.parts.length + (p.loop && B_ROLE[p.loop] ? " · " + B_ROLE[p.loop] + " in the loop" : "") + '</p><h3 id="b-p-' + esc(p.key) + '">' + esc(p.name) + "</h3>" +
+    B.questions.filter(q => q.part === p.key).map(qHTML).join("") + "</section>").join("");
+}
+function renderBuilder(D){
+  const B = D.builder;
+  let h = '<section class="lead b-lead"><p class="kicker">Proposals · a workbench for researchers</p><h1>Design a pacing proposal</h1>';
+  if (!B || !Array.isArray(B.questions) || !Array.isArray(B.parts)) return h + '<p class="rest">The workbench data did not load. <a href="top-proposals.html">See the ranked proposals</a>.</p></section>';
+  const R = B.rules || {};
+  h += '<p class="rest" style="max-width:40em">For researchers drafting and comparing pacing designs. Put a proposal together part by part and a report card updates as you go: a design score, the parts of a working loop that are present or missing, the bills and people already behind each limit, and published estimates quoted with their sources. The score comes from fixed, published rules, a mechanical version of <a href="about.html#rubric">the rubric</a> used to score real proposals. <strong>This page doesn’t forecast:</strong> there is no model behind it and it predicts nothing about timelines. The layout is inspired by the AI Futures Project’s Policy Explorer.<sup><a href="' + SELF + '#b-fn" aria-label="Note 1">1</a></sup></p>' +
+    '<details class="b-how" id="b-how"><summary>How scoring works</summary><p class="note" style="margin:8px 0 0">Each of the ' + B_CODES.length + ' design criteria earns 2, 1 or 0 points from your choices, by the rules below (version 2 of the rubric), for a total out of ' + B_MAX + '. “' + esc((R.R3 || {}).name || "In time") + '” is scored the same way but kept out of the total.</p><dl class="defs">' +
+    B_CODES.concat(["R3"]).map(c => { const r = R[c]; if (!r) return ""; return "<dt>" + esc(r.name) + (c === "R3" ? " (not in the total)" : "") + "</dt><dd>" + [r.two ? "<b>Strong, 2 points:</b> " + sup(r.two) : "", r.one ? "<b>Partly, 1 point:</b> " + sup(r.one) : "", r.zero ? "<b>No, 0 points:</b> " + sup(r.zero) : "", r.unknown ? "<b>Not stated, no points:</b> " + sup(r.unknown) : ""].filter(Boolean).join("<br>") + "</dd>"; }).join("") + "</dl>" +
+    (R.readiness_note ? '<p class="note" style="margin:14px 0 0">' + esc(R.readiness_note) + "</p>" : "") + "</details></section>";
+  h += '<div data-nogl><section class="b-presets noprint-btns" aria-labelledby="b-ph"><h2 class="b-h" id="b-ph">Start from a real proposal, or from blank</h2><div class="b-pbtns" id="b-pbtns"><button type="button" class="btn" data-preset="">Start blank</button>' +
+    (B.presets || []).map(p => '<button type="button" class="btn" data-preset="' + esc(p.key) + '">' + esc(B_PSHORT[p.key] || p.name) + "</button>").join("") + '</div><div id="b-pnote"></div></section>' +
+    '<div class="b-grid"><section class="b-controls" aria-labelledby="b-ch"><div class="b-ctl-top"><h2 id="b-ch">Your design</h2><button type="button" class="btn" id="b-reset">Reset</button></div><form id="b-form" autocomplete="off" onsubmit="return false"></form></section>' +
+    '<section class="b-result" id="b-result" aria-label="Results for your design" tabindex="-1"><div id="b-live"></div><div class="b-acts"><button type="button" class="btn" data-act="summary">Copy summary</button><button type="button" class="btn" data-act="md">Copy as Markdown table</button><button type="button" class="btn" data-act="link">Copy link</button><button type="button" class="btn" data-act="print">Print</button></div><p class="b-status" id="b-status" role="status"></p></section></div>' +
+    '<div class="b-bar" id="b-bar" hidden><span>Design score: <b id="b-bar-n"></b></span><button type="button" class="btn" id="b-bar-go" style="white-space:nowrap">See results</button></div></div>' +
+    '<p class="b-fn" id="b-fn">1. The two-pane layout, with the controls on one side, a live result on the other and presets at the top, is inspired by the AI Futures Project’s <a href="https://www.aifuturesmodel.com/policy-explorer" target="_blank" rel="noopener">Policy Explorer</a>. That tool runs a forecasting model. This page does not: it applies fixed scoring rules and looks things up in the tracker.</p>';
+  return h;
+}
+function mountBuilder(D, idx){
+  const B = D.builder, form = byId("b-form"), live = byId("b-live"); if (!B || !form || !live) return;
+  const QK = {}; for (const q of B.questions) QK[q.key] = q;
+  const presets = B.presets || [], status = byId("b-status"), pane = byId("b-result"), bar = byId("b-bar");
+  let st = bDecode(B, location.hash) || {v:bDefaults(B), preset:null}, mem = {}, lastHash = null;
+  const say = t => { status.textContent = ""; setTimeout(() => { status.textContent = t; }, 30); };
+  function presetNote(){
+    const p = presets.find(x => x.key === st.preset), blank = !p && bSame(st.v, bDefaults(B));
+    const base = p ? bApply(B, p.values) : null, changed = base ? B.questions.filter(q => !bSame(base[q.key], st.v[q.key])) : [];
+    $$("#b-pbtns button").forEach(b => b.setAttribute("aria-pressed", b.dataset.preset ? String(!!p && b.dataset.preset === p.key && !changed.length) : String(blank)));
+    const box = byId("b-pnote"); if (!p){ box.innerHTML = ""; return; }
+    const hr = rowHref(idx, p.row), own = SCORES[p.row];
+    box.innerHTML = '<div class="b-pnote"><h3>' + esc(p.name) + "</h3>" + (p.note ? "<p><strong>Assumptions and blanks:</strong> " + sup(p.note) + "</p>" : "") +
+      "<p>" + (p.sources || []).map((u, i) => '<a href="' + esc(u) + '" target="_blank" rel="noopener">Source' + ((p.sources || []).length > 1 ? " " + (i + 1) : "") + "</a>").join(" · ") + (hr ? ((p.sources || []).length ? " · " : "") + '<a href="' + hr + '">See it in the tracker</a>' : "") + "</p>" +
+      (own ? '<p class="b-small" style="color:var(--ink)">The tracker scored this proposal itself, from its full text, at <a href="top-proposals.html#p-' + esc(p.row) + '">' + own.design + " of " + DMAX + " on design</a>" + (v2Pending(own) ? " (not yet rescored on the four questions added in version 2)" : "") + ". The workbench score can differ, because it applies short fixed rules to the settings below and nothing else.</p>" : "") +
+      (changed.length ? '<p class="chg">You have changed ' + plural(changed.length, "setting") + ' since loading this preset. <button type="button" class="linkbtn" data-preset="' + esc(p.key) + '" style="min-height:0;display:inline">Load it again</button></p>' : "") + "</div>";
+    decorate(box);
+  }
+  function result(){
+    const open = $$("details[open]", live).map(d => d.id).filter(Boolean);
+    const r = bResultHTML(D, idx, B, st);
+    live.innerHTML = r.html;
+    open.forEach(id => { const d = byId(id); if (d) d.open = true; });
+    decorate(live);
+    byId("b-bar-n").textContent = r.sc.total + " of " + B_MAX;
+    presetNote();
+    const hs = bSame(st.v, bDefaults(B)) && !st.preset ? "" : "#" + bEncode(B, st);
+    if (hs !== lastHash){ lastHash = hs; try { history.replaceState(null, "", location.pathname + location.search + hs); } catch (e) {} }
+  }
+  function controls(focusSel){
+    form.innerHTML = bControlsHTML(B, st.v);
+    if (focusSel){ const f = $(focusSel, form); if (f) f.focus({preventScroll:true}); }
+  }
+  function load(key){
+    const p = presets.find(x => x.key === key);
+    st = {v:bApply(B, p ? p.values : null), preset:p ? p.key : null}; mem = {};
+    controls(); result();
+    say(p ? "Loaded " + (B_PSHORT[p.key] || p.name) + ". Design score " + bScore(B, st.v).total + " of " + B_MAX + "." : "Cleared. All settings are back to their starting values.");
+  }
+  function onCtl(e){
+    const t = e.target, k = t.dataset && t.dataset.k, role = t.dataset && t.dataset.role, q = QK[k]; if (!q) return;
+    if (role === "radio"){ if (!t.checked) return; st.v[k] = t.value; }
+    else if (role === "bool"){ st.v[k] = t.checked; const yn = $(".b-yn", t.parentNode); if (yn) yn.textContent = t.checked ? "Yes" : "No"; const fn = k === "forced_release" && $("[data-fnote]", form); if (fn) fn.hidden = !t.checked; }
+    else if (role === "opt"){
+      if (e.type !== "change") return;
+      if (t.checked) st.v[k] = mem[k] != null ? mem[k] : bFirst(q); else { mem[k] = st.v[k]; st.v[k] = null; }
+      controls('[data-role="opt"][data-k="' + k + '"]');
+    }
+    else if (role === "range" || role === "num"){
+      const c = bClean({type:"number", min:q.min, max:q.max, step:q.step}, t.value);
+      if (c === undefined){ if (e.type === "change") t.value = st.v[k]; return; }
+      if (role === "num" && e.type !== "change" && String(c) !== String(Number(t.value))) return; /* still typing a value outside the range */
+      st.v[k] = c;
+      $$('[data-k="' + k + '"]', form).forEach(el => { if ((el.dataset.role === "range" || el.dataset.role === "num") && (el !== t || e.type === "change")) el.value = c; });
+    }
+    else if (role === "multi"){ st.v[k] = q.options.map(o => o.value).filter(val => { const el = $('[data-role="multi"][data-k="' + k + '"][value="' + val + '"]', form); return el && el.checked; }); const hint = $('[data-empty="' + k + '"]', form); if (hint) hint.hidden = st.v[k].length > 0; }
+    else return;
+    result();
+  }
+  form.addEventListener("input", onCtl); form.addEventListener("change", onCtl);
+  main.addEventListener("click", e => { const b = e.target.closest("[data-preset]"); if (b) load(b.dataset.preset); });
+  byId("b-reset").addEventListener("click", () => load(""));
+  function copy(text, done){
+    const ok = () => say(done), fallback = () => { const ta = document.createElement("textarea"); ta.value = text; ta.setAttribute("readonly", ""); ta.style.cssText = "position:fixed;left:-999px;top:0"; document.body.appendChild(ta); ta.select(); let good = false; try { good = document.execCommand("copy"); } catch (e) {} ta.remove(); say(good ? done : "Copying is blocked in this browser. Select the text and copy it by hand."); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(ok, fallback); else fallback();
+  }
+  const linkNow = () => location.href.split("#")[0] + "#" + bEncode(B, st);
+  $(".b-acts", pane).addEventListener("click", e => {
+    const b = e.target.closest("[data-act]"); if (!b) return; const a = b.dataset.act;
+    if (a === "summary") copy(bSummary(B, st.v).join(" ") + "\n\nDesign score: " + bScore(B, st.v).total + " of " + B_MAX + " (fixed rules; not a forecast). " + linkNow(), "Summary copied.");
+    else if (a === "md") copy(bMarkdown(D, B, st, linkNow()), "Markdown table copied.");
+    else if (a === "link") copy(linkNow(), "Link copied. Opening it reproduces this design.");
+    else if (a === "print") window.print();
+  });
+  window.addEventListener("hashchange", () => { if (location.hash === lastHash) return; const d = bDecode(B, location.hash); if (d){ st = d; mem = {}; controls(); result(); } });
+  live.addEventListener("click", e => { const b = e.target.closest("[data-goto]"), t = b && byId(b.dataset.goto); if (!t) return; const sec = t.closest("section") || t; sec.scrollIntoView({block:"start"}); sec.focus({preventScroll:true}); });
+  byId("b-bar-go").addEventListener("click", () => { pane.scrollIntoView({block:"start"}); pane.focus({preventScroll:true}); });
+  if ("IntersectionObserver" in window){ bar.hidden = false; new IntersectionObserver(en => { bar.hidden = en[0].isIntersecting; }).observe(pane); }
+  controls(); result();
 }
 
 /* ----- tracker hub ----- */
@@ -1184,10 +1748,13 @@ function groupSummary(D){
     '</ul><p class="note">' + lvNote(false) + " For companies, the middle level reads “Voluntary or partial”.</p>";
 }
 function rubricHTML(){
-  const grp = (p, title, sub) => '<h3 class="sub">' + title + '</h3><p class="note" style="margin:0">' + sub + '</p><dl class="defs">' + Object.keys(CRIT_PLAIN).filter(c => c[0] === p).map(c => "<dt>" + esc(CRIT_PLAIN[c][0]) + "</dt><dd>" + esc(CRIT_PLAIN[c][1]) + "</dd>").join("") + "</dl>";
-  return '<section class="sec" aria-labelledby="rubric"><h2 id="rubric">The scoring rubric</h2><div class="measure"><p>Every scored proposal is asked the same 10 questions. Each answer earns 2 points (“Strong”), 1 point (“Partly”) or 0 points (“No”). Where the text says nothing on a question, it is marked “Not stated” and earns no points.</p>' +
+  const nD = critCodes("D").length, nR = critCodes("R").length;
+  const grp = (p, title, sub) => '<h3 class="sub">' + title + '</h3><p class="note" style="margin:0">' + sub + '</p><dl class="defs">' + critCodes(p).map(c => { const L = critLabel(c); return "<dt>" + esc(L[0]) + "</dt><dd>" + esc(L[1]) + "</dd>"; }).join("") + "</dl>";
+  return '<section class="sec" aria-labelledby="rubric"><h2 id="rubric">How proposals are scored (version 2)</h2><div class="measure"><p>Every scored proposal is asked the same ' + (nD + nR) + ' questions. Each answer earns 2 points (“Strong”), 1 point (“Partly”) or 0 points (“No”). Where the text says nothing on a question, it is marked “Not stated” and earns no points.</p>' +
+    '<p><strong>What changed from version 1:</strong> four design questions were added (a real slowdown, what happens to held-back progress, side effects, and enforcement with teeth), and four were revised (checking without trusting the company, the way out, simplicity and side costs, and “In time”, which was “Time to start”), so design is now out of ' + DMAX + ', up from 14.</p>' +
     '<p>Scores by Claude, an AI system, using this rubric; every score cites its source. <a href="top-proposals.html">See the scored proposals</a>.</p></div>' +
-    grp("D", "Design: 7 questions, up to 14 points", "Is the plan well built to actually slow AI safely?") + grp("R", "Readiness: 3 questions, up to 6 points", "Is it binding, does it have a path to adoption, and how soon could it start?") + "</section>";
+    grp("D", "Design: " + nD + " questions, up to " + DMAX + " points", "Is the plan well built to actually slow AI safely?") + grp("R", "Readiness: " + nR + " questions, up to " + RMAX + " points", "Is it binding, does it have a path to adoption, and could it take effect in time?") +
+    '<h3 class="sub">Noted, but not scored</h3><div class="measure"><p>Three things are recorded for each proposal without points: whether it only works with China’s cooperation; its effect on the US lead over China given today’s security (may shrink, unclear, or holds or grows when paired with security); and whether it needs companies to coordinate with each other, which raises antitrust questions.</p></div></section>';
 }
 function glossaryHTML(D){
   const G = (D.glossary || []).filter(g => g && g.term).slice().sort((a,b) => a.term.toLowerCase() < b.term.toLowerCase() ? -1 : 1); if (!G.length) return "";
@@ -1281,6 +1848,7 @@ Promise.all(need).then(res => {
   const idx = rowIndex(D), A = new Set(D.analysed || []);
   window.__idx = idx;
   CRIT = (D.scores && D.scores.criteria) || [];
+  DMAX = (D.scores && D.scores.design_max) || 2 * (critCodes("D").length || 11); RMAX = (D.scores && D.scores.readiness_max) || 6;
   for (const it of (D.scores && D.scores.items) || []) SCORES[it.row] = it;
   GLOSS = (D.glossary || []).filter(g => g && g.term && g.meaning && g.term !== "AI").slice().sort((a,b) => b.term.length - a.term.length).map(g => ({term:g.term, meaning:g.meaning, re:glossRe(g.term)}));
   let h = "", sec = null;
@@ -1288,11 +1856,12 @@ Promise.all(need).then(res => {
   else if (PAGE === "happened") h = renderHappened(D, idx);
   else if (PAGE === "top") h = renderTop(D, idx, A);
   else if (PAGE === "designs") h = renderDesigns(D, idx);
+  else if (PAGE === "builder") h = renderBuilder(D);
   else if (PAGE === "tracker") h = renderTracker(D);
   else if (PAGE === "sources") h = renderSources(D);
   else if (PAGE === "changes") h = renderChanges(D, idx, A);
   else if (PAGE === "about") h = renderAbout(D);
-  else if (PAGE.startsWith("analysis:")){ const id = PAGE.slice(9); h = renderAnalysis(D, idx, A, id, AN[id]); if (SCORES[id]) setNav("top"); }
+  else if (PAGE.startsWith("analysis:")){ const id = PAGE.slice(9); h = renderAnalysis(D, idx, A, id, AN[id]); if (SCORES[id]){ setNav("top"); setSub(""); } }
   else { sec = D.sections.find(s => "section:" + s.page === PAGE); h = sec ? renderSection(D, sec, idx, A) : '<section class="lead"><h1>Page not found</h1><p class="rest"><a href="tracker.html">Go to the full tracker</a></p></section>'; }
   main.innerHTML = h;
   if (D.repo){ byId("repo").href = D.repo; byId("report").href = D.repo + "/issues/new"; }
@@ -1300,6 +1869,7 @@ Promise.all(need).then(res => {
   if (PAGE === "happened") mountTimeline(D.events, idx, true);
   if (PAGE === "top") mountTop(D, idx, A);
   if (PAGE === "designs") mountDesigns(D, idx);
+  if (PAGE === "builder") mountBuilder(D, idx);
   if (sec) mountSection(D, sec, A);
   setupSearch(idx);
   setupGloss(); glossarize(main); decorate(document); headRules();

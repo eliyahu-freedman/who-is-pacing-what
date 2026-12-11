@@ -142,10 +142,15 @@ def whats_new(d):
     items, seen = [], set()
     for e in d["changelog"]:
         rid = e.get("row")
+        if e.get("kind") == "correction":
+            continue  # source or wording fixes stay off the front page (they're on changes.html)
         if rid in rows and (last - dt.date.fromisoformat(str(e["date"]))).days <= NEW_WINDOW_DAYS:
             if rid not in seen:
                 seen.add(rid)
-                items.append({"row": rid, "date": str(e["date"]), "change": e["change"]})
+                is_new = str(rows[rid][2].get("added", "")) == str(e["date"]) or \
+                    str(e["change"]).startswith(("Added", rows[rid][2].get("headline", "")[:12] or "\0"))
+                items.append({"row": rid, "date": str(e["date"]), "change": e["change"],
+                              "status": "new" if is_new else "updated"})
     added = [(str(r.get("added")), s, t, r) for s, t, r in rows.values() if r.get("added")]
     if added:
         newest = max(a[0] for a in added)
@@ -166,7 +171,7 @@ def whats_new(d):
                 for q in queues:
                     if q:
                         iso, s, t, r = q.pop(0)
-                        items.append({"row": r["id"], "date": iso, "change": None})
+                        items.append({"row": r["id"], "date": iso, "change": None, "status": "new"})
     total = len(items)
     return items[:NEW_MAX], total
 
@@ -328,13 +333,21 @@ def site_payload(d, fns, new, total_new):
         "endorsements": d["endorsements"],
         "bill_coverage": d["bill_coverage"],
         "glossary": d["glossary"],
+        "builder": d["builder"],
+        "estimates": d["estimates"],
     }
 
 
-CRIT = [("D1", "Acts on AI-driven AI R&D"), ("D2", "Independent of the lab"),
-        ("D3", "Verifiable without lab judgment"), ("D4", "Hard to evade"), ("D5", "Checks on the pacer"),
-        ("D6", "Exit and costs"), ("D7", "Low cost and legible"), ("R1", "Binding status"),
-        ("R2", "Political vehicle"), ("R3", "Time to start")]
+CRIT = [("D1", "Acts on AI-driven AI research"), ("D2", "Independent of the company"),
+        ("D3", "Checkable without the company's own judgment"), ("D4", "Hard to get around"),
+        ("D5", "Checks on whoever pulls the brake"), ("D6", "Has a defined exit"),
+        ("D7", "Legible, with low side costs"), ("D8", "Real slowdown"), ("D9", "Overhang and leakage"),
+        ("D10", "Side effects"), ("D11", "Enforcement and teeth"), ("R1", "Binding status"),
+        ("R2", "Political vehicle"), ("R3", "In time")]
+DESIGN_KEYS = {c for c, _ in CRIT if c.startswith("D")}
+READY_KEYS = {"R1", "R2", "R3"}
+RUBRIC_VERSION = "2"
+DESIGN_MAX = 2 * len(DESIGN_KEYS)
 
 
 def scores_payload(d):
@@ -347,11 +360,11 @@ def scores_payload(d):
         vals = sc["scores"]
         num = lambda keys: sum(v["score"] for k, v in vals.items() if k in keys and isinstance(v["score"], int))
         out.append({**sc, "title": row_title(t, r), "section": s["title"], "page": page_of(s),
-                    "design": num({"D1", "D2", "D3", "D4", "D5", "D6", "D7"}),
-                    "readiness": num({"R1", "R2", "R3"}),
+                    "design": num(DESIGN_KEYS),
+                    "readiness": num(READY_KEYS),
                     "unknown": sum(1 for v in vals.values() if v["score"] == "?")})
     out.sort(key=lambda x: (-x["design"], -x["readiness"], x["title"]))
-    return {"criteria": CRIT, "items": out}
+    return {"criteria": CRIT, "items": out, "version": RUBRIC_VERSION, "design_max": DESIGN_MAX, "readiness_max": 6}
 
 
 def stats(d):
@@ -387,7 +400,8 @@ def write_pages(payload):
     pages += [("top-proposals.html", "top", "Top proposals · Who Is Pacing What?"),
               ("designs.html", "designs", "Who supports what · Who Is Pacing What?"),
               ("happened.html", "happened", "What has happened · Who Is Pacing What?"),
-              ("tracker.html", "tracker", "The full tracker · Who Is Pacing What?")]
+              ("tracker.html", "tracker", "The full tracker · Who Is Pacing What?"),
+              ("builder.html", "builder", "Design a pacing proposal · Who Is Pacing What?")]
     pages += [(s["page"], "section:" + s["page"], f"{s['order']}. {s['title']} · Who Is Pacing What?")
               for s in payload["sections"]]
     titles = {r["id"]: r["title"] for s in payload["sections"] for t in s["tables"] if t.get("kind") != "levers"

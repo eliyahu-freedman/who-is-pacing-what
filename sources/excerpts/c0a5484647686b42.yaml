@@ -48,5 +48,10 @@ quotes:
     most capable model, to be used for internal ai r&d until it has been available to outside customers
     for at least 14 days. it can do this voluntarily and unilaterally. and openai should do the same with
     the next model it develops. i think this would do more than any other
+  "It might even be sensible for the models these companies release to refuse to do frontier ML research.": >-
+    d take the time to design the classifiers, monitors and safeguards that will prevent the models from
+    helping users design bioweapons or cyberattacks. it might even be sensible for the models these companies
+    release to refuse to do frontier ml research. that way, our adversaries can't use these models to
+    run the next iteration of their rsi loop while american companies are still in this external-use-
 fetched: '2026-12-11'
-fetched_by: script
+fetched_by: script or saved copy

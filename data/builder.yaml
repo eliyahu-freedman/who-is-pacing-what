@@ -1,0 +1,687 @@
+# "Design a pacing proposal" workbench: questions, scoring rules and presets.
+# The scores here are computed by fixed, published rules (below), not by a forecasting model.
+# Presets describe real bills/proposals; blanks in a bill are filled with a stated example value.
+parts:
+- key: scope
+  name: Who and what it covers
+  loop: null
+- key: limit
+  name: What it limits
+  loop: limit
+- key: gauge
+  name: How it is measured and checked
+  loop: gauge
+- key: referee
+  name: Who decides, and how the brake works
+  loop: brake
+- key: checks
+  name: Checks on whoever pulls the brake
+  loop: referee
+- key: exit
+  name: How it ends
+  loop: exit
+- key: vehicle
+  name: How it becomes binding
+  loop: null
+questions:
+- key: model_threshold
+  part: scope
+  label: Which models are covered?
+  type: choice
+  options:
+  - value: 1e24
+    label: Trained with more than 10^24 operations
+  - value: 1e25
+    label: Trained with more than 10^25 operations
+  - value: 1e26
+    label: Trained with more than 10^26 operations
+  - value: capability
+    label: Any model with dangerous capabilities, whatever its size
+  - value: both
+    label: More than 10^25 operations, or dangerous capabilities
+  default: 1e26
+- key: developer_threshold
+  part: scope
+  label: Which developers are covered?
+  type: choice
+  options:
+  - value: all
+    label: Any developer of a covered model
+  - value: 10M
+    label: Spending over $10 million a year on frontier development
+  - value: 100M
+    label: Over $100 million a year
+  - value: 1B
+    label: Over $1 billion a year (about five companies)
+  default: 100M
+- key: counts_finetune_rl
+  part: scope
+  label: Count fine-tuning and reinforcement learning toward the threshold?
+  type: bool
+  default: true
+- key: covers_internal_use
+  part: scope
+  label: Cover a company's internal use of its own models, not just public release?
+  type: bool
+  default: false
+- key: closes_routes
+  part: scope
+  label: >-
+    Does it close routes around it (smaller models, outsourcing to partners, distillation, other firms)?
+  type: bool
+  default: false
+- key: compute_cap
+  part: limit
+  design: compute_cap
+  label: Cap the size of any single training run
+  type: optional_choice
+  options:
+  - value: 1e24
+    label: 10^24 operations
+  - value: 1e25
+    label: 10^25 operations
+  - value: 1e26
+    label: 10^26 operations
+- key: allocation
+  part: limit
+  design: allocation
+  label: Cap the share of a company's computing power used to build more capable AI
+  type: optional_number
+  unit: '% of total computing power'
+  min: 0
+  max: 50
+  step: 1
+  example: 15
+- key: deployment_gap
+  part: limit
+  design: deployment_gap
+  label: Make a new model wait before it can be used to build the next one
+  type: optional_number
+  unit: days
+  min: 7
+  max: 540
+  step: 1
+  example: 60
+- key: gap_restarts
+  part: limit
+  show_if: deployment_gap
+  label: Does the wait restart every time the model is changed?
+  type: bool
+  default: false
+- key: gap_allows_customers
+  part: limit
+  show_if: deployment_gap
+  label: May customers use the model during the wait?
+  type: bool
+  default: true
+- key: full_pause
+  part: limit
+  design: null
+  label: Pause all frontier training for a fixed time
+  type: optional_number
+  unit: months
+  min: 1
+  max: 120
+  step: 1
+  example: 6
+- key: loss_floor
+  part: limit
+  design: loss_floor
+  label: Limit how good a model may get at predicting text (a pretraining-loss limit)
+  type: bool
+  default: false
+- key: capability_ceiling
+  part: limit
+  design: capability_ceiling
+  label: Stop or hold back models that reach dangerous abilities
+  type: optional_multi
+  options:
+  - value: cbrn
+    label: Helping make chemical, biological, radiological or nuclear weapons
+  - value: cyber
+    label: Serious cyberattacks
+  - value: ai_rd
+    label: Doing AI research by itself
+  - value: loss_of_control
+    label: Evading human control
+- key: growth_rate
+  part: limit
+  design: growth_rate
+  label: Limit how fast capabilities may grow
+  type: bool
+  default: false
+- key: oversight_floor
+  part: limit
+  design: oversight_floor
+  label: Require humans to oversee AI that does AI research
+  type: bool
+  default: false
+- key: slows_rate
+  part: limit
+  label: Does it slow the rate of progress, rather than only shifting it later?
+  type: bool
+  default: false
+- key: algorithmic_progress
+  part: limit
+  label: >-
+    Does it also hold back unused algorithmic progress (not only training or release)?
+  type: bool
+  default: false
+- key: delay_estimate
+  part: limit
+  label: >-
+    Expected delay to AI that can automate AI research (cite a published estimate where you can)
+  type: choice
+  options:
+  - value: unknown
+    label: Unknown
+  - value: lt1
+    label: Less than a month
+  - value: 1to6
+    label: 1 to 6 months
+  - value: 6to12
+    label: 6 to 12 months
+  - value: gt12
+    label: More than a year
+  default: unknown
+- key: safety_carveout
+  part: limit
+  label: How does it treat safety research?
+  type: choice
+  options:
+  - value: narrow
+    label: Exempts a narrow, defined list of safety work
+  - value: none
+    label: 'No exemption: safety work counts against the limit'
+  - value: broad
+    label: Broad exemption for anything called safety work
+  default: narrow
+- key: riskier_training
+  part: limit
+  label: Could it push effort toward less visible or riskier training?
+  type: bool
+  default: false
+- key: burdens_unrelated
+  part: limit
+  label: Does it put a large burden on uses that pose no risk?
+  type: bool
+  default: false
+- key: forced_release
+  part: limit
+  label: >-
+    Does it require public release before a model can be used to build the next? (contested; not scored)
+  type: bool
+  default: false
+- key: reporting
+  part: gauge
+  label: How often must companies report how they use their computing power?
+  type: choice
+  options:
+  - value: none
+    label: No reporting
+  - value: annual
+    label: Once a year
+  - value: quarterly
+    label: Every quarter
+  - value: monthly
+    label: Every month
+  default: none
+- key: verifier
+  part: gauge
+  label: Who checks that the rules are followed?
+  type: choice
+  options:
+  - value: self
+    label: The company itself
+  - value: third_party
+    label: Independent auditors
+  - value: embedded
+    label: Outside evaluators working inside the company
+  - value: government
+    label: Government examiners inside the company
+  default: self
+- key: verification_start
+  part: gauge
+  label: When does outside checking begin?
+  type: choice
+  options:
+  - value: now
+    label: From the start
+  - value: 1y
+    label: Within a year
+  - value: 2y
+    label: After one to two years
+  - value: later
+    label: Later than two years
+  default: now
+- key: who_decides
+  part: referee
+  label: Who decides whether a limit applies or a halt is needed?
+  type: choice
+  options:
+  - value: lab
+    label: The company
+  - value: lab_with_review
+    label: The company, with mandatory outside review
+  - value: regulator
+    label: A government regulator
+  - value: court
+    label: A court
+  - value: international
+    label: An international body
+  default: lab
+- key: release_gate
+  part: referee
+  label: What must happen before a covered model is released or used?
+  type: choice
+  options:
+  - value: none
+    label: Nothing
+  - value: notice
+    label: Notice to the government, then a waiting period
+  - value: outside_review
+    label: An outside evaluator's report must be filed
+  - value: approval
+    label: Government approval
+  default: none
+- key: emergency_halt
+  part: referee
+  label: Can someone order an emergency halt?
+  type: choice
+  options:
+  - value: none
+    label: 'No'
+  - value: regulator_order
+    label: Yes, a regulator can order one
+  - value: court_order
+    label: Yes, but only a court can order one
+  default: none
+- key: penalties
+  part: referee
+  label: Penalties for breaking the rules
+  type: choice
+  options:
+  - value: none
+    label: None (voluntary)
+  - value: civil_small
+    label: Small civil fines
+  - value: civil_large
+    label: Large fines scaled to revenue, or court orders
+  - value: criminal
+    label: Criminal penalties for deliberate violations
+  default: none
+- key: judicial_review
+  part: checks
+  label: Can affected companies appeal decisions to a court?
+  type: bool
+  default: false
+- key: time_limit_on_orders
+  part: checks
+  label: Do emergency orders expire unless renewed?
+  type: bool
+  default: false
+- key: findings_required
+  part: checks
+  label: Must the decider publish its reasons and evidence?
+  type: bool
+  default: false
+- key: sunset
+  part: checks
+  label: Does the whole regime expire after a set number of years unless renewed?
+  type: optional_number
+  unit: years
+  min: 1
+  max: 20
+  step: 1
+  example: 10
+- key: anti_capture
+  part: checks
+  label: >-
+    Are the powers barred from being used to give any company a commercial advantage?
+  type: bool
+  default: false
+- key: resumption
+  part: exit
+  label: How does a limit or pause end?
+  type: choice
+  options:
+  - value: none
+    label: Not stated
+  - value: stated
+    label: Conditions for lifting it are stated
+  - value: verified
+    label: Conditions are stated and an outside body must confirm they are met
+  default: none
+- key: exit_style
+  part: exit
+  label: When it ends, how?
+  type: choice
+  options:
+  - value: abrupt
+    label: All at once
+  - value: gradual
+    label: Relaxed gradually
+  - value: persistent
+    label: It is meant to stay
+  - value: tied_to_deal
+    label: Tied to an international agreement
+  default: abrupt
+- key: security_pairing
+  part: exit
+  label: >-
+    Is it paired with security to stop banked progress or model weights being stolen?
+  type: bool
+  default: false
+- key: vehicle
+  part: vehicle
+  label: How does it take effect?
+  type: choice
+  options:
+  - value: voluntary_company
+    label: A single company's voluntary commitment
+  - value: voluntary_coalition
+    label: A voluntary agreement among companies
+  - value: executive_action
+    label: Executive action under existing law
+  - value: state_law
+    label: A state law
+  - value: federal_law
+    label: A federal law
+  - value: international
+    label: An international agreement
+  default: voluntary_company
+- key: start_months
+  part: vehicle
+  label: How many months after adoption would the limits start?
+  type: number
+  unit: months
+  min: 0
+  max: 60
+  step: 1
+  default: 6
+- key: voluntary_now
+  part: vehicle
+  label: Could companies adopt it voluntarily now, before any law?
+  type: bool
+  default: false
+rules:
+  version: '2'
+  D1:
+    name: Acts on AI-driven AI research
+    two: >-
+      A computing-share cap, a wait before new models build the next, a full pause, a growth-rate limit,
+      a human-oversight requirement, or a stop when models can do AI research by themselves.
+    one: A run-size cap, other dangerous-ability limits, or reporting on computing power.
+    zero: None of these.
+  D2:
+    name: Independent of the company
+    two: A regulator, court or international body decides.
+    one: >-
+      The company decides with mandatory outside review, or an outside party checks compliance.
+    zero: The company decides and checks itself.
+  D3:
+    name: Checkable without the company's own judgment
+    two: >-
+      An objective limit checked by outsiders, or independent evaluators or examiners inside the company
+      making the calls.
+    one: >-
+      It has an objective limit without outside checking, or outside auditors without an objective limit.
+    zero: 'Neither: it rests on the company''s own assessment.'
+  D4:
+    name: Hard to get around
+    two: >-
+      All four: covers internal use, counts fine-tuning and reinforcement learning, closes routes around
+      it, and is binding with penalties.
+    one: >-
+      It has two or three of: covers internal use, counts fine-tuning and reinforcement learning, closes
+      routes around it, binding with penalties.
+    zero: It has one or none of them.
+  D5:
+    name: Checks on whoever pulls the brake
+    two: >-
+      At least three of: court appeal, orders that expire, published reasons, a sunset, a bar on commercial
+      favouritism.
+    one: >-
+      It has one or two of: court appeal, orders that expire, published reasons, a sunset, a bar on commercial
+      favouritism.
+    zero: None.
+  D6:
+    name: Has a defined exit
+    two: >-
+      Conditions for ending it, confirmed by an outside body; or stated conditions plus a sunset.
+    one: Stated conditions, or a sunset.
+    unknown: Not stated (shown as ?).
+  D7:
+    name: Legible, with low side costs
+    two: Few moving parts (complexity 2 or less) and no large burden on harmless uses.
+    one: Complexity 3 or 4, or a large burden on harmless uses.
+    zero: >-
+      Complexity 5 or more. Complexity adds one per limit, one for evaluators or examiners inside companies,
+      one for monthly reporting, two for an international agreement.
+  D8:
+    name: Real slowdown
+    two: >-
+      Expected delay of more than 6 months, or 1–6 months plus it slows the rate of progress or can be
+      turned up to a full stop.
+    one: Expected delay of 1–6 months.
+    zero: Less than a month.
+    unknown: No estimate (shown as ?).
+  D9:
+    name: Overhang and leakage
+    two: >-
+      It has two or more of these: holds back algorithmic progress; relaxes gradually or is meant to stay;
+      paired with security; closes routes around it.
+    one: >-
+      It has one of these: holds back algorithmic progress; relaxes gradually or is meant to stay; paired
+      with security; closes routes around it.
+    zero: 'None: progress banks up and is released all at once.'
+  D10:
+    name: Side effects
+    two: >-
+      It has none of these problems: safety work squeezed or a broad safety loophole; pushing effort toward
+      riskier training; heavy burden on harmless uses; brake powers with no checks.
+    one: It has one of those problems.
+    zero: It has two or more of them.
+  D11:
+    name: Enforcement and teeth
+    two: >-
+      Large or criminal penalties, with independent checking starting within about a year.
+    one: >-
+      Small fines; or large penalties with checking that starts later or is done by the company itself.
+    zero: No penalties.
+  R3:
+    name: In time
+    two: Could bind within 6 months, or companies could adopt it voluntarily now.
+    one: 6 to 18 months.
+    zero: Later than 18 months, or it needs an international agreement first.
+  readiness_note: >-
+    Binding status and political vehicle depend on politics, not on the design, so the workbench does
+    not score them. Real proposals' readiness is on the Proposals page.
+presets:
+- key: sb27
+  name: California SB 27 (Keeping Human Control of AI Act)
+  row: states-ca-keeping-human-control-of-ai-act-becker
+  note: >-
+    As introduced Dec 7, 2026. The bill leaves the cap percentage and the waiting-period days blank; 10%
+    and 30 days are example values only. Independent verification of the reports starts Oct 1, 2028. The
+    expected delay follows AI Futures Project's "Analyzing SB 27" (a 10% cap plus a 6-month lag "might
+    slow down Superhuman AI Researcher (SAR) by around 1 year", in "quite an optimistic case").
+  sources:
+  - >-
+    https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure
+  values:
+    model_threshold: 1e25
+    developer_threshold: 1B
+    counts_finetune_rl: true
+    covers_internal_use: true
+    allocation: 10
+    deployment_gap: 30
+    gap_restarts: true
+    gap_allows_customers: true
+    reporting: monthly
+    verifier: third_party
+    verification_start: 2y
+    who_decides: regulator
+    release_gate: none
+    emergency_halt: none
+    penalties: civil_large
+    judicial_review: false
+    time_limit_on_orders: true
+    findings_required: true
+    anti_capture: false
+    resumption: none
+    vehicle: state_law
+    start_months: 4
+    closes_routes: false
+    slows_rate: true
+    algorithmic_progress: true
+    delay_estimate: 6to12
+    safety_carveout: narrow
+    riskier_training: false
+    burdens_unrelated: false
+    exit_style: abrupt
+    security_pairing: false
+    voluntary_now: false
+- key: ab1
+  name: California AB 1 (ASSURE Act)
+  row: states-ca-ab-1-assure-act-bauer-kahan
+  note: >-
+    As introduced Dec 7, 2026. State-assigned evaluators inside large developers; a model can't be used
+    in ways that affect third parties until the evaluator's report is filed; the state emergency office
+    can order work stopped. Internal research use is arguably outside the evaluator gate.
+  sources:
+  - >-
+    https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
+  values:
+    model_threshold: both
+    developer_threshold: 10M
+    counts_finetune_rl: true
+    covers_internal_use: false
+    capability_ceiling:
+    - cbrn
+    - cyber
+    - ai_rd
+    - loss_of_control
+    oversight_floor: true
+    reporting: quarterly
+    verifier: embedded
+    verification_start: now
+    who_decides: regulator
+    release_gate: outside_review
+    emergency_halt: regulator_order
+    penalties: civil_large
+    judicial_review: false
+    time_limit_on_orders: false
+    findings_required: false
+    anti_capture: false
+    resumption: stated
+    vehicle: state_law
+    start_months: 6
+    closes_routes: false
+    delay_estimate: unknown
+    safety_carveout: narrow
+    exit_style: abrupt
+    voluntary_now: false
+- key: safe_ai
+  name: SAFE AI Act (federal discussion draft)
+  row: congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy
+  note: >-
+    Discussion draft of Dec 2, 2026, not introduced. Notice of 15 to 30 days before a new model is first
+    used for automated AI research (shown as a 30-day wait); emergency orders lapse after 72 hours unless
+    a court extends them; the regime sunsets after 10 years. Growth-rate and human-oversight limits are
+    powers the regulator may use, not set in the text, so they are left off here. Penalty level approximated
+    as small civil fines; check the draft.
+  sources:
+  - https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+  values:
+    model_threshold: 1e26
+    developer_threshold: 100M
+    counts_finetune_rl: true
+    covers_internal_use: true
+    deployment_gap: 30
+    gap_restarts: false
+    gap_allows_customers: true
+    capability_ceiling:
+    - cbrn
+    - cyber
+    - ai_rd
+    - loss_of_control
+    reporting: quarterly
+    verifier: government
+    verification_start: 2y
+    who_decides: regulator
+    release_gate: notice
+    emergency_halt: regulator_order
+    penalties: civil_small
+    judicial_review: true
+    time_limit_on_orders: true
+    findings_required: true
+    sunset: 10
+    anti_capture: true
+    resumption: stated
+    vehicle: federal_law
+    start_months: 18
+    closes_routes: true
+    delay_estimate: unknown
+    safety_carveout: narrow
+    exit_style: abrupt
+    security_pairing: true
+    voluntary_now: false
+- key: aifp_reallocation
+  name: AI Futures Project, compute reallocation
+  row: proposals-ai-futures-project-larsen-dean-pacing-ai-via-com
+  note: >-
+    Larsen & Dean (Nov 18, 2026): capabilities computing power capped at 15% from January 2027, verified
+    through compute-allocation disclosures checked by outside auditors; voluntary at first among the top
+    US companies. The authors estimate a 15% cap from January 2027 "would delay the intelligence explosion
+    by a year".
+  sources:
+  - https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation
+  values:
+    model_threshold: 1e26
+    developer_threshold: 1B
+    counts_finetune_rl: true
+    covers_internal_use: true
+    allocation: 15
+    reporting: quarterly
+    verifier: third_party
+    verification_start: now
+    who_decides: lab_with_review
+    release_gate: none
+    emergency_halt: none
+    penalties: none
+    resumption: none
+    vehicle: voluntary_coalition
+    start_months: 1
+    closes_routes: false
+    slows_rate: true
+    algorithmic_progress: true
+    delay_estimate: 6to12
+    safety_carveout: narrow
+    exit_style: gradual
+    voluntary_now: true
+- key: amodei_wait
+  name: Amodei's statutory waiting period (Part 2)
+  row: labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
+  note: >-
+    Dario Amodei, "We Must Pace the Frontier, Part 2" (Nov 30, 2026): a "waiting period", "perhaps 60
+    to 90 days initially", which a qualified agency could increase, as part of federal legislation. Other
+    details are not specified; this preset sets only the wait and the agency. Expected delay follows Lifland
+    and Gould & Bostock: a 60–90 day wait delays the key milestones by roughly 2 to 5 months.
+  sources:
+  - https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+  values:
+    model_threshold: 1e26
+    developer_threshold: 100M
+    counts_finetune_rl: true
+    covers_internal_use: true
+    deployment_gap: 60
+    gap_allows_customers: true
+    who_decides: regulator
+    vehicle: federal_law
+    penalties: civil_small
+    start_months: 6
+    delay_estimate: 1to6
+    safety_carveout: narrow
+    exit_style: persistent
+    voluntary_now: false

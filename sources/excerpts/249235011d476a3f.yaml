@@ -79,5 +79,37 @@ quotes:
     companies equally. there''s no way for a government to use them to differentially punish a company
     they don''t like. it''s still possible for a company to bribe the government to look the other way
     when they spend compute on something they aren''t supposed to, but suc'
+  ? >-
+    If the government is willing to impose harsh penalties, it could be that whistleblower interviews
+    and protections are sufficient to verify the compute allocation.
+  : >-
+    should: agree to not buy any external ai-generated data agree to not train on customer data, or any
+    other internal data kept from external inference. if the government is willing to impose harsh penalties,
+    it could be that whistleblower interviews and protections are sufficient to verify the compute allocation.
+    still, it would be best to have either third-party or government auditors with extensive internal
+    access to the companies, acting like privileged int
+  ? >-
+    In the case that there's an external inference minimum of 100%, this proposal essentially amounts
+    to a pause on frontier AI capabilities advancement
+  : ' of their compute for serving external customers and some percent for (ideally transparent) safety
+    research (and keep the rest for capabilities r&d). in the case that there''s an external inference
+    minimum of 100%, this proposal essentially amounts to a pause on frontier ai capabilities advancement
+    (any compute not used on external inference would have to be left idle). the biggest pitfalls of this
+    approach are that companies might frontload dat'
+  ? >-
+    It’s possible that pacing capabilities while sprinting to increase security could actually result
+    in a larger lead over China at superhuman capability levels.
+  : >-
+    robust to nation state actors. this means that racing to superhuman ais could result in china getting
+    these capabilities right after us companies do. it's possible that pacing capabilities while sprinting
+    to increase security could actually result in a larger lead over china at superhuman capability levels.
+    how our proposals would change for international, rather than domestic, pacing our recommendations
+    for international pacing are actually broadly simi
+  "because of the subjective nature of risk assessment, it is less robust to government malice and/or incompetence.": ' applied
+    for safety research, improving institutions, and other beneficial uses. a well implemented version
+    of this proposal would be ideal. however, because of the subjective nature of risk assessment, it
+    is less robust to government malice and/or incompetence. we recommend that domestic frontier ai pacing
+    transition to international ai pacing if feasible, the earlier the better. below we describe why we
+    thi'
 fetched: '2026-12-11'
-fetched_by: script
+fetched_by: script or saved copy

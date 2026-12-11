@@ -63,5 +63,41 @@ quotes:
     through audit, telemetry, on-site inspection, or other forensic review verify compliance with the
     order that prompted such confirmation. ``(4) congressional report.--upon an order under paragraph
     (1), the secretary shall submit to congress a report rega
+  ? >-
+    An entity is not a covered entity if such entity operates or makes available to a third party a covered
+    technology for personal, academic, or non-commercial utilization only.
+  : >-
+    er in which the model weights of such technology are made available. ``(d) such other factors as the
+    secretary determines relevant. ``(3) exemption.--an entity is not a covered entity if such entity
+    operates or makes available to a third party a covered technology for personal, academic, or non-commercial
+    utilization only. ``(b) shutdown capability.-- ``(1) in general.--not later than 90 days after the
+    date of the enactment of this section and annually thereafter, the s
+  ? >-
+    If the Secretary, acting through the Director and in consultation with the Secretary of Commerce and
+    the Director of National Intelligence, determines that a covered incident has occurred
+  : ' on a publicly available website of the agency voluntary standards for shutting down a covered technology.
+    ``(c) emergency authority.-- ``(1) order.--if the secretary, acting through the director and in consultation
+    with the secretary of commerce and the director of national intelligence, determines that a covered
+    incident has occurred, the secretary may order the covered entity at issue to take action proportionate
+    to the nature and immediacy of such incident, which may include any'
+  Stop inference of a covered technology of such covered entity.: >-
+    r, shall by rule require a covered entity to carry out the following: ``(a) maintain a technical capability
+    to carry out the following actions: ``(i) stop inference of a covered technology of such covered entity.
+    ``(ii) terminate user access to such technology. ``(iii) suspend access to such technology with respect
+    to an account, user, or use pattern identifie
+  "an occurrence of any of the following outside of red-teaming or other structured testing": >-
+    ss revenue from such technology in the calendar year preceding the calendar year at issue. ``(5) covered
+    incident.--the term `covered incident' means an occurrence of any of the following outside of red-teaming
+    or other structured testing: ``(a) sabotage of, or interference with, a lawful instruction to shut
+    down a covered technology. ``(b) conduct of such technology that is unintended
+  ? >-
+    the Secretary may assess on such covered entity a civil penalty of not more than $20,000,000 for each
+    day on which such violation occurs.
+  : >-
+    ary, acting through the director, determines after reasonable notice and opportunity for a hearing
+    that a covered entity has violated subsection (c), the secretary may assess on such covered entity
+    a civil penalty of not more than $20,000,000 for each day on which such violation occurs. ``(c) factors.--in
+    determining the amount of a civil penalty to be assessed under subparagraph (a) or (b), the secretary
+    shall consider the following
 fetched: '2026-12-11'
-fetched_by: script
+fetched_by: script or saved copy

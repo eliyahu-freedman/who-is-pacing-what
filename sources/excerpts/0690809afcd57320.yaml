@@ -43,5 +43,45 @@ quotes:
     first scenario, while robust auditing works against the second. this table gives an estimate of the
     total error in each scenario. these are defined and justified in the attacks and loopholes supplement
     . in practi
+  ? >-
+    As soon as possible, it should move to a channel with real liability, such as being included in financial
+    disclosures or directly required by regulation with sufficient teeth to deter violation.
+  : >-
+    sh this disclosure through a channel that punishes misreporting. as a starting point, it should be
+    part of the company's sb 53 frontier ai framework. as soon as possible, it should move to a channel
+    with real liability, such as being included in financial disclosures or directly required by regulation
+    with sufficient teeth to deter violation. even with improved reporting channels, there would still
+    be risk of: deception from ai executives goodharting: for the attacks we're most worried abo
+  ? >-
+    By “capabilities” compute, we mean compute that has any positive capabilities effects — including
+    work that has capabilities and safety externalities.
+  : >-
+    n an appendix . 2.2) classify workloads into capabilities vs. non-capabilities, using a mixture of
+    ai classification and manual human classification. by "capabilities" compute, we mean compute that
+    has any positive capabilities effects - including work that has capabilities and safety externalities.
+    this centrally includes: experiments to improve algorithms and data data generation or filtering training
+    more capable ais internal inference in serv
+  "Long term: Conditional — A component of a mature governance regime, with safety and security requirements as triggers.": ' is
+    needed as a stopgap. unconditional - set a capabilities compute cap unconditionally, and adjust it
+    over time as needed without explicit triggers. long term: conditional - a component of a mature governance
+    regime, with safety and security requirements as triggers. 5. verification to be effective, disclosures
+    must be trusted within a reasonable margin of error (e.g., <5% of total compute). the burden of verifica'
+  ? >-
+    There are several options for limiting algorithmic progress that we think are promising, including:
+    Compute allocation caps to R&D. This is the proposal we analyzed in this post.
+  : "e necessary. however, we'd recommend pairing these with measures to limit algorithmic progress, in\
+    \ order to prevent an algorithmic progress overhang. there are several options for limiting algorithmic\
+    \ progress that we think are promising, including: compute allocation caps to r&d. this is the proposal\
+    \ we analyzed in this post. creating a lag in the internal deployment of ai models. this could involve\
+    \ creating a delay between the time that a new model is trained and when it "
+  ? >-
+    We roughly estimate that pacing via compute reallocation starting January 2027, with a 15% cap, would
+    delay the intelligence explosion by a year.
+  : >-
+    is to reallocate compute away from capabilities r&d and toward other use cases, such as serving customers
+    and safety research (non-capabilities r&d). we roughly estimate that pacing via compute reallocation
+    starting january 2027, with a 15% cap, would delay the intelligence explosion by a year. this is most
+    likely insufficient to prevent ai takeover (or mitigate other problems created by rsi), and so this
+    year should be used to implement a m
 fetched: '2026-12-11'
-fetched_by: script
+fetched_by: script or saved copy
