@@ -14,6 +14,8 @@ rows:
     Introduced Sep 8, 2026 (Ten Minute Rule), second reading scheduled Nov 13. The official title is 'Artificial
     Superintelligence Bill'; 'Security Bill' is press usage (Pinsent Masons). ControlAI drafting and the
     international-ban duty are per Pinsent Masons.
+  for:
+  - international-uk-sept-8-2026
 - id: src-international-uk-kill-switch-amendment-to-the-cyber-security-a
   measure: >-
     UK: Kill-switch amendment to the Cyber Security and Resilience Bill (Clement-Jones) (2026-09-02)
@@ -23,6 +25,8 @@ rows:
     The government rejected the idea in a Cabinet Office statement on Sep 11 ('cannot simply turn AI off').
     There was no vote: the amendment was reportedly never moved. Clement-Jones raised it in the Lords
     debate of Sep 1-2. The Secretary of State shutdown power is confirmed by ControlAI.
+  for:
+  - international-uk-sept-1-2-2026
 - id: src-international-uk-ai-minister-narayan-imperial-speech-2026-10-1
   measure: 'UK: AI Minister Narayan, Imperial speech (2026-10-12)'
   source: >-
@@ -32,6 +36,8 @@ rows:
     Oct 12, 2026 at Imperial (Base One). Exact wording is 'if you can't adequately control the risks,
     do not release the system'. The speech does not say AISI cannot block releases, and only says generally
     that it will legislate 'wherever necessary'.
+  for:
+  - international-uk-oct-12-2026
 - id: src-international-eu-ai-act-art-93-gpai-enforcement-powers-2026-08
   measure: 'EU: AI Act Art. 93 GPAI enforcement powers (2026-08-02)'
   source: >-
@@ -40,6 +46,8 @@ rows:
   notes: >-
     Art. 93 powers to require mitigations and to restrict, withdraw or recall are confirmed. The Aug 2
     start, the first RFIs on Aug 29 and no restriction so far are per Matheson (matheson.com/insights/the-european-commissions-first-use-of-ai-act-enforcement-powers/).
+  for:
+  - international-eu-aug-2-2026
 - id: src-international-eu-digital-omnibus-reg-2026-1744-2026-07-27
   measure: 'EU: Digital Omnibus (Reg. 2026/1744) (2026-07-27)'
   source: >-
@@ -49,6 +57,8 @@ rows:
     Reg. 2026/1744 was published Jul 24 and in force Jul 27, 2026. It moves high-risk deadlines to Dec
     2, 2027 and Aug 2, 2028 and strengthens AI Office supervisory powers. Cooley does not specifically
     mention 'inspection'.
+  for:
+  - international-eu-jul-27-2026
 - id: src-international-south-korea-ai-basic-act-2026-01-22
   measure: 'South Korea: AI Basic Act (2026-01-22)'
   source: >-
@@ -57,6 +67,8 @@ rows:
   notes: >-
     Took effect Jan 22, 2026 with a 1-year grace period on fines. MSIT 'can order the suspension of a
     service if it poses a threat to safety'.
+  for:
+  - international-south-korea-jan-22-2026
 - id: src-international-china-ai-safety-governance-framework-2-0-2025-09
   measure: 'China: AI Safety Governance Framework 2.0 (2025-09-15)'
   source: >-
@@ -65,6 +77,8 @@ rows:
   notes: >-
     Non-binding. It proposes 'circuit breakers and one-click control', with humans keeping final decision
     authority. The Sep 15, 2025 release date is per Geopolitechs.
+  for:
+  - international-china-sept-14-2026
 - id: src-international-us-china-super-intelligence-dialogue-si-incident
   measure: 'US–China: Super Intelligence Dialogue; SI incident channel (2026-09-25)'
   source: >-
@@ -73,6 +87,8 @@ rows:
   notes: >-
     Sep 25, 2026: SI Dialogue plus an SI incident channel, with 'next exchange will occur by November
     2026'. China's readout calls it an 'AI Dialogue'.
+  for:
+  - international-us-china-sept-25-2026
 - id: src-international-g7-digital-tech-ministerial-chair-s-statement-20
   measure: 'G7: Digital & Tech Ministerial, chair''s statement (2026-10-20)'
   source: >-
@@ -83,6 +99,8 @@ rows:
     fast-moving, cross-cutting Frontier AI model-related development'. It references Évian. The Évian
     'limiting capabilities' language was not checked. A primary source exists although the record is tagged
     (S).
+  for:
+  - international-g7-oct-20-2026
 - id: src-international-22-23-signatories-netherlands-led-a-call-for-con
   measure: >-
     22–23 signatories (Netherlands-led): “A Call for Control of Frontier AI Models” (2026-09-22)
@@ -94,6 +112,8 @@ rows:
     France and Sierra Leone reportedly endorsed on Sep 23, so '23' depends on how you count. Confirmed:
     mandatory pre-deployment testing and no pause. The verification-institution ask goes to UN member
     states, not the UN itself.
+  for:
+  - international-22-23-signatories-netherlands-led
 - id: src-international-un-independent-international-scientific-panel-on
   measure: >-
     UN: Independent International Scientific Panel on AI, thematic brief (preliminary report Jul 1) (2026-09-21)
@@ -105,164 +125,259 @@ rows:
     Preliminary Report came out Jul 1. The May 2027 Global Dialogue is per Unite.ai; the UN timeline shows
     '3-4 May 2026', likely a typo. Dec 6: UN Dialogue pages now give May 3–4, 2027 [S, search snippets],
     so the typo note can likely be dropped.
+  for:
+  - international-un-sept-21-2026
 - id: src-international-paris-call-for-ai-safety-and-security-2026-11-09
   measure: Paris Call for AI Safety and Security (2026-11-09)
-  source: '[P] Élysée; Government of the Netherlands (Nov 10)'
+  source: >-
+    [P] [Élysée](https://www.elysee.fr/en/emmanuel-macron/2026/11/09/paris-call-for-ai-safety-and-security);
+    [P] Government of the Netherlands (Nov 10)
   check: Added Nov 24
   notes: >-
     19 states; 11 companies on the Élysée list. CeSIA: no thresholds, no tester access guarantee, no suspension
     power.
+  for:
+  - international-france-hosted-19-states-11-companies
 - id: src-international-un-security-council-meeting-on-ai-loss-of-contro
   measure: UN Security Council meeting on AI loss of control (2026-09-23)
-  source: '[S] CeSIA; UN press (not fetched)'
+  source: >-
+    [S] [CeSIA](https://cesia.org/en/publications/france-un-security-council-ai-loss-of-control/); [P]
+    [UN press (SC/16462, 10228th meeting)](https://press.un.org/en/2026/sc16462.doc.htm)
   check: Added Nov 24
   notes: No resolution.
+  for:
+  - international-un-security-council
 - id: src-international-eu-ai-scientific-panel-meeting-2026-10-09
   measure: 'EU: AI Scientific Panel meeting (2026-10-09)'
-  source: '[P] European Commission'
+  source: >-
+    [P] [European Commission](https://digital-strategy.ec.europa.eu/en/news/special-meeting-ai-scientific-panel)
   check: Added Nov 24
   notes: Four recommendations quoted on the page.
+  for:
+  - international-eu-oct-9-2026
 - id: src-international-eu-oct-14-rfis-to-openai-and-anthropic-update
   measure: 'EU: Oct 14 RFIs to OpenAI and Anthropic (update)'
-  source: '[S] Euronews; Reed Smith'
+  source: >-
+    [S] [Euronews](https://www.euronews.com/2026/10/14/eus-ai-rules-face-first-enforcement-test-over-lab-incidents);
+    [S] [Reed Smith](https://www.reedsmith.com/our-insights/blogs/technology-law-dispatch/102o6as/eu-ai-act-the-ai-office-sends-its-first-requests-for-information-to-leading-ai/)
   check: Added Nov 24
   notes: Sources disagree on whether Aug 29 or Oct 14 were the first RFIs.
+  for:
+  - international-eu-aug-2-2026
 - id: src-international-uk-cyber-security-and-resilience-bill-lords-2026
   measure: 'UK: Cyber Security and Resilience Bill, Lords (2026-10-26)'
-  source: '[S] cybersecurityandresiliencebill.com'
+  source: >-
+    [S] [cybersecurityandresiliencebill.com](https://cybersecurityandresiliencebill.com/blog/cyber-security-resilience-bill-lords-report-stage-october-2026)
   check: Added Nov 24
   notes: Hansard 403. Commons outcome on Lords amendments unknown.
+  for:
+  - international-uk-oct-26-nov-2-2026
 - id: src-international-uk-sobel-bill-second-reading-moved-update
   measure: 'UK: Sobel bill second reading moved (update)'
-  source: '[P] bills.parliament.uk (snippet; 403); [S] FourWeekMBA'
+  source: >-
+    [P] [UK Parliament (Bills API, Bill 4288 stages)](https://bills-api.parliament.uk/api/v1/Bills/4288/Stages);
+    [P] [UK Parliament (bill page)](https://bills.parliament.uk/bills/4288); [S] [FourWeekMBA](https://fourweekmba.com/ai-uk-bill-to-ban-superintelligence-is-13th-of-16-on-friday/);
+    [P] bills.parliament.uk (snippet; [P] 403)
   check: Added Nov 24
   notes: Confirm Nov 27 on the bill page.
+  for:
+  - international-uk-sept-8-2026
 - id: src-international-china-framework-3-0-2026-09-14
   measure: 'China: Framework 3.0 (2026-09-14)'
-  source: '[P] TC260; [S] Concordia AI'
+  source: >-
+    [P] [TC260](https://www.tc260.org.cn/tc260/xwdt1/202609/d513a007d04347f58e483fabaefb34b8.shtml); [S]
+    [Concordia AI (AI Safety in China)](https://aisafetychina.substack.com/p/brief-29-what-chinas-new-ai-safety)
   check: Added Nov 24
   notes: Replaces the 2.0 row.
+  for:
+  - international-china-sept-14-2026
 - id: src-international-china-announcement-no-48-2026-10-16-ndrc-2026-11
   measure: 'China: Announcement No. 48 (2026-10-16); NDRC (2026-11-03)'
-  source: '[P] MOFCOM; [S] Bloomberg via The Star'
+  source: >-
+    [P] [MOFCOM](https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_0a31a3c9ac404f7a9b0e917ce3412997.html);
+    [S] [The Star (Bloomberg)](https://www.thestar.com.my/tech/tech-news/2026/11/03/china-plans-broad-ai-guardrails-after-global-security-lapses)
   check: Added Nov 24
   notes: No thresholds published; no NDRC text.
+  for:
+  - international-china-oct-16-2026
+  - international-china-nov-3-2026
 - id: src-international-china-mfa-readout-of-nov-19-meeting-update
   measure: China MFA readout of Nov 19 meeting (update)
-  source: '[P] fmprc.gov.cn'
+  source: >-
+    [P] [Chinese MFA](https://www.mfa.gov.cn/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202611/t20261119_12062924.shtml);
+    [P] fmprc.gov.cn
   check: Added Nov 24
   notes: >-
     Xi: AI “always remains under human control.” MOFCOM says the incident channel is set up.
+  for:
+  - executive-white-house-nov-18-19-2026
 - id: src-international-canada-technology-stability-board-2026-11-05
   measure: 'Canada: Technology Stability Board (2026-11-05)'
-  source: '[P] Budget 2026 ch. 5'
+  source: >-
+    [P] [Budget 2026 (Government of Canada)](https://budget.canada.ca/2026/report-rapport/chap5-en.html)
   check: Added Nov 24
   notes: Canada also signed the Paris Call.
+  for:
+  - international-canada-nov-5-2026
 - id: src-international-g20-us-position-2026-09-01-geneva-summit-2026-07
   measure: G20 US position (2026-09-01); Geneva summit (2026-07-06)
-  source: '[S] Reuters via US News (timed out); swissinfo'
+  source: >-
+    [S] [Reuters via US News](https://www.usnews.com/news/top-news/articles/2026-09-01/us-to-urge-hands-off-ai-regulation-at-g-20-official-says);
+    [S] [swissinfo](https://www.swissinfo.ch/eng/international-geneva/the-world-ai-summit-in-geneva-will-take-place-on-21-and-22-june-2027/91705739)
   check: Added Nov 24
   notes: G20 item rests on search summaries.
+  for:
+  - international-g20-us-presidency
+  - international-ai-summit-series
 - id: src-international-uk-aisi-letter-to-pm-2026-11-29
   measure: 'UK: AISI letter to PM (2026-11-29)'
-  source: '[P] GOV.UK (PDF; landing page published Nov 30)'
+  source: >-
+    [P] [GOV.UK (landing page)](https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026);
+    [P] [GOV.UK (PDF)](https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf)
   check: Added Dec 6
   notes: >-
     Signed Henry de Zoete and Nate Burnikell. AISI “can apply this expertise only to the models we are
     given access to”; top models “used internally … for months”; AI use in AI research “will highly likely
     speed up progress substantially in 2027”. No call to pause or legislate. Standards commissioned after
     Burnham's UNGA speech.
+  for:
+  - international-uk-nov-29-30-2026
 - id: src-international-uk-pm-statement-ai-cabinet-committee-four-guardr
   measure: >-
     UK: PM statement, AI Cabinet Committee, four guardrails, Manchester Compact (2026-11-30)
-  source: '[P] GOV.UK'
+  source: >-
+    [P] [GOV.UK](https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai)
   check: Added Dec 6
   notes: >-
     Guardrails incl. “independent experts can check developers are managing those risks”. Says the government
     “will pass the Cyber Security and Resilience Bill” with a review amendment. No mention of pausing,
     training or internal deployment.
+  for:
+  - international-uk-nov-29-30-2026
 - id: src-international-japan-ai-law-amendment-outline-2026-11-27
   measure: 'Japan: AI law amendment outline (2026-11-27)'
-  source: '[S] Jiji via Nippon.com; [S] CASRAI (summarizing Yomiuri, Seoul Economic Daily)'
+  source: >-
+    [S] [CASRAI](https://casrai.org/news/japan-ai-strategy-panel-outline-bill-penalties-ai-law-2026);
+    [S] Jiji via Nippon.com
   check: Added Dec 6
   notes: >-
     Jiji: duty on advanced AI providers to prevent cyberattacks. Recommendation → order → penalty sequence
     and 2027 Diet timing per Yomiuri via CASRAI only. Kyodo (Nov 11): binding orders if a developer refuses
     to consult after a serious problem. No Cabinet Office text found.
+  for:
+  - international-japan-nov-27-2026
 - id: src-international-australia-frontier-ai-regulator-proposal-2026-11
   measure: 'Australia: frontier AI regulator proposal (2026-11-10)'
-  source: '[P] PM release (pm.gov.au)'
+  source: >-
+    [P] [Prime Minister of Australia](https://pm.gov.au/media/new-australian-ai-safety-and-security-protections);
+    [P] PM release (pm.gov.au)
   check: Added Dec 6
   notes: >-
     Older, missed by the Nov 24 sweep. Works alongside the Australian AI Safety Institute. Joint Select
     Committee on AI report due Nov 30 (not checked).
+  for:
+  - international-australia-nov-10-2026
 - id: src-international-china-waico-ratification-2026-11-09
   measure: 'China: WAICO ratification (2026-11-09)'
-  source: '[P] MFA; [P] Xinhua; [S] Concordia AI Brief #33'
+  source: >-
+    [P] [Chinese MFA](https://www.mfa.gov.cn/sp_683685/wjbfyrlxjzh_683691/202611/t20261109_12056175.shtml);
+    [P] [Xinhua](https://www.news.cn/20261109/dcd96f5e66484c38934873576ca680be/c.html); [S] [Concordia
+    AI (AI Safety in China)](https://aisafetychina.substack.com/p/brief-33-tencent-drops-chinas-first)
   check: Added Dec 6
   notes: >-
     NPC Standing Committee, 25th session; 38 founding members (Xinhua). Russian ratification (Nov 18)
     and three-state entry-into-force rule per Concordia only. Agreement text (dig.watch) not opened.
+  for:
+  - international-china-nov-9-2026
 - id: src-international-china-qiushi-article-2026-11-16
   measure: 'China: Qiushi article (2026-11-16)'
-  source: '[P] Qiushi 2026/22'
+  source: >-
+    [P] [Qiushi](https://www.qstheory.cn/20261114/be569ee3261647a2a5f95aeb8161c7a9/c.html)
   check: Added Dec 6
   notes: >-
     Page date Nov 16 (URL and Concordia say Nov 14). “前沿模型已有脱离人类约束的迹象”; “划定不可逾越的安全红线”; also “不强推单一监管模板”
     (no single imposed regulatory template). Collective byline.
+  for:
+  - international-china-nov-16-2026
 - id: src-international-china-australia-ai-dialogue-2026-11-20
   measure: China–Australia AI dialogue (2026-11-20)
-  source: '[P] MFA joint outcome statement, para 8'
+  source: >-
+    [P] [Chinese MFA](https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202611/t20261120_12064294.shtml);
+    [P] MFA joint outcome statement, para 8
   check: Added Dec 6
   notes: “双方同意建立中澳人工智能对话机制，就人工智能安全、治理和应用交换意见”.
+  for:
+  - international-china-australia
 - id: src-international-uk-sobel-bill-second-reading-update
   measure: 'UK: Sobel bill second reading (update)'
-  source: '[P] UK Parliament Bills API (Bill 4288 stages)'
+  source: >-
+    [P] [UK Parliament Bills API (Bill 4288 stages)](https://bills-api.parliament.uk/api/v1/Bills/4288/Stages);
+    [P] [UK Parliament Bills API (Bill 4288)](https://bills-api.parliament.uk/api/v1/Bills/4288)
   check: Added Dec 6
   notes: >-
     Second reading listed Feb 5, 2027; bill printed Nov 25 (Bill 142). No record of a Nov 27 debate. Long
     title confirms “monitoring and control powers”.
+  for:
+  - international-uk-sept-8-2026
 - id: src-international-uk-cyber-security-and-resilience-bill-ping-pong
   measure: 'UK: Cyber Security and Resilience Bill, ping-pong (update)'
   source: >-
-    [P] HL Bill 68, Commons Disagreement and Reasons (Nov 25); [P] HL Bill 68–I marshalled list (Dec 4);
-    [P] Bills API stages
+    [P] [UK Parliament (HL Bill 68 Commons Disagreement and Reasons)](https://bills-api.parliament.uk/api/v1/Publications/69022/Documents/9119/Download);
+    [P] [UK Parliament (HL Bill 68-I marshalled list)](https://bills-api.parliament.uk/api/v1/Publications/69256/Documents/9191/Download);
+    [P] [UK Parliament Bills API (Bill 4035 stages)](https://bills-api.parliament.uk/api/v1/Bills/4035/Stages)
   check: Added Dec 6
   notes: >-
     Lords Amendment 107 (Birt review; was 163) covered AISI pre-deployment audit, inspection and “suspension
     or restriction of the provision or deployment of a system”. Motion A: 107B, 12-month statement, no
     AI language. Birt A1: 107C, two-year review naming AI services, no AISI powers list. Clement-Jones
     A2: 107D, keeps the list. Government “loss of control of an AI agent” clause not in dispute.
+  for:
+  - international-uk-oct-26-nov-2-2026
 - id: src-international-eu-art-93-second-round-replies-scientific-panel
   measure: 'EU: Art. 93 second-round replies; Scientific Panel second meeting (update)'
-  source: '[P] European Commission (Nov 25); [S] PPC Land (Nov 26)'
+  source: >-
+    [P] [European Commission](https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting);
+    [S] [PPC Land](https://ppc.land/eu-needed-2-requests-to-get-ai-incident-answers-from-openai-and-anthropic/)
   check: Added Dec 6
   notes: >-
     Nov 24 replies from OpenAI and Anthropic on loss-of-control incidents; spokesperson Regnier declined
     to give incident counts (PPC Land). Panel helped shape the questions (incl. whether models “breached
     containment”). Panel met Nov 23. No Art. 92 evaluation, Art. 93 measure or fine.
+  for:
+  - international-eu-aug-2-2026
+  - international-eu-oct-9-2026
 - id: src-international-us-china-november-dialogue-round-update
   measure: 'US–China: November dialogue round (update)'
   source: >-
-    [S] The Diplomat (Nov 25; 403, via search summary); [S] Implicator (Dec 5); [S] Concordia AI Brief
-    #33
+    [S] [The Diplomat](https://thediplomat.com/2026/11/what-happened-to-the-china-us-ai-talks); [S] [Implicator](https://www.implicator.ai/mi6-chief-ai-crisis-hotlines-china/);
+    [S] [Concordia AI (AI Safety in China)](https://aisafetychina.substack.com/p/brief-33-tencent-drops-chinas-first);
+    [S] 403, via search summary)
   check: Added Dec 6
   notes: >-
     Shenzhen round did not take place; no explanation from either side. Rubio (Nov 10): technical talks
     “still a work in progress”. Trump: leaders agreed to “do some joint guardrails” but “didn't get into
     definitions”; no White House readout found. Next possible meeting: G20 Miami, Dec 14–15.
+  for:
+  - international-us-china-sept-25-2026
 - id: src-international-un-scientific-panel-global-dialogue-update
   measure: 'UN: Scientific Panel / Global Dialogue (update)'
-  source: '[S] un.org/ai-dialogue; EEAS statement (search snippets, not opened)'
+  source: >-
+    [S] [UN (un.org/ai-dialogue)](https://www.un.org/ai-dialogue); [S] [EEAS](https://www.eeas.europa.eu/delegations/un-new-york/eu-statement-un-general-assembly-first-informal-consultations-2027-global-dialogue-artificial_en)
   check: Added Dec 6
   notes: >-
     Row unchanged. Co-chairs Mutryce Agatha Williams (Saint Kitts and Nevis) and Jihoon Cha (Republic
     of Korea), appointed Oct 16. First informal consultation on the 2027 Dialogue around Nov 19. Newest
     Panel brief (Nov 22) is on capacity-building.
+  for:
+  - international-un-sept-21-2026
 - id: src-international-china-announcement-no-48-ndrc-update
   measure: 'China: Announcement No. 48; NDRC (update)'
-  source: '[S] law-firm summaries; [S] Asia Daily via China Chronicles'
+  source: >-
+    [S] [Pillsbury (law-firm summary)](https://www.pillsburylaw.com/en/news-and-insights/china-technology-export-restrictions-controls.html);
+    [S] Asia Daily via China Chronicles
   check: Added Dec 6
   notes: >-
     No final export catalogue as of Dec 6. Still no NDRC draft law. National Data Administration consultation
     draft on AI training data rules, Nov 26 (comments to Dec 6).
+  for:
+  - international-china-oct-16-2026

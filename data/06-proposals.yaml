@@ -24,6 +24,7 @@ tables:
       Then what?: >-
         Labs to publish in advance the thresholds at which waits lengthen, and define “internal R&D.”
         Trigger: lab-published capability thresholds; exit: not addressed
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-ai-futures-project-larsen-lifland-westover-analy
     cells:
@@ -40,6 +41,7 @@ tables:
       Then what?: >-
         Restrict “the buildup of unused algorithmic progress.” Trigger: modeled from Jan 2027; exit: limits
         “could be lifted gradually”
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-dwarkesh-patel-anthropic-openai-should-release-t
     cells:
@@ -52,6 +54,7 @@ tables:
         before internal R&D use
       Then what?: >-
         No enforcer or verifier named. Trigger: none, clock starts at public release; exit: fixed 90 days
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-ai-futures-project-lifland-reacting-to-dario-s-w
     cells:
@@ -66,6 +69,7 @@ tables:
       Then what?: >-
         If a deal fails and China races: “resume development as slowly as possible without losing to China.”
         Trigger: pre-emptive; exit: “high confidence” of safe development
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-westover-sheffield-safety-case-based-pacing-is-n
     cells:
@@ -81,6 +85,7 @@ tables:
       Then what?: >-
         Meanwhile security, alignment work, risk-assessment science; then an international ban or Plan
         B. Trigger: start now; exit: “a science of how to safely build powerful AI”
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-govai-charnock-verifying-frontier-ai-pause-claim
     cells:
@@ -94,6 +99,7 @@ tables:
       Then what?: >-
         No consequence for a failed claim. Trigger: company-declared; exit: company-stated criteria, verified
         by evaluators
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-iaps-ensure-oversight-of-high-risk-ai-developmen
     cells:
@@ -111,6 +117,7 @@ tables:
       Then what?: >-
         Corrective orders; DOJ civil penalties and injunctions; criminal liability for willful violations
         if Congress provides. Trigger: 10²⁵ FLOP or capability thresholds; exit: not addressed
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-ai-futures-project-larsen-dean-pacing-ai-via-com
     cells:
@@ -122,6 +129,7 @@ tables:
         compute allocation disclosures checked by third-party auditors; voluntary with top 2 US labs,
         then top 5, all US, international
       Then what?: Cap later tied to safety triggers; buys about a year to build “Plan A or Plan S”
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-westover-sheffield-redwood-how-should-we-define
     cells:
@@ -135,6 +143,7 @@ tables:
         and a closed list of safety work; auditors measure and report
       Then what?: >-
         Definition updated as companies game it; no cap size See also Nov 30 AI Futures Project post.
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-ai-futures-project-lifland-verified-compute-allo
     cells:
@@ -145,6 +154,7 @@ tables:
         Regular disclosures verified by third-party auditors; optional board- and CEO-signed reports to
         Congress
       Then what?: Basis for reallocation, R&D compute caps, internal-deployment lags
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-arbel-goldstein-salib-instead-of-nationalizing-a
     cells:
@@ -157,6 +167,7 @@ tables:
         Statutory government “halt right” limited to catastrophic risk; observers with employee-like access;
         deferential court review
       Then what?: Halts lapse after 30 or 60 days unless renewed
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-orthonormal-minimum-required-pacing-finish-align
     cells:
@@ -167,6 +178,7 @@ tables:
       Pace how?: >-
         Independent orgs red-team checkpoints with full access; restricted deployment first
       Then what?: Pull, root-cause and retrain on any significant issue
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-secure-ai-project-how-california-can-pace-the-fr
     cells:
@@ -186,6 +198,7 @@ tables:
         Published “time to build” and “time to check” clocks; a named decision-maker; a supervisor with
         stop authority
       Then what?: One lab can start alone; shared contract and legislation later
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-li-gan-three-economics-papers-arxiv-2610-11093-2
     cells:
@@ -196,6 +209,7 @@ tables:
         Models a common research-share rule across labs, customer-funded safety compute, a risk ceiling
         plus deadline
       Then what?: Common rule stretches takeoff from 18 to 69 months in one calibration
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-hanley-rao-open-markets-washington-monthly
     cells:
@@ -213,6 +227,7 @@ tables:
       Pace what?: AI-generated R&D contributions
       Pace how?: Responsible humans must explain each contribution to auditors embedded in teams
       Then what?: Work pauses until remediated; escalating consequences
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-antitrust-pathways-vinson-elkins-itif-american-a
     cells:
@@ -223,6 +238,7 @@ tables:
         V&E: rule of reason, a statutory exemption (S.5105) or DPA §708 agreements. ITIF: shared safety
         standards not inherently anticompetitive. AAF: no exemption; standards bodies and liability
       Then what?: 'V&E: an exemption needs public notice and a sunset'
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-hastings-woodhouse-what-would-it-mean-to-ban-rsi
     cells:
@@ -256,6 +272,7 @@ tables:
         Lab-owned mutual insurer sets safety standards and testing periods, 24–72-hr incident notice,
         third-party evaluators; uses the McCarran-Ferguson antitrust carve-out
       Then what?: Coverage suspension or expulsion; mandatory insurance could follow
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-ezra-klein-nyt
     cells:
@@ -276,6 +293,7 @@ tables:
         Research agenda: incentives, limited interventions, cryptographic and LLM-based oversight, buyouts,
         liability, taxes
       Then what?: Map how interventions end; dry runs and wargames
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-wheeler-brookings-why-ai-safety-requires-more-th
     cells:
@@ -286,6 +304,7 @@ tables:
         Government sets standards; rules on how embedded evaluators are chosen, paid and empowered to
         delay or deny release
       Then what?: US–China coordination on release schedules
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-leicht-singer-carnegie-what-would-need-to-happen
     cells:
@@ -296,6 +315,7 @@ tables:
         Industry standard for “paced” development; embedded evaluators; verification; federal incident
         reporting
       Then what?: Government endorses, codifies against defectors, then internationalizes
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-dario-amodei-we-must-pace-the-frontier
     cells:
@@ -347,6 +367,7 @@ tables:
         Thresholds in H100-equivalents; inspections, satellite and thermal monitoring, chip census, remote
         attestation; DARPA and NIST verification R&D
       Then what?: Start with “minimum viable slapdash deals”
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-hassabis-finra-style-standards-body
     cells:
@@ -388,6 +409,7 @@ tables:
         mostly “repackage” the view that competition is unreasonable
       Then what?: >-
         Safety goals can be pursued under existing law; a broad antitrust exemption is unnecessary
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-jurkovic-we-urgently-need-to-practice-before-we
     cells:
@@ -420,6 +442,7 @@ tables:
       Then what?: >-
         Release delays mainly preserve the gap; antitrust guidance for lab coordination (per IFP). Trigger:
         phased start; exit: not addressed
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-pilz-khan-center-for-technology-statecraft-a-us
     cells:
@@ -434,6 +457,7 @@ tables:
       Then what?: >-
         7-measure package cuts China’s 2030 compute from 45M to 23M B300e; 17-measure package to ~4.2M.
         Does not discuss pacing
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-sheehan-zhuang-carnegie-what-does-china-think-ab
     cells:
@@ -444,6 +468,7 @@ tables:
         Official reaction harsh (“fearmongering,” “Cold War script”); tech and policy community skeptical.
         Xiao Qian (Tsinghua): “How would compliance be verified and who would do it?”
       Then what?: China joining a US pacing arrangement “far-fetched” for now
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-chinese-ai-advisers-at-the-international-ai-coop
     cells:
@@ -460,6 +485,7 @@ tables:
       Then what?: >-
         Back US–China cooperation on common AI-accident definitions and reportable incidents; status of
         the Sept dialogue and channel unclear
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-li-gan-agreements-have-a-clock-arxiv-2611-04272
     cells:
@@ -470,6 +496,7 @@ tables:
         Model: verified matched safety research and cheaper monitoring lengthen how long cooperation holds
       Then what?: >-
         Holds to month 18.9; 25.5 with matched safety research; 31.8 with monitoring cost halved
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-goldstein-salib-trade-throttling-for-pacing-lawf
     cells:
@@ -489,6 +516,7 @@ tables:
         Unilateral US embedded evaluators, audits, incident reporting; keep export controls; narrow verifiable
         deals
       Then what?: Rejects a jointly monitored cap on self-improvement as unverifiable
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-fudenberg-koh-cooperating-against-catastrophe-ar
     cells:
@@ -497,6 +525,7 @@ tables:
       Pace what?: Two-firm capability race
       Pace how?: 'Game-theory model: pacing equilibria hold at high payoffs or high risk'
       Then what?: Hidden internal capabilities make pacing harder
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-pauseai-the-us-china-pause-button
     cells:
@@ -507,6 +536,7 @@ tables:
         Global chip registry and chain of custody; production quotas; supplier states enforce via licensing
       Then what?: >-
         Asks Trump and Xi for a joint loss-of-control statement and a verification working group
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-cnas-scanlon-egan
     cells:
@@ -582,6 +612,7 @@ tables:
         Yoon: the 60–90-day and 14-day waits are “too fast.” Bullock: “Let’s write the strong federal
         bill that Dario’s essay describes,” and Anthropic to say whether it supports it
       Src: '[S]'
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-protest-outside-anthropic-san-francisco-after-it
     cells:
@@ -590,6 +621,7 @@ tables:
       Ask: >-
         Ban RSI; slow development; strict regulation (“ASI is not a race, build it at a human pace”)
       Src: '[S]'
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-connor-williams-effective-altruism-is-too-tied-t
     cells:
@@ -600,6 +632,7 @@ tables:
         “A permanent, international ban on artificial superintelligence, recursive self-improvement” and
         near precursors, enforced by law
       Src: '[P]'
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-fli-and-signatories-pinker-bregman-babuschkin-wo
     cells:
@@ -611,6 +644,7 @@ tables:
         “Curb Anthropic’s political influence.” Aguirre: Anthropic should “immediately stop the drive
         for RSI and push for binding legislation” covering competitors
       Src: '[P]'
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-pour-demain-the-future-society-cesia-and-meps-op
     cells:
@@ -619,6 +653,7 @@ tables:
       Date: Nov 12, 2026
       Ask: AI Act enforcement and verification capacity
       Src: '[P]'
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-pauseai-brussels-london-washington-dc-rally-apr
     cells:
@@ -643,6 +678,7 @@ tables:
         Limit recursive self-improvement now; fund hardware verification for a US–China deal; binding
         independent oversight; no liability shield
       Src: '[P]'
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-fli-aguirre-on-guterres-s-responsible-pacing-cal
     cells:
@@ -652,6 +688,7 @@ tables:
         Licensing before development and release; liability; halt the most hazardous capabilities, esp.
         self-improving systems
       Src: '[P]'
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-miri-sept-23-2026
     cells:
@@ -661,6 +698,7 @@ tables:
         Endorses the Sanders–Casar ASI ban; adds mandatory chip tracking and compute thresholds updated
         more than yearly
       Src: '[P]'
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-ari-brad-carson-fortune
     cells:
@@ -669,6 +707,7 @@ tables:
       Ask: >-
         Mandatory incident reporting incl. internal training; independent audits with government examiners
       Src: '[P]'
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-stop-the-ai-race-marches-san-francisco-20-cities
     cells:

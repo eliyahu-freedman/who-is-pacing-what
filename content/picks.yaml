@@ -1,0 +1,7 @@
+# Our picks, shown on the front page in this order. Written by hand; the daily agent never edits this file.
+# Each pick: the row id (from data/*.yaml or the #anchor on the site) and a one- or two-sentence blurb.
+#
+# - row: proposals-gould-bostock-a-60-day-waiting-period-would-delay-asi
+#   blurb: >-
+#     Your words here.
+[]

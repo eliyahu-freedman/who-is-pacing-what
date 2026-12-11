@@ -23,6 +23,7 @@ tables:
         through the Frontier Model Forum
       Lever: Evaluation (accord implementation)
       Binding?: Voluntary; dated targets, no penalties
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: executive-frontier-model-forum-industry-implements-wh-acco
     cells:
@@ -37,6 +38,7 @@ tables:
         periodic public progress updates. No pause, halt or penalty language
       Lever: Evaluation (accord implementation)
       Binding?: Voluntary; no penalties
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: executive-white-house-nov-20-2026
     cells:
@@ -45,6 +47,7 @@ tables:
       Action: 'Trump: no US company data centers abroad, “tremendous penalties”; no order'
       Lever: Data centers (onshoring)
       Binding?: Statement only
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: executive-white-house-nov-19-2026
     cells:
@@ -54,6 +57,7 @@ tables:
         Trump at APEC: US opposes “any form of globalist regulation or anything to control or stifle SI”
       Lever: Statement against
       Binding?: —
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: executive-white-house-nov-18-19-2026
     cells:
@@ -64,6 +68,7 @@ tables:
         remains under human control”; humans in major military AI decisions (Bessent); no joint text
       Lever: Diplomacy
       Binding?: No limits
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: executive-white-house-sif-2
     cells:
@@ -74,6 +79,7 @@ tables:
         cyber-incident reports
       Lever: Incident reporting
       Binding?: Recommendation
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: executive-white-house-sif-3
     cells:
@@ -84,6 +90,7 @@ tables:
         or two”; not found by Dec 6
       Lever: Rules inventory
       Binding?: Unpublished
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: executive-white-house-sif-4
     cells:
@@ -94,6 +101,7 @@ tables:
         site), lab notification and remediation is “not optional”
       Lever: Incident reporting
       Binding?: Stated as mandatory; no mechanism
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: executive-white-house-oct-4-15-2026
     cells:
@@ -105,6 +113,7 @@ tables:
         and “possible overregulation”
       Lever: Coordination
       Binding?: No statute or new rules
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: executive-white-house-oct-2-7-2026
     cells:
@@ -113,6 +122,7 @@ tables:
       Action: 'Clayton: “The risk of not being first is high”; argues against a pause'
       Lever: Statement against
       Binding?: —
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: executive-white-house-sept-29-2026
     cells:
@@ -134,6 +144,7 @@ tables:
         statutory SI definition due ~Nov 28; not reported delivered by Dec 6
       Lever: Terminology
       Binding?: Binding on agencies
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: executive-white-house-sept-25-2026
     cells:
@@ -154,6 +165,7 @@ tables:
         regulation’”
       Lever: Statement against
       Binding?: —
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: executive-white-house-sept-13-14-2026
     cells:
@@ -214,6 +226,7 @@ tables:
         cryptography. No model restriction
       Lever: Incident disclosure; defensive cyber
       Binding?: Statement; advisory binding on national security systems
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: executive-oncd-nov-19-23-2026
     cells:
@@ -224,6 +237,7 @@ tables:
         (Nov 23). Reportedly froze some government model-evaluation work
       Lever: Personnel
       Binding?: —
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: executive-oncd-sept-24-25-2026
     cells:
@@ -247,6 +261,7 @@ tables:
         Does not cover remote access from US-sited data centers (CNAS, Nov 18; CTS, Dec 4)
       Lever: Export control (chips)
       Binding?: Binding
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: executive-commerce-bis-doj
     cells:
@@ -257,6 +272,7 @@ tables:
         List (Nov 23)
       Lever: Export enforcement
       Binding?: Binding
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: executive-commerce-bis-2
     cells:
@@ -278,6 +294,7 @@ tables:
         found
       Lever: Export control on a model (challenge)
       Binding?: Pending
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: executive-nist-caissi
     cells:
@@ -288,6 +305,7 @@ tables:
         for uplift evaluations (e.g. cyber). Comments due Feb 22, 2027. No thresholds or release criteria
       Lever: Evaluation methods
       Binding?: Voluntary draft
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: executive-nist-caissi-2
     cells:
@@ -307,6 +325,7 @@ tables:
         GLM-5.3 (Z.ai) cyber assessment; incident-readiness practices for SI training and evaluation
       Lever: Testing; guidance
       Binding?: Voluntary
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: executive-nist-caisi-may-5-2026
     cells:
@@ -339,6 +358,7 @@ tables:
         and duration not reported
       Lever: Internal AI R&D (research-line restriction)
       Binding?: Informal request; single-source
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: executive-nsa-aug-2026
     cells:
@@ -368,6 +388,7 @@ tables:
         “under export controls” within two hours of refusing to pull a jailbroken model
       Lever: Threat (export control)
       Binding?: —
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: executive-dod-sept-14-2026
     cells:
@@ -430,6 +451,7 @@ tables:
         House FY27 NDAA §1735 would extend them to 2031; conference outcome not found
       Lever: Defense Production Act (standing authority)
       Binding?: Lapses Dec 11 unless extended
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: executive-army-navy-air-force-cdao
     cells:
@@ -486,6 +508,7 @@ tables:
         testimony demanded from Anthropic executives (Oct 26). Probe first confirmed Sept 30 (FTC spokesperson)
       Lever: Investigation
       Binding?: Compulsory process
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: executive-ftc-sept-2026
     cells:
@@ -508,6 +531,7 @@ tables:
         programs that allow “timely remediation.” DOJ “disclaims a role as an SI general regulator”
       Lever: Enforcement (prosecutorial credit)
       Binding?: Binding on prosecutors; guidance for companies
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: executive-doj-nov-5-2026
     cells:
@@ -518,6 +542,7 @@ tables:
         first public product is the Dec 3 compliance memo
       Lever: Enforcement
       Binding?: Binding inside DOJ
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: executive-ferc-jun-18-2026
     cells:
@@ -557,6 +582,7 @@ tables:
         US–China technical talks “still a work in progress”
       Lever: Diplomacy
       Binding?: —
+    added: '2026-11-24'
     last_checked: '2026-12-06'
 - id: executive-t2
   title: Control surfaces

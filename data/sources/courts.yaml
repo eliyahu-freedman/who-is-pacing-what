@@ -16,6 +16,8 @@ rows:
     Filed Oct 23, 2026 in Collin County vs OpenAI and Altman; seeks third-party approval of new models
     by a court-appointed evaluator. Primary AG release exists (texasattorneygeneral.gov) but returned
     402.
+  for:
+  - states-oct-23-2026-texas-ag
 - id: src-courts-eight-state-ags-eight-separate-state-court-suits
   measure: >-
     Eight state AGs: Eight separate state-court suits against OpenAI focused on young users (2026-10-14)
@@ -25,6 +27,8 @@ rows:
   notes: >-
     Oct 14, 2026 and all eight states confirmed, and widely reported, so not weak. But these are eight
     separate state-court suits, not one suit.
+  for:
+  - states-oct-14-2026-eight-ags-az-ar-id-ia-ks-mt-ne-wv
 - id: src-courts-florida-ag-uthmeier-temporary-injunction-motion
   measure: >-
     Florida AG Uthmeier: Temporary-injunction motion against new OpenAI model development “without independent
@@ -35,6 +39,8 @@ rows:
   notes: >-
     Motion filed Mon Sept 28, 2026 in Highlands County; no ruling. Quoted wording is 'without independent
     third-party safeguards and approval'. June 1 suit date from secondary search, article says only June.
+  for:
+  - states-sept-28-2026
 - id: src-courts-consumer-plaintiffs-buist-v-anthropic-n-d-cal-sh
   measure: >-
     Consumer plaintiffs: Buist v. Anthropic (N.D. Cal.): Sherman Act suit calling the public pacing exchange
@@ -46,6 +52,8 @@ rows:
     Buist v. Anthropic PBC, No. 3:26-cv-10693, filed 09/18/26, N.D. Cal. Sherman Act s.1 output-restricting
     'cartel' theory; seeks Clayton s.16 injunction plus treble damages. Defendants also include OpenAI,
     SpaceXAI, Google.
+  for:
+  - executive-ftc-sept-2026
 - id: src-courts-delaware-and-california-ags-conditions-on-openai
   measure: >-
     Delaware and California AGs: Conditions on OpenAI's restructuring: safety committee can halt model
@@ -57,42 +65,65 @@ rows:
     Date wrong: MOU dated Oct 27, 2025 (AG statement Oct 28), not Oct 15. MOU para 11: SSC may require
     mitigations up to and including halting the release of models. CA MOU confirmed; Delaware AG document
     not separately checked.
+  for:
+  - labs-openai-preparedness-framework-no-v3-found-restru
 - id: src-courts-california-ag-people-v-openai-2026-11-16
   measure: 'California AG: People v. OpenAI (2026-11-16)'
-  source: '[P] CA AG release and complaint'
+  source: >-
+    [P] [CA AG (release)](https://oag.ca.gov/node/632941); [P] [CA AG (complaint)](https://oag.ca.gov/system/files/attachments/press-docs/complaint-oai-cyber.pdf)
   check: Added Nov 24
   notes: >-
     31-page complaint; says the Sept 20 pause “lasted only five days.” No express training or release
     halt sought.
+  for:
+  - states-nov-16-2026-california-ag-bonta
 - id: src-courts-oregon-ag-oregon-v-openai-2026-11-17
   measure: 'Oregon AG: Oregon v. OpenAI (2026-11-17)'
-  source: '[S] OPB'
+  source: >-
+    [S] [OPB](https://www.opb.org/article/2026/11/17/oregon-ag-sues-openai-claims-company-knowingly-endangers-teens/)
   check: Added Nov 24
   notes: Youth-safety suit; low pacing relevance.
+  for:
+  - states-nov-17-2026-oregon-ag-rayfield
 - id: src-courts-buist-v-anthropic-update
   measure: Buist v. Anthropic (update)
-  source: '[P] CourtListener ECF 28; [S] Law360 (paywalled)'
+  source: >-
+    [P] [CourtListener (docket)](https://www.courtlistener.com/docket/74816200/buist-v-anthropic-pbc/);
+    [P] Law360 (paywalled)
   check: Added Nov 24
   notes: >-
     Responses to complaint due Dec 11. SpaceXAI severance denied (Law360); arbitration ruling unconfirmed.
     Case no. on filings 5:26-cv-10693-NC.
+  for:
+  - executive-ftc-sept-2026
 - id: src-courts-buist-v-anthropic-update-2026-11-13-to-11-24
   measure: Buist v. Anthropic (update) (2026-11-13 to 11-24)
-  source: '[S] The Independent AI, Nov 28; CourtListener (403)'
+  source: >-
+    [P] [CourtListener (docket)](https://www.courtlistener.com/docket/74816200/buist-v-anthropic-pbc/);
+    [S] The Independent AI, Nov 28
   check: Added Dec 6
   notes: >-
     Nov 13 (ECF 52): motion to sever, transfer to N.D. Tex. or compel arbitration denied without prejudice,
     so arbitration also denied. CMC moved to Jan 13, 2027 (ECF 54). Nov 23 SpaceXAI motion for expedited
     discovery on plaintiffs' account creation struck without prejudice Nov 24 (ECF 57). No answer, motion
     to dismiss or DOJ/FTC statement of interest as of Nov 24. Dec 11 deadline not reconfirmed.
+  for:
+  - executive-ftc-sept-2026
 - id: src-courts-legion-v-commerce-d-d-c-challenge-to-the-jun-12
   measure: >-
     Legion v. Commerce (D.D.C.): challenge to the Jun 12 BIS directive (2026-06 to 07)
-  source: '[S] Startup Fortune; [S] AI Weekly'
+  source: >-
+    [S] [Startup Fortune](https://startupfortune.com/anthropics-ai-ban-is-over-but-the-lawsuit-over-it-is-not/);
+    [S] AI Weekly
   check: Added Dec 6
   notes: Listed in §4 table. Pending; no ruling or docket number found.
+  for:
+  - executive-courts-legion-v-commerce-d-d-c
 - id: src-courts-texas-v-openai-florida-ti-motion-update
   measure: Texas v. OpenAI; Florida TI motion (update)
   source: searched
   check: Added Dec 6
   notes: No hearing or ruling found Nov 20 – Dec 6.
+  for:
+  - states-oct-23-2026-texas-ag
+  - states-sept-28-2026

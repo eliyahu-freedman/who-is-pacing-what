@@ -45,6 +45,7 @@ tables:
       Status: >-
         Ping-pong: Commons rejected the AISI-powers review Nov 24; Lords consider Commons reasons Dec
         7
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: international-uk-oct-12-2026
     cells:
@@ -70,6 +71,7 @@ tables:
       Status: >-
         Draft standards due “in the coming weeks”; AISI to publish standards for discussion before the
         Miami G20 (Dec 14–15)
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: international-eu-aug-2-2026
     cells:
@@ -91,6 +93,7 @@ tables:
       Pace how?: Recommends governing internal models during development and testing
       Status: >-
         Advisory; second regular meeting Nov 23 scoped work on evaluations, cyber, CBRN and loss of control
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: international-eu-jul-27-2026
     cells:
@@ -121,6 +124,7 @@ tables:
         to prevent cyberattack misuse; reporting of exploitable flaws
       Status: >-
         Outline only; bill to the Diet in the 2027 ordinary session (reported); penalty sizes undecided
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: international-australia-nov-10-2026
     cells:
@@ -132,6 +136,7 @@ tables:
         Mandatory security controls and risk management; “allow independent evaluation of their models”;
         rapid incident notification; published safety frameworks; “significant penalties”
       Status: Proposed; no bill or dates; no suspension or deployment-halt power mentioned
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: international-canada-nov-5-2026
     cells:
@@ -143,6 +148,7 @@ tables:
       Pace how?: >-
         FSB-style body to “assess whether advanced AI models are safe and remain under human control”
       Status: Exploratory
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: international-china-sept-14-2026
     cells:
@@ -163,6 +169,7 @@ tables:
       Pace what?: Export of large models, agents, compute clusters
       Pace how?: Prohibited or licensed export; open-source work excluded
       Status: Draft; comments closed Nov 15
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: international-china-nov-3-2026
     cells:
@@ -172,6 +179,7 @@ tables:
       Pace what?: Frontier developers (reported)
       Pace how?: Risk and incident disclosure duties, sandboxes
       Status: Announced; no draft
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: international-china-nov-9-2026
     cells:
@@ -187,6 +195,7 @@ tables:
       Status: >-
         38 founding members; not yet in force (reportedly needs three ratifications; Russia reportedly
         ratified Nov 18)
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: international-china-nov-16-2026
     cells:
@@ -202,6 +211,7 @@ tables:
       Status: >-
         Party-journal article, not policy; says frontier models show “signs of escaping human constraints”;
         no pause or verification proposal
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: international-china-australia
     cells:
@@ -211,6 +221,7 @@ tables:
       Pace what?: —
       Pace how?: New bilateral AI dialogue on “AI safety, governance and application”
       Status: Agreed; no meeting date
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: international-us-china-sept-25-2026
     cells:
@@ -244,6 +255,7 @@ tables:
         “Fail-safe mechanisms to shut down model operations… including during training and internal use”;
         share “AI control incidents”
       Status: Voluntary; US, UK, China, Google, Meta did not sign
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: international-22-23-signatories-netherlands-led
     cells:
@@ -263,6 +275,7 @@ tables:
       Pace what?: Frontier AI
       Pace how?: Barrot proposes an IAEA/NPT-style framework
       Status: Briefing; no resolution
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: international-un-sept-21-2026
     cells:
@@ -282,6 +295,7 @@ tables:
       Pace what?: —
       Pace how?: Opposes new governance bodies
       Status: Miami summit Dec 14–15 (de-pacing)
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: international-ai-summit-series
     cells:
@@ -291,6 +305,7 @@ tables:
       Pace what?: —
       Pace how?: No frontier-safety focus stated
       Status: Scheduled
+    added: '2026-11-24'
     last_checked: '2026-12-06'
 - id: international-t2
   title: Control surfaces

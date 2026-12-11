@@ -72,6 +72,13 @@ def schema(d):
                 for r in t["rows"]:
                     if list((r.get("cells") or {}).keys()) != cols:
                         err(f"{r['id']}: cells must have exactly the table's columns, in order: {cols}")
+    table_ids = {r["id"] for s in d["sections"] for t in s["tables"] if t.get("kind") != "levers"
+                 for r in t["rows"]}
+    for key, grp in d["sources"].items():
+        for e in grp["rows"]:
+            for rid in e.get("for") or []:
+                if rid not in table_ids:
+                    err(f"sources/{key}.yaml {e.get('id')}: for: {rid} is not a table row id")
     for e in d["changelog"]:
         if not ISO.match(str(e.get("date", ""))) or not e.get("change"):
             err(f"changelog entry needs date and change: {e}")
@@ -142,7 +149,15 @@ def changes(d, base_root, live):
     logged = {e.get("row") for e in d["changelog"]} | {
         x for e in d["changelog"] for x in (e.get("rows") or [])}
     changed = [rid for rid in new if rid not in old or fingerprint(new[rid]) != fingerprint(old[rid])]
-    for rid in changed:
+    appendix = {r["id"] for grp in d["sources"].values() for r in grp["rows"]}
+    for rid in [x for x in changed if x in appendix]:
+        # appendix entries are themselves the sources: they need a link and a row to point at
+        e = new[rid]
+        if not re.search(r"\]\(https?://", e.get("source") or ""):
+            err(f"{rid}: new/changed source entry needs at least one [Outlet](url) link")
+        if not e.get("for"):
+            err(f"{rid}: new/changed source entry needs for: [row ids]")
+    for rid in [x for x in changed if x not in appendix]:
         r = new[rid]
         srcs = r.get("sources") or []
         p = [s for s in srcs if s.get("tier") == "P"]

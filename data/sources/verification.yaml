@@ -15,12 +15,16 @@ rows:
     'Hardware Mechanisms to Dynamically Throttle AI Performance', Ma, Malek, Forzani, Wentzlaff (Princeton),
     20 Jul 2026; Hardwired Pause = Working Group on AI Pause Feasibility (Berkeley), hardwired-pause.ai,
     Oct 2026.
+  for:
+  - verification-hardware-throttles
 - id: src-verification-hardware-governance-taxonomy-ansari-arxiv-2604-0
   measure: 'Hardware governance taxonomy: Ansari, arXiv 2604.04712'
   source: '[P] [arXiv](https://arxiv.org/abs/2604.04712)'
   check: Matches
   notes: >-
     Samar Ansari, 'Hardware-Level Governance of AI Compute: A Feasibility Taxonomy...', 6 Apr 2026.
+  for:
+  - verification-hardware-governance-taxonomy
 - id: src-verification-proof-of-training-zkllmpot-arxiv-2610-08258-peig
   measure: >-
     Proof of training: zkLLMPoT, arXiv 2610.08258; Peigné, Nguyen, Wang, arXiv 2606.05433
@@ -29,6 +33,8 @@ rows:
   notes: >-
     Peigné, Nguyen, Wang, 3 Jun 2026 (v3 21 Oct) confirmed; zkLLMPoT arXiv 2610.08258 (Liang et al., 6
     Oct 2026) confirmed—certifies checkpoint objective, not full training trajectory.
+  for:
+  - verification-proof-of-training
 - id: src-verification-power-and-side-channels-kimpson-baker-graham-arx
   measure: >-
     Power and side channels: Kimpson, Baker, Graham, arXiv 2610.07476; Gargiulo & Kulp, arXiv 2609.00309
@@ -37,6 +43,8 @@ rows:
   notes: >-
     Kimpson, Baker, Graham 5 Oct 2026 (~6% only in maximally restricted re-execution case); Gargiulo &
     Kulp 2609.00309 31 Aug 2026 (97% is 3-way training/inference/non-AI classification).
+  for:
+  - verification-power-and-side-channels
 - id: src-verification-interconnect-limits-miri-tgt-spar-de-risking-int
   measure: 'Interconnect limits: MIRI TGT/SPAR, “De-risking Interconnect Limits”'
   source: >-
@@ -45,6 +53,8 @@ rows:
   notes: >-
     'De-risking Interconnect Limits for AI Verification', 30 Jul 2026, Sarbakysh & Moskvin via SPAR, supervised
     by Aaron Scher; page also proposes '1-10 Mbps' (unit inconsistency).
+  for:
+  - verification-interconnect-limits
 - id: src-verification-cluster-monitoring-miri-tgt-cankaya-gloria-z-on
   measure: >-
     Cluster monitoring: MIRI TGT (Cankaya; Gloria Z, “On TEEs for Privacy-Preserving Monitoring”)
@@ -54,6 +64,8 @@ rows:
   notes: >-
     ~100-day/1% figure is in 'On TEEs for Privacy-Preserving Monitoring' (18 Jun 2026) authored by 'Gloria
     Z'; no 'Rahman & Tajdari' found. Cankaya MIRI working paper on low-trust compute verification exists.
+  for:
+  - verification-cluster-monitoring
 - id: src-verification-chip-location-cset-tracking-ai-chips-iaps-arxiv
   measure: >-
     Chip location: CSET, “Tracking AI Chips”; IAPS, arXiv 2609.07637; ASF & GeoComply
@@ -62,6 +74,8 @@ rows:
   notes: >-
     Feldgoise, Miller, Dohmen, Sep 2026; $3.1-28.8M/yr (owned servers). IAPS arXiv 2609.07637 (Avellar
     & Grunewald, 7 Sep 2026) and ASF/GeoComply (Feb 2026) also found.
+  for:
+  - verification-chip-location
 - id: src-verification-rsi-restriction-design-scher-verifying-restricti
   measure: >-
     RSI restriction design: Scher, “Verifying Restrictions on Frontier AI Research,” arXiv 2606.28694
@@ -71,6 +85,8 @@ rows:
     Scher 'Verifying Restrictions on Frontier AI Research', 27 Jun 2026, 28 mechanisms confirmed; 'no
     model may propose/implement/evaluate/approve' rule not in abstract; Economic Observer 'four gates'
     not found.
+  for:
+  - verification-rsi-restriction-design
 - id: src-verification-triggers-and-thresholds-metr-review-of-anthropic
   measure: >-
     Triggers and thresholds: METR review of Anthropic's Aug Risk Report (Nov 5); Chan et al., arXiv 2603.03992
@@ -80,6 +96,8 @@ rows:
   notes: >-
     5 Nov 2026; 2x threshold 'plausibly crossed by July 15'. Chan et al. 2603.03992 'Measuring AI R&D
     Automation' (4 Mar 2026) confirmed.
+  for:
+  - verification-triggers-and-thresholds
 - id: src-verification-exit-and-pause-dynamics-ord-arxiv-2608-14426-bar
   measure: >-
     Exit and pause dynamics: Ord, arXiv 2608.14426; Barnett, arXiv 2608.05173; Jurkovic drills
@@ -88,6 +106,8 @@ rows:
   notes: >-
     Ord 'The Dynamics of Intelligence Explosions' 14 Aug 2026; Barnett 2608.05173 'The Closing Window'
     confirmed (page showed odd 26 Jun date); Jurkovic post 6 Nov 2026.
+  for:
+  - verification-exit-and-pause-dynamics
 - id: src-verification-security-precondition-sl5-standard-v0-1-arxiv-26
   measure: 'Security precondition: SL5 Standard v0.1, arXiv 2605.08449'
   source: '[P] [arXiv](https://arxiv.org/abs/2605.08449)'
@@ -95,65 +115,95 @@ rows:
   notes: >-
     'SL5 Standard for AI Security' v0.1, Thiergart et al., 8 May 2026; says 'preserving optionality for
     SL5 by 2028/2029 requires starting now'.
+  for:
+  - verification-security-precondition
 - id: src-verification-training-detection-from-power-arxiv-2610-30182-2
   measure: 'Training detection from power: arXiv 2610.30182; 2611.29982'
-  source: '[P] arXiv'
+  source: >-
+    [P] [arXiv](https://arxiv.org/abs/2610.30182); [P] [arXiv](https://arxiv.org/abs/2611.29982)
   check: Added Nov 24
   notes: Simulation and single-GPU results; evasion costs 93–267% more compute.
+  for:
+  - verification-training-detection-from-power
 - id: src-verification-proof-costs-arxiv-2611-17042
   measure: 'Proof costs: arXiv 2611.17042'
-  source: '[P] arXiv'
+  source: '[P] [arXiv](https://arxiv.org/abs/2611.17042)'
   check: Added Nov 24
   notes: General verifiable-AI paper, not treaty-specific.
+  for:
+  - verification-proof-costs-and-hardware
 - id: src-verification-rsi-control-arxiv-2610-27735
   measure: 'RSI Control: arXiv 2610.27735'
-  source: '[P] arXiv'
+  source: '[P] [arXiv](https://arxiv.org/abs/2610.27735)'
   check: Added Nov 24
   notes: Abstract gives no percentages.
+  for:
+  - verification-oversight-of-automated-ai-r-d
 - id: src-verification-metr-q4-2026-update-nov-20-epoch-innovationeval
   measure: METR Q4 2026 update (Nov 20); Epoch InnovationEval (Oct 7)
-  source: '[P] METR; Epoch'
+  source: >-
+    [P] [METR](https://metr.org/blog/2026-11-20-q4-2026-capability-update/); [P] [Epoch AI (Substack)](https://epochai.substack.com/p/can-ai-automate-ai-r-and-d-yet)
   check: Added Nov 24
   notes: METR does not restate a 2x number.
+  for:
+  - verification-ai-r-d-automation-evals
 - id: src-verification-iaps-memos-nov-2-nov-23
   measure: IAPS memos (Nov 2, Nov 23)
-  source: '[P] iaps.ai'
+  source: >-
+    [P] [IAPS](https://www.iaps.ai/research/how-to-secure-advanced-us-chips); [P] [IAPS](https://www.iaps.ai/research/advancing-ai-capabilities-call-for-urgent-action-to-secure-the-frontier);
+    [P] iaps.ai
   check: Added Nov 24
   notes: Chip-security memo backs the Chip Security Act.
+  for:
+  - verification-government-verification-pilots
 - id: src-verification-hardwired-pause-report-2026-10-09-update
   measure: Hardwired Pause report (2026-10-09) (update)
-  source: '[P] Berkeley News'
+  source: >-
+    [P] [Berkeley News](https://news.berkeley.edu/2026/10/09/a-global-hardwired-pause-of-frontier-ai-training-is-feasible-says-new-report/)
   check: Added Nov 24
   notes: ~200 pages, 26 researchers.
+  for:
+  - verification-hardware-throttles
 - id: src-verification-amodo-dutch-government-demonstration-2026-10-28
   measure: Amodo–Dutch government demonstration (2026-10-28; post 2026-11-06)
-  source: '[P] amododesign.com'
+  source: >-
+    [P] [Amodo Design](https://amododesign.com/dutch-government-ai-verification-experiment/); [P] amododesign.com
   check: Added Dec 6
   notes: >-
     Older, missed by the Nov 24 sweep. State Secretary Willemijn Aerdts attended; Foreign Affairs' Wouter
     Jurgens: “first time that this type of ‘hardware verification’ is being tested on a government server.”
     Rule tested: cluster may only serve Qwen 2.5 7B. Next steps: ZK proofs, a tamper-resistant network
     certifier (with FLI), government–company “Joint Verification Experiments”.
+  for:
+  - verification-government-field-test-of-inference-verification
 - id: src-verification-amodo-memory-accounting-2026-11-24
   measure: Amodo, Memory Accounting (2026-11-24)
-  source: '[P] amododesign.com'
+  source: >-
+    [P] [Amodo Design](https://amododesign.com/notes/2026-11-24-memory-accounting/); [P] amododesign.com
   check: Added Dec 6
   notes: >-
     One NVIDIA H200 NVL. 1-in-a-billion error at 1% missing data is projected from ~4,300 real challenges.
     HBM only (DRAM not checked).
+  for:
+  - verification-memory-accounting
 - id: src-verification-zk-inference-arxiv-2611-29188-2026-11-22-arxiv-2
   measure: 'ZK inference: arXiv 2611.29188 (2026-11-22); arXiv 2611.33741 (2026-11-25)'
-  source: '[P] arXiv'
+  source: >-
+    [P] [arXiv](https://arxiv.org/abs/2611.29188); [P] [arXiv](https://arxiv.org/abs/2611.33741)
   check: Added Dec 6
   notes: >-
     2611.29188 proves the correctly rounded floating-point product. 2611.33741: single author; claims
     Lean-checked soundness; “cross-architecture hiding is deferred”. Dec 1 LessWrong survey: FlashProve
     still ~70–95× serving time.
+  for:
+  - verification-zero-knowledge-proofs-of-inference
 - id: src-verification-grid-side-dark-compute-detection-arxiv-2611-3977
   measure: 'Grid-side dark-compute detection: arXiv 2611.39777 (2026-11-29)'
-  source: '[P] arXiv'
+  source: '[P] [arXiv](https://arxiv.org/abs/2611.39777)'
   check: Added Dec 6
   notes: Sole author Dan Parshall; uses the MIRI agreement's 16-H100e threshold.
+  for:
+  - verification-grid-side-detection-of-distributed-training
 - id: src-verification-us-china-joint-verification-paper-2026-11-24
   measure: US–China joint verification paper (2026-11-24)
   source: '[S] AGI Hunt (Nov 28, citing Seán Ó hÉigeartaigh); PDF on saif.org returned 403'
@@ -161,55 +211,79 @@ rows:
   notes: >-
     Unverified detail. Authors, affiliations and findings not seen; date from filename. Open the PDF before
     publishing.
+  for:
+  - verification-us-china-joint-verification-research
 - id: src-verification-govai-embedded-assessments-of-pause-claims-2026
   measure: GovAI, embedded assessments of pause claims (2026-11-24)
-  source: '[P] governance.ai'
+  source: >-
+    [P] [GovAI](https://www.governance.ai/analysis/verifying-frontier-ai-pause-claims-through-embedded-assessments);
+    [P] governance.ai
   check: Added Dec 6
   notes: >-
     Jacob Charnock. Evaluator rights: employee-like access, interviews, minimally redacted reports, disclosure
     of terms. Treats OpenAI (Aug, Oct) and Anthropic (Aug) pauses as unverified.
+  for:
+  - verification-verifying-company-pause-claims
 - id: src-verification-handoff-arxiv-2611-30711-2026-11-23-zk-cot-arxiv
   measure: >-
     Handoff: arXiv 2611.30711 (2026-11-23); zk-CoT: arXiv 2612.00105 (2026-11-30); AISI monitorability
     (2026-12-02)
-  source: '[P] arXiv; [P] aisi.gov.uk'
+  source: >-
+    [P] [arXiv](https://arxiv.org/abs/2611.30711); [P] [arXiv](https://arxiv.org/abs/2612.00105); [P]
+    [UK AISI](https://www.aisi.gov.uk/research/evidence-trends-in-ai-monitorability); [P] aisi.gov.uk
   check: Added Dec 6
   notes: >-
     Handoff authors incl. Pistillo, Stix, Hobbhahn, Meinke; abstract only. Karchmer used “gpt-6-astra
     in Codex”, “under 15 minutes”. AISI “Monitorability Trends Technical Report” not opened; AISI recommends
     preserving visible reasoning.
+  for:
+  - verification-monitoring-automated-ai-r-d
 - id: src-verification-auditor-access-arxiv-2611-31968-2026-11-24
   measure: 'Auditor access: arXiv 2611.31968 (2026-11-24)'
-  source: '[P] arXiv'
+  source: '[P] [arXiv](https://arxiv.org/abs/2611.31968)'
   check: Added Dec 6
   notes: >-
     Stanford (Ho). Frames the choice between embedded evaluators and independent third-party auditors.
+  for:
+  - verification-auditor-access
 - id: src-verification-lesswrong-recent-work-on-ai-workload-verificatio
   measure: >-
     LessWrong, “Recent work on AI workload verification & how it differs from Plan A” (2026-12-01) (update)
-  source: '[P] LessWrong'
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/ME4RoyodYFminxmDk/recent-work-on-ai-workload-verification-and-how-it-differs)
   check: Added Dec 6
   notes: >-
     Author “David”. Inline network certifier replaces passive taps; ZK proofs replacing recomputation
     are maturing “faster than expected”. Added to Cluster monitoring row.
+  for:
+  - verification-cluster-monitoring
 - id: src-verification-lui-lesswrong-2026-12-01
   measure: Lui, LessWrong (2026-12-01)
   source: '[P] LessWrong'
   check: Added Dec 6
   notes: Elizabeth Lui. 2 karma on Dec 6, so not in §9.
+  for:
+  - verification-scope-of-verification-regimes
 - id: src-verification-averi-double-blind-eval-pilot-2026-08-27
   measure: AVERI double-blind eval pilot (2026-08-27)
-  source: '[P] AVERI'
+  source: >-
+    [P] [AVERI](https://averi.org/ourwork/averi-pilot-report-the-worlds-first-double-blind-eval)
   check: Added Dec 6
   notes: >-
     Small-scale; no scores published. Builds on a 2024 pilot with Anthropic and UK AISI. Missed earlier.
+  for:
+  - verification-confidential-third-party-evals
 - id: src-verification-trask-et-al-double-blind-evals-arxiv-2611-12604
   measure: Trask et al., “Double Blind Evals,” arXiv 2611.12604 (2026-11-09)
-  source: '[P] arXiv'
+  source: '[P] [arXiv](https://arxiv.org/abs/2611.12604)'
   check: Added Dec 6
   notes: 30 authors incl. Trask, Brundage, Balston.
+  for:
+  - verification-confidential-third-party-evals
 - id: src-verification-averi-frontier-ai-auditing-key-definitions-2026
   measure: 'AVERI, “Frontier AI Auditing: Key Definitions” (2026-11-16)'
-  source: '[P] AVERI'
+  source: '[P] [AVERI](https://averi.org/ourwork/definition)'
   check: Added Dec 6
   notes: Definitions only; no assurance tiers or link to pause decisions.
+  for:
+  - verification-confidential-third-party-evals

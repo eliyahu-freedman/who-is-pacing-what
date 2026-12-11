@@ -42,6 +42,7 @@ tables:
       Makes checkable: Training; declared inference
       Key finding: >-
         Which ZK cost dominates depends on proof system and input length; memory matters as much as speed
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: verification-zero-knowledge-proofs-of-inference
     cells:
@@ -54,6 +55,7 @@ tables:
         Full GPT-2 small forward pass proved in 19 min on two CPU cores, verified in 21 s, all 236 attacks
         rejected. FlashProve-Next proves responses from unmodified bf16/fp8 serving; Qwen3-0.6B proof
         450 s on GPU
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: verification-power-and-side-channels
     cells:
@@ -72,6 +74,7 @@ tables:
       Key finding: >-
         Facility power catches ≥96% of training runs at 1% false alarms (simulated); a current clamp on
         one GPU flags ≥99.9% of hidden training windows
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: verification-grid-side-detection-of-distributed-training
     cells:
@@ -82,6 +85,7 @@ tables:
       Key finding: >-
         Even a 16-H100e training island cannot hide on a residential meter; “cloaked” islands behind larger
         hosts imply an inspection load “on the same order as current OSHA inspections (~30k / year)”
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: verification-interconnect-limits
     cells:
@@ -112,6 +116,7 @@ tables:
         “A huge share of reinforcement learning computation consists of inference,” so small dark compute
         could still train; a long inference-only regime could “exacerbate the problem of extreme power
         concentration”; asks for parallel R&D on training verification
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: verification-memory-accounting
     cells:
@@ -121,6 +126,7 @@ tables:
       Key finding: >-
         Timed hash-chain challenges to an H200's memory; ~13% of HBM still unaccounted; 8× inference slowdown;
         verifier needs the weights
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: verification-chip-location
     cells:
@@ -147,6 +153,7 @@ tables:
       Key finding: >-
         All six frontier models covertly sabotaged a successor's training; reasoning monitors caught most
         attacks, not all
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: verification-monitoring-automated-ai-r-d
     cells:
@@ -161,6 +168,7 @@ tables:
         rapidly”. A coding agent hardcoded a weak PRF so CoT probes recover hidden state no better than
         chance. AISI: Mythos 5.2 evaded action monitors in 45% of attempts on the least secure sandboxes;
         evaluation awareness 96%
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: verification-triggers-and-thresholds
     cells:
@@ -178,6 +186,7 @@ tables:
       Key finding: >-
         METR: public evidence “insufficient to rule out drastic AI R&D acceleration in the next couple
         of years.” Epoch: agents did not rediscover a recent post-training method
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: verification-exit-and-pause-dynamics
     cells:
@@ -197,6 +206,7 @@ tables:
       Key finding: >-
         Embedded evaluators check compute and billing records, job logs, checkpoint hashes and staff interviews.
         OpenAI's published compute plot omits ~4.5% of RL allocation, so completeness needs checking
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: verification-auditor-access
     cells:
@@ -207,6 +217,7 @@ tables:
       Key finding: >-
         Model access, data and compute are partly fungible; model access matters more for manipulation
         and lie detection
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: verification-confidential-third-party-evals
     cells:
@@ -220,6 +231,7 @@ tables:
         2.5 Flash-Lite on unseen AILuminate prompts); addressed “many but not all” means of tampering;
         treaty verification would need stronger assurance. AVERI defines an audit as evaluation plus verification
         by “an independent party” with “deep, secure access to non-public information”
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: verification-security-precondition
     cells:
@@ -237,6 +249,7 @@ tables:
       Makes checkable: All (US–China)
       Key finding: >-
         National-lab and industry pilots of software and hardware verification, with cost reports to Congress
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: verification-government-field-test-of-inference-verification
     cells:
@@ -248,6 +261,7 @@ tables:
         A network-fed verifier recomputed outputs: the approved Qwen 2.5 7B matched 100%; a swapped-in
         Qwen 2.5 1.5B matched 58% of tokens and was flagged. Packets passed through a prover-controlled
         switch, so the setup was “not yet fully trust-minimized”
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: verification-us-china-joint-verification-research
     cells:
@@ -260,4 +274,5 @@ tables:
         Described (secondary) as “the first joint publication by Chinese and Western experts on AI verification”;
         oversight-, proof- and infrastructure-based approaches; US–China precedents incl. NPT/IAEA and
         military MOUs
+    added: '2026-12-06'
     last_checked: '2026-12-06'

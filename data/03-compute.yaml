@@ -45,6 +45,7 @@ tables:
         If labs cannot contain experiments, “we have to shut the labs down” (Ezra Klein, Sept 23). No
         pacing statement at the House (Dec 1) or Senate (Dec 3) hearings. On export policy: “whatever
         policy the United States decides, we will comply with it fully” (Dec 3).
+    added: '2026-11-11'
     last_checked: '2026-12-06'
   - id: compute-amd-second-gpu-supplier
     cells:
@@ -70,6 +71,7 @@ tables:
         found. Taiwan weighing China-wide AI chip curbs (Jun); nine charged over B300 server exports (Aug
         24).
       Stance on pacing: 'No pacing statement. Wei: AI demand will outrun supply for years.'
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: compute-asml-sole-maker-of-euv-lithography-tools
     cells:
@@ -85,6 +87,7 @@ tables:
       Stance on pacing: >-
         Fouquet: tighter curbs push China to build its own tools (May 21; single source, Chinese state
         media).
+    added: '2026-11-11'
     last_checked: '2026-12-06'
   - id: compute-amazon-aws-largest-cloud-anthropic-s-main-host
     cells:
@@ -102,6 +105,7 @@ tables:
         terms not found.
       Stance on pacing: >-
         “We don't see it as a choice between progress and safety” (Sept 17); declined to call for a slowdown.
+    added: '2026-11-11'
     last_checked: '2026-12-06'
   - id: compute-microsoft-azure
     cells:
@@ -118,6 +122,7 @@ tables:
       Stance on pacing: >-
         Nadella (X, Sept 14): superintelligence “has to be grounded in…” (quote truncated; outlets disagree
         on whether he backed a slowdown).
+    added: '2026-11-11'
     last_checked: '2026-12-06'
   - id: compute-google-cloud-cloud-designs-tpus
     cells:
