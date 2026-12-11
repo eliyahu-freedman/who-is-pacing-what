@@ -1,0 +1,45 @@
+url: https://www.govinfo.gov/content/pkg/BILLS-119hr9477ih/html/BILLS-119hr9477ih.htm
+quotes:
+  ? >-
+    Not later than 7 days after the date on which a covered model developer knows, or reasonably believes,
+    that reportable activity described in paragraph (2) has occurred
+  : >-
+    ty to engage in, or presents a significant risk of, reportable activity described in subsection (b)(2).
+    (b) reporting requirement.-- (1) in general.--not later than 7 days after the date on which a covered
+    model developer knows, or reasonably believes, that reportable activity described in paragraph (2)
+    has occurred related to a covered model, the developer shall submit to the secretary a report that
+    contains a detailed description of the activity. (2) reportable
+  ? >-
+    has demonstrated the ability to materially accelerate or automate the research, development, evaluation,
+    engineering, or improvement of advanced artificial intelligence systems
+  : ' that could pose serious risks to the national security of the united states or to public safety.
+    (d) evidence that a covered model, when unprompted, has demonstrated the ability to materially accelerate
+    or automate the research, development, evaluation, engineering, or improvement of advanced artificial
+    intelligence systems, including in ways that could significantly compress timelines for the development
+    or deployment of more capable systems, where the model developer k'
+  ? >-
+    attempting to evade human oversight, deceive evaluators or operators, circumvent safeguards, resist
+    shutdown or modification
+  : >-
+    ivity. (2) reportable activity.--for purposes of this section, reportable activity is any of the following:
+    (a) behavior expressing that the model is attempting to evade human oversight, deceive evaluators
+    or operators, circumvent safeguards, resist shutdown or modification, obtain unauthorized access to
+    tools, systems, or privileges, or otherwise undermine the ability of human operators to reliably control
+    the model, bu
+  ? >-
+    may not be used by any Federal, State, or local government to regulate, or to bring an enforcement
+    action against, the covered model developer
+  : >-
+    developer that submitted the report, communications, or material. (b) federal, state, or local government.--
+    information submitted under this section may not be used by any federal, state, or local government
+    to regulate, or to bring an enforcement action against, the covered model developer. (c) rule of construction.--nothing
+    in this paragraph may-- (i) limit the use of such information by the secretary or any other agency
+    to respond to,
+  "the Secretary may assess a civil penalty for a violation of this section in an amount not to exceed $2,000,000": >-
+    liance with an order or subpoena issued under this subsection. (2) civil penalties.-- (a) in general.--after
+    notice and an opportunity for a hearing, the secretary may assess a civil penalty for a violation
+    of this section in an amount not to exceed $2,000,000. each day of a continuing violation shall constitute
+    a separate offense. (b) factors.--in determining the amount of a civil penalty under subparagrap
+fetched: '2026-12-11'
+fetched_by: script
+page_sha256: cafd1459ecf93d40a4aa9e5fa6c92c4487647badb17b431cdd11c285d29c9917

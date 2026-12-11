@@ -61,6 +61,8 @@ Setup: `pip install -q pyyaml requests` (and `poppler-utils` if you need PDFs).
 - **Ids:** new id = section prefix + short slug, e.g. `congress-s5901-frontier-pause-act`.
   Never change an existing id.
 - **Headline and summary** on every new row (`headline`: 6–12 plain words saying who did what, e.g. "California SB 813 / AB 1405 creates a registry of AI auditors"; `summary`: one plain sentence of at most 30 words). These are what most readers see. Write for a non-specialist: spell out states and agencies, no acronyms or jargon ("AI company", not "lab"; "computing power", not "compute"), facts from the row only, keep "reportedly" where the row hedges. Update them when the row changes.
+- **Tags** on every new row: `actions` (types of action it involves, from the 8 lever keys), `status` (one of: In force; Enacted, not yet in effect; Voluntary commitment; Introduced bill; Draft or announced bill; Vetoed or failed; Proposal; Statement or commentary; Investigation or lawsuit; Report or hearing; Research; Government request or guidance; Passed, not yet law) and `date_iso` (YYYY-MM-DD, YYYY-MM or YYYY). Update `status` when it changes.
+- **Bill details** on every federal or state bill row, as `bill: {numbers, sponsor, party_state, cosponsors, committees, introduced, text_url, status, status_date}`, taken from the official record (GovInfo, the legislature's site); keep `status` current.
 - Add `added: YYYY-MM-DD` and `last_checked: YYYY-MM-DD` to new rows; update `last_checked` on
   rows you checked.
 - **Levers:** if a measure uses a control surface, add or update its row in that section's
@@ -156,7 +158,12 @@ Setup: `pip install -q pyyaml requests` (and `poppler-utils` if you need PDFs).
   "frontier model", "advanced computing"), bis.gov, nist.gov/caisi, commerce.gov, justice.gov,
   ftc.gov, defense.gov; courtlistener.com for AI-safety cases already in the tracker.
 - **Congress:** congress.gov (new bills with AI/frontier/compute terms; actions on tracked
-  bills), committee hearing pages, sponsors' press releases.
+  bills), committee hearing pages, sponsors' press releases. Also read the Brennan Center's AI
+  Legislation Tracker public sheet as a source of leads:
+  https://docs.google.com/spreadsheets/d/e/2PACX-1vRJoQFsoMo_qBx62RyvHGDRO9TjDcneKLAmK1SBpiIjNm1Mz36WGUuuXUtZiEy9KzKljqh7-UC8pbX_/pub?gid=0&single=true&output=csv
+  For any bill there that is in our scope (see `content/scope.md`) and not yet in the tracker,
+  confirm it in the official text on GovInfo (https://www.govinfo.gov/app/details/BILLS-119<type><number><version>)
+  and add it; note "Found via the Brennan Center AI Legislation Tracker" in its appendix entry.
 - **Proposals:** GovAI, IAPS, RAND, CSET, CNAS, AI Futures Project, METR, Epoch, MIRI TGT,
   Forethought, LawAI, AI Frontiers, FLI, CAIS; LessWrong and Alignment Forum; arXiv (cs.CY).
 - **International:** EU AI Office / digital-strategy.ec.europa.eu, gov.uk (DSIT, AISI),

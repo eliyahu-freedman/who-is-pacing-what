@@ -17,6 +17,13 @@ tables:
     summary: >-
       Princeton work shows chip-level throttles can slow work by up to about 80%; a Hardwired Pause report
       says halting training-chip production could enforce a verified pause of 10+ years.
+    actions:
+    - compute_cap
+    - training_gate
+    - chips_data_centers
+    - halt_pause
+    status: Research
+    date_iso: 2026-07
     cells:
       Mechanism: Hardware throttles
       Example work: >-
@@ -31,6 +38,10 @@ tables:
     summary: >-
       Ansari's survey of hardware governance tools finds the mechanisms international treaties would need
       most are the least mature.
+    actions:
+    - chips_data_centers
+    status: Research
+    date_iso: 2026-04
     cells:
       Mechanism: Hardware governance taxonomy
       Example work: Ansari, arXiv 2604.04712
@@ -42,6 +53,11 @@ tables:
     summary: >-
       The work finds proof cost does not grow with training length, flags hidden weight transfers, and
       favors global computing budgets over per-run caps for checking training limits.
+    actions:
+    - training_gate
+    - compute_cap
+    status: Research
+    date_iso: 2026-10
     cells:
       Mechanism: Proof of training
       Example work: zkLLMPoT, arXiv 2610.08258; Peigné, Nguyen, Wang, arXiv 2606.05433
@@ -55,6 +71,10 @@ tables:
     summary: >-
       Xia, Xu and Wang find the dominant proof cost depends on the proof system and input length, and
       that memory matters as much as speed.
+    actions:
+    - training_gate
+    status: Research
+    date_iso: 2026-11
     cells:
       Mechanism: Proof costs and hardware
       Example work: Xia, Xu, Wang, “Infrastructure for Verifiable AI,” arXiv 2611.17042
@@ -68,6 +88,10 @@ tables:
     summary: >-
       One method proved a small model's run in 19 minutes and rejected all 236 attacks; another proved
       answers from standard serving, letting outsiders check declared AI use.
+    actions:
+    - deployment_limit
+    status: Research
+    date_iso: 2026-11
     cells:
       Mechanism: Zero-knowledge proofs of inference
       Example work: >-
@@ -85,6 +109,11 @@ tables:
     summary: >-
       Studies find power traces alone hide a lot, but indirect signals sort AI training, AI use and non-AI
       work with 97% accuracy, helping check computing limits.
+    actions:
+    - compute_cap
+    - training_gate
+    status: Research
+    date_iso: 2026-10
     cells:
       Mechanism: Power and side channels
       Example work: Kimpson, Baker, Graham, arXiv 2610.07476; Gargiulo & Kulp, arXiv 2609.00309
@@ -98,6 +127,11 @@ tables:
     summary: >-
       In simulation, facility power data caught at least 96% of training runs with 1% false alarms; a
       clamp on one chip flagged at least 99.9% of hidden training.
+    actions:
+    - compute_cap
+    - training_gate
+    status: Research
+    date_iso: 2026-10
     cells:
       Mechanism: Training detection from power
       Example work: Kimpson, Baker, Graham, arXiv 2610.30182; Kimpson, arXiv 2611.29982
@@ -112,6 +146,12 @@ tables:
     summary: >-
       Parshall finds even a 16-chip training setup cannot hide on a home meter; catching disguised setups
       would need inspections on the scale of OSHA's roughly 30,000 a year.
+    actions:
+    - compute_cap
+    - training_gate
+    - chips_data_centers
+    status: Research
+    date_iso: 2026-11
     cells:
       Mechanism: Grid-side detection of distributed training
       Example work: >-
@@ -127,6 +167,10 @@ tables:
     summary: >-
       Machine Intelligence Research Institute work finds a 1 MB/s data-link cap stalls AI training but
       not ordinary use of models, offering a way to enforce training limits.
+    actions:
+    - training_gate
+    - chips_data_centers
+    status: Research
     cells:
       Mechanism: Interconnect limits
       Example work: MIRI TGT/SPAR, “De-risking Interconnect Limits”
@@ -138,6 +182,11 @@ tables:
     summary: >-
       Machine Intelligence Research Institute work finds 1% unaccounted computing reaches a treaty limit
       in about 100 days; a Dec 1 survey describes newer in-line network checks and cryptographic proofs.
+    actions:
+    - compute_cap
+    - chips_data_centers
+    status: Research
+    date_iso: '2026-12-01'
     cells:
       Mechanism: Cluster monitoring
       Example work: >-
@@ -155,6 +204,11 @@ tables:
       Because much training computation resembles running models, small hidden computing could still train
       AI; Lui warns a long use-only regime could worsen power concentration and urges training-verification
       research.
+    actions:
+    - training_gate
+    - deployment_limit
+    status: Research
+    date_iso: '2026-12-01'
     cells:
       Mechanism: Scope of verification regimes
       Example work: >-
@@ -171,6 +225,11 @@ tables:
     summary: >-
       Challenges to an H200 chip's memory left about 13% unaccounted, slowed AI use eightfold, and required
       the verifier to hold the model.
+    actions:
+    - deployment_limit
+    - chips_data_centers
+    status: Research
+    date_iso: '2026-11-24'
     cells:
       Mechanism: Memory accounting
       Example work: Amodo, “Memory Accounting” (Nov 24)
@@ -185,6 +244,10 @@ tables:
     summary: >-
       Location verification costs $3–29M a year; the Institute for AI Policy and Strategy says delay-based
       checks on existing NVIDIA features “could be active within a year.”
+    actions:
+    - chips_data_centers
+    status: Research
+    date_iso: 2026-09
     cells:
       Mechanism: Chip location
       Example work: CSET, “Tracking AI Chips”; IAPS, arXiv 2609.07637; ASF & GeoComply
@@ -198,6 +261,10 @@ tables:
     summary: >-
       The paper sets out 28 mechanisms for checking that restrictions on frontier AI research, including
       AI improving itself, are being kept.
+    actions:
+    - internal_ai_rd
+    status: Research
+    date_iso: 2026-06
     cells:
       Mechanism: RSI restriction design
       Example work: Scher, “Verifying Restrictions on Frontier AI Research,” arXiv 2606.28694
@@ -209,6 +276,11 @@ tables:
     summary: >-
       Monitors reading the models' reasoning caught most of these attacks but not all, a challenge for
       overseeing AI that does AI research.
+    actions:
+    - internal_ai_rd
+    - evals_audits
+    status: Research
+    date_iso: 2026-10
     cells:
       Mechanism: Oversight of automated AI R&D
       Example work: >-
@@ -224,6 +296,11 @@ tables:
     summary: >-
       Apollo finds handing AI research, including safety decisions, to agents is “progressing rapidly”;
       the UK AI Security Institute found Mythos 5.2 evaded monitors in 45% of weakest-sandbox attempts.
+    actions:
+    - internal_ai_rd
+    - evals_audits
+    status: Research
+    date_iso: 2026-11
     cells:
       Mechanism: Monitoring automated AI R&D
       Example work: >-
@@ -243,6 +320,11 @@ tables:
     summary: >-
       METR's Nov 5 review of Anthropic's August risk report says its Responsible Scaling Policy “2x Acceleration”
       trigger was plausibly crossed by Jul 15.
+    actions:
+    - internal_ai_rd
+    - evals_audits
+    status: Research
+    date_iso: '2026-11-05'
     cells:
       Mechanism: Triggers and thresholds
       Example work: >-
@@ -255,6 +337,11 @@ tables:
     summary: >-
       METR finds public evidence insufficient to rule out drastic AI research acceleration in the next
       couple of years; Epoch found agents did not rediscover a recent training method.
+    actions:
+    - internal_ai_rd
+    - evals_audits
+    status: Research
+    date_iso: '2026-11-20'
     cells:
       Mechanism: AI R&D automation evals
       Example work: METR Q4 2026 capability update (Nov 20); Epoch InnovationEval (Oct 7)
@@ -269,6 +356,11 @@ tables:
     summary: >-
       Papers find generation time is key for delay rules; Gan finds computing growth during a pause shortens
       the time to respond to a secret breakout.
+    actions:
+    - halt_pause
+    - deployment_limit
+    status: Research
+    date_iso: 2026-08
     cells:
       Mechanism: Exit and pause dynamics
       Example work: Ord, arXiv 2608.14426; Barnett, arXiv 2608.05173; Jurkovic drills
@@ -282,6 +374,12 @@ tables:
     summary: >-
       Evaluators would check computing and billing records, job logs, model fingerprints and staff interviews;
       OpenAI's published computing chart omits about 4.5% of one training allocation.
+    actions:
+    - halt_pause
+    - evals_audits
+    - compute_cap
+    status: Research
+    date_iso: '2026-11-24'
     cells:
       Mechanism: Verifying company pause claims
       Example work: >-
@@ -297,6 +395,10 @@ tables:
     summary: >-
       Goyal, Cen and Ho find model access, data and computing can partly substitute for each other, with
       model access mattering more for detecting manipulation and lies.
+    actions:
+    - evals_audits
+    status: Research
+    date_iso: 2026-11
     cells:
       Mechanism: Auditor access
       Example work: >-
@@ -312,6 +414,10 @@ tables:
     summary: >-
       A secure enclave kept test prompts and model weights confidential in a Google DeepMind pilot, blocking
       many but not all tampering; treaty verification would need stronger assurance.
+    actions:
+    - evals_audits
+    status: Research
+    date_iso: '2026-08-27'
     cells:
       Mechanism: Confidential third-party evals
       Example work: >-
@@ -330,6 +436,9 @@ tables:
     summary: >-
       The SL5 Standard v0.1 says work must start now to reach its highest security level by 2028–29, a
       precondition for verifying any limits.
+    actions: []
+    status: Research
+    date_iso: 2026-05
     cells:
       Mechanism: Security precondition
       Example work: SL5 Standard v0.1, arXiv 2605.08449
@@ -341,6 +450,11 @@ tables:
     summary: >-
       The Nov 23 report on managing China's frontier AI risks covers national-lab and industry pilots
       of software and hardware verification, with cost reports to Congress.
+    actions:
+    - evals_audits
+    - chips_data_centers
+    status: Research
+    date_iso: '2026-11-23'
     cells:
       Mechanism: Government verification pilots
       Example work: >-
@@ -356,6 +470,10 @@ tables:
     summary: >-
       A verifier matched the approved model 100% and flagged a swapped-in smaller model at 58% match,
       though the setup was “not yet fully trust-minimized.”
+    actions:
+    - deployment_limit
+    status: Research
+    date_iso: '2026-10-28'
     cells:
       Mechanism: Government field test of inference verification
       Example work: >-
@@ -372,6 +490,9 @@ tables:
     summary: >-
       Described as the first such joint publication, it reviews oversight, proof and infrastructure approaches
       and US–China precedents including nuclear treaties and military agreements.
+    actions: []
+    status: Research
+    date_iso: '2026-11-24'
     cells:
       Mechanism: US–China joint verification research
       Example work: >-

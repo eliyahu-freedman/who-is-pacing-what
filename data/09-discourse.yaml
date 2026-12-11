@@ -22,6 +22,10 @@ tables:
     summary: >-
       His widely read post opposes “stop unilaterally and raise awareness” as the main strategy but still
       supports a global pause and AI companies pausing together.
+    actions:
+    - halt_pause
+    status: Statement or commentary
+    date_iso: '2026-10-31'
     cells:
       Date: Oct 31
       Post (author, venue): “Against SURA” (Scott Alexander, LessWrong/ACX)
@@ -36,6 +40,9 @@ tables:
     summary: >-
       He argues a company that admits catastrophic risk must do everything in its power to change the
       circumstances, and says Anthropic falls short.
+    actions: []
+    status: Statement or commentary
+    date_iso: '2026-11-19'
     cells:
       Date: Nov 19
       Post (author, venue): “Anthropic is not living up to its ideals” (Nate Soares)
@@ -50,6 +57,11 @@ tables:
     summary: >-
       He proposes stopping frontier training on an internal definition, moving staff to safety and security,
       and restarting only if necessary.
+    actions:
+    - halt_pause
+    - training_gate
+    status: Proposal
+    date_iso: '2026-11-03'
     cells:
       Date: Nov 3
       Post (author, venue): “Against strawmanning unilateral pauses” (Geoffrey Irving)
@@ -64,6 +76,10 @@ tables:
     summary: >-
       She argues stopping dangerous AI soon matters far more than avoiding stopping too much, and that
       the risk of never restarting is low.
+    actions:
+    - halt_pause
+    status: Statement or commentary
+    date_iso: '2026-11-10'
     cells:
       Date: Nov 10
       Post (author, venue): “Live disagreements with people around me” (Katja Grace)
@@ -78,6 +94,10 @@ tables:
     summary: >-
       Expecting superintelligence around early 2028, he says aggressive pacing or a pause may be needed
       in the next 6–12 months and ranks company, California and federal routes.
+    actions:
+    - halt_pause
+    status: Statement or commentary
+    date_iso: '2026-11-13'
     cells:
       Date: Nov 13
       Post (author, venue): “Orienting to 1 year AGI timelines” (Nikola Jurkovic)
@@ -92,6 +112,9 @@ tables:
     summary: >-
       He argues the safety community invests too much in closeness to AI companies relative to outside
       pressure.
+    actions: []
+    status: Statement or commentary
+    date_iso: '2026-11-16'
     cells:
       Date: Nov 16
       Post (author, venue): “The Siren Song of the Inside Game” (Raymond Douglas)
@@ -103,6 +126,9 @@ tables:
     headline: Tom Smith guides AI company employees on raising concerns
     summary: >-
       He argues employees' leverage is speaking out, internally or to Congress and the press.
+    actions: []
+    status: Statement or commentary
+    date_iso: '2026-11-17'
     cells:
       Date: Nov 17
       Post (author, venue): “A lab employee’s guide to raising concerns” (Tom Smith)
@@ -115,6 +141,10 @@ tables:
     summary: >-
       The post says Anthropic's revealed strategy is to race, then pause to use up its lead, and urges
       it to try to make a pause or pacing happen.
+    actions:
+    - halt_pause
+    status: Statement or commentary
+    date_iso: '2026-11-29'
     cells:
       Date: Nov 29
       Post (author, venue): “Comments on Anthropic’s Strategy” (CA23)
@@ -129,6 +159,9 @@ tables:
     summary: >-
       Rebutting Scott Alexander, he argues quitting while raising alarms “obviously works” and disputes
       the China and game-theory arguments against it.
+    actions: []
+    status: Statement or commentary
+    date_iso: '2026-11-02'
     cells:
       Date: Nov 2
       Post (author, venue): “Scott Alexander’s Against SURA Seems Deeply Confused” (Zvi Mowshowitz)
@@ -142,6 +175,11 @@ tables:
     summary: >-
       He argues stopping production of training-capable chips could pause AI “for at least a decade” without
       trusting China.
+    actions:
+    - halt_pause
+    - chips_data_centers
+    status: Proposal
+    date_iso: '2026-11-10'
     cells:
       Date: Nov 10
       Post (author, venue): “‘Hardwired Pause’ should likely be your favorite (pause) plan” (David Krueger)
@@ -155,6 +193,9 @@ tables:
     summary: >-
       He supports slowing superintelligence and spreading less powerful AI broadly, and warns against
       a small-coalition mindset.
+    actions: []
+    status: Statement or commentary
+    date_iso: '2026-11-28'
     cells:
       Date: Nov 28
       Post (author, venue): “Contra Scott on SURA” (Vitalik Buterin, cross-post)
@@ -168,6 +209,11 @@ tables:
     summary: >-
       Their proposal would cap computing used for AI capabilities research at 15% starting January 2027,
       with a verification system to check compliance.
+    actions:
+    - compute_cap
+    - internal_ai_rd
+    status: Proposal
+    date_iso: '2026-11-18'
     cells:
       Date: Nov 18
       Post (author, venue): “Pacing AI via Compute Reallocation” (Larsen & Dean, AIFP)
@@ -180,6 +226,9 @@ tables:
     summary: >-
       He argues safety cases will not work and that 2027 laws must function while many problems remain
       hard to see or measure.
+    actions: []
+    status: Statement or commentary
+    date_iso: '2026-11-07'
     cells:
       Date: Nov 7
       Post (author, venue): “‘Illegible problems’ as the 2027 political boss fight” (Raemon)
@@ -193,6 +242,11 @@ tables:
     summary: >-
       The assessment finds Anthropic likely improving models about 2x faster than in 2024–25 (range 1.3–3x),
       mostly from using AI in its own research.
+    actions:
+    - internal_ai_rd
+    - evals_audits
+    status: Research
+    date_iso: '2026-11-05'
     cells:
       Date: Nov 5
       Post (author, venue): METR independent assessment of AI R&D acceleration at Anthropic (linkpost)
@@ -207,6 +261,10 @@ tables:
     summary: >-
       He expects a superhuman AI researcher in 2027 absent a slowdown and calls it “incredibly urgent
       to pause or substantially ‘pace.’”
+    actions:
+    - halt_pause
+    status: Statement or commentary
+    date_iso: '2026-11-10'
     cells:
       Date: Nov 10
       Post (author, venue): “Q3.5 Timelines Update” (Thomas Larsen, AIFP)
@@ -221,6 +279,11 @@ tables:
     summary: >-
       A link post on Amodei's essay announcing a six-week pause in pretraining was the most-discussed
       AI company item of the final week.
+    actions:
+    - halt_pause
+    - training_gate
+    status: Statement or commentary
+    date_iso: '2026-11-30'
     cells:
       Date: Nov 30
       Post (author, venue): >-
@@ -235,6 +298,12 @@ tables:
     summary: >-
       He argues electric grid power signatures can still reveal AI training spread across multiple sites,
       easing a key verification worry.
+    actions:
+    - compute_cap
+    - training_gate
+    - chips_data_centers
+    status: Statement or commentary
+    date_iso: '2026-12-02'
     cells:
       Date: Dec 2
       Post (author, venue): “Distributed AI training is less scary than I thought” (dan.parshall)
@@ -247,6 +316,9 @@ tables:
     summary: >-
       The post covers Trump's Nov 20 remark on “joint guardrails” and a Nov 16 Qiushi warning about an
       intelligence explosion.
+    actions: []
+    status: Statement or commentary
+    date_iso: '2026-11-21'
     cells:
       Date: Nov 21
       Post (author, venue): >-
@@ -261,6 +333,10 @@ tables:
     summary: >-
       Modeling Amodei's proposed wait, he finds 60 days delays superintelligence about 126 days and 14
       days about 37, because research continues on the best released model.
+    actions:
+    - deployment_limit
+    status: Research
+    date_iso: '2026-12-02'
     cells:
       Date: Dec 2
       Post (author, venue): “A 60-day waiting period would delay ASI by only 126 days” (Dewi Gould)
@@ -275,6 +351,10 @@ tables:
     summary: >-
       The post argues a pause probably means an AI winter and that never building superintelligence is
       worse than moderate risk of human extinction.
+    actions:
+    - halt_pause
+    status: Statement or commentary
+    date_iso: '2026-11-30'
     cells:
       Date: Nov 30
       Post (author, venue): “Despite the risks, this is the best chance to jump we’ll ever have” (wolajacy)
@@ -289,6 +369,12 @@ tables:
     summary: >-
       No internal use beyond safety testing until a set number of days after a model fingerprint is filed,
       starting at 10 days and rising to 90.
+    actions:
+    - internal_ai_rd
+    - deployment_limit
+    - evals_audits
+    status: Proposal
+    date_iso: '2026-11-11'
     cells:
       Date: Nov 11
       Post (author, venue): “Delaying Internal Deployments Until After X Days of Safety Testing” (Anna
@@ -304,6 +390,12 @@ tables:
     summary: >-
       He says safety cases can show risk but not rule it out, and prefers a 6-month lag or a 0–10% cap
       on research computing.
+    actions:
+    - deployment_limit
+    - compute_cap
+    - internal_ai_rd
+    status: Statement or commentary
+    date_iso: '2026-11-30'
     cells:
       Date: Nov 30
       Post (author, venue): >-
@@ -318,6 +410,9 @@ tables:
     headline: Jeff Kaufman says the AI industry cannot be trusted to self-regulate
     summary: >-
       He notes AI company leaders who endorsed pacing in September have all since shipped flagship models.
+    actions: []
+    status: Statement or commentary
+    date_iso: '2026-11-30'
     cells:
       Date: Nov 30
       Post (author, venue): “Mortgage our House to Slow Down AI?” (Jeff Kaufman)
@@ -332,6 +427,12 @@ tables:
     summary: >-
       He finds caps on AI research computing “similarly good or slightly better” than release delays,
       with a combination of both best.
+    actions:
+    - compute_cap
+    - deployment_limit
+    - internal_ai_rd
+    status: Research
+    date_iso: '2026-11-24'
     cells:
       Date: Nov 24
       Post (author, venue): “Comparing AI R&D compute caps and deployment lags” (Eli Lifland)
@@ -343,6 +444,9 @@ tables:
     headline: Zvi Mowshowitz reviews Amodei's second Pacing the Frontier essay
     summary: >-
       He goes through the essay principle by principle, along with Anthropic's voluntary steps.
+    actions: []
+    status: Statement or commentary
+    date_iso: '2026-12-02'
     cells:
       Date: Dec 2
       Post (author, venue): “On Dario’s Second Pacing the Frontier Essay” (Zvi Mowshowitz)
@@ -354,6 +458,9 @@ tables:
     headline: EA Forum post reportedly urges slowing down AI immediately
     summary: >-
       The post reportedly argues evidence has “shifted strongly in favor” of a coordinated slowdown now.
+    actions: []
+    status: Statement or commentary
+    date_iso: '2026-11-20'
     cells:
       Date: Nov 20
       Post (author, venue): “We need to start slowing down AI immediately” (EA Forum) [S]
@@ -366,6 +473,10 @@ tables:
     summary: >-
       Reportedly, Sacks says CEOs may pace themselves but should not use government against rivals, and
       calls the current computing-power line for frontier AI “stale.”
+    actions:
+    - compute_cap
+    status: Statement or commentary
+    date_iso: '2026-11-30'
     cells:
       Date: Nov 30
       Post (author, venue): David Sacks on X [S]
@@ -388,6 +499,9 @@ tables:
     summary: >-
       The largest discussion thread disputes whether a single AI company stopping alone sends a signal
       or wastes its influence, and how much a deal with China is needed.
+    actions:
+    - halt_pause
+    status: Statement or commentary
     cells:
       Crux: Unilateral vs. conditional vs. global pause
       Main voices: Alexander; Zvi; Irving; Buterin; Samin
@@ -402,6 +516,8 @@ tables:
     summary: >-
       Amodei's voluntary steps arrived amid criticism of AI companies; reactions turned to whether those
       brakes last long enough, and how to prevent industry capture of regulators.
+    actions: []
+    status: Statement or commentary
     cells:
       Crux: Can labs lead pacing?
       Main voices: Soares; CA23; Douglas; Kaufman; Raemon
@@ -415,6 +531,11 @@ tables:
     summary: >-
       Writers find 14–90 day waits buy roughly 1–4 months, so longer delays or computing caps would be
       needed to slow AI materially.
+    actions:
+    - deployment_limit
+    - compute_cap
+    - internal_ai_rd
+    status: Statement or commentary
     cells:
       Crux: How long a brake must be
       Main voices: Gould; Lifland; Westover; Wang; AIFP
@@ -427,6 +548,9 @@ tables:
     summary: >-
       Writers ask whether pause triggers should be graduated or hard red lines, and who decides when triggers
       are met; the question remains open.
+    actions:
+    - halt_pause
+    status: Statement or commentary
     cells:
       Crux: Judgment-based vs. bright-line triggers
       Main voices: Raemon; Westover; Chan; Amodei (Part 2)
@@ -439,6 +563,9 @@ tables:
     summary: >-
       METR's finding that Anthropic improves models about 2x faster anchors most posts, while Harris questions
       the measures used.
+    actions:
+    - halt_pause
+    status: Statement or commentary
     cells:
       Crux: Evidence for urgency
       Main voices: METR; Larsen; Jurkovic; Harris
@@ -450,6 +577,10 @@ tables:
     summary: >-
       Writers ask what incidents should trigger a pause, citing the Hugging Face incident as what made
       the risk “legible.”
+    actions:
+    - halt_pause
+    - incident_reports
+    status: Statement or commentary
     cells:
       Crux: Warning shots as triggers
       Main voices: Jurkovic; Nardo; Raemon
@@ -461,6 +592,9 @@ tables:
     summary: >-
       Writers weigh lost benefits and economic disruption from a pause and the risk of never restarting;
       no numerical model has been published.
+    actions:
+    - halt_pause
+    status: Statement or commentary
     cells:
       Crux: Cost of pausing and restart risk
       Main voices: Grace; wolajacy; Raemon; Cowen [S]
@@ -472,6 +606,10 @@ tables:
     summary: >-
       Writers ask whether pauses must restrain hardware too; whether a pause could last a decade depends
       on efficiency gains at the paused scale.
+    actions:
+    - chips_data_centers
+    - halt_pause
+    status: Statement or commentary
     cells:
       Crux: Hardware as the durable lever
       Main voices: Krueger; Parshall; GuardRailNow
@@ -483,6 +621,8 @@ tables:
     summary: >-
       A Communist Party journal uses risk language but does not call for slowing AI, while Chinese AI
       companies openly discuss AI improving itself.
+    actions: []
+    status: Statement or commentary
     cells:
       Crux: China’s posture
       Main voices: Thibodeau; Sheehan (quoted)

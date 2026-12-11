@@ -6,15 +6,15 @@ New pacing proposals are being published everyday. Here is a guide to keep track
 
 ## New
 
+- **RSI Safety Act of 2026, H.R.11157 (Gottheimer, Moran)** (Congress). The RSI Safety Act, H.R.11157, introduced Nov 24, would require large AI companies to report every quarter on how much of their AI research is done by AI.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-hr11157-rsi-safety-act)
+- **American AI Security Act, H.R.10981 (Gottheimer, Lawler)** (Congress). The American AI Security Act, H.R.10981, introduced Nov 10, would bar release of covered AI models until the National Security Agency has tested them.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-hr10981-american-ai-security-act)
+- **AI Threat Output and Monitoring Incident Containment Act, H.R.9965 (Maloy, Jacobs)** (Congress). H.R.9965, introduced Jul 27, would require the largest AI companies to take part in Energy Department testing for nuclear and loss-of-control risks.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-hr9965-ai-threat-output-monitoring-incident-containment-act)
+- **AI Incident Reporting Act, H.R.9477 (Moran)** (Congress). The AI Incident Reporting Act, H.R.9477, introduced Jun 25, would require AI companies to report serious AI incidents to the Commerce Department within seven days.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-hr9477-ai-incident-reporting-act)
+- **AI Security and Innovation Act, H.R.9363 (Obernolte, Foushee, Babin, Mann, Franklin)** (Congress). The AI Security and Innovation Act, H.R.9363, introduced Jun 18, would set up a federal AI testing center that works through voluntary agreements.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-hr9363-ai-security-and-innovation-act)
+- **Future of Artificial Intelligence Innovation Act of 2026, S.3952 (Young, Cantwell, Blackburn, Hickenlooper)** (Congress). The Future of Artificial Intelligence Innovation Act, S.3952, introduced Feb 26, would write the federal AI testing center into law with voluntary standards.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-s3952-future-of-ai-innovation-act)
 - **CA: AB 1, ASSURE Act (Bauer-Kahan)** (US states). California AB 1, the ASSURE Act, was introduced on Dec 7.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-ca-ab-1-assure-act-bauer-kahan)
 - **CA: SB 27, Keeping Human Control of AI Act (Becker; co-sponsored by AG Bonta)** (US states). California SB 27, the Keeping Human Control of AI Act, was introduced on Dec 7.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-ca-keeping-human-control-of-ai-act-becker)
-- **Gov. Abbott, TX: ERCOT/PUCT audit of data centers in the interconnection queue; large-load energization…** (US states). Texas's grid operator reported on Dec 10 that 234 of 252 proposed large data centers qualify to connect; regulators discuss it on Dec 17.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-aug-3-nov-13-2026)
-- **Gould & Bostock, “A 60-day waiting period would delay ASI by only 126 days,” LessWrong** (Non-governmental proposals). Added in the Dec 6, 2026 update. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/proposals.html#proposals-gould-bostock-a-60-day-waiting-period-would-dela)
-- **MONITOR Act, S.5856 (Schiff)** (Congress). Added in the Dec 6, 2026 update. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-monitor-act-s-5856-schiff)
-- **DeepSeek: Risk-management framework (Dec 3), the first from a Chinese developer: three tiers per…** (Frontier AI companies). Added in the Dec 6, 2026 update. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/labs.html#labs-deepseek-risk-management-framework-dec-3-the-fir)
-- **TX: HB 1201 (Bhojani), “rogue artificial intelligence incidents” reporting** (US states). Added in the Dec 6, 2026 update. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-tx-hb-1201-bhojani-rogue-artificial-intelligence)
-- **UK: AI Security Institute letter to PM Burnham; PM statement to the Liaison Committee** (International). Added in the Dec 6, 2026 update. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/international.html#international-uk-nov-29-30-2026)
-- …and 49 more: [what changed](https://eliyahu-freedman.github.io/who-is-pacing-what/changes.html)
+- …and 55 more: [what changed](https://eliyahu-freedman.github.io/who-is-pacing-what/changes.html)
 
 ## Who holds which pacing levers
 
@@ -37,7 +37,7 @@ New pacing proposals are being published everyday. Here is a guide to keep track
 - [2. Frontier AI companies](tables/02-labs.md) (10 rows)
 - [3. Compute supply chain](tables/03-compute.md) (8 rows)
 - [4. US executive branch, by agency](tables/04-executive.md) (54 rows)
-- [5. Congress](tables/05-congress.md) (29 rows)
+- [5. Congress](tables/05-congress.md) (35 rows)
 - [6. Non-governmental proposals](tables/06-proposals.md) (66 rows)
 - [7. International](tables/07-international.md) (26 rows)
 - [8. Verification technology](tables/08-verification.md) (26 rows)
@@ -47,7 +47,7 @@ New pacing proposals are being published everyday. Here is a guide to keep track
 
 ## How this is kept up to date
 
-Last checked: **Dec 11, 2026** · 298 rows.
+Last checked: **Dec 11, 2026** · 304 rows.
 
 An AI agent (Claude) checks for new pacing measures every day and opens a pull request. A change is merged automatically only if every new or changed row cites a primary source (or two independent secondary ones) and each cited quote is found on the source page by `scripts/check.py`. Deletions and leads it cannot confirm wait for a human. The lede, introduction and picks are written by hand and never edited by the agent.
 
