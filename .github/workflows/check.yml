@@ -14,7 +14,7 @@ jobs:
         with: { fetch-depth: 0 }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: sudo apt-get install -y -q poppler-utils && pip install -q pyyaml requests
+      - run: sudo apt-get install -y -q poppler-utils && pip install -q pyyaml requests pypdf
       - name: Validate data and every new or changed row's sources
         id: check
         env:

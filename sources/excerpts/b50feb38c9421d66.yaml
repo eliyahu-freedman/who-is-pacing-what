@@ -1,0 +1,76 @@
+url: >-
+  https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB1
+quotes:
+  '(Coauthor: Assembly Member Rivas)': >-
+    20270ab__000199int 99 introduced 2026-12-07 2027 0 ab 1 int introduced by assembly member bauer-kahan
+    (principal coauthor: senator padilla) (coauthor: assembly member rivas) lead_author assembly bauer-kahan
+    principal_coauthor senate padilla coauthor assembly rivas an act to amend sections 22757.10, 22757.11,
+    22757.12, 227
+  ? >-
+    A large frontier developer shall not use or release a frontier model in a manner that could foreseeably
+    affect a third party until an embedded evaluator has completed an evaluation and submitted a report
+  : >-
+    ision, an embedded evaluator shall submit an unredacted report detailing the evaluation to the office
+    within 15 days of completing the evaluation. (4)a large frontier developer shall not use or release
+    a frontier model in a manner that could foreseeably affect a third party until an embedded evaluator
+    has completed an evaluation and submitted a report pursuant to this subdivision. (5)an embedded evaluator
+    shall, on or before april 1, 2027, and at intervals not exceeding 90 days thereafter, submit a
+  ? >-
+    An embedded evaluator shall, on or before April 1, 2027, and at intervals not exceeding 90 days thereafter,
+    submit an unredacted report
+  : >-
+    ould foreseeably affect a third party until an embedded evaluator has completed an evaluation and
+    submitted a report pursuant to this subdivision. (5)an embedded evaluator shall, on or before april
+    1, 2027, and at intervals not exceeding 90 days thereafter, submit an unredacted report to the large
+    frontier developer and the office that assesses the catastrophic risks posed by its assigned large
+    frontier developer's frontier models.
+  ? >-
+    Maintain active and continuous human oversight of the frontier model, including during the frontier
+    model’s research, development, assessment, use, and release.
+  : >-
+    atastrophic risk materializing is negligible before using or releasing the frontier model in a manner
+    that could foreseeably affect a third party. (2)maintain active and continuous human oversight of
+    the frontier model, including during the frontier model's research, development, assessment, use,
+    and release. (3)monitor and record any actions initiated or executed by the frontier model, including,
+    but not limited to, any interactions with external tools, s
+  ? >-
+    Promptly suspend the use and release of a frontier model upon discovering that the likelihood of a
+    catastrophic risk materializing is not negligible
+  : ' five years after the completion of any investigation of the incident by the frontier developer or
+    an embedded evaluator pursuant to this chapter. (4)promptly suspend the use and release of a frontier
+    model upon discovering that the likelihood of a catastrophic risk materializing is not negligible
+    and refrain from using or releasing the frontier model in a manner that could foreseeably affect a
+    third party until adequate mitigations have been i'
+  "This bill would declare that it is to take effect immediately as an urgency statute.": >-
+    ons establish procedures for making that reimbursement. this bill would provide that no reimbursement
+    is required by this act for a specified reason. this bill would declare that it is to take effect
+    immediately as an urgency statute. two_thirds no yes yes yes yes no no no no no the people of the
+    state of california do enact as follows: section 1. section 22757.10 of the business a
+  ? >-
+    Within 30 days after receiving notice pursuant to this subdivision, the office shall, in consultation
+    with the Government Operations Agency, assign one or more embedded evaluators to the large frontier
+    developer.
+  : >-
+    ide notice pursuant to this subdivision only once, regardless of the number of frontier models the
+    large frontier developer subsequently develops. (4)within 30 days after receiving notice pursuant
+    to this subdivision, the office shall, in consultation with the government operations agency, assign
+    one or more embedded evaluators to the large frontier developer. in making the assignment, the office
+    shall consider each evaluator's specialized expertise in, and capacity to perform, the functions to
+    be assigned.
+  "on or before April 1, 2027, and at intervals not exceeding 90 days thereafter, submit an unredacted report": >-
+    rd party until an embedded evaluator has completed an evaluation and submitted a report pursuant to
+    this subdivision. (5)an embedded evaluator shall, on or before april 1, 2027, and at intervals not
+    exceeding 90 days thereafter, submit an unredacted report to the large frontier developer and the
+    office that assesses the catastrophic risks posed by its assigned large frontier developer's frontier
+    models.
+  ? >-
+    the office may issue an emergency order to prevent, halt, or mitigate the critical safety incident
+    or harms associated with the critical safety incident
+  : >-
+    ad: 22757.13.7. (a)(1)if the office determines that immediate action is necessary to reduce the likelihood
+    or severity of a critical safety incident, the office may issue an emergency order to prevent, halt,
+    or mitigate the critical safety incident or harms associated with the critical safety incident pursuant
+    to article 13 (commencing with section 11460.10) of chapter 4.5 of part 1 of division 3 of title 2
+    of the government code, notwithstanding s
+fetched: '2026-12-11'
+fetched_by: file

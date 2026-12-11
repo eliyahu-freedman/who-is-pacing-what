@@ -1,0 +1,47 @@
+url: https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation
+quotes:
+  Could be implemented today (it does not rely on new science).: " including: financial auditing, spot-checking\
+    \ random workloads, and re-running an independent classification pipeline. the baseline auditing process:\
+    \ could be implemented today (it does not rely on new science). is sufficient to give an accurate\
+    \ estimate of compute allocation within ai companies today. is not sufficient to withstand adversarial\
+    \ pressure from "
+  ? >-
+    If the capabilities cap is temporary, then lifting it would cause a discontinuous jump in capabilities,
+    which could be very dangerous.
+  : ' algorithmic overhang could be much worse than a compute overhang. the algorithmic overhang creates
+    two major problems: discontinuous rapid progress. if the capabilities cap is temporary, then lifting
+    it would cause a discontinuous jump in capabilities, which could be very dangerous. poor ai company
+    security means that the unused algorithms still accelerate trailing actors. ai companies are not robust
+    to algorithmic leakage. it is'
+  "Implement logging infrastructure that logs all workloads running inside the AI company, along with relevant metadata.": "e\
+    \ following steps to estimate and disclose their compute usage: how ai companies could estimate compute\
+    \ usage the basic proposal is: step 1: logging. implement logging infrastructure that logs all workloads\
+    \ running inside the ai company, along with relevant metadata. each company should create a database\
+    \ that accounts for all the compute (measured in gpu-hours) that the company uses (more detail on\
+    \ the scope here "
+  Third-party auditors (3PAs) would verify the integrity of this process.: >-
+    robably galvanize a lot of self-verification internally, because the ceo and board may want to be
+    really sure they aren't lying in these disclosures. third-party auditors (3pas) would verify the integrity
+    of this process. we give a baseline auditing process and a robust auditing process, and estimate the
+    error rate for each. baseline auditing baseline auditing involves
+  We are not very confident in any given detail of our proposal.: >-
+    ss-tested makes that regulation faster to write and more workable. given the urgency of the situation,
+    we elected to publish this relatively quickly. we are not very confident in any given detail of our
+    proposal. nevertheless, we think it represents a step forward in concreteness for pacing proposals
+    and hope that we and others can quickly turn this into somet
+  ? >-
+    We believe that robust auditing is sufficient to keep error to ~6% of total compute, even assuming
+    a leadership backed conspiracy.
+  : "ithstand significant adversarial pressure, such as: kyc + auditing for major external users ai r&d\
+    \ classifiers auditor-managed logging infrastructure we believe that robust auditing is sufficient\
+    \ to keep error to ~6% of total compute, even assuming a leadership backed conspiracy. we propose\
+    \ a set of additional measures that could improve on baseline auditing. with the additional measures\
+    \ proposed here, we could limit error to "
+  "baseline auditing is only effective against the first scenario, while robust auditing works against the second.": >-
+    nd one in which there is deliberate deception by a leadership-backed conspiracy ( scenario 2 ). we
+    lay out a baseline and a robust auditing proposal: baseline auditing is only effective against the
+    first scenario, while robust auditing works against the second. this table gives an estimate of the
+    total error in each scenario. these are defined and justified in the attacks and loopholes supplement
+    . in practi
+fetched: '2026-12-11'
+fetched_by: script

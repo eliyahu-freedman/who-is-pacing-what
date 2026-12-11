@@ -1,0 +1,58 @@
+url: >-
+  https://www.lawfaremedia.org/article/bootstrapping-frontier-ai-governance-by-mutualizing-risk
+quotes:
+  Canceling coverage is visible and could involve forfeiting funds committed.: "w it down. and this setup\
+    \ is resistant to defection: membership in the mutual is tied to maintaining coverage, coverage backed\
+    \ by the mutual's funds. canceling coverage is visible and could involve forfeiting funds committed.\
+    \ a frontier ai mutual would thus aim to keep safety in step with the frontier and help avoid a potential\
+    \ ai chernobyl, which is in nobody's interest. "
+  "Members cannot deploy new models until a minimum testing period is complete and a minimum safety threshold is met.": >-
+    d for by aimil. however, they are conducted by qualified third parties such as accenture or metr :
+    aimil creates a market for third-party assurance . members cannot deploy new models until a minimum
+    testing period is complete and a minimum safety threshold is met. if elevated risks are discovered,
+    premiums increase and remediations are recommended. if severe risks are discovered and not promptly
+    remediated, cov
+  "None of this is cheap; exposure must be large enough to justify invasive technical underwriting and catastrophe modeling.": >-
+    er to understand it causally, not just statistically. that work is vital in itself for prioritizing
+    safety research and shaping deployment decisions. none of this is cheap; exposure must be large enough
+    to justify invasive technical underwriting and catastrophe modeling. we expect roughly $1 billion
+    in coverage per member is the minimum needed to kick-start meaningful work. should frontier ai companies
+    want more effor
+  "Oversight from insurance regulators, whose macroprudential solvency and conduct rules are mature.": >-
+    rather than to any single company. membership criteria based on minimum safety requirements and a
+    good track record of remediating problems promptly. oversight from insurance regulators, whose macroprudential
+    solvency and conduct rules are mature. a staff of underwriters and actuaries specialized in ai risk
+    alongside safety engineers seconded from member ai companies to determine which audits a
+  ? >-
+    The mutual is thus financially disciplined by its own operating costs and by incidents large and small
+    across the model life cycle: training runs, internal deployments, pauses, and external deployments.
+  : >-
+    apabilities or safety incidents force a member to interrupt their service and roll back deployments.
+    this further exposes the mutual to near misses . the mutual is thus financially disciplined by its
+    own operating costs and by incidents large and small across the model life cycle: training runs, internal
+    deployments, pauses, and external deployments. the mutual's coverage comes with rights and obligations.
+    for any incident that could become a claim, the member must notify the mutual within 24 to 7
+  "This requires no new laws or regulations, and the mutual could be issuing its first policies in three months.": >-
+    t reporting, standards, third-party evaluations, safety research and development (r&d), and an antitrust-compliant
+    mechanism for pacing the frontier. this requires no new laws or regulations, and the mutual could
+    be issuing its first policies in three months. figure 1 illustrates how we predict this mutual could
+    look in practice. * figure 1. a frontier ai governance regime with mutual insurance. here's a p
+  ? >-
+    To ensure members can’t shop for their referees and incentives are aligned, these audits and evaluations
+    are selected, contracted, and paid for by AIMIL. However, they are conducted by qualified third parties
+    such as Accenture or METR
+  : >-
+    bulletin issued to all members. those lessons then feed into aimil's public standards, against which
+    members are audited and new ai models evaluated. to ensure members can't shop for their referees and
+    incentives are aligned, these audits and evaluations are selected, contracted, and paid for by aimil.
+    however, they are conducted by qualified third parties such as accenture or metr : aimil creates a
+    market for third-party assurance . members cannot deploy new models until a minimum testing period
+    is complete and a minimum safety
+  "We offer a solution that rests on settled case law and centuries of precedent, drawing on our recent research": " be\
+    \ working toward a voluntary private standards body . we support the idea but believe such a body\
+    \ needs teeth and skin in the game to be effective. we offer a solution that rests on settled case\
+    \ law and centuries of precedent, drawing on our recent research : build a frontier ai mutual insurance\
+    \ company to hold the risk. owned by the frontier ai companies it covers, this mutual would develop\
+    \ and enforce "
+fetched: '2026-12-11'
+fetched_by: script

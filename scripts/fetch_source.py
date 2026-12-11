@@ -31,7 +31,12 @@ CONTEXT = 150
 
 def pdf_text(data: bytes) -> str:
     if not shutil.which("pdftotext"):
-        sys.exit("pdftotext not installed: install poppler-utils, or pass --from-file with the text")
+        try:
+            import io
+            from pypdf import PdfReader
+            return "\n".join((pg.extract_text() or "") for pg in PdfReader(io.BytesIO(data)).pages)
+        except ImportError:
+            sys.exit("no PDF reader: install poppler-utils (pdftotext) or pip install pypdf")
     with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
         f.write(data)
         f.flush()

@@ -1,0 +1,52 @@
+url: >-
+  https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days
+quotes:
+  A 14-day lag from now (Anthropic’s policy): "and grow. 1) the waiting period doubles at the superhuman\
+    \ ai researcher milestone, and 2) linear growth of 30 days per year. longer wait added later. a 14-day\
+    \ lag from now (anthropic's policy), rising to 60 days once a draw reaches the superhuman ai researcher\
+    \ or top-expert-dominating ai. results a 60-day wait delays asi by 126 days. using "
+  ? >-
+    For the first 14 days after training each model that advances the frontier of capabilities, we will
+    not apply that model to research aimed at improving the capabilities of future AI models.
+  : "tly greater capabilities cannot be used to enhance the capabilities of future frontier ai models.\
+    \ anthropic has adopted a shorter version for itself: for the first 14 days after training each model\
+    \ that advances the frontier of capabilities, we will not apply that model to research aimed at improving\
+    \ the capabilities of future ai models. this proposal involves a restriction on which model may be\
+    \ used for ai r&d, not whether research continues. during the waiting period, frontier labs "
+  "Set at perhaps 60 to 90 days initially, with discretion for a qualified agency to increase it substantially": >-
+    fland and thomas larsen from aifp who gave us this model. the proposal in we must pace the frontier,
+    part 2 , dario amodei proposes a waiting period: set at perhaps 60 to 90 days initially, with discretion
+    for a qualified agency to increase it substantially - during which a frontier ai model with significantly
+    greater capabilities cannot be used to enhance the capabilities of future frontier ai models. a
+  ? >-
+    This delay naturally depends on how often a "release" occurs, which makes it vulnerable to gaming
+    by AI companies doing "releases" at wider capabilities gaps.
+  : >-
+    ng periods are less effective; conversely, if "game over" happens at a higher effective compute threshold,
+    then waiting periods are more effective. ^ this delay naturally depends on how often a "release" occurs,
+    which makes it vulnerable to gaming by ai companies doing "releases" at wider capabilities gaps. we
+    model it assuming that ai companies do not game this rule, which is probably inaccurate in practice.
+    for this reason, we also study research halts
+  "This proposal involves a restriction on which model may be used for AI R&D, not whether research continues.": "h\
+    \ model that advances the frontier of capabilities, we will not apply that model to research aimed\
+    \ at improving the capabilities of future ai models. this proposal involves a restriction on which\
+    \ model may be used for ai r&d, not whether research continues. during the waiting period, frontier\
+    \ labs would continue doing capabilities research with their previous model, so the newest model's\
+    \ contribution to "
+  "We model it assuming that AI companies do not game this rule, which is probably inaccurate in practice.": >-
+    y naturally depends on how often a "release" occurs, which makes it vulnerable to gaming by ai companies
+    doing "releases" at wider capabilities gaps. we model it assuming that ai companies do not game this
+    rule, which is probably inaccurate in practice. for this reason, we also study research halts which
+    trigger after hitting certain capabilities thresholds. a 60-day waiting period would delay asi by
+  We model this using the AI Futures Project's latest takeoff model: >-
+    sk. in we must pace the frontier, part 2, he proposes a concrete mechanism: waiting 60 to 90 days
+    before using a new frontier model for internal r&d. we model this using the ai futures project's latest
+    takeoff model, and find that a 60-day wait delays superintelligence by about four months (126 days).
+    [2] a waiting period is still worth having as a safety measure
+  waiting 60 to 90 days before using a new frontier model for internal R&D.: >-
+    year or two , regardless of whether that would be enough time to reduce risk. in we must pace the
+    frontier, part 2, he proposes a concrete mechanism: waiting 60 to 90 days before using a new frontier
+    model for internal r&d. we model this using the ai futures project's latest takeoff model, and find
+    that a 60-day wait delays superintelligence by about four months (126 day
+fetched: '2026-12-11'
+fetched_by: script

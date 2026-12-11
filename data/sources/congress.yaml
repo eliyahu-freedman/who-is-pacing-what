@@ -256,10 +256,10 @@ rows:
 - id: src-congress-kennedy-kill-switch-data-center-moratorium-numbe
   measure: Kennedy kill switch; Data Center Moratorium numbers (update)
   source: >-
-    [S] [Digital Policy Alert](https://digitalpolicyalert.org/event/43780-ai-emergency-button-act-was-introduced-to-senate);
-    [S] [Digital Policy Alert](https://digitalpolicyalert.org/event/44397-ai-emergency-button-act-hb-10567-was-introduced-to-the-house-of-representatives);
-    [P] [GovInfo (in place of congress.gov)](https://www.govinfo.gov/app/details/BILLS-119s4214is); [P]
-    [GovInfo (in place of congress.gov)](https://www.govinfo.gov/app/details/BILLS-119hr9442ih)
+    [S] [Digital Policy Alert, S.5417](https://digitalpolicyalert.org/event/43780-ai-emergency-button-act-was-introduced-to-senate);
+    [S] [Digital Policy Alert, H.R.10567](https://digitalpolicyalert.org/event/44397-ai-emergency-button-act-hb-10567-was-introduced-to-the-house-of-representatives);
+    [P] [GovInfo, S.5417](https://www.govinfo.gov/app/details/BILLS-119s5417is); [P] [GovInfo, H.R.10567](https://www.govinfo.gov/app/details/BILLS-119hr10567ih);
+    [P] [GovInfo, S.4214](https://www.govinfo.gov/app/details/BILLS-119s4214is); [P] [GovInfo, H.R.9442](https://www.govinfo.gov/app/details/BILLS-119hr9442ih)
   check: Added Nov 24
   notes: S.5417 / H.R.10567; S.4214 / H.R.9442.
   for:

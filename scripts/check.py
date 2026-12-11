@@ -79,6 +79,42 @@ def schema(d):
             for rid in e.get("for") or []:
                 if rid not in table_ids:
                     err(f"sources/{key}.yaml {e.get('id')}: for: {rid} is not a table row id")
+    lanes = {"labs", "federal", "states", "international"}
+    kinds = {"training_pause", "release_withheld", "release_limited", "government_directive",
+             "government_request", "data_center_pause"}
+    when = re.compile(r"^\d{4}-\d{2}(-\d{2})?$")
+    for i, ev in enumerate(d["events"]):
+        tag = f"events.yaml #{i + 1} ({ev.get('actor')})"
+        if not when.match(str(ev.get("start", ""))) or (ev.get("end") and not when.match(str(ev["end"]))):
+            err(f"{tag}: start/end must be YYYY-MM-DD or YYYY-MM")
+        if ev.get("lane") not in lanes:
+            err(f"{tag}: lane must be one of {sorted(lanes)}")
+        if ev.get("kind") not in kinds:
+            err(f"{tag}: kind must be one of {sorted(kinds)}")
+        if ev.get("row") not in table_ids:
+            err(f"{tag}: row {ev.get('row')} is not a table row id")
+        if not ev.get("summary"):
+            err(f"{tag}: needs a summary")
+    crit = ["D1", "D2", "D3", "D4", "D5", "D6", "D7", "R1", "R2", "R3"]
+    seen_scores = set()
+    for sc in d["scores"]:
+        rid = sc.get("row")
+        if rid not in table_ids:
+            err(f"scores.yaml: row {rid} is not a table row id")
+        if rid in seen_scores:
+            err(f"scores.yaml: {rid} scored twice")
+        seen_scores.add(rid)
+        for c in crit:
+            x = (sc.get("scores") or {}).get(c)
+            if not x or x.get("score") not in (0, 1, 2, "?"):
+                err(f"scores.yaml {rid}: {c} needs score 0, 1, 2 or '?'")
+            elif x["score"] != "?" and not (x.get("quote") and x.get("url")):
+                err(f"scores.yaml {rid}: {c} scored {x['score']} needs a quote and url")
+    for aid, a in d["analyses"].items():
+        if aid not in table_ids:
+            err(f"data/analyses/{aid}.md: file name must be a table row id")
+        if not a["body"] or not a["meta"].get("written"):
+            err(f"data/analyses/{aid}.md: needs front matter with written: YYYY-MM-DD and a body")
     for e in d["changelog"]:
         if not ISO.match(str(e.get("date", ""))) or not e.get("change"):
             err(f"changelog entry needs date and change: {e}")
@@ -120,14 +156,19 @@ def fingerprint(r):
                                                   "check", "notes")}, sort_keys=True, allow_unicode=True)
 
 
+_page_cache = {}
+
+
 def quote_ok(src):
     from fetch_source import get_text
     q = norm(src["quote"])
-    try:
-        if q in norm(get_text(src["url"])[0]):
-            return "live"
-    except Exception:
-        pass
+    if src["url"] not in _page_cache:
+        try:
+            _page_cache[src["url"]] = norm(get_text(src["url"])[0])
+        except Exception:
+            _page_cache[src["url"]] = ""
+    if q and q in _page_cache[src["url"]]:
+        return "live"
     ex = excerpt_path(src["url"])
     if ex.exists():
         rec = yaml.safe_load(ex.read_text()) or {}
@@ -174,7 +215,17 @@ def changes(d, base_root, live):
             if not how:
                 err(f"{rid}: quote not found at {s['url']}: {s['quote'][:80]!r} "
                     f"(run scripts/fetch_source.py on it)")
-    print(f"{len(changed)} rows new or changed since base")
+    old_q = {(sc.get("row"), c, (x or {}).get("url"), (x or {}).get("quote"))
+             for sc in base["scores"] for c, x in (sc.get("scores") or {}).items()}
+    nq = 0
+    for sc in d["scores"]:
+        for c, x in (sc.get("scores") or {}).items():
+            if x and x.get("score") != "?" and (sc.get("row"), c, x.get("url"), x.get("quote")) not in old_q:
+                nq += 1
+                how = quote_ok(x) if live else ("skipped" if excerpt_path(x["url"]).exists() else None)
+                if not how:
+                    err(f"scores.yaml {sc.get('row')} {c}: quote not found at {x['url']}: {x['quote'][:70]!r}")
+    print(f"{len(changed)} rows new or changed since base; {nq} new score quotes")
     return changed
 
 

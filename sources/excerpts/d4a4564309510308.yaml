@@ -1,0 +1,72 @@
+url: https://www.nysenate.gov/legislation/bills/2025/S10731
+quotes:
+  "\"Internal use\" means any use of a frontier model by its frontier developer or its affiliates": ' for
+    any subsequent fine-tuning, reinforcement learning, or other materi- al modifications the developer
+    applies to a preceding foundation model. 13. "internal use" means any use of a frontier model by its
+    frontier developer or its affiliates, including, but not limited to, any of the following: (a) the
+    training of the frontier model; (b) modifying or fine-tuning the frontier model; (c) us'
+  "AN ACT to amend the general business law, in relation to the responsible AI safety and education (RAISE) act": >-
+    rtificial intelligence frontier models under the raise act. 2025-s10731 (active) - sponsor memo bill
+    number: s10731 sponsor: gounardes title of bill: an act to amend the general business law, in relation
+    to the responsible ai safety and education (raise) act purpose or general idea of bill: this bill
+    would strengthen the transparency, safety, and accountability measures of article 44-b of the general
+    busi
+  ? >-
+    Introduced by Sens. GOUNARDES, FAHY -- read twice and ordered printed, and when printed to be committed
+    to the Committee on Rules
+  : >-
+    t a t e o f n e w y o r k ________________________________________________________________________
+    10731 i n s e n a t e october 28, 2026 ___________ introduced by sens. gounardes, fahy -- read twice
+    and ordered printed, and when printed to be committed to the committee on rules an act to amend the
+    general business law, in relation to the responsible ai safety and education (raise) act the people
+    of the state of new york, rep
+  "On or before January first, two thousand twenty-eight, a large frontier developer shall retain a frontier examiner": >-
+    rontier developer's cybersecurity, public safe- ty, or the national security of the united states,
+    or to comply with any federal or state law. 2. (a) on or before january first, two thousand twenty-eight,
+    a large frontier developer shall retain a frontier examiner to perform ongoing, continuous assessment
+    of the large frontier developer for the purposes of producing the outputs required by this subdivision.
+    (b)
+  ? >-
+    Such order may limit the amount of computing power used to train new models of a large frontier developer
+    and/or the amount of computing power dedicated to automated research and development.
+  : >-
+    uch order may be informed by reports or assessments submitted or published under this article or by
+    information otherwise available to the office. 3. such order may limit the amount of computing power
+    used to train new models of a large frontier developer and/or the amount of computing power dedicated
+    to automated research and development. 4. the office shall retain a frontier examiner as described
+    in section fourteen hundred twenty-four of this article to verify compliance with such or
+  ? >-
+    Such order may only be issued in order to reduce catastrophic risk, prevent a critical safety incident,
+    or avert a covered emergency.
+  : >-
+    uting power per large frontier developer as the office deems neces- sary and in order to achieve the
+    objective of subdivision two of this section. 2. such order may only be issued in order to reduce
+    catastrophic risk, prevent a critical safety incident, or avert a covered emergency. such order may
+    be informed by reports or assessments submitted or published under this article or by information
+    otherwise available to the office. 3
+  ? >-
+    The office shall be empowered to adopt regulations prescribing the circumstances under which, and
+    the procedure by which, it may order that large frontier developers limit computing power
+  : >-
+    ly mitigate the covered emergency, and any material information the frontier examin- er was unable
+    to obtain. § 1425. computing power limitations. 1. the office shall be empowered to adopt regulations
+    prescribing the circumstances under which, and the procedure by which, it may order that large frontier
+    developers limit computing power as described in this section. such order shall apply to all large
+    frontier developers simultaneously, provided however that the s. 10731 15 office sh
+  and when printed to be committed to the Committee on Rules: >-
+    ___________________________ 10731 i n s e n a t e october 28, 2026 ___________ introduced by sens.
+    gounardes, fahy -- read twice and ordered printed, and when printed to be committed to the committee
+    on rules an act to amend the general business law, in relation to the responsible ai safety and education
+    (raise) act the people of the state of new york, rep
+  ? >-
+    the ability of its frontier models to automate AI research and development and their use in AI research
+    and development, including a specific percentage of how much of such research and development is currently
+    automated
+  : "ed by the large frontier developer, communicated in writing to the office with written updates, as\
+    \ appropriate, and agreed upon by the office.]; (ii) the ability of its frontier models to automate\
+    \ ai research and development and their use in ai research and development, including a specific percentage\
+    \ of how much of such research and development is currently automated; (iii) the percentage of computing\
+    \ power used for models that are internally used and/or deployed; and (iv) a general description of\
+    \ how such models "
+fetched: '2026-12-11'
+fetched_by: file

@@ -1,0 +1,83 @@
+url: https://blog.aifutures.org/p/how-to-pace-the-us-frontier
+quotes:
+  ? >-
+    Authority: On whose authority is the pacing enforced? In this post, we assumed that the US government
+    was enforcing the pacing.
+  : >-
+    compute allocation proposal) setting an absolute minimum or maximum taxing/subsidizing hard lines
+    (for example requiring total research transparency) authority: on whose authority is the pacing enforced?
+    in this post, we assumed that the us government was enforcing the pacing. however, voluntary pacing
+    might also be feasible, and international pacing would be the preferred option. auditor: who does
+    the verification/auditing
+  ? >-
+    Intervening on capabilities measurements, compute allocations, or use of models for AI R&D automation
+    is appealing because they are quantitative and verifiable.
+  : "'t sufficient). if the us has visibility into china's internal models, they could adjust this policy\
+    \ accordingly.) safety-case-based risk assessments intervening on capabilities measurements, compute\
+    \ allocations, or use of models for ai r&d automation is appealing because they are quantitative and\
+    \ verifiable. however, it leaves significant value on the table, because the \"pace\" of ai progress\
+    \ is an imperfect proxy for what we care about, which is to reach "
+  "None of them are as polished or thought-through as AI 2040, but by putting them out there we hope to spark discussion.": >-
+    e spent the better part of a week brainstorming and fleshing out proposals for how to pace the frontier
+    domestically. this blog post lists our ideas. none of them are as polished or thought-through as ai
+    2040, but by putting them out there we hope to spark discussion. hopefully in a few months we'll have
+    a more battle-tested proposal we can stand firmly behind. our recommendations for domestic pacing
+    are also promi
+  ? >-
+    Our best-guess proposal is to let companies only use models for AI R&D that finished training at least
+    X months earlier, perhaps 9 months.
+  : >-
+    s enforcing a cap on the capability level that companies are allowed to use to automate ai r&d . this
+    threshold would potentially increase over time. our best-guess proposal is to let companies only use
+    models for ai r&d that finished training at least x months earlier, perhaps 9 months. in addition
+    to lengthening takeoff, this delays the point at which ais have the capability to sabotage ai research
+    and align the next model to themse
+  ? >-
+    The first option is to mandate a temporary pause on improving frontier model capabilities, including
+    those of internal models.
+  : >-
+    ward proposals that are better if executed well but more difficult to execute. the exception is that
+    we recommend picking only one of options 2 or 3. the first option is to mandate a temporary pause
+    on improving frontier model capabilities, including those of internal models. a variety of options
+    would work to enforce this because it's relatively simple. for example, companies could be required
+    to spend all of their comput
+  "We see this option as a stopgap until measures that allow resuming training are implemented.": ' simple.
+    for example, companies could be required to spend all of their compute on inference (i.e., a minimum
+    external inference allocation of 100%). we see this option as a stopgap until measures that allow
+    resuming training are implemented. it might be best to go straight to option 2 or 3 if catastrophic
+    capabilities seem far enough away. the second option is to implement a minimum exter'
+  ? >-
+    We think that the US government could already require US companies to pace frontier AI development
+    today with essentially no further preparation and little setup time
+  : >-
+    stand firmly behind. our recommendations for domestic pacing are also promising options for international
+    pacing, though there are some differences . we think that the us government could already require
+    us companies to pace frontier ai development today with essentially no further preparation and little
+    setup time, but preparation could make the pacing more effective and less costly . 2 we discuss at
+    what capability levels it would be desirable to pace the fron
+  ? >-
+    We think the most natural approach is to implement the proposals in order, starting with the simplest,
+    lowest-effort option and gradually working toward proposals that are better if executed well but more
+    difficult to execute.
+  : >-
+    ly . 2 we discuss at what capability levels it would be desirable to pace the frontier here . high-level
+    proposal our proposal involves four options. we think the most natural approach is to implement the
+    proposals in order, starting with the simplest, lowest-effort option and gradually working toward
+    proposals that are better if executed well but more difficult to execute. the exception is that we
+    recommend picking only one of options 2 or 3. the first option is to mandate a temporary pause on
+    improving frontier model c
+  "We’ll assume throughout the piece that pacing is enforced by the US federal government.": "vent people\
+    \ from using ai systems to cause a catastrophe and smoothing out and finding economic solutions to\
+    \ job loss and societal disruption, etc. 2 we'll assume throughout the piece that pacing is enforced\
+    \ by the us federal government. however, we think it's plausible that either inter-company coordination\
+    \ or state government enforcement would suffice for some of these proposals. 3 "
+  ? >-
+    a compute-based slowdown would apply to all frontier companies equally. There’s no way for a government
+    to use them to differentially punish a company they don’t like.
+  : ' out other harder-to-game approaches. safety-case-based regimes are also more sensitive to government
+    malice than other forms of pacing. for example, a compute-based slowdown would apply to all frontier
+    companies equally. there''s no way for a government to use them to differentially punish a company
+    they don''t like. it''s still possible for a company to bribe the government to look the other way
+    when they spend compute on something they aren''t supposed to, but suc'
+fetched: '2026-12-11'
+fetched_by: script

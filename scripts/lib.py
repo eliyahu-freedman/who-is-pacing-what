@@ -28,12 +28,27 @@ def load_all(root=ROOT):
     data = root / "data"
     sections = [load_yaml(p) | {"file": p.name} for p in sorted(data.glob("[0-9][0-9]-*.yaml"))]
     sources = {p.stem: load_yaml(p) for p in sorted((data / "sources").glob("*.yaml"))}
+    analyses = {}
+    for p in sorted((data / "analyses").glob("*.md")) if (data / "analyses").exists() else []:
+        text = p.read_text(encoding="utf-8")
+        meta, body = {}, text
+        if text.startswith("---\n"):
+            head, body = text[4:].split("\n---\n", 1)
+            meta = yaml.safe_load(head) or {}
+        analyses[p.stem] = {"meta": meta, "body": body.strip()}
+    opt = lambda name: load_yaml(data / name) if (data / name).exists() else []
+    content = root / "content"
     return {
         "sections": sections,
         "summary": load_yaml(data / "summary.yaml"),
         "sources": sources,
         "changelog": load_yaml(data / "changelog.yaml") or [],
         "meta": load_yaml(data / "meta.yaml"),
+        "events": opt("events.yaml") or [],
+        "scores": opt("scores.yaml") or [],
+        "analyses": analyses,
+        "levers": load_yaml(content / "levers.yaml") if (content / "levers.yaml").exists() else [],
+        "verdict": (content / "verdict.md").read_text().strip() if (content / "verdict.md").exists() else "",
     }
 
 
@@ -101,7 +116,7 @@ def dump(o):
 
 def format_data(root=ROOT):
     """Rewrite every data file in canonical form. Comments at the top are kept."""
-    for p in list((root / "data").glob("*.yaml")) + list((root / "data" / "sources").glob("*.yaml")) \
+    for p in [x for x in (root / "data").glob("*.yaml")] + list((root / "data" / "sources").glob("*.yaml")) \
             + list((root / "sources" / "excerpts").glob("*.yaml")):
         text = p.read_text(encoding="utf-8")
         head = ""
