@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from lib import LEVER_NAMES, LEVERS, ROOT, load_all  # noqa: E402
+from lib import LEVER_NAMES, LEVERS, ROOT, format_data, load_all  # noqa: E402
 
 SITE = "https://eliyahu-freedman.github.io/who-is-pacing-what/"
 REPO = "https://github.com/eliyahu-freedman/who-is-pacing-what"
@@ -129,6 +129,7 @@ def site_payload(d):
 
 
 def main():
+    format_data()
     d = load_all()
     tdir = ROOT / "tables"
     tdir.mkdir(exist_ok=True)

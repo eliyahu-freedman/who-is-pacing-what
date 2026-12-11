@@ -70,7 +70,12 @@ def main():
     ap.add_argument("--from-file")
     a = ap.parse_args()
 
-    text, how = get_text(a.url, a.from_file)
+    try:
+        text, how = get_text(a.url, a.from_file)
+    except requests.RequestException as e:
+        sys.exit(f"could not fetch {a.url}: {e}\n"
+                 "Save the page another way (e.g. curl -L -o page.html URL, or a downloaded PDF) "
+                 "and rerun with --from-file.")
     tn = norm(text)
     if len(tn) < 200:
         sys.exit(f"page text too short ({len(tn)} chars): probably blocked or a script-only page")

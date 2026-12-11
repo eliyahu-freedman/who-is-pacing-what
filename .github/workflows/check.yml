@@ -22,7 +22,7 @@ jobs:
       - name: Generated files are up to date
         run: |
           python scripts/build.py
-          git diff --exit-code -- README.md tables docs || (echo "::error::Run python scripts/build.py and commit the result"; exit 1)
+          git diff --exit-code -- README.md tables docs data sources || (echo "::error::Run python scripts/build.py and commit the result"; exit 1)
       - name: Auto-merge the daily agent's PR
         # Only branches named daily/* merge themselves; check.py already refused
         # anything with errors, deletions or edits to content/ (exit 1 or 2 above).

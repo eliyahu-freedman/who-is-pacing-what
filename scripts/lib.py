@@ -67,3 +67,39 @@ def html_to_text(raw):
 
 def excerpt_path(url):
     return EXCERPTS / (hashlib.sha1(url.encode()).hexdigest()[:16] + ".yaml")
+
+
+class _Dumper(yaml.SafeDumper):
+    pass
+
+
+def _str(d, s):
+    if "\n" in s:
+        return d.represent_scalar("tag:yaml.org,2002:str", s, style="|")
+    if len(s) > 80:
+        return d.represent_scalar("tag:yaml.org,2002:str", s, style=">")
+    return d.represent_scalar("tag:yaml.org,2002:str", s)
+
+
+_Dumper.add_representer(str, _str)
+
+
+def dump(o):
+    """Canonical YAML for data files, so diffs show only real changes."""
+    return yaml.dump(o, Dumper=_Dumper, sort_keys=False, allow_unicode=True, width=100)
+
+
+def format_data(root=ROOT):
+    """Rewrite every data file in canonical form. Comments at the top are kept."""
+    for p in list((root / "data").glob("*.yaml")) + list((root / "data" / "sources").glob("*.yaml")) \
+            + list((root / "sources" / "excerpts").glob("*.yaml")):
+        text = p.read_text(encoding="utf-8")
+        head = ""
+        for l in text.splitlines():
+            if l.startswith("#"):
+                head += l + "\n"
+            else:
+                break
+        body = dump(yaml.safe_load(text))
+        if head + body != text:
+            p.write_text(head + body, encoding="utf-8")
