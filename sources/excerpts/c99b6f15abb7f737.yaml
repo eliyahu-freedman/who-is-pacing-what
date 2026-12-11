@@ -50,5 +50,35 @@ quotes:
     of a frontier artificial intelligence system (as determined by the director) a memorandum of understanding
     to conduct pre-deployment evaluation of such frontier artificial intelligence system unless the following
     requirements are satisfied: ``(1) such memorandum includes a requirement for suc
+  "A metric maintained by such developer in the ordinary course of business relating to such utilization.": ' to
+    facilitate or conduct research on or development of such frontier artificial intelligence system,
+    such as any of the following information: ``(a) a metric maintained by such developer in the ordinary
+    course of business relating to such utilization. ``(b) an estimate of the extent to which an artificial
+    intelligence system was so utilized without human review. ``(c) a description of the methodolo'
+  ? >-
+    Such memorandum includes a requirement for such developer, in carrying out such evaluation, to disclose
+    to the Director upon request
+  : >-
+    rstanding to conduct pre-deployment evaluation of such frontier artificial intelligence system unless
+    the following requirements are satisfied: ``(1) such memorandum includes a requirement for such developer,
+    in carrying out such evaluation, to disclose to the director upon request of the director information
+    relating to the extent to which an artificial intelligence system was utilized to facilitate or conduct
+    research on or de
+  ? >-
+    assess, based on the information, if any, disclosed pursuant to subsection (h)(1) and other information,
+    trends regarding the capabilities of artificial intelligence systems
+  : ' the semicolon; (b) in paragraph (5), by striking the period and inserting ``; and''''; and (c) by
+    adding at the end the following new paragraph: ``(6) assess, based on the information, if any, disclosed
+    pursuant to subsection (h)(1) and other information, trends regarding the capabilities of artificial
+    intelligence systems, including such a capability to autonomously facilitate or conduct research on
+    or development of an artificial intelligence system, that might contri'
+  ? >-
+    to disclose to the Director upon request of the Director information relating to the extent to which
+    an artificial intelligence system was utilized
+  : "em unless the following requirements are satisfied: ``(1) such memorandum includes a requirement\
+    \ for such developer, in carrying out such evaluation, to disclose to the director upon request of\
+    \ the director information relating to the extent to which an artificial intelligence system was utilized\
+    \ to facilitate or conduct research on or development of such frontier artificial intelligence system,\
+    \ such as any of the following information: ``(a) "
 fetched: '2026-12-11'
-fetched_by: script
+fetched_by: script or saved copy

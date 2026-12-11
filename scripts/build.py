@@ -338,10 +338,16 @@ def site_payload(d, fns, new, total_new):
     }
 
 
-CRIT = [("D1", "Acts on AI-driven AI R&D"), ("D2", "Independent of the lab"),
-        ("D3", "Verifiable without lab judgment"), ("D4", "Hard to evade"), ("D5", "Checks on the pacer"),
-        ("D6", "Exit and costs"), ("D7", "Low cost and legible"), ("R1", "Binding status"),
-        ("R2", "Political vehicle"), ("R3", "Time to start")]
+CRIT = [("D1", "Acts on AI-driven AI research"), ("D2", "Independent of the company"),
+        ("D3", "Checkable without the company's own judgment"), ("D4", "Hard to get around"),
+        ("D5", "Checks on whoever pulls the brake"), ("D6", "Has a defined exit"),
+        ("D7", "Legible, with low side costs"), ("D8", "Real slowdown"), ("D9", "Overhang and leakage"),
+        ("D10", "Side effects"), ("D11", "Enforcement and teeth"), ("R1", "Binding status"),
+        ("R2", "Political vehicle"), ("R3", "In time")]
+DESIGN_KEYS = {c for c, _ in CRIT if c.startswith("D")}
+READY_KEYS = {"R1", "R2", "R3"}
+RUBRIC_VERSION = "2"
+DESIGN_MAX = 2 * len(DESIGN_KEYS)
 
 
 def scores_payload(d):
@@ -354,11 +360,11 @@ def scores_payload(d):
         vals = sc["scores"]
         num = lambda keys: sum(v["score"] for k, v in vals.items() if k in keys and isinstance(v["score"], int))
         out.append({**sc, "title": row_title(t, r), "section": s["title"], "page": page_of(s),
-                    "design": num({"D1", "D2", "D3", "D4", "D5", "D6", "D7"}),
-                    "readiness": num({"R1", "R2", "R3"}),
+                    "design": num(DESIGN_KEYS),
+                    "readiness": num(READY_KEYS),
                     "unknown": sum(1 for v in vals.values() if v["score"] == "?")})
     out.sort(key=lambda x: (-x["design"], -x["readiness"], x["title"]))
-    return {"criteria": CRIT, "items": out}
+    return {"criteria": CRIT, "items": out, "version": RUBRIC_VERSION, "design_max": DESIGN_MAX, "readiness_max": 6}
 
 
 def stats(d):

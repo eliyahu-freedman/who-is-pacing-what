@@ -62,6 +62,48 @@ quotes:
     20270sb__002799int 99 introduced 2026-12-07 2027 0 sb 27 int introduced by senator becker lead_author
     senate becker an act to amend section 22757.11 of, and to add sections 22757.20, 22757.21, 22757.22,
     22757.23, and 22757.24 to, the busin
+  ? >-
+    Beginning on July 1, 2027, and every three months thereafter, the office shall review the limit in
+    paragraph (1) and may adopt regulations to modify it
+  : ' for the activities described in subclause (iii) of clause (i) of subparagraph (c) of paragraph (1)
+    of subdivision (a) of section 22757.20.</p><p>(2) beginning on july 1, 2027, and every three months
+    thereafter, the office shall review the limit in paragraph (1) and may adopt regulations to modify
+    it or replace or supplement it with alternative measures necessary to prevent critical capability
+    escalation, which may include requiring any very large'
+  ? >-
+    subject to injunctive relief and a civil penalty in an amount dependent upon the severity of the violation
+    that does not exceed the greater of one million dollars ($1,000,000) or ____ percent of the frontier
+    developer’s global annual revenue
+  : "2757.23 is added to the business and professions code , to read: 22757.23. (a)(1)a frontier developer\
+    \ that fails to comply with this chapter shall be subject to injunctive relief and a civil penalty\
+    \ in an amount dependent upon the severity of the violation that does not exceed the greater of one\
+    \ million dollars ($1,000,000) or ____ percent of the frontier developer's global annual revenue in\
+    \ the most recent fiscal year per violation per day that the violation occurs. (2)a frontier developer\
+    \ that violates this chapter after a court has "
+  ? >-
+    the computing power used to produce that data or serve that frontier model shall be deemed to be used
+    on behalf of the very large frontier developer
+  : ' subparagraph, if another person produces data for the very large frontier developer or serves a
+    frontier model to the very large frontier developer, the computing power used to produce that data
+    or serve that frontier model shall be deemed to be used on behalf of the very large frontier developer
+    and shall be counted toward the respective category of clause (i), as applicable. (ii)if the very
+    large frontier developer cannot measure the computi'
+  ? >-
+    “Covered research and development” means any use of covered computing power other than serving customers,
+    safety and security, or another activity designated by regulations adopted by the office as not contributing
+    to increasing frontier model capabilities.
+  : >-
+    greement, or similar arrangement. (b)the very large frontier developer has not granted the right to
+    use the computing power to another person. +}{+(f)"covered research and development" means any use
+    of covered computing power other than serving customers, safety and security, or another activity
+    designated by regulations adopted by the office as not contributing to increasing frontier model capabilities.
+    (g)"critical capability escalation" means a circumstance in which frontier model capabilities are
+    advancing at a rate that is reasonably likely to pr
+  "“Safety and security” means running a frontier model solely for any of the following activities:": >-
+    lease" does not include making a frontier model available to a third party for the primary purpose
+    of developing or evaluating the frontier model. (s)"safety and security" means running a frontier
+    model solely for any of the following activities: (1)logging the inputs, outputs, or actions of a
+    frontier model. (2)identifying or blocking misuse or other prohibited use of a frontier model. (3)ide
 fetched: '2026-12-11'
-fetched_by: file
+fetched_by: script or saved copy
 page_sha256: 677838bd12ba5bed904a57b09f831916f789643428275b5f7c792b667754c22c

@@ -99,7 +99,7 @@ def schema(d):
             err(f"{tag}: needs a summary")
         if not ev.get("plain_actor") or not ev.get("plain_summary"):
             err(f"{tag}: needs plain_actor and plain_summary (everyday words, for the front page)")
-    crit = ["D1", "D2", "D3", "D4", "D5", "D6", "D7", "R1", "R2", "R3"]
+    crit = ["D1", "D2", "D3", "D4", "D5", "D6", "D7", "D8", "D9", "D10", "D11", "R1", "R2", "R3"]
     seen_scores = set()
     for sc in d["scores"]:
         rid = sc.get("row")

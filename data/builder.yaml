@@ -64,6 +64,12 @@ questions:
   label: Cover a company's internal use of its own models, not just public release?
   type: bool
   default: false
+- key: closes_routes
+  part: scope
+  label: >-
+    Does it close routes around it (smaller models, outsourcing to partners, distillation, other firms)?
+  type: bool
+  default: false
 - key: compute_cap
   part: limit
   design: compute_cap
@@ -148,6 +154,62 @@ questions:
   part: limit
   design: oversight_floor
   label: Require humans to oversee AI that does AI research
+  type: bool
+  default: false
+- key: slows_rate
+  part: limit
+  label: Does it slow the rate of progress, rather than only shifting it later?
+  type: bool
+  default: false
+- key: algorithmic_progress
+  part: limit
+  label: >-
+    Does it also hold back unused algorithmic progress (not only training or release)?
+  type: bool
+  default: false
+- key: delay_estimate
+  part: limit
+  label: >-
+    Expected delay to AI that can automate AI research (cite a published estimate where you can)
+  type: choice
+  options:
+  - value: unknown
+    label: Unknown
+  - value: lt1
+    label: Less than a month
+  - value: 1to6
+    label: 1 to 6 months
+  - value: 6to12
+    label: 6 to 12 months
+  - value: gt12
+    label: More than a year
+  default: unknown
+- key: safety_carveout
+  part: limit
+  label: How does it treat safety research?
+  type: choice
+  options:
+  - value: narrow
+    label: Exempts a narrow, defined list of safety work
+  - value: none
+    label: 'No exemption: safety work counts against the limit'
+  - value: broad
+    label: Broad exemption for anything called safety work
+  default: narrow
+- key: riskier_training
+  part: limit
+  label: Could it push effort toward less visible or riskier training?
+  type: bool
+  default: false
+- key: burdens_unrelated
+  part: limit
+  label: Does it put a large burden on uses that pose no risk?
+  type: bool
+  default: false
+- key: forced_release
+  part: limit
+  label: >-
+    Does it require public release before a model can be used to build the next? (contested; not scored)
   type: bool
   default: false
 - key: reporting
@@ -241,10 +303,12 @@ questions:
   options:
   - value: none
     label: None (voluntary)
-  - value: civil
-    label: Fines or civil penalties
+  - value: civil_small
+    label: Small civil fines
+  - value: civil_large
+    label: Large fines scaled to revenue, or court orders
   - value: criminal
-    label: Criminal penalties
+    label: Criminal penalties for deliberate violations
   default: none
 - key: judicial_review
   part: checks
@@ -288,9 +352,24 @@ questions:
   - value: verified
     label: Conditions are stated and an outside body must confirm they are met
   default: none
-- key: cost_attention
+- key: exit_style
   part: exit
-  label: Does it weigh the costs of pacing (for example, falling behind other countries)?
+  label: When it ends, how?
+  type: choice
+  options:
+  - value: abrupt
+    label: All at once
+  - value: gradual
+    label: Relaxed gradually
+  - value: persistent
+    label: It is meant to stay
+  - value: tied_to_deal
+    label: Tied to an international agreement
+  default: abrupt
+- key: security_pairing
+  part: exit
+  label: >-
+    Is it paired with security to stop banked progress or model weights being stolen?
   type: bool
   default: false
 - key: vehicle
@@ -320,70 +399,113 @@ questions:
   max: 60
   step: 1
   default: 6
+- key: voluntary_now
+  part: vehicle
+  label: Could companies adopt it voluntarily now, before any law?
+  type: bool
+  default: false
 rules:
+  version: '2'
   D1:
     name: Acts on AI-driven AI research
     two: >-
       A computing-share cap, a wait before new models build the next, a full pause, a growth-rate limit,
-      a human-oversight requirement, or a halt when models can do AI research by themselves.
-    one: >-
-      A run-size cap, other dangerous-ability limits, or reporting on computing power, but nothing aimed
-      at AI research itself.
+      a human-oversight requirement, or a stop when models can do AI research by themselves.
+    one: A run-size cap, other dangerous-ability limits, or reporting on computing power.
     zero: None of these.
   D2:
     name: Independent of the company
     two: A regulator, court or international body decides.
     one: >-
-      The company decides but with mandatory outside review, or an outside party checks compliance.
+      The company decides with mandatory outside review, or an outside party checks compliance.
     zero: The company decides and checks itself.
   D3:
-    name: Checkable without trusting the company's judgment
+    name: Checkable without the company's own judgment
     two: >-
-      An objective limit (operations, a percentage, days or months) and outside verification.
-    one: One of the two.
-    zero: Neither.
+      An objective limit checked by outsiders, or independent evaluators or examiners inside the company
+      making the calls.
+    one: >-
+      It has an objective limit without outside checking, or outside auditors without an objective limit.
+    zero: 'Neither: it rests on the company''s own assessment.'
   D4:
     name: Hard to get around
     two: >-
-      All four: covers internal use, counts fine-tuning and reinforcement learning, has penalties, and
-      is binding.
-    one: Two or three of them.
-    zero: One or none.
+      All four: covers internal use, counts fine-tuning and reinforcement learning, closes routes around
+      it, and is binding with penalties.
+    one: >-
+      It has two or three of: covers internal use, counts fine-tuning and reinforcement learning, closes
+      routes around it, binding with penalties.
+    zero: It has one or none of them.
   D5:
     name: Checks on whoever pulls the brake
     two: >-
       At least three of: court appeal, orders that expire, published reasons, a sunset, a bar on commercial
       favouritism.
-    one: One or two.
+    one: >-
+      It has one or two of: court appeal, orders that expire, published reasons, a sunset, a bar on commercial
+      favouritism.
     zero: None.
   D6:
-    name: Has an exit and weighs its costs
-    two: Conditions for lifting it, confirmed by an outside body, and attention to costs.
-    one: Stated lifting conditions, or attention to costs.
+    name: Has a defined exit
+    two: >-
+      Conditions for ending it, confirmed by an outside body; or stated conditions plus a sunset.
+    one: Stated conditions, or a sunset.
     unknown: Not stated (shown as ?).
   D7:
-    name: Simple and cheap to run
-    two: Few moving parts (a complexity count of 2 or less).
-    one: A count of 3 or 4.
+    name: Legible, with low side costs
+    two: Few moving parts (complexity 2 or less) and no large burden on harmless uses.
+    one: Complexity 3 or 4, or a large burden on harmless uses.
     zero: >-
-      5 or more. The count adds one per limit chosen, one for evaluators or examiners inside companies,
-      one for monthly reporting, and two for an international agreement.
+      Complexity 5 or more. Complexity adds one per limit, one for evaluators or examiners inside companies,
+      one for monthly reporting, two for an international agreement.
+  D8:
+    name: Real slowdown
+    two: >-
+      Expected delay of more than 6 months, or 1–6 months plus it slows the rate of progress or can be
+      turned up to a full stop.
+    one: Expected delay of 1–6 months.
+    zero: Less than a month.
+    unknown: No estimate (shown as ?).
+  D9:
+    name: Overhang and leakage
+    two: >-
+      It has two or more of these: holds back algorithmic progress; relaxes gradually or is meant to stay;
+      paired with security; closes routes around it.
+    one: >-
+      It has one of these: holds back algorithmic progress; relaxes gradually or is meant to stay; paired
+      with security; closes routes around it.
+    zero: 'None: progress banks up and is released all at once.'
+  D10:
+    name: Side effects
+    two: >-
+      It has none of these problems: safety work squeezed or a broad safety loophole; pushing effort toward
+      riskier training; heavy burden on harmless uses; brake powers with no checks.
+    one: It has one of those problems.
+    zero: It has two or more of them.
+  D11:
+    name: Enforcement and teeth
+    two: >-
+      Large or criminal penalties, with independent checking starting within about a year.
+    one: >-
+      Small fines; or large penalties with checking that starts later or is done by the company itself.
+    zero: No penalties.
   R3:
-    name: Time to start
-    two: Limits and checking could start within 6 months.
-    one: Within 6 to 24 months.
-    zero: More than 24 months, or it needs an international agreement.
+    name: In time
+    two: Could bind within 6 months, or companies could adopt it voluntarily now.
+    one: 6 to 18 months.
+    zero: Later than 18 months, or it needs an international agreement first.
   readiness_note: >-
-    The other two readiness criteria (is it binding today? is there a political vehicle?) depend on politics,
-    not on the design, so the workbench doesn't score them. Real proposals' readiness scores are on the
-    Proposals page.
+    Binding status and political vehicle depend on politics, not on the design, so the workbench does
+    not score them. Real proposals' readiness is on the Proposals page.
 presets:
 - key: sb27
   name: California SB 27 (Keeping Human Control of AI Act)
   row: states-ca-keeping-human-control-of-ai-act-becker
   note: >-
     As introduced Dec 7, 2026. The bill leaves the cap percentage and the waiting-period days blank; 10%
-    and 30 days are example values only. Independent verification of the reports starts Oct 1, 2028.
+    and 30 days are example values only. Independent verification of the reports starts Oct 1, 2028. The
+    expected delay follows AI Futures Project's "Analyzing SB 27" (a 10% cap plus a 6-month lag "might
+    slow down Superhuman AI Researcher (SAR) by around 1 year", in "quite an optimistic case").
   sources:
   - >-
     https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure
@@ -402,15 +524,24 @@ presets:
     who_decides: regulator
     release_gate: none
     emergency_halt: none
-    penalties: civil
+    penalties: civil_large
     judicial_review: false
     time_limit_on_orders: true
     findings_required: true
     anti_capture: false
     resumption: none
-    cost_attention: true
     vehicle: state_law
     start_months: 4
+    closes_routes: false
+    slows_rate: true
+    algorithmic_progress: true
+    delay_estimate: 6to12
+    safety_carveout: narrow
+    riskier_training: false
+    burdens_unrelated: false
+    exit_style: abrupt
+    security_pairing: false
+    voluntary_now: false
 - key: ab1
   name: California AB 1 (ASSURE Act)
   row: states-ca-ab-1-assure-act-bauer-kahan
@@ -438,15 +569,19 @@ presets:
     who_decides: regulator
     release_gate: outside_review
     emergency_halt: regulator_order
-    penalties: civil
+    penalties: civil_large
     judicial_review: false
     time_limit_on_orders: false
     findings_required: false
     anti_capture: false
     resumption: stated
-    cost_attention: false
     vehicle: state_law
     start_months: 6
+    closes_routes: false
+    delay_estimate: unknown
+    safety_carveout: narrow
+    exit_style: abrupt
+    voluntary_now: false
 - key: safe_ai
   name: SAFE AI Act (federal discussion draft)
   row: congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy
@@ -454,7 +589,8 @@ presets:
     Discussion draft of Dec 2, 2026, not introduced. Notice of 15 to 30 days before a new model is first
     used for automated AI research (shown as a 30-day wait); emergency orders lapse after 72 hours unless
     a court extends them; the regime sunsets after 10 years. Growth-rate and human-oversight limits are
-    powers the regulator may use, not set in the text, so they are left off here.
+    powers the regulator may use, not set in the text, so they are left off here. Penalty level approximated
+    as small civil fines; check the draft.
   sources:
   - https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
   values:
@@ -476,23 +612,29 @@ presets:
     who_decides: regulator
     release_gate: notice
     emergency_halt: regulator_order
-    penalties: civil
+    penalties: civil_small
     judicial_review: true
     time_limit_on_orders: true
     findings_required: true
     sunset: 10
     anti_capture: true
     resumption: stated
-    cost_attention: true
     vehicle: federal_law
     start_months: 18
+    closes_routes: true
+    delay_estimate: unknown
+    safety_carveout: narrow
+    exit_style: abrupt
+    security_pairing: true
+    voluntary_now: false
 - key: aifp_reallocation
   name: AI Futures Project, compute reallocation
   row: proposals-ai-futures-project-larsen-dean-pacing-ai-via-com
   note: >-
     Larsen & Dean (Nov 18, 2026): capabilities computing power capped at 15% from January 2027, verified
     through compute-allocation disclosures checked by outside auditors; voluntary at first among the top
-    US companies.
+    US companies. The authors estimate a 15% cap from January 2027 "would delay the intelligence explosion
+    by a year".
   sources:
   - https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation
   values:
@@ -509,16 +651,23 @@ presets:
     emergency_halt: none
     penalties: none
     resumption: none
-    cost_attention: false
     vehicle: voluntary_coalition
     start_months: 1
+    closes_routes: false
+    slows_rate: true
+    algorithmic_progress: true
+    delay_estimate: 6to12
+    safety_carveout: narrow
+    exit_style: gradual
+    voluntary_now: true
 - key: amodei_wait
   name: Amodei's statutory waiting period (Part 2)
   row: labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
   note: >-
     Dario Amodei, "We Must Pace the Frontier, Part 2" (Nov 30, 2026): a "waiting period", "perhaps 60
     to 90 days initially", which a qualified agency could increase, as part of federal legislation. Other
-    details are not specified; this preset sets only the wait and the agency.
+    details are not specified; this preset sets only the wait and the agency. Expected delay follows Lifland
+    and Gould & Bostock: a 60–90 day wait delays the key milestones by roughly 2 to 5 months.
   sources:
   - https://darioamodei.com/post/we-must-pace-the-frontier-part-2
   values:
@@ -530,5 +679,9 @@ presets:
     gap_allows_customers: true
     who_decides: regulator
     vehicle: federal_law
-    penalties: civil
+    penalties: civil_small
     start_months: 6
+    delay_estimate: 1to6
+    safety_carveout: narrow
+    exit_style: persistent
+    voluntary_now: false

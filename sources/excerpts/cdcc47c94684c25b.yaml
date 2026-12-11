@@ -77,5 +77,24 @@ quotes:
     to go in, conduct some interviews, inspect some logs, and cross-check their findings. assuming good
     process transparency , the public and other agi companies would very likely believe the claims verified
     by the third party. also, proce
+  "Q2 2027: a company stops a frontier training run for three weeks because of a warning shot": >-
+    anies participating and employee-level access, publicly reporting the percentage of compute they spend
+    on capabilities and safety over the last year. q2 2027: a company stops a frontier training run for
+    three weeks because of a warning shot where a model tried to majorly sabotage the company. a third
+    party verifies that the training run and other similarly-sized training runs have actual
+  ? >-
+    all frontier AGI companies in the US agree to (or are forced to) enter a pause on further capabilities
+    progress or strict compute cap regime
+  : >-
+    itating a setup where every frontier agi company in the us regularly (e.g. every two weeks) reports
+    the most important rsi-relevant metrics. q4 2027: all frontier agi companies in the us agree to (or
+    are forced to) enter a pause on further capabilities progress or strict compute cap regime (e.g. where
+    they can spend only 10% of compute on capabilities). their adherence is verified by a third party
+    (or a government body that substantiall
+  "third parties could help verify that companies are actually investing in safety during slowdowns": ' unproductive,
+    but i expect that we''re at a point where companies could use breathing room to conduct large projects
+    to make their systems safer, and third parties could help verify that companies are actually investing
+    in safety during slowdowns. concrete recommendations for third-party assessments concretely, the following
+    kinds of third-party assessments seem most valuable for setting up th'
 fetched: '2026-12-11'
-fetched_by: script
+fetched_by: script or saved copy

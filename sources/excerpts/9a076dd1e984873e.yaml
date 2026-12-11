@@ -75,5 +75,49 @@ quotes:
     \ and comparison across covered developers and reporting periods. (4) publication of summaries.--the\
     \ director shall make each summary submitted under subsection (a)(3)(g)(iv) available to the public\
     \ not later than "
+  ? >-
+    Beginning on the later of the date that is 180 days after the date of enactment of this Act or the
+    date on which the Director publishes the criteria and procedures required under subsection (e)
+  : >-
+    limitation, or condition described in paragraph (1) constitutes a violation of this act. sec. 9. pre-deployment
+    evaluation. (a) required evaluation.--beginning on the later of the date that is 180 days after the
+    date of enactment of this act or the date on which the director publishes the criteria and procedures
+    required under subsection (e), a covered developer may not deploy an artificial intelligence model
+    until an independent evaluation of the artificial intelligence model has been co
+  ? >-
+    The Director may at any time narrow or rescind an order under this section and shall promptly do so
+    upon determining, on the basis of material new information, that a requirement of the order no longer
+    satisfies the applicable findings
+  : >-
+    ny of the persons described in paragraphs (1), (2), and (3) in any activity restricted by the order.
+    (e) narrowing and rescission.-- (1) in general.--the director may at any time narrow or rescind an
+    order under this section and shall promptly do so upon determining, on the basis of material new information,
+    that a requirement of the order no longer satisfies the applicable findings under subsection (a)(1)
+    for a corrective action order under subsection (a) or under subsection (b)(1) for an emergency order
+    under subsection (b). (2
+  "halt or limit training, testing, internal use, or deployment of an artificial intelligence model": ' developer.
+    (c) permissible directives.--in exercising the authority granted under subsection (b), the director
+    may issue an emergency order to-- (1) halt or limit training, testing, internal use, or deployment
+    of an artificial intelligence model; (2) require isolation or containment of an artificial intelligence
+    model; (3) remove network, tool, credential, or external-system access for an art'
+  "regardless of whether those artificial intelligence models have been deployed to third parties": "of\
+    \ artificial intelligence models, including use for automated artificial intelligence research and\
+    \ development and other internal business purposes, regardless of whether those artificial intelligence\
+    \ models have been deployed to third parties. (3) resident monitoring team.-- (a) in general.--except\
+    \ as provided in subparagraph (b), each assigned monitor shall maintain a resident monitoring "
+  shall be subject to a civil penalty of not more than $1,000,000 per violation: >-
+    bpoena. (c) civil penalties.-- (1) in general.--any person that violates this act, a rule promulgated
+    under this act, or a lawful order of the office shall be subject to a civil penalty of not more than
+    $1,000,000 per violation, which the attorney general may recover in a civil action in an appropriate
+    united states district court. (2) continuing violations.--for a continuin
+  ? >-
+    training and testing-environment security, including protections against exfiltration of model weights
+    and controls on access to external systems
+  : >-
+    subsection (a) shall address, at a minimum-- (1) assessment and mitigation of risks of severe harm;
+    (2) model weight and infrastructure security; (3) training and testing-environment security, including
+    protections against exfiltration of model weights and controls on access to external systems; (4)
+    model-to-model communications; (5) agentic and autonomous behavior, including automated artificial
+    intelligence research and development; (6) de
 fetched: '2026-12-11'
-fetched_by: script
+fetched_by: script or saved copy

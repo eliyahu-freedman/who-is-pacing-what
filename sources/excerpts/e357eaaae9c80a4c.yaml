@@ -38,5 +38,54 @@ quotes:
     process to avoid arbitrary, secretive judgement calls. included in this testing and auditing should
     be red teaming (that is, strong adversarial testing) of companies' protection of model weights and
     algor
+  ? >-
+    All frontier AI companies should be required to grant roughly employee-like access to embedded evaluators
+    who can independently assess whether the company’s safety practices and risk controls are adequate
+  : >-
+    otection of model weights and algorithmic secrets, since theft of these poses national security risks.
+    embedded evaluators with employee-like access. all frontier ai companies should be required to grant
+    roughly employee-like access to embedded evaluators who can independently assess whether the company's
+    safety practices and risk controls are adequate, and verify that they operate as described. without
+    this measure, it is difficult for the public to trust what ai companies say about their safety. e
+  "However, any such exceptions would need to be very narrowly scoped so that they cannot be gamed.": ' for
+    ai alignment, security, and safety testing, because these help to accelerate our defenses against
+    risks without accelerating model capabilities. however, any such exceptions would need to be very
+    narrowly scoped so that they cannot be gamed. . this waiting period would function as a control rod
+    that limits the speed of the ai automation loop and prevents it from accelerating out of contro'
+  ? >-
+    I think these rules should only apply to companies which are at, or at least relatively close to,
+    the frontier of AI capabilities.
+  : ' imminent risk. a few general points are worth making. first, i''ve used "frontier model" and "frontier
+    ai company" throughout the above list, because i think these rules should only apply to companies
+    which are at, or at least relatively close to, the frontier of ai capabilities. some worry that ai
+    regulation may hamper smaller companies. this has never been our intent; the ai regulation that we
+    have supported applies entirely'
+  ? >-
+    Included in this testing and auditing should be red teaming (that is, strong adversarial testing)
+    of companies’ protection of model weights and algorithmic secrets
+  : >-
+    risk to the public, although such decisions should be subject to a well-defined administrative process
+    to avoid arbitrary, secretive judgement calls. included in this testing and auditing should be red
+    teaming (that is, strong adversarial testing) of companies' protection of model weights and algorithmic
+    secrets, since theft of these poses national security risks. embedded evaluators with employee-like
+    access. all frontier ai companies should be required to g
+  ? >-
+    The government should have the ability to block both commercial model releases and internal frontier
+    training/deployments if they present an unacceptable risk to the public
+  : >-
+    y organizations they license. this would be aimed at risks related to biology, cybersecurity, loss
+    of control, and other key national security risks. the government should have the ability to block
+    both commercial model releases and internal frontier training/deployments if they present an unacceptable
+    risk to the public, although such decisions should be subject to a well-defined administrative process
+    to avoid arbitrary, secretive judgement calls. included in this t
+  ? >-
+    implement a set of capability thresholds and safety/security requirements, and block the training
+    or deployment of models which don’t meet these requirements
+  : >-
+    ely slowing the development of models that may or may not be safe. to implement (b), legislation could
+    direct a qualified agency (such as caissi ) to implement a set of capability thresholds and safety/security
+    requirements, and block the training or deployment of models which don't meet these requirements.
+    this process could be an extension of the testing and auditing process described in point 2, with
+    the new element being that models can be blocked f
 fetched: '2026-12-11'
-fetched_by: script
+fetched_by: script or saved copy

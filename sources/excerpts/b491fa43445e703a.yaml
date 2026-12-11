@@ -54,5 +54,29 @@ quotes:
     \ law and centuries of precedent, drawing on our recent research : build a frontier ai mutual insurance\
     \ company to hold the risk. owned by the frontier ai companies it covers, this mutual would develop\
     \ and enforce "
+  "If severe risks are discovered and not promptly remediated, coverage is suspended or the member is expelled": >-
+    sting period is complete and a minimum safety threshold is met. if elevated risks are discovered,
+    premiums increase and remediations are recommended. if severe risks are discovered and not promptly
+    remediated, coverage is suspended or the member is expelled, and authorities are notified in accordance
+    with recent state laws . this is not a fantasy but the default outcome for a mutual insurer with billions
+  "The mutual form enables audits and hands-on risk management, but these are costly and high-friction.": >-
+    ts. openai and anthropic already ran a pilot for evaluating each other's models ; a mutual would formalize
+    that exercise through a dedicated vehicle. the mutual form enables audits and hands-on risk management,
+    but these are costly and high-friction. would a frontier ai mutual bother with these? why wouldn't
+    it just risk-price premiums and call it a day? rigor: underwriting novel catastrophic risk
+  "The mutual would begin with frontier AI companies but could later extend coverage to smaller players": >-
+    re. mutualization thus pairs well with laws requiring public incident reporting as well as clarifications
+    of liability , but does not depend on them. the mutual would begin with frontier ai companies but
+    could later extend coverage to smaller players, for whom the risk transfer is actually material. the
+    balance sheets of bigger companies would help manage smaller companies' risk , encouraging comp
+  ? >-
+    these audits and evaluations are selected, contracted, and paid for by AIMIL. However, they are conducted
+    by qualified third parties such as Accenture or METR
+  : >-
+    standards, against which members are audited and new ai models evaluated. to ensure members can't
+    shop for their referees and incentives are aligned, these audits and evaluations are selected, contracted,
+    and paid for by aimil. however, they are conducted by qualified third parties such as accenture or
+    metr : aimil creates a market for third-party assurance . members cannot deploy new models until a
+    minimum testing period is complete and a minimum safety
 fetched: '2026-12-11'
-fetched_by: script
+fetched_by: script or saved copy

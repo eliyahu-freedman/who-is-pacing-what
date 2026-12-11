@@ -48,5 +48,27 @@ quotes:
     frontier, part 2, he proposes a concrete mechanism: waiting 60 to 90 days before using a new frontier
     model for internal r&d. we model this using the ai futures project's latest takeoff model, and find
     that a 60-day wait delays superintelligence by about four months (126 day
+  "A 60–90 day waiting period delays superhuman AI researcher by 52-70 days and top-expert-dominating AI by 101-136 days.": "nating\
+    \ ai. results a 60-day wait delays asi by 126 days. using the lag variant, we plot the median delay\
+    \ to each milestone from a 14- and 60-day lag. a 60-90 day waiting period delays superhuman ai researcher\
+    \ by 52-70 days and top-expert-dominating ai by 101-136 days. this roughly matches eli's recent post\
+    \ (2 months and 3.5-5 months). figure 2 . median delay from a 14-day and 60-day lag, by milestone,\
+    \ with the two "
+  Anthropic has adopted a shorter version for itself: >-
+    y - during which a frontier ai model with significantly greater capabilities cannot be used to enhance
+    the capabilities of future frontier ai models. anthropic has adopted a shorter version for itself:
+    for the first 14 days after training each model that advances the frontier of capabilities, we will
+    not apply that model to research aimed at improv
+  "This is because research carries on with the best already-deployed model, which is only slightly behind.": "ect's\
+    \ most recent takeoff model, a 60-day wait delays superintelligence by about four months (126 days)\
+    \ , and a 14-day wait by a month (37 days). [1] this is because research carries on with the best\
+    \ already-deployed model, which is only slightly behind. introduction in we must pace the frontier,\
+    \ dario argues that if \"pacing bought us even an extra year or two\" before critical capabilities,\
+    \ \"we could "
+  "We think that Anthropic, and any frontier AI company adopting a similar approach, should publish:": " that\
+    \ would trigger a wait. he says that they \"may increase the number of days over time\" and \"will\
+    \ publish updates as we adjust the waiting period\". we think that anthropic, and any frontier ai\
+    \ company adopting a similar approach, should publish: the schedule, in advance. the capability thresholds\
+    \ at which they plan to lengthen waiting periods, and by how much, accepting that the schedule may "
 fetched: '2026-12-11'
-fetched_by: script
+fetched_by: script or saved copy

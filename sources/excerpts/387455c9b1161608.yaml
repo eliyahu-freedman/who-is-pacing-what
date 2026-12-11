@@ -55,5 +55,51 @@ quotes:
     \ safeguard once a model crosses a specific capability line, failing to do so once that line is crossed\
     \ is an enforceable violation, not merely a broken promise. 3. incident response. a tiered reporting\
     \ duty applies: 24 hours for a loss-of-control incident, 72 hours for any other "
+  ? >-
+    A large in-state data center must also verify large customers against an objective capacity threshold
+    and flag anomalous usage patterns
+  : "r must demonstrate a working shutdown capability for a model already involved in a loss-of-control\
+    \ incident before continuing to run it autonomously. a large in-state data center must also verify\
+    \ large customers against an objective capacity threshold and flag anomalous usage patterns, with\
+    \ liability tied to what the provider actually knew rather than what it should have guessed about\
+    \ a customer's intent. 4. consequences. standard "
+  ? >-
+    Standard civil penalties apply to compliance failures generally; a steeper, culpability-graduated
+    penalty applies to a loss-of-control-related reporting or remediation failure.
+  : ' patterns, with liability tied to what the provider actually knew rather than what it should have
+    guessed about a customer''s intent. 4. consequences. standard civil penalties apply to compliance
+    failures generally; a steeper, culpability-graduated penalty applies to a loss-of-control-related
+    reporting or remediation failure. the state may recover, on a strict-liability basis, whatever it
+    costs to respond to a critical safety incident. the attorney general may also bring a'
+  ? >-
+    State-approved independent auditors may examine a large developer's risk-assessment methodology and
+    results for three risk categories
+  : >-
+    j 30 days before beginning a training run expected to produce a frontier model. 2. verification of,
+    and accountability for, a developer's own claims. state-approved independent auditors may examine
+    a large developer's risk-assessment methodology and results for three risk categories: autonomous
+    loss of control, autonomous replication, and autonomous cyber-offense, using evaluation methods designed
+    to catch a model that behaves di
+  ? >-
+    This bill matches California's definitions exactly: a frontier model is one trained using more than
+    10²⁶ floating-point operations
+  : >-
+    ral-purpose ai models presenting systemic risk. this bill is built to sit alongside all three rather
+    than depart from them without reason. thresholds this bill matches california's definitions exactly:
+    a frontier model is one trained using more than 1026 floating-point operations, and a "large" frontier
+    developer is one with more than $500 million in annual revenue, so a developer already tracking california
+    compliance faces n
+  "it holds a developer to what it already tells the public rather than imposing a new technical standard": >-
+    representation, enforceable as a deceptive trade practice if the developer fails to follow its own
+    published protocol. no jurisdiction has done this; it holds a developer to what it already tells the
+    public rather than imposing a new technical standard. 2. cost recovery and parens patriae damages.
+    the state can recover its own incident-response costs on a strict-liability basis, and the attorney
+    gen
+  "with liability tied to what the provider actually knew rather than what it should have guessed about a customer's intent": >-
+    utonomously. a large in-state data center must also verify large customers against an objective capacity
+    threshold and flag anomalous usage patterns, with liability tied to what the provider actually knew
+    rather than what it should have guessed about a customer's intent. 4. consequences. standard civil
+    penalties apply to compliance failures generally; a steeper, culpability-graduated penalty applies
+    to a loss-of-cont
 fetched: '2026-12-11'
-fetched_by: script
+fetched_by: script or saved copy

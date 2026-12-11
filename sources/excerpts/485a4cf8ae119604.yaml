@@ -56,5 +56,40 @@ quotes:
     \ easily make a shared dataset for evaluating all frontier ai companies. items 2 and 4 (detachment\
     \ from actionable evaluations, and unknown floor) are problems for when we should apply this as a\
     \ method to slow down. these "
+  "This proposal incurs significant overhang unless we also limit algorithmic progress.": >-
+    me weird ways? or if the company trains on some datasets that cause the model to have worse perplexity
+    in a way that's hard to undo with elicitation? this proposal incurs significant overhang unless we
+    also limit algorithmic progress. 2 in the absence of algorithmic limitations, ai companies have an
+    incentive to keep making algorithmic progress, so we incur algorithmic progress tha
+  ? >-
+    that developers are committed to not crossing until our ability to understand and monitor AI behavior
+    achieves a certain concrete milestone
+  : >-
+    ch shows remarkable acceleration over the past year or so. jakub proposes establishing "...common
+    limits, based on perplexity and other measurements, that developers are committed to not crossing
+    until our ability to understand and monitor ai behavior achieves a certain concrete milestone...".
+    slowing down/pacing fundamental capabilities advances is extremely necessary and urgent, for many
+    reasons (see our recent timelines update ). he
+  "we think it would be helpful if frontier AI companies adopted a standard with limitations on pre-training performance": ' add
+    limitations on non-pre-training capabilities progress. so, all things considered, we''re currently
+    positive on this proposal even just as stated: we think it would be helpful if frontier ai companies
+    adopted a standard with limitations on pre-training performance, if adjudicated by a reasonable third
+    party (jakub''s post doesn''t specify an adjudicator). we would be much more in favor of this proposal
+    if it also'
+  ? >-
+    what if the company starts training for an objective other than next-token prediction (e.g., multi-token
+    prediction, masked prediction), or what if the company changes their tokenizer in some weird ways?
+  : "ther perplexity is being \"gamed\". however, it's also possible that it's genuinely quite unclear\
+    \ what counts as \"gaming\" the definition. for instance, what if the company starts training for\
+    \ an objective other than next-token prediction (e.g., multi-token prediction, masked prediction),\
+    \ or what if the company changes their tokenizer in some weird ways? or if the company trains on some\
+    \ datasets that cause the model to have worse perplexity in a way that's hard to undo with elicitation?\
+    \ this proposal "
+  "Perplexity is gameable. It is less gameable than “we’ll write a viable safety case” because it involves a concrete metric.": >-
+    ounting for advances outside of pretraining, and (4) unknown floor. we'll now list some additional
+    challenges. additional challenges we find worrying perplexity is gameable. it is less gameable than
+    "we'll write a viable safety case" because it involves a concrete metric. however, it is surely possible
+    to build extremely capable models without using the letter "z"; and a model that never outputs z will
+    have infinite pe
 fetched: '2026-12-11'
-fetched_by: script
+fetched_by: script or saved copy

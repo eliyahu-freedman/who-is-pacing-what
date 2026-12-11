@@ -57,5 +57,26 @@ quotes:
     thereof, or models which pass specified thresholds on covered capabilities such as automated ai r&d
     or cbrn uplift). jurisdiction should also cover u.s. persons developing frontier ai abroad, and foreign
     developers operating in the u.s., and federal agencies and c
+  "DOJ to seek civil penalties and injunctions and prosecute willful violations that Congress makes criminal offenses.": >-
+    s, investigate violations, and order corrective action. authorize caissi and nsa to conduct technical
+    evaluations and assess supporting evidence, and doj to seek civil penalties and injunctions and prosecute
+    willful violations that congress makes criminal offenses. enable near-term coordination on dangerous
+    ai development: reauthorize the defense production act (dpa) and establish appropriate narrow antitrust
+    ex
+  ? >-
+    Require frontier AI developers to provide CAISSI, NSA, or accredited third-party evaluators with employee-level
+    access to high-risk AI systems.
+  : >-
+    dence behind ai risks, including through classified briefings where appropriate. evaluate high-risk
+    ai systems before and during internal deployment: require frontier ai developers to provide caissi,
+    nsa, or accredited third-party evaluators with employee-level access to high-risk ai systems. evaluations
+    should assess capabilities that could threaten national security or significantly accelerate ai development
+    without appropriate safety gu
+  "based on thresholds that specify the most powerful models (such as those trained on ≥ 10²⁵ FLOP or derivatives thereof,": ' and
+    deployment can be adequately managed. covered activities should include new training runs, evaluations,
+    and internal use of automated r&d agents based on thresholds that specify the most powerful models
+    (such as those trained on ≥ 1025 flop or derivatives thereof, or models which pass specified thresholds
+    on covered capabilities such as automated ai r&d or cbrn uplift). jurisdiction should also cover u.s.
+    perso'
 fetched: '2026-12-11'
-fetched_by: script
+fetched_by: script or saved copy
