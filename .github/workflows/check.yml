@@ -5,6 +5,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -28,4 +29,7 @@ jobs:
         # anything with errors, deletions or edits to content/ (exit 1 or 2 above).
         if: startsWith(github.head_ref, 'daily/') && github.event.pull_request.head.repo.full_name == github.repository
         env: { GH_TOKEN: "${{ github.token }}" }
-        run: gh pr merge ${{ github.event.pull_request.number }} --squash --delete-branch
+        run: |
+          gh pr merge ${{ github.event.pull_request.number }} --squash --delete-branch
+          # merges made with the workflow token don't fire push events, so start the deploy here
+          gh workflow run pages.yml --ref main -R ${{ github.repository }}

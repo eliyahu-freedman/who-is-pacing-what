@@ -2,10 +2,6 @@ name: pages
 on:
   push:
     branches: [main]
-  workflow_run:
-    # merges made by the check workflow don't trigger push events, so also deploy after it
-    workflows: [check]
-    types: [completed]
   workflow_dispatch:
 permissions:
   contents: read
