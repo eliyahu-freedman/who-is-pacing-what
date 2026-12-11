@@ -23,7 +23,7 @@ import requests
 import yaml
 
 sys.path.insert(0, str(Path(__file__).parent))
-from lib import excerpt_path, html_to_text, norm  # noqa: E402
+from lib import dump, excerpt_path, html_to_text, norm  # noqa: E402
 
 UA = "who-is-pacing-what source checker (+https://github.com/eliyahu-freedman/who-is-pacing-what)"
 CONTEXT = 150
@@ -92,7 +92,7 @@ def main():
         else:
             rec["quotes"][q] = ex
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(yaml.safe_dump(rec, allow_unicode=True, sort_keys=False, width=100))
+    out.write_text(dump(rec))
     for q in a.quotes:
         print(("MISSING  " if q in missing else "found    ") + q[:100])
     print(f"excerpt file: {out.relative_to(Path.cwd()) if out.is_relative_to(Path.cwd()) else out}")

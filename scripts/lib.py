@@ -73,12 +73,22 @@ class _Dumper(yaml.SafeDumper):
     pass
 
 
+def _roundtrips(s, style):
+    class D(yaml.SafeDumper):
+        pass
+    D.add_representer(str, lambda d, x: d.represent_scalar("tag:yaml.org,2002:str", x, style=style))
+    try:
+        return yaml.safe_load(yaml.dump({"k": s}, Dumper=D, width=100, allow_unicode=True))["k"] == s
+    except yaml.YAMLError:
+        return False
+
+
 def _str(d, s):
-    if "\n" in s:
-        return d.represent_scalar("tag:yaml.org,2002:str", s, style="|")
-    if len(s) > 80:
-        return d.represent_scalar("tag:yaml.org,2002:str", s, style=">")
-    return d.represent_scalar("tag:yaml.org,2002:str", s)
+    """Readable block styles only when they reload to the identical string (stable output)."""
+    style = "|" if "\n" in s else (">" if len(s) > 80 else None)
+    if style and not _roundtrips(s, style):
+        style = None
+    return d.represent_scalar("tag:yaml.org,2002:str", s, style=style)
 
 
 _Dumper.add_representer(str, _str)
