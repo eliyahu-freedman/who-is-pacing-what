@@ -257,12 +257,13 @@ rows:
 - id: src-states-alabama-ag-subpoena-to-openai-2026-08-24
   measure: 'Alabama AG: subpoena to OpenAI (2026-08-24)'
   source: >-
-    [S] [CNN (via KEYT/CNN Newsource)](https://keyt.com/news/money-and-business/cnn-business-consumer/2026/08/24/openai-subpoenaed-by-alabama-attorney-general-over-hugging-face-hack/);
-    [S] CNN (did not load)
-  check: Added Nov 24
+    [P] [Alabama AG](https://www.alabamaag.gov/wp-content/uploads/2026/08/2026.8.21-Attorney-General-Marshall-Launches-Investigation-Into-OpenAI-and-Sam-Altman-for-Massive-Artificial-Intelligence-Data-Breach.pdf);
+    [S] [CNN (via KEYT/CNN Newsource)](https://keyt.com/news/money-and-business/cnn-business-consumer/2026/08/24/openai-subpoenaed-by-alabama-attorney-general-over-hugging-face-hack/)
+  check: Updated Dec 11
   notes: >-
-    Facts from search snippets only. Unconfirmed. Dec 6: the preservation letter is the Aug 3 Iowa-led
-    15-AG letter (see Dec 6 row); the row now covers the subpoena only.
+    Dec 11: AG release dated Aug 24, 2026 (file name says 2026.8.21) announces the subpoena under the
+    Deceptive Trade Practices Act; subpoena PDF also posted on alabamaag.gov. Dec 6: the preservation
+    letter is the Aug 3 Iowa-led 15-AG letter (see Dec 6 row); the row covers the subpoena only.
   for:
   - states-aug-24-2026-alabama-ag-marshall
 - id: src-states-ma-bill-number-and-status-update
@@ -484,3 +485,46 @@ rows:
     SB 315 found. NY S10642 still shows only Jun 4 actions.
   for:
   - states-oct-14-2026-eight-ags-az-ar-id-ia-ks-mt-ne-wv
+- id: src-states-ca-ab-1-assure-act-2026-12-07
+  measure: 'CA: AB 1, ASSURE Act (Bauer-Kahan) (2026-12-07)'
+  source: >-
+    [P] [Asm. Bauer-Kahan](https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act)
+  check: Added Dec 11
+  notes: >-
+    Author's bill page with section-by-section explainer. Frontier model: >10^25 FLOP or a dangerous capability;
+    large frontier developer: >$100M/yr frontier R&D. Evaluator findings cannot block release on their
+    own; corrective orders rest with OES. Property-damage threshold left blank. Bill text on leginfo not
+    opened.
+  for:
+  - states-ca-ab-1-assure-act-bauer-kahan
+- id: src-states-ca-keeping-human-control-of-ai-act-2026-12-07
+  measure: 'CA: Keeping Human Control of AI Act (Becker) (2026-12-07)'
+  source: >-
+    [P] [Sen. Becker](https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure);
+    [S] [SF Standard](https://sfstandard.com/2026/12/07/california-wants-put-speed-limit-ai-builds-smarter-versions-itself/)
+  check: Added Dec 11
+  notes: >-
+    Sponsors: AG Bonta, Encode AI, Secure AI Project. CalOES interventions subject to regulatory findings
+    and rescinded when conditions end. Follows Becker's Oct 20 Frontier AI Safety Act announcement (safety
+    compute share). Bill number not on the release or leginfo (not opened).
+  for:
+  - states-ca-keeping-human-control-of-ai-act-becker
+- id: src-states-me-ld-307-veto-sustained-2026-04-29
+  measure: 'ME: LD 307 veto sustained (2026-04-29)'
+  source: >-
+    [P] [Maine Legislature](https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280096138)
+  check: Updated Dec 11
+  notes: >-
+    House roll call 828: 72–65, short of two-thirds; veto sustained, bill dead. Veto date (Apr 24) still
+    from the earlier secondary source.
+  for:
+  - states-me-ld-307-data-center-moratorium
+- id: src-states-tx-ercot-batch-zero-report-2026-12-10
+  measure: 'TX: ERCOT Batch Zero eligibility verification report (2026-12-10)'
+  source: '[P] [ERCOT](https://www.ercot.com/news/release/12102026-ercot-publishes-data)'
+  check: Updated Dec 11
+  notes: >-
+    Also published the Data Center State and Community Impact Report. Release does not say whether the
+    Aug 3 hold on new energizations of 75 MW+ loads has ended.
+  for:
+  - states-aug-3-nov-13-2026
