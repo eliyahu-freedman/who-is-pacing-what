@@ -8536,6 +8536,13 @@
          "label": "MIRI TGT",
          "check": "Corrected",
          "note": "~100-day/1% figure is in 'On TEEs for Privacy-Preserving Monitoring' (18 Jun 2026) authored by 'Gloria Z'; no 'Rahman & Tajdari' found. Cankaya MIRI working paper on low-trust compute verification exists."
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/ME4RoyodYFminxmDk/recent-work-on-ai-workload-verification-and-how-it-differs",
+         "tier": "P",
+         "label": "LessWrong",
+         "check": "Added Dec 6",
+         "note": "Author “David”. Inline network certifier replaces passive taps; ZK proofs replacing recomputation are maturing “faster than expected”. Added to Cluster monitoring row."
         }
        ],
        "title": "Cluster monitoring",
@@ -13168,7 +13175,10 @@
      "measure": "LessWrong, “Recent work on AI workload verification & how it differs from Plan A” (2026-12-01) (update)",
      "source": "[P] [LessWrong](https://www.lesswrong.com/posts/ME4RoyodYFminxmDk/recent-work-on-ai-workload-verification-and-how-it-differs)",
      "check": "Added Dec 6",
-     "notes": "Author “David”. Inline network certifier replaces passive taps; ZK proofs replacing recomputation are maturing “faster than expected”. Added to Cluster monitoring row."
+     "notes": "Author “David”. Inline network certifier replaces passive taps; ZK proofs replacing recomputation are maturing “faster than expected”. Added to Cluster monitoring row.",
+     "for": [
+      "verification-cluster-monitoring"
+     ]
     },
     {
      "id": "src-verification-lui-lesswrong-2026-12-01",

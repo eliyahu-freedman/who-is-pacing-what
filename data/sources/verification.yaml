@@ -255,6 +255,8 @@ rows:
   notes: >-
     Author “David”. Inline network certifier replaces passive taps; ZK proofs replacing recomputation
     are maturing “faster than expected”. Added to Cluster monitoring row.
+  for:
+  - verification-cluster-monitoring
 - id: src-verification-lui-lesswrong-2026-12-01
   measure: Lui, LessWrong (2026-12-01)
   source: '[P] LessWrong'
