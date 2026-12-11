@@ -99,6 +99,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    A California bill that would limit how much computing power the largest AI companies can spend on
+    building more capable AI, and delay using new models to build the next ones.
+  kind: State bill
 - row: states-ca-ab-1-assure-act-bauer-kahan
   primary_url: >-
     https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB1
@@ -202,6 +206,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    A California bill that would place state-assigned evaluators inside large AI companies; a model cannot
+    be used or released until the evaluator reports.
+  kind: State bill
 - row: congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy
   primary_url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
   scores:
@@ -300,6 +308,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    A draft federal law: the most advanced AI models would follow binding safety rules, with government
+    examiners inside the companies and the power to order a halt.
+  kind: Draft federal bill
 - row: states-nm-frontier-ai-safety-and-accountability-act-ag
   primary_url: >-
     https://www.kob.com/wp-content/uploads/2026/10/Frontier_AI_Safety_Act_Summary.pdf
@@ -399,6 +411,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    A planned New Mexico law: 30 days' notice before training the most advanced AI, state-approved auditors
+    and fast incident reports.
+  kind: State bill
 - row: states-ny-s10731-raise-ii-gounardes-fahy
   primary_url: https://www.nysenate.gov/legislation/bills/2025/S10731
   scores:
@@ -494,6 +510,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    A New York bill that would add independent audits and let the state cap the computing power companies
+    spend on AI that improves AI.
+  kind: State bill
 - row: congress-monitor-act-s-5856-schiff
   primary_url: https://www.govinfo.gov/content/pkg/BILLS-119s5856is/html/BILLS-119s5856is.htm
   scores:
@@ -592,6 +612,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    A federal bill requiring government approval before the most advanced AI models are released, with
+    licensed monitors placed inside each AI company.
+  kind: Federal bill
 - row: congress-compute-cap-bill-reps-elect-wiener-rutinel
   primary_url: ''
   scores:
@@ -677,6 +701,9 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    A planned federal bill to cap the computing power used to build and train AI; no text yet.
+  kind: Announced federal bill
 - row: congress-aegis-act-leaked-anthropic-draft
   primary_url: ''
   scores:
@@ -785,6 +812,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    A leaked draft law, tied to Anthropic, that would let a court suspend an AI model posing imminent
+    risk of mass harm.
+  kind: Draft federal bill
 - row: congress-human-control-over-ai-act-khanna
   primary_url: ''
   scores:
@@ -867,6 +898,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    A planned federal bill that would ban AI that improves itself or changes its own goals until a new
+    agency licenses it.
+  kind: Announced federal bill
 - row: congress-ban-artificial-superintelligence-act-h-r-10538-s
   primary_url: >-
     https://www.govinfo.gov/content/pkg/BILLS-119hr10538ih/html/BILLS-119hr10538ih.htm
@@ -973,6 +1008,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    A federal bill to ban building AI smarter than humans, pausing the largest systems until a new department
+    and its rules are in place.
+  kind: Federal bill
 - row: congress-one-month-safety-stand-down-whitesides
   primary_url: https://repwhitesides.substack.com/p/to-prevent-an-ai-catastrophe-take
   scores:
@@ -1047,6 +1086,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    A congressman's call for the five leading AI companies to pause their next big training runs together
+    for 30 days.
+  kind: Call by a member of Congress
 - row: congress-frontier-act-h-r-9925-obernolte-trahan
   primary_url: https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/html/BILLS-119hr9925ih.htm
   scores:
@@ -1137,6 +1180,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    A federal bill letting the Commerce Secretary suspend the development or use of an AI model that poses
+    an imminent catastrophic risk, with outside audits and incident reports.
+  kind: Federal bill
 - row: congress-ai-kill-switch-act-h-r-9917-lieu-moran
   primary_url: https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm
   scores:
@@ -1225,6 +1272,8 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: A federal bill requiring a way to shut down dangerous AI systems quickly.
+  kind: Federal bill
 - row: congress-ai-emergency-button-act-s-5417-h-r-10567-kennedy
   primary_url: https://www.govinfo.gov/content/pkg/BILLS-119s5417is/html/BILLS-119s5417is.htm
   scores:
@@ -1303,6 +1352,8 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: A federal bill requiring an emergency shut-off for dangerous AI systems.
+  kind: Federal bill
 - row: congress-self-improving-ai-monitoring-act-h-r-10180-white
   primary_url: >-
     https://www.govinfo.gov/content/pkg/BILLS-119hr10180ih/html/BILLS-119hr10180ih.htm
@@ -1383,6 +1434,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    A federal bill asking the government's standards agency to track whether AI can do AI research by
+    itself.
+  kind: Federal bill
 - row: congress-collaboration-on-adversarial-threats-and-securit
   primary_url: https://www.govinfo.gov/content/pkg/BILLS-119hr9914ih/html/BILLS-119hr9914ih.htm
   scores:
@@ -1469,6 +1524,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    A federal bill that would let AI companies agree to delay or limit training together without breaking
+    antitrust law.
+  kind: Federal bill
 - row: proposals-gould-bostock-a-60-day-waiting-period-would-dela
   primary_url: >-
     https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days
@@ -1553,6 +1612,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    Estimates how much a waiting period before using new AI to build AI would delay superintelligence:
+    60 days of waiting buys about 126 days.
+  kind: Essay or blog post
 - row: proposals-dwarkesh-patel-anthropic-openai-should-release-t
   primary_url: https://www.dwarkesh.com/no-internal-external-gap
   scores:
@@ -1629,6 +1692,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    No AI model could be used to build its successor until the public has had access to it for at least
+    90 days.
+  kind: Essay or blog post
 - row: proposals-iaps-ensure-oversight-of-high-risk-ai-developmen
   primary_url: https://www.iaps.ai/research/ensure-oversight-of-high-risk-ai-development
   scores:
@@ -1710,6 +1777,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    A memo to Congress: a federal authority would approve the riskiest AI training and internal use in
+    advance, and could order temporary pauses.
+  kind: Research or policy proposal
 - row: proposals-ai-futures-project-larsen-dean-pacing-ai-via-com
   primary_url: https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation
   scores:
@@ -1787,6 +1858,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    AI companies would cap the computing power used to build more capable AI at 15% from 2027, moving
+    the rest to serving customers and safety.
+  kind: Research or policy proposal
 - row: proposals-ai-futures-project-lifland-verified-compute-allo
   primary_url: https://blog.aifutures.org/p/verified-compute-allocation-disclosures
   scores:
@@ -1856,6 +1931,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    AI companies would regularly disclose, with outside checks, how they split their computing power between
+    building AI, safety and serving customers.
+  kind: Research or policy proposal
 - row: proposals-arbel-goldstein-salib-instead-of-nationalizing-a
   primary_url: https://newsletter.ai-frontiers.org/p/instead-of-nationalizing-ai-give
   scores:
@@ -1929,6 +2008,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    Gives the government a legal right to halt AI development in a catastrophic emergency, overseen by
+    the courts, instead of taking over AI companies.
+  kind: Research paper or analysis
 - row: proposals-secure-ai-project-how-california-can-pace-the-fr
   primary_url: https://secureaiproject.org/california-policy/pacing-the-frontier/
   scores:
@@ -2011,6 +2094,9 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    A plan for California to set a maximum safe rate of AI progress, checked by independent organizations.
+  kind: Research or policy proposal
 - row: proposals-ai-futures-project-larsen-lifland-westover-analy
   primary_url: https://blog.aifutures.org/p/analysis-of-limiting-pre-training
   scores:
@@ -2085,6 +2171,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    An assessment of OpenAI's idea of shared limits on how well AI models predict text; it finds the idea
+    useful but weaker than other approaches.
+  kind: Research paper or analysis
 - row: proposals-ai-futures-project-how-to-pace-the-us-frontier
   primary_url: https://blog.aifutures.org/p/how-to-pace-the-us-frontier
   scores:
@@ -2180,6 +2270,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    Four ways the federal government could slow the most advanced AI: a temporary pause, limits on computing
+    power, a waiting period before AI helps build AI, or a cap on risk.
+  kind: Research or policy proposal
 - row: proposals-ai-futures-project-ai-2040-plan-a
   primary_url: https://www.ai-2040.com
   scores:
@@ -2259,6 +2353,9 @@
     needs_china: true
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    A scenario in which a US–China deal in 2029 makes AI research verifiable and slows it down.
+  kind: Research or policy proposal
 - row: proposals-miri-tgt-international-asi-agreement
   primary_url: https://arxiv.org/abs/2511.10783
   scores:
@@ -2351,6 +2448,10 @@
     needs_china: true
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    An international treaty that would strictly cap the computing power used to train AI, with inspections
+    to check compliance.
+  kind: Research or policy proposal
 - row: proposals-goldstein-salib-trade-throttling-for-pacing-lawf
   primary_url: >-
     https://www.lawfaremedia.org/article/how-to-make-an-ai-deal-with-china--trade-throttling-for-pacing
@@ -2430,6 +2531,10 @@
     needs_china: true
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    The US would ease limits on chip sales to China in exchange for China joining a ban on AI that automates
+    AI research.
+  kind: Research paper or analysis
 - row: proposals-finke-international-agreements-to-limit-frontier
   primary_url: https://arxiv.org/abs/2607.16224
   scores:
@@ -2508,6 +2613,10 @@
     needs_china: true
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    An international agreement to limit the most advanced AI, with clear rules for when and how the limits
+    would end.
+  kind: Research paper or analysis
 - row: proposals-pauseai-the-us-china-pause-button
   primary_url: https://pauseai.info/us-china-pause-button
   scores:
@@ -2588,6 +2697,9 @@
     needs_china: true
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    A global register of AI chips and limits on chip production, so that a US–China pause could be enforced.
+  kind: Research or policy proposal
 - row: proposals-jurkovic-we-urgently-need-to-practice-before-we
   primary_url: https://nikolajurkovic.substack.com/p/we-urgently-need-to-practice-before
   scores:
@@ -2669,6 +2781,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    Practice runs for a pause, first with outside checks, then across companies, then between the US and
+    China, starting in 2027.
+  kind: Essay or blog post
 - row: proposals-dario-amodei-we-must-pace-the-frontier
   primary_url: https://darioamodei.com/post/we-must-pace-the-frontier
   scores:
@@ -2760,6 +2876,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    Anthropic's CEO calls for US rules that slow the rate at which AI improves itself, and for an international
+    "speed limit".
+  kind: Company CEO essay
 - row: proposals-trout-kvist-dattani-bootstrapping-frontier-ai-go
   primary_url: >-
     https://www.lawfaremedia.org/article/bootstrapping-frontier-ai-governance-by-mutualizing-risk
@@ -2848,6 +2968,9 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    AI companies would form a shared insurer that sets safety standards and testing periods for its members.
+  kind: Research paper or analysis
 - row: proposals-govai-charnock-verifying-frontier-ai-pause-claim
   primary_url: >-
     https://www.governance.ai/analysis/verifying-frontier-ai-pause-claims-through-embedded-assessments
@@ -2937,6 +3060,9 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    Outside evaluators would work inside AI companies to verify that announced pauses really happen.
+  kind: Research or policy proposal
 - row: proposals-westover-sheffield-safety-case-based-pacing-is-n
   primary_url: https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the
   scores:
@@ -3012,6 +3138,10 @@
     needs_china: false
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    Argues against pacing based on companies' own safety arguments, and proposes simple stop-gaps such
+    as a 6-month wait before new models are used to build AI.
+  kind: Essay or blog post
 - row: proposals-li-gan-agreements-have-a-clock-arxiv-2611-04272
   primary_url: https://arxiv.org/abs/2611.04272
   scores:
@@ -3088,3 +3218,7 @@
     needs_china: true
   scored_by: Claude Opus 5.5
   scored_on: '2026-12-11'
+  plain_summary: >-
+    An economic model of how long a US–China agreement to hold back AI could last as computing power keeps
+    growing.
+  kind: Research paper or analysis

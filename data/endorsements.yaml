@@ -10,7 +10,7 @@
   url: >-
     https://techgov.intelligence.org/blog/new-report-an-international-agreement-to-prevent-the-premature-creation-of-artificial-superintelligence
   row: proposals-miri-tgt-international-asi-agreement
-- who: Sanders–Casar (Ban Artificial Superintelligence Act)
+- who: Sen. Sanders and Rep. Casar
   type: congress
   design: compute_cap
   stance: proposes
@@ -19,7 +19,8 @@
   url: >-
     https://www.govinfo.gov/content/pkg/BILLS-119hr10538ih/html/BILLS-119hr10538ih.htm
   row: congress-ban-artificial-superintelligence-act-h-r-10538-s
-- who: Wiener–Rutinel (Reps.-elect)
+  work: Ban Artificial Superintelligence Act
+- who: Reps.-elect Wiener and Rutinel
   type: congress
   design: compute_cap
   stance: proposes
@@ -28,7 +29,8 @@
   url: >-
     https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress
   row: congress-compute-cap-bill-reps-elect-wiener-rutinel
-- who: Wiener–Rutinel (Reps.-elect)
+  work: Compute-cap bill (announced)
+- who: Reps.-elect Wiener and Rutinel
   type: congress
   design: allocation
   stance: proposes
@@ -37,6 +39,7 @@
   url: >-
     https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress
   row: congress-compute-cap-bill-reps-elect-wiener-rutinel
+  work: Compute-cap bill (announced)
 - who: Corvino (Carnegie)
   type: writer
   design: compute_cap
@@ -45,6 +48,7 @@
   date: '2026-12-03'
   url: https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens
   row: proposals-corvino-carnegie-if-us-ai-slows-down-what-happen
+  work: “If US AI slows down, what happens?”
 - who: Corvino (Carnegie)
   type: writer
   design: allocation
@@ -53,6 +57,7 @@
   date: '2026-12-03'
   url: https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens
   row: proposals-corvino-carnegie-if-us-ai-slows-down-what-happen
+  work: “If US AI slows down, what happens?”
 - who: Corvino (Carnegie)
   type: writer
   design: deployment_gap
@@ -61,6 +66,7 @@
   date: '2026-12-03'
   url: https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens
   row: proposals-corvino-carnegie-if-us-ai-slows-down-what-happen
+  work: “If US AI slows down, what happens?”
 - who: Hardwired Pause working group (Fithian, Holliday et al.)
   type: research
   design: compute_cap
@@ -71,7 +77,7 @@
   date: '2026-10-09'
   url: https://hardwired-pause.ai/
   row: verification-hardware-throttles
-- who: AI Futures Project (Larsen & Dean)
+- who: AI Futures Project
   type: research
   design: allocation
   stance: proposes
@@ -80,7 +86,8 @@
   date: '2026-11-18'
   url: https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation
   row: proposals-ai-futures-project-larsen-dean-pacing-ai-via-com
-- who: AI Futures Project ("How to Pace the US Frontier")
+  work: “Pacing AI via Compute Reallocation” (Larsen & Dean)
+- who: AI Futures Project
   type: research
   design: allocation
   stance: proposes
@@ -88,7 +95,8 @@
   date: '2026-08-05'
   url: https://blog.aifutures.org/p/how-to-pace-the-us-frontier
   row: proposals-ai-futures-project-how-to-pace-the-us-frontier
-- who: AI Futures Project (Lifland, VCAD)
+  work: “How to Pace the US Frontier”
+- who: AI Futures Project
   type: research
   design: allocation
   stance: proposes
@@ -97,7 +105,8 @@
   date: '2026-11-10'
   url: https://blog.aifutures.org/p/verified-compute-allocation-disclosures
   row: proposals-ai-futures-project-lifland-verified-compute-allo
-- who: Westover & Sheffield (Redwood)
+  work: “Verified Compute Allocation Disclosures” (Lifland)
+- who: Westover & Sheffield
   type: research
   design: allocation
   stance: proposes
@@ -107,6 +116,8 @@
   date: '2026-11-17'
   url: https://blog.redwoodresearch.org/p/how-should-we-define-capabilities
   row: proposals-westover-sheffield-redwood-how-should-we-define
+  work: >-
+    “How should we define ‘capabilities activities’ for the purpose of pacing?” (Redwood)
 - who: Wildeford (The Power Law)
   type: writer
   design: allocation
@@ -145,7 +156,8 @@
   date: '2026-11-30'
   url: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
   row: labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
-- who: Dario Amodei (Part 2)
+  work: 14-day waiting period (announced in “We Must Pace the Frontier, Part 2”)
+- who: Anthropic
   type: lab
   design: deployment_gap
   stance: proposes
@@ -155,7 +167,8 @@
   date: '2026-11-30'
   url: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
   row: labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
-- who: AI Futures Project ("How to Pace the US Frontier")
+  work: Dario Amodei, “We Must Pace the Frontier, Part 2” (Nov 30, 2026)
+- who: AI Futures Project
   type: research
   design: deployment_gap
   stance: proposes
@@ -163,7 +176,8 @@
   date: '2026-08-05'
   url: https://blog.aifutures.org/p/how-to-pace-the-us-frontier
   row: proposals-ai-futures-project-how-to-pace-the-us-frontier
-- who: AI Futures Project (perplexity analysis)
+  work: “How to Pace the US Frontier”
+- who: AI Futures Project
   type: research
   design: deployment_gap
   stance: models
@@ -171,7 +185,8 @@
   date: '2026-12-02'
   url: https://blog.aifutures.org/p/analysis-of-limiting-pre-training
   row: proposals-ai-futures-project-larsen-lifland-westover-analy
-- who: AI Futures Project (Lifland, reaction to Part 2)
+  work: “Analysis of limiting pre-training perplexity” (Larsen, Lifland & Westover)
+- who: AI Futures Project
   type: research
   design: deployment_gap
   stance: proposes
@@ -179,6 +194,7 @@
   date: '2026-12-01'
   url: https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the
   row: proposals-ai-futures-project-lifland-reacting-to-dario-s-w
+  work: “Reacting to Dario’s ‘We Must Pace the Frontier, Part 2’” (Lifland)
 - who: Westover & Sheffield
   type: research
   design: deployment_gap
@@ -188,6 +204,7 @@
   date: '2026-11-30'
   url: https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the
   row: proposals-westover-sheffield-safety-case-based-pacing-is-n
+  work: “Safety-case-based pacing is not the right way to pace right now”
 - who: Dwarkesh Patel
   type: writer
   design: deployment_gap
@@ -225,7 +242,7 @@
   url: >-
     https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days
   row: proposals-gould-bostock-a-60-day-waiting-period-would-dela
-- who: OpenAI (Pachocki)
+- who: OpenAI
   type: lab
   design: loss_floor
   stance: proposes
@@ -235,7 +252,8 @@
   date: '2026-11-22'
   url: https://openai.com/index/perplexity-and-intelligence/
   row: labs-openai-preparedness-framework-no-v3-found-restru
-- who: AI Futures Project (perplexity analysis)
+  work: Jakub Pachocki, “Perplexity and Intelligence”
+- who: AI Futures Project
   type: research
   design: loss_floor
   stance: models
@@ -244,7 +262,8 @@
   date: '2026-12-02'
   url: https://blog.aifutures.org/p/analysis-of-limiting-pre-training
   row: proposals-ai-futures-project-larsen-lifland-westover-analy
-- who: Human Control Over AI Act (Khanna)
+  work: “Analysis of limiting pre-training perplexity” (Larsen, Lifland & Westover)
+- who: Rep. Khanna
   type: congress
   design: capability_ceiling
   stance: proposes
@@ -254,7 +273,8 @@
   date: '2026-09-28'
   url: https://thenextweb.com/news/human-control-over-ai-act-khanna-self-improving-ai
   row: congress-human-control-over-ai-act-khanna
-- who: Sanders–Casar (Ban Artificial Superintelligence Act)
+  work: Human Control Over AI Act (planned)
+- who: Sen. Sanders and Rep. Casar
   type: congress
   design: capability_ceiling
   stance: proposes
@@ -264,7 +284,8 @@
   url: >-
     https://www.govinfo.gov/content/pkg/BILLS-119hr10538ih/html/BILLS-119hr10538ih.htm
   row: congress-ban-artificial-superintelligence-act-h-r-10538-s
-- who: MONITOR Act (Schiff)
+  work: Ban Artificial Superintelligence Act
+- who: Sen. Schiff
   type: congress
   design: capability_ceiling
   stance: proposes
@@ -273,6 +294,7 @@
   date: '2026-12-03'
   url: https://www.govinfo.gov/content/pkg/BILLS-119s5856is/html/BILLS-119s5856is.htm
   row: congress-monitor-act-s-5856-schiff
+  work: MONITOR Act, S.5856
 - who: FLI (Aguirre)
   type: advocacy
   design: capability_ceiling
@@ -283,7 +305,7 @@
   url: >-
     https://futureoflife.org/statement/statement-world-leaders-at-the-un-call-to-rein-in-superintelligence-race/
   row: proposals-fli-aguirre-on-guterres-s-responsible-pacing-cal
-- who: Microsoft ("Humanist AI" code)
+- who: Microsoft
   type: lab
   design: capability_ceiling
   stance: proposes
@@ -292,7 +314,8 @@
   date: '2026-09-14'
   url: https://microsoft.ai/news/mai-code-of-conduct/
   row: labs-microsoft-humanist-ai-code-sept-14-human-control
-- who: AI Futures Project ("How to Pace the US Frontier")
+  work: “Humanist AI” code of conduct
+- who: AI Futures Project
   type: research
   design: capability_ceiling
   stance: proposes
@@ -301,6 +324,7 @@
   date: '2026-08-05'
   url: https://blog.aifutures.org/p/how-to-pace-the-us-frontier
   row: proposals-ai-futures-project-how-to-pace-the-us-frontier
+  work: “How to Pace the US Frontier”
 - who: Anthropic
   type: lab
   design: capability_ceiling
@@ -310,6 +334,7 @@
   url: >-
     https://www.governance.ai/analysis/anthropics-rsp-v3-0-how-it-works-whats-changed-and-some-reflections
   row: labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
+  work: Responsible Scaling Policy
 - who: OpenAI
   type: lab
   design: capability_ceiling
@@ -320,6 +345,7 @@
   date: '2026-11-18'
   url: https://openai.com/index/managing-frontier-ai-risk/
   row: labs-openai-preparedness-framework-no-v3-found-restru
+  work: “Managing frontier AI risk”
 - who: Hastings-Woodhouse
   type: writer
   design: oversight_floor
@@ -364,7 +390,7 @@
     is better than a Compute Cap"
   date: '2026-11-20'
   url: https://www.lesswrong.com/posts/TCvngNB5eSJ8jkEtQ/against-compute-reallocation
-- who: Microsoft AI (Suleyman)
+- who: Microsoft
   type: lab
   design: loss_floor
   stance: proposes
@@ -374,6 +400,7 @@
   date: '2026-11-22'
   url: https://x.com/mustafasuleyman/status/2124663594449318173
   row: labs-microsoft-humanist-ai-code-sept-14-human-control
+  work: Mustafa Suleyman on X
 - who: Institute for Progress (Fist, Khan et al.)
   type: research
   design: capability_ceiling

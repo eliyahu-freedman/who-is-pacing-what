@@ -1,6 +1,9 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url).
 - date: '2026-12-11'
+  row: states-ca-keeping-human-control-of-ai-act-becker
+  change: 'Added the bill number: SB 27 (Legislature bill text; GovInfoSecurity).'
+- date: '2026-12-11'
   row: states-ca-ab-1-assure-act-bauer-kahan
   change: Added CA AB 1 (ASSURE Act, Bauer-Kahan), introduced Dec 7.
 - date: '2026-12-11'

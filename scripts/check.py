@@ -70,6 +70,8 @@ def schema(d):
             else:
                 cols = t.get("columns") or []
                 for r in t["rows"]:
+                    if not r.get("headline") or not r.get("summary"):
+                        err(f"{r['id']}: needs a plain-English headline (6-12 words) and one-sentence summary")
                     if list((r.get("cells") or {}).keys()) != cols:
                         err(f"{r['id']}: cells must have exactly the table's columns, in order: {cols}")
     table_ids = {r["id"] for s in d["sections"] for t in s["tables"] if t.get("kind") != "levers"
@@ -95,6 +97,8 @@ def schema(d):
             err(f"{tag}: row {ev.get('row')} is not a table row id")
         if not ev.get("summary"):
             err(f"{tag}: needs a summary")
+        if not ev.get("plain_actor") or not ev.get("plain_summary"):
+            err(f"{tag}: needs plain_actor and plain_summary (everyday words, for the front page)")
     crit = ["D1", "D2", "D3", "D4", "D5", "D6", "D7", "R1", "R2", "R3"]
     seen_scores = set()
     for sc in d["scores"]:
@@ -220,7 +224,26 @@ def changes(d, base_root, live):
             err(f"{rid}: new/changed source entry needs at least one [Outlet](url) link")
         if not e.get("for"):
             err(f"{rid}: new/changed source entry needs for: [row ids]")
-    for rid in [x for x in changed if x not in appendix]:
+    def words(t):
+        return re.findall(r"[\w'’-]+", (t or "").lower())
+
+    def copy_edit(a, b):
+        """True if every cell of b only removes words from a (no new claims)."""
+        if a is None or set((a.get("cells") or {})) != set((b.get("cells") or {})):
+            return False
+        for k, v in (b.get("cells") or {}).items():
+            old_w = words(a["cells"].get(k))
+            for w in words(v):
+                if w in old_w:
+                    old_w.remove(w)
+                else:
+                    return False
+        return (a.get("levers"), a.get("name")) == (b.get("levers"), b.get("name"))
+
+    edits = [x for x in changed if x not in appendix and copy_edit(old.get(x), new[x])]
+    if edits:
+        print(f"{len(edits)} rows only had words removed (copy edits, no new source needed)")
+    for rid in [x for x in changed if x not in appendix and x not in edits]:
         r = new[rid]
         srcs = r.get("sources") or []
         p = [s for s in srcs if s.get("tier") == "P"]

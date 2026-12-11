@@ -1,5 +1,8 @@
 order: 3
 title: Compute supply chain
+description: >-
+  The chipmakers and cloud companies that supply computing power, and what they have done to track or
+  limit its use.
 group: Compute supply chain
 tables:
 - id: compute-t1
@@ -12,6 +15,10 @@ tables:
   - Stance on pacing
   rows:
   - id: compute-nvidia-designs-the-chips-behind-over-60-of-globa
+    headline: NVIDIA requires chip location checks abroad; Huang says slowing down is wrong
+    summary: >-
+      From Nov 30, non-US cloud providers must confirm chip identity and location, with start date and
+      enforcement unstated; Huang called slowing down “definitely the wrong strategy.”
     cells:
       Firm: NVIDIA
       Role in the chain: >-
@@ -48,6 +55,10 @@ tables:
     added: '2026-11-11'
     last_checked: '2026-12-06'
   - id: compute-amd-second-gpu-supplier
+    headline: AMD, the second AI chip supplier, prefers industry cooperation to a regulator
+    summary: >-
+      AMD has no recorded commitments and plans substantially higher supply in 2027; Su said Oct 6 that
+      she prefers industry cooperation to a regulator.
     cells:
       Firm: AMD
       Role in the chain: Second GPU supplier.
@@ -58,6 +69,10 @@ tables:
         6).
     last_checked: '2026-12-06'
   - id: compute-tsmc-fabricates-nearly-all-frontier-accelerators
+    headline: TSMC reportedly halts some China chip orders after new US rule
+    summary: >-
+      TSMC, which makes nearly all frontier AI chips, reportedly halted unlicensed China orders for advanced
+      chips after the Nov 16 Commerce Department rule; it has no pacing statement.
     cells:
       Firm: TSMC
       Role in the chain: Fabricates nearly all frontier accelerators.
@@ -74,6 +89,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: compute-asml-sole-maker-of-euv-lithography-tools
+    headline: ASML remotely monitors every one of its most advanced chipmaking machines
+    summary: >-
+      As sole maker of these machines, ASML detects any “loss of connectivity” and says customers cannot
+      move one without its involvement; it rebutted a claim one reached China.
     cells:
       Firm: ASML
       Role in the chain: Sole maker of EUV lithography tools.
@@ -90,6 +109,10 @@ tables:
     added: '2026-11-11'
     last_checked: '2026-12-06'
   - id: compute-amazon-aws-largest-cloud-anthropic-s-main-host
+    headline: Amazon, Anthropic's main cloud host, did not sign the White House accord
+    summary: >-
+      Amazon revoked Fable 5 and Mythos 5 access in all regions at Anthropic's request, opposed Oregon's
+      data-center permit pause, and declined to call for a slowdown.
     cells:
       Firm: Amazon / AWS
       Role in the chain: Largest cloud; Anthropic's main host.
@@ -108,6 +131,10 @@ tables:
     added: '2026-11-11'
     last_checked: '2026-12-06'
   - id: compute-microsoft-azure
+    headline: Microsoft's Azure cloud hosts major AI models but did not sign accord
+    summary: >-
+      Computerworld says Azure's Foundry, hosting OpenAI, Anthropic, Meta and xAI models, “appears not
+      to be bound” by Microsoft's AI code; Azure plans 38+ gigawatts by 2032.
     cells:
       Firm: Microsoft / Azure
       Role in the chain: Cloud; Foundry hosts OpenAI, Anthropic, Meta and xAI models.
@@ -125,6 +152,10 @@ tables:
     added: '2026-11-11'
     last_checked: '2026-12-06'
   - id: compute-google-cloud-cloud-designs-tpus
+    headline: Google Cloud has no cloud-specific AI commitments beyond Google's accord
+    summary: >-
+      Google Cloud, which designs its own AI chips, cut Fable 5 and Mythos 5 access in June and made a
+      $1B host-community commitment by 2027.
     cells:
       Firm: Google Cloud
       Role in the chain: Cloud; designs TPUs.
@@ -136,6 +167,10 @@ tables:
       Stance on pacing: No statement separate from Google DeepMind found.
     last_checked: '2026-12-06'
   - id: compute-oracle-coreweave
+    headline: CoreWeave says data-center moratoria caused no drop in orders
+    summary: >-
+      CoreWeave's Intrator said “There was no reduction in orders at all”; Oracle dropped a 600-megawatt
+      Abilene expansion in March for financial reasons.
     cells:
       Firm: Oracle; CoreWeave
       Role in the chain: Stargate host; neocloud.

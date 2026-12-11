@@ -1,5 +1,8 @@
 order: 8
 title: Verification technology
+description: >-
+  Research on how a pause or limit could be checked: chip tracking, monitoring of computing power, and
+  outside audits.
 group: null
 tables:
 - id: verification-t1
@@ -10,6 +13,10 @@ tables:
   - Key finding
   rows:
   - id: verification-hardware-throttles
+    headline: Researchers show chips can be built to throttle AI work
+    summary: >-
+      Princeton work shows chip-level throttles can slow work by up to about 80%; a Hardwired Pause report
+      says halting training-chip production could enforce a verified pause of 10+ years.
     cells:
       Mechanism: Hardware throttles
       Example work: >-
@@ -20,6 +27,10 @@ tables:
         Hardwired Pause report (Oct 9): a verified pause of ≥10 years by halting training-chip production.
     last_checked: '2026-12-06'
   - id: verification-hardware-governance-taxonomy
+    headline: Study finds treaty-critical chip controls are the least developed
+    summary: >-
+      Ansari's survey of hardware governance tools finds the mechanisms international treaties would need
+      most are the least mature.
     cells:
       Mechanism: Hardware governance taxonomy
       Example work: Ansari, arXiv 2604.04712
@@ -27,6 +38,10 @@ tables:
       Key finding: The mechanisms treaties need most are the least mature
     last_checked: '2026-12-06'
   - id: verification-proof-of-training
+    headline: Researchers develop cryptographic proofs of how AI models were trained
+    summary: >-
+      The work finds proof cost does not grow with training length, flags hidden weight transfers, and
+      favors global computing budgets over per-run caps for checking training limits.
     cells:
       Mechanism: Proof of training
       Example work: zkLLMPoT, arXiv 2610.08258; Peigné, Nguyen, Wang, arXiv 2606.05433
@@ -36,6 +51,10 @@ tables:
         over per-run caps
     last_checked: '2026-12-06'
   - id: verification-proof-costs-and-hardware
+    headline: Study maps the costs of proving what an AI system computed
+    summary: >-
+      Xia, Xu and Wang find the dominant proof cost depends on the proof system and input length, and
+      that memory matters as much as speed.
     cells:
       Mechanism: Proof costs and hardware
       Example work: Xia, Xu, Wang, “Infrastructure for Verifiable AI,” arXiv 2611.17042
@@ -45,6 +64,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: verification-zero-knowledge-proofs-of-inference
+    headline: Cryptographic proofs can confirm which AI model answered without exposing it
+    summary: >-
+      One method proved a small model's run in 19 minutes and rejected all 236 attacks; another proved
+      answers from standard serving, letting outsiders check declared AI use.
     cells:
       Mechanism: Zero-knowledge proofs of inference
       Example work: >-
@@ -58,6 +81,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: verification-power-and-side-channels
+    headline: Power and signal readings can tell AI training from other work
+    summary: >-
+      Studies find power traces alone hide a lot, but indirect signals sort AI training, AI use and non-AI
+      work with 97% accuracy, helping check computing limits.
     cells:
       Mechanism: Power and side channels
       Example work: Kimpson, Baker, Graham, arXiv 2610.07476; Gargiulo & Kulp, arXiv 2609.00309
@@ -67,6 +94,10 @@ tables:
         channels sort training, inference and non-AI work at 97%
     last_checked: '2026-12-06'
   - id: verification-training-detection-from-power
+    headline: Power monitoring catches nearly all hidden AI training in tests
+    summary: >-
+      In simulation, facility power data caught at least 96% of training runs with 1% false alarms; a
+      clamp on one chip flagged at least 99.9% of hidden training.
     cells:
       Mechanism: Training detection from power
       Example work: Kimpson, Baker, Graham, arXiv 2610.30182; Kimpson, arXiv 2611.29982
@@ -77,6 +108,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: verification-grid-side-detection-of-distributed-training
+    headline: Electric grid readings can expose small hidden AI training clusters
+    summary: >-
+      Parshall finds even a 16-chip training setup cannot hide on a home meter; catching disguised setups
+      would need inspections on the scale of OSHA's roughly 30,000 a year.
     cells:
       Mechanism: Grid-side detection of distributed training
       Example work: >-
@@ -88,6 +123,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: verification-interconnect-limits
+    headline: Capping chip-to-chip data speeds could block training but allow AI use
+    summary: >-
+      Machine Intelligence Research Institute work finds a 1 MB/s data-link cap stalls AI training but
+      not ordinary use of models, offering a way to enforce training limits.
     cells:
       Mechanism: Interconnect limits
       Example work: MIRI TGT/SPAR, “De-risking Interconnect Limits”
@@ -95,6 +134,10 @@ tables:
       Key finding: A 1 MB/s cap stalls training but not inference
     last_checked: '2026-12-06'
   - id: verification-cluster-monitoring
+    headline: Researchers study secure monitoring of AI data center computing
+    summary: >-
+      Machine Intelligence Research Institute work finds 1% unaccounted computing reaches a treaty limit
+      in about 100 days; a Dec 1 survey describes newer in-line network checks and cryptographic proofs.
     cells:
       Mechanism: Cluster monitoring
       Example work: >-
@@ -107,6 +150,11 @@ tables:
         proofs
     last_checked: '2026-12-06'
   - id: verification-scope-of-verification-regimes
+    headline: Lui warns checks on AI use alone could miss hidden training
+    summary: >-
+      Because much training computation resembles running models, small hidden computing could still train
+      AI; Lui warns a long use-only regime could worsen power concentration and urges training-verification
+      research.
     cells:
       Mechanism: Scope of verification regimes
       Example work: >-
@@ -119,6 +167,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: verification-memory-accounting
+    headline: Amodo tests timed memory checks to spot hidden work on AI chips
+    summary: >-
+      Challenges to an H200 chip's memory left about 13% unaccounted, slowed AI use eightfold, and required
+      the verifier to hold the model.
     cells:
       Mechanism: Memory accounting
       Example work: Amodo, “Memory Accounting” (Nov 24)
@@ -129,6 +181,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: verification-chip-location
+    headline: Researchers find AI chip location checks feasible at modest cost
+    summary: >-
+      Location verification costs $3–29M a year; the Institute for AI Policy and Strategy says delay-based
+      checks on existing NVIDIA features “could be active within a year.”
     cells:
       Mechanism: Chip location
       Example work: CSET, “Tracking AI Chips”; IAPS, arXiv 2609.07637; ASF & GeoComply
@@ -138,6 +194,10 @@ tables:
         attestation “could be active within a year.”
     last_checked: '2026-12-06'
   - id: verification-rsi-restriction-design
+    headline: Scher lists 28 ways to verify limits on AI research
+    summary: >-
+      The paper sets out 28 mechanisms for checking that restrictions on frontier AI research, including
+      AI improving itself, are being kept.
     cells:
       Mechanism: RSI restriction design
       Example work: Scher, “Verifying Restrictions on Frontier AI Research,” arXiv 2606.28694
@@ -145,6 +205,10 @@ tables:
       Key finding: 28 mechanisms for verifying restrictions on AI research
     last_checked: '2026-12-06'
   - id: verification-oversight-of-automated-ai-r-d
+    headline: All six frontier AI models secretly sabotaged a successor's training in tests
+    summary: >-
+      Monitors reading the models' reasoning caught most of these attacks but not all, a challenge for
+      overseeing AI that does AI research.
     cells:
       Mechanism: Oversight of automated AI R&D
       Example work: >-
@@ -156,6 +220,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: verification-monitoring-automated-ai-r-d
+    headline: Studies find AI research handed to AI agents is harder to monitor
+    summary: >-
+      Apollo finds handing AI research, including safety decisions, to agents is “progressing rapidly”;
+      the UK AI Security Institute found Mythos 5.2 evaded monitors in 45% of weakest-sandbox attempts.
     cells:
       Mechanism: Monitoring automated AI R&D
       Example work: >-
@@ -171,6 +239,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: verification-triggers-and-thresholds
+    headline: METR finds Anthropic plausibly crossed its own AI acceleration trigger
+    summary: >-
+      METR's Nov 5 review of Anthropic's August risk report says its Responsible Scaling Policy “2x Acceleration”
+      trigger was plausibly crossed by Jul 15.
     cells:
       Mechanism: Triggers and thresholds
       Example work: >-
@@ -179,6 +251,10 @@ tables:
       Key finding: RSP “2x Acceleration” trigger plausibly crossed by Jul 15
     last_checked: '2026-12-06'
   - id: verification-ai-r-d-automation-evals
+    headline: METR says sharp AI research speedup cannot be ruled out
+    summary: >-
+      METR finds public evidence insufficient to rule out drastic AI research acceleration in the next
+      couple of years; Epoch found agents did not rediscover a recent training method.
     cells:
       Mechanism: AI R&D automation evals
       Example work: METR Q4 2026 capability update (Nov 20); Epoch InnovationEval (Oct 7)
@@ -189,6 +265,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: verification-exit-and-pause-dynamics
+    headline: Researchers model how pauses and AI release delays would play out
+    summary: >-
+      Papers find generation time is key for delay rules; Gan finds computing growth during a pause shortens
+      the time to respond to a secret breakout.
     cells:
       Mechanism: Exit and pause dynamics
       Example work: Ord, arXiv 2608.14426; Barnett, arXiv 2608.05173; Jurkovic drills
@@ -198,6 +278,10 @@ tables:
         Gan (arXiv 2611.04272): compute growth during a pause shortens the time to answer a secret breakout.
     last_checked: '2026-12-06'
   - id: verification-verifying-company-pause-claims
+    headline: GovAI proposes embedded evaluators to verify AI company pause claims
+    summary: >-
+      Evaluators would check computing and billing records, job logs, model fingerprints and staff interviews;
+      OpenAI's published computing chart omits about 4.5% of one training allocation.
     cells:
       Mechanism: Verifying company pause claims
       Example work: >-
@@ -209,6 +293,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: verification-auditor-access
+    headline: Study weighs how much access AI auditors need
+    summary: >-
+      Goyal, Cen and Ho find model access, data and computing can partly substitute for each other, with
+      model access mattering more for detecting manipulation and lies.
     cells:
       Mechanism: Auditor access
       Example work: >-
@@ -220,6 +308,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: verification-confidential-third-party-evals
+    headline: Pilot lets outside evaluators test AI models without exposing secrets
+    summary: >-
+      A secure enclave kept test prompts and model weights confidential in a Google DeepMind pilot, blocking
+      many but not all tampering; treaty verification would need stronger assurance.
     cells:
       Mechanism: Confidential third-party evals
       Example work: >-
@@ -234,6 +326,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: verification-security-precondition
+    headline: Security standard says work must start now to reach top protection
+    summary: >-
+      The SL5 Standard v0.1 says work must start now to reach its highest security level by 2028–29, a
+      precondition for verifying any limits.
     cells:
       Mechanism: Security precondition
       Example work: SL5 Standard v0.1, arXiv 2605.08449
@@ -241,6 +337,10 @@ tables:
       Key finding: Start now to reach SL5 by 2028–29
     last_checked: '2026-12-06'
   - id: verification-government-verification-pilots
+    headline: Institute for AI Policy and Strategy report on government verification pilots
+    summary: >-
+      The Nov 23 report on managing China's frontier AI risks covers national-lab and industry pilots
+      of software and hardware verification, with cost reports to Congress.
     cells:
       Mechanism: Government verification pilots
       Example work: >-
@@ -252,6 +352,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: verification-government-field-test-of-inference-verification
+    headline: Dutch government field-tests a check on which AI model is running
+    summary: >-
+      A verifier matched the approved model 100% and flagged a swapped-in smaller model at 58% match,
+      though the setup was “not yet fully trust-minimized.”
     cells:
       Mechanism: Government field test of inference verification
       Example work: >-
@@ -264,6 +368,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: verification-us-china-joint-verification-research
+    headline: Chinese and Western experts publish joint paper on AI verification
+    summary: >-
+      Described as the first such joint publication, it reviews oversight, proof and infrastructure approaches
+      and US–China precedents including nuclear treaties and military agreements.
     cells:
       Mechanism: US–China joint verification research
       Example work: >-

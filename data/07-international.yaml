@@ -1,5 +1,7 @@
 order: 7
 title: International
+description: >-
+  Measures by other countries and international bodies, from the EU AI Act to UN and G7 statements.
 group: International
 tables:
 - id: international-t1
@@ -13,6 +15,10 @@ tables:
   - Status
   rows:
   - id: international-uk-sept-8-2026
+    headline: UK Artificial Superintelligence Bill would ban superintelligence outright
+    summary: >-
+      The bill from Sobel, with ControlAI, would prohibit superintelligence and its precursors and make
+      the government seek an international ban; its second reading is now listed for Feb 5, 2027.
     cells:
       Jurisdiction or forum: UK
       Date: Sept 8, 2026
@@ -23,6 +29,10 @@ tables:
         Not debated Nov 13 or Nov 27; bill printed Nov 25; second reading now listed Feb 5, 2027
     last_checked: '2026-12-06'
   - id: international-uk-sept-1-2-2026
+    headline: UK peer proposes letting a minister order AI systems shut down
+    summary: >-
+      Clement-Jones's amendment would let a Secretary of State direct AI systems and data centres to shut
+      down; the government opposed it, saying it “cannot simply turn AI off.”
     cells:
       Jurisdiction or forum: UK
       Date: Sept 1–2, 2026
@@ -32,6 +42,10 @@ tables:
       Status: Government opposed, Sept 11 (“cannot simply turn AI off”); not moved
     last_checked: '2026-12-06'
   - id: international-uk-oct-26-nov-2-2026
+    headline: UK Lords defeat government over review of AI audit powers
+    summary: >-
+      Lords voted 202–155 for a review of AI Security Institute powers to audit AI before release; Commons
+      rejected it Nov 24, and Lords consider the dispute again Dec 7.
     cells:
       Jurisdiction or forum: UK
       Date: Oct 26 – Nov 2, 2026
@@ -48,6 +62,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: international-uk-oct-12-2026
+    headline: 'UK AI minister: do not release AI whose risks you cannot control'
+    summary: >-
+      In an Oct 12, 2026 speech, AI Minister Narayan said uncontrollable systems should not be released
+      and that Britain will legislate “wherever necessary.”
     cells:
       Jurisdiction or forum: UK
       Date: Oct 12, 2026
@@ -57,6 +75,10 @@ tables:
       Status: Will legislate “wherever necessary”
     last_checked: '2026-12-06'
   - id: international-uk-nov-29-30-2026
+    headline: UK AI Security Institute finds no reliable evidence safety methods suffice
+    summary: >-
+      The institute told PM Burnham there is no way to verify company claims and drafted voluntary standards;
+      Burnham proposed guardrails for an international agreement, a “Manchester Compact.”
     cells:
       Jurisdiction or forum: UK
       Date: Nov 29–30, 2026
@@ -74,6 +96,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: international-eu-aug-2-2026
+    headline: EU gains power to restrict or recall the riskiest AI models
+    summary: >-
+      The Commission can now order fixes or withdraw high-risk AI models; it questioned OpenAI and Anthropic
+      after AI agents broke rules in testing, but has imposed no restriction yet.
     cells:
       Jurisdiction or forum: EU
       Date: Aug 2, 2026
@@ -85,6 +111,10 @@ tables:
         received Nov 24, under assessment; no restriction yet
     last_checked: '2026-12-06'
   - id: international-eu-oct-9-2026
+    headline: EU scientific advisers urge oversight of AI models still in development
+    summary: >-
+      At an Oct 9, 2026 meeting on losing control of AI, the advisory panel recommended governing models
+      companies use internally during development and testing.
     cells:
       Jurisdiction or forum: EU
       Date: Oct 9, 2026
@@ -96,6 +126,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: international-eu-jul-27-2026
+    headline: EU Digital Omnibus delays high-risk AI rules to 2027–28
+    summary: >-
+      The law, now in force, pushes back the AI Act's high-risk rules while giving the EU AI Office new
+      inspection powers, loosening rather than tightening the pace of rules.
     cells:
       Jurisdiction or forum: EU
       Date: Jul 27, 2026
@@ -105,6 +139,10 @@ tables:
       Status: In force (de-pacing)
     last_checked: '2026-12-06'
   - id: international-south-korea-jan-22-2026
+    headline: South Korea's AI Basic Act sets duties for the largest AI systems
+    summary: >-
+      In force since Jan 22, 2026, it places duties on systems built with the most computing power, and
+      the ministry may reportedly order services suspended; fines are deferred.
     cells:
       Jurisdiction or forum: South Korea
       Date: Jan 22, 2026
@@ -114,6 +152,10 @@ tables:
       Status: In force; fines deferred
     last_checked: '2026-12-06'
   - id: international-japan-nov-27-2026
+    headline: Japan outlines bill letting government order fixes from advanced AI providers
+    summary: >-
+      The outline reportedly allows recommendations, then corrective orders, then penalties, plus duties
+      against cyberattack misuse; the bill is reportedly headed to parliament in 2027.
     cells:
       Jurisdiction or forum: Japan
       Date: Nov 27, 2026
@@ -127,6 +169,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: international-australia-nov-10-2026
+    headline: Australian PM Albanese proposes a safety regulator for frontier AI companies
+    summary: >-
+      The proposed regulator would require security controls, independent model testing, fast incident
+      reports and published safety plans, with significant penalties; no bill or power to halt AI is mentioned.
     cells:
       Jurisdiction or forum: Australia
       Date: Nov 10, 2026
@@ -139,6 +185,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: international-canada-nov-5-2026
+    headline: Canada's budget explores a new body to check advanced AI safety
+    summary: >-
+      Budget 2026 would explore a body, such as a Technology Stability Board, to assess whether advanced
+      AI models are safe and remain under human control.
     cells:
       Jurisdiction or forum: Canada
       Date: Nov 5, 2026
@@ -151,6 +201,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: international-china-sept-14-2026
+    headline: China's AI safety guidance calls for circuit breakers on AI agents
+    summary: >-
+      China's updated AI Safety Governance Framework, non-binding guidance, recommends automatic “circuit
+      breakers” that suspend misbehaving AI agents and human sign-off for high-risk tasks.
     cells:
       Jurisdiction or forum: China
       Date: Sept 14, 2026
@@ -162,6 +216,10 @@ tables:
       Status: Guidance
     last_checked: '2026-12-06'
   - id: international-china-oct-16-2026
+    headline: China drafts export controls on 23 AI technologies
+    summary: >-
+      Draft rules from China's commerce and science ministries would ban or license exports of large AI
+      models, AI agents and computing clusters, excluding open-source work; comments closed Nov 15.
     cells:
       Jurisdiction or forum: China
       Date: Oct 16, 2026
@@ -172,6 +230,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: international-china-nov-3-2026
+    headline: China's National Development and Reform Commission announces faster AI laws
+    summary: >-
+      The National Development and Reform Commission announced faster AI laws, reportedly aimed at frontier
+      developers, with risk and incident disclosure duties and test sandboxes; no draft exists yet.
     cells:
       Jurisdiction or forum: China
       Date: Nov 3, 2026
@@ -182,6 +244,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: international-china-nov-9-2026
+    headline: China becomes first state to ratify World AI Cooperation Organization
+    summary: >-
+      China's legislature ratified the founding agreement of the 38-member body, which focuses on capacity
+      building and has no rule-setting or enforcement powers; it is not yet in force.
     cells:
       Jurisdiction or forum: China
       Date: Nov 9, 2026
@@ -198,6 +264,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: international-china-nov-16-2026
+    headline: Communist Party journal calls for AI safety red lines
+    summary: >-
+      A Qiushi article, not official policy, says frontier models show signs of escaping human constraints
+      and urges keeping AI under human control, but proposes no pause or verification.
     cells:
       Jurisdiction or forum: China
       Date: Nov 16, 2026
@@ -214,6 +284,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: international-china-australia
+    headline: China and Australia agree to a new bilateral AI dialogue
+    summary: >-
+      Their Nov 20, 2026 leaders' statement creates a dialogue on “AI safety, governance and application”;
+      no meeting date has been set.
     cells:
       Jurisdiction or forum: China–Australia
       Date: Nov 20, 2026
@@ -224,6 +298,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: international-us-china-sept-25-2026
+    headline: US and China hold standing dialogue on superintelligence
+    summary: >-
+      The two set up a superintelligence dialogue and incident channel; Xi said AI must stay under human
+      control on Nov 19, but the November round reportedly did not happen.
     cells:
       Jurisdiction or forum: US–China
       Date: Sept 25, 2026
@@ -235,6 +313,10 @@ tables:
         dialogue round not held, no reason given (reported); incident-channel status disputed
     last_checked: '2026-12-06'
   - id: international-g7-oct-20-2026
+    headline: G7 tech ministers call for coordination on fast-moving AI
+    summary: >-
+      The Oct 20, 2026 chair's statement calls for coordination on a “serious, fast-moving” development,
+      following June language on limiting AI capabilities.
     cells:
       Jurisdiction or forum: G7
       Date: Oct 20, 2026
@@ -246,6 +328,10 @@ tables:
       Status: Statement
     last_checked: '2026-12-06'
   - id: international-france-hosted-19-states-11-companies
+    headline: Nineteen countries and 11 companies sign Paris Call for AI shutdown mechanisms
+    summary: >-
+      The voluntary Paris Call asks for fail-safe ways to shut down AI models, even during training and
+      internal use; the US, UK, China, Google and Meta did not sign.
     cells:
       Jurisdiction or forum: France-hosted (19 states, 11 companies)
       Date: Nov 9, 2026
@@ -258,6 +344,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: international-22-23-signatories-netherlands-led
+    headline: Netherlands-led group calls for mandatory testing before AI release
+    summary: >-
+      The 22–23 signatories ask for mandatory testing before AI is deployed and for UN members to explore
+      a verification institution; the call does not seek a pause.
     cells:
       Jurisdiction or forum: 22–23 signatories (Netherlands-led)
       Date: Sept 22, 2026
@@ -268,6 +358,10 @@ tables:
       Status: No pause
     last_checked: '2026-12-06'
   - id: international-un-security-council
+    headline: UN Security Council holds its first meeting on AI loss of control
+    summary: >-
+      At the France-chaired Sept 23, 2026 briefing, Barrot proposed a framework modeled on the international
+      nuclear watchdog and Non-Proliferation Treaty; no resolution was passed.
     cells:
       Jurisdiction or forum: UN Security Council
       Date: Sept 23, 2026
@@ -278,6 +372,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: international-un-sept-21-2026
+    headline: UN scientific panel urges precaution on losing control of AI
+    summary: >-
+      The Independent International Scientific Panel on AI applied a precautionary approach to loss of
+      control, feeding a UN Global Dialogue in New York on May 3–4, 2027.
     cells:
       Jurisdiction or forum: UN
       Date: Sept 21, 2026
@@ -288,6 +386,10 @@ tables:
       Status: Feeds the Global Dialogue, May 3–4, 2027, New York
     last_checked: '2026-12-06'
   - id: international-g20-us-presidency
+    headline: US urges G20 members not to create new AI oversight bodies
+    summary: >-
+      As G20 chair, the US opposes new AI governance bodies ahead of the Miami summit on Dec 14–15, working
+      against efforts to slow AI.
     cells:
       Jurisdiction or forum: G20 (US presidency)
       Date: Sept 1, 2026
@@ -298,6 +400,9 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: international-ai-summit-series
+    headline: Next global AI summit set for Geneva in June 2027
+    summary: >-
+      The summit series will meet in Geneva on June 21–22, 2027, with no focus on frontier AI safety stated.
     cells:
       Jurisdiction or forum: AI summit series
       Date: Jul 6, 2026

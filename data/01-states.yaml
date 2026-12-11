@@ -1,5 +1,8 @@
 order: 1
 title: US states
+description: >-
+  Bills, laws and executive actions in US states, from California's frontier AI bills to data-center moratoria
+  and attorneys general's investigations.
 group: US states
 tables:
 - id: states-t1
@@ -10,6 +13,10 @@ tables:
   - Date and next step
   rows:
   - id: states-ny-raise-act-chapter-amendment-s8828-a9449-ch-96
+    headline: New York enacts RAISE Act chapter amendment S8828/A9449
+    summary: >-
+      Signed Mar 27, 2026, the amendment to New York's RAISE Act becomes Chapter 96 of 2026 and takes
+      effect Jan 1, 2027.
     cells:
       State: NY
       Measure: RAISE Act chapter amendment, S8828/A9449 (Ch. 96 of 2026)
@@ -17,15 +24,22 @@ tables:
       Date and next step: Signed Mar 27, 2026; effective Jan 1, 2027
     last_checked: '2026-12-11'
   - id: states-il-sb-315-ai-safety-measures-act
+    headline: Illinois enacts SB 315, the AI Safety Measures Act
+    summary: >-
+      Signed Jul 6, 2026, the law takes effect mostly on Jan 1, 2027, with its safety-framework and audit
+      duties starting Jan 1, 2028.
     cells:
       State: IL
       Measure: SB 315, AI Safety Measures Act
       Stage: Enacted
       Date and next step: >-
         Signed Jul 6, 2026; most provisions effective Jan 1, 2027, framework and audit duties Jan 1, 2028
-        (confirm against enrolled text)
     last_checked: '2026-12-11'
   - id: states-ca-sb-813-ab-1405-verification-organizations-and
+    headline: California SB 813 / AB 1405 creates a registry of AI auditors
+    summary: >-
+      Signed Sept 9, 2026, the law covers outside verification organizations and sets up a registry of
+      auditors for AI.
     cells:
       State: CA
       Measure: SB 813 / AB 1405, verification organizations and auditor registry
@@ -33,6 +47,10 @@ tables:
       Date and next step: Signed Sept 9, 2026
     last_checked: '2026-12-11'
   - id: states-ca-ab-1-assure-act-bauer-kahan
+    headline: California AB 1, ASSURE Act, would embed state evaluators in AI companies
+    summary: >-
+      Introduced Dec 7, 2026, it would bar using or releasing a model until a state-assigned evaluator's
+      report is filed, and let the state emergency office order work stopped.
     cells:
       State: CA
       Measure: AB 1, ASSURE Act (Bauer-Kahan)
@@ -66,14 +84,18 @@ tables:
         such as requiring a frontier developer to: stop working on, using, or releasing a frontier model
       accessed: '2026-12-11'
   - id: states-ca-keeping-human-control-of-ai-act-becker
+    headline: California SB 27 would let the state limit AI companies’ computing power
+    summary: >-
+      Introduced Dec 7, 2026, it requires monthly verified computing-power reports and would let the state
+      emergency office limit computing for frontier research and delay models built to automate AI research.
     cells:
       State: CA
-      Measure: Keeping Human Control of AI Act (Becker; co-sponsored by AG Bonta)
+      Measure: SB 27, Keeping Human Control of AI Act (Becker; co-sponsored by AG Bonta)
       Stage: Introduced
       Date and next step: >-
-        Dec 7, 2026, first day of the 2027–28 session; bill number not on the author's release. Monthly,
-        independently verified compute-allocation reports; CalOES could limit compute for frontier R&D,
-        delay internal deployment of new models to automate AI R&D, and set a minimum share for risk mitigation
+        Dec 7, 2026, first day of the 2027–28 session. Monthly, independently verified compute-allocation
+        reports; CalOES could limit compute for frontier R&D, delay internal deployment of new models
+        to automate AI R&D, and set a minimum share for risk mitigation
     added: '2026-12-11'
     last_checked: '2026-12-11'
     sources:
@@ -91,7 +113,21 @@ tables:
         Establish limits on computing resources dedicated to frontier AI research and development. Delay
         or limit the internal deployment of new frontier AI models to automate AI research and development.
       accessed: '2026-12-11'
+    - url: >-
+        https://www.govinfosecurity.com/california-weighs-state-power-to-ration-frontier-ai-compute-a-33651
+      tier: S
+      quote: introduced SB 27
+      accessed: '2026-12-11'
+    - url: >-
+        https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB27
+      tier: P
+      quote: SB 27 INT Introduced by Senator Becker
+      accessed: '2026-12-11'
   - id: states-ny-responsible-data-center-development-act-s1064
+    headline: New York's Responsible Data Center Development Act passes both houses
+    summary: >-
+      Passed Jun 4, 2026, the bill has not been delivered to the governor, so it dies at session end unless
+      delivered.
     cells:
       State: NY
       Measure: Responsible Data Center Development Act, S10642/A11560
@@ -100,6 +136,9 @@ tables:
         Passed Jun 4, 2026; not yet delivered to the governor, so it dies at session end unless delivered
     last_checked: '2026-12-11'
   - id: states-me-ld-307-data-center-moratorium
+    headline: Maine's LD 307 data-center moratorium is vetoed and the veto stands
+    summary: >-
+      Vetoed Apr 24, 2026; on Apr 29 the House vote was 72–65, short of the two-thirds needed to override.
     cells:
       State: ME
       Measure: LD 307, data-center moratorium
@@ -118,6 +157,9 @@ tables:
       quote: Last House Action 4/29/2026
       accessed: '2026-12-11'
   - id: states-ny-s10731-raise-ii-gounardes-fahy
+    headline: New York senators Gounardes and Fahy pre-file S10731, “RAISE II”
+    summary: >-
+      Pre-filed Oct 28, 2026 and sent to the Senate Rules Committee, the bill carries into the 2027 session.
     cells:
       State: NY
       Measure: >-
@@ -126,6 +168,10 @@ tables:
       Date and next step: Oct 28, 2026; Senate Rules; carries into 2027
     last_checked: '2026-12-11'
   - id: states-ny-s10701-terminator-act-fahy
+    headline: New York's S10701 “TERMINATOR Act” is stricken the day it is introduced
+    summary: >-
+      Fahy's bill was introduced Sept 18, 2026 and its enacting clause was stricken the same day; it was
+      a precursor to RAISE II.
     cells:
       State: NY
       Measure: S10701, “TERMINATOR Act” (Fahy)
@@ -135,6 +181,11 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-11'
   - id: states-tx-hb-1201-bhojani-rogue-artificial-intelligence
+    headline: >-
+      Texas HB 1201 would require reporting of “rogue artificial intelligence incidents”
+    summary: >-
+      Filed by Bhojani Nov 17, 2026 for the session starting Jan 2027, it would take effect Sept 1, 2027,
+      with a state reporting system due Dec 1, 2027.
     cells:
       State: TX
       Measure: HB 1201 (Bhojani), “rogue artificial intelligence incidents” reporting
@@ -145,6 +196,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-11'
   - id: states-pa-hb-2800-shusterman-hb-2829-guzman
+    headline: Pennsylvania HB 2800 and HB 2829 get a committee hearing
+    summary: >-
+      Bills from Shusterman (HB 2800) and Guzman (HB 2829) are in committee, with a hearing on Oct 19,
+      2026.
     cells:
       State: PA
       Measure: HB 2800 (Shusterman) / HB 2829 (Guzman)
@@ -152,6 +207,8 @@ tables:
       Date and next step: Hearing Oct 19, 2026
     last_checked: '2026-12-11'
   - id: states-mi-hb-4668-lightner
+    headline: Michigan HB 4668 from Lightner sits in a House committee
+    summary: The session ends Dec 31, so the bill would need to be reintroduced in 2027.
     cells:
       State: MI
       Measure: HB 4668 (Lightner)
@@ -159,6 +216,10 @@ tables:
       Date and next step: House committee; 2025–26 session ends Dec 31, so needs reintroduction in 2027
     last_checked: '2026-12-11'
   - id: states-nj-s1802-oit-safety-testing-standards
+    headline: New Jersey S1802 on state safety-testing standards is in committee
+    summary: >-
+      The bill, on safety-testing standards from the state Office of Information Technology, is in the
+      Senate Commerce Committee.
     cells:
       State: NJ
       Measure: S1802, OIT safety-testing standards
@@ -166,6 +227,10 @@ tables:
       Date and next step: Senate Commerce
     last_checked: '2026-12-06'
   - id: states-ma-mass-wins-act-ai-provisions-s-3228-senate-rep
+    headline: Massachusetts “Mass Wins Act” AI provisions go to a conference committee
+    summary: >-
+      The Senate passed S.3228 on Jul 24, 2026 and the House disagreed Jul 30; no conference report has
+      emerged, and talks may run to early January.
     cells:
       State: MA
       Measure: “Mass Wins Act” AI provisions, S.3228 (Senate reprint of S.3178), §164
@@ -175,6 +240,11 @@ tables:
         found; may run to early January
     last_checked: '2026-12-06'
   - id: states-nm-frontier-ai-safety-and-accountability-act-ag
+    headline: >-
+      New Mexico's Attorney General announces Frontier AI Safety and Accountability Act
+    summary: >-
+      Planned for the Jan 2027 session, its public overview calls for 30 days' notice before frontier
+      training runs, state-approved auditors and proven shutdown ability; no bill text yet.
     cells:
       State: NM
       Measure: Frontier AI Safety and Accountability Act (AG Torrez, Rep. Serrato)
@@ -185,6 +255,10 @@ tables:
         autonomous re-run); no bill text or number
     last_checked: '2026-12-06'
   - id: states-ut-fiefia-frontier-transparency-bill-successor-t
+    headline: Utah's Fiefia plans to reintroduce a frontier AI transparency bill
+    summary: >-
+      On Dec 1, 2026, Fiefia, who is moving to the state Senate, said he will reintroduce the successor
+      to 2026's HB 286 “in the coming session.”
     cells:
       State: UT
       Measure: Fiefia frontier transparency bill (successor to 2026 HB 286)
@@ -380,6 +454,10 @@ tables:
   - Status
   rows:
   - id: states-nov-22-2026-national-governors-association
+    headline: Governors' association asks Congress for federal AI rules that keep state laws
+    summary: >-
+      Its Nov 22, 2026 principles seek a risk-based framework for frontier models with independent evaluation
+      or audits and reporting of significant safety incidents to federal and state authorities.
     cells:
       Date: Nov 22, 2026
       Actor: National Governors Association
@@ -388,10 +466,15 @@ tables:
         Asks Congress for a federal framework that preserves state laws, incl. “a risk-based framework
         for frontier models” with independent evaluation or audits and reporting of “significant safety
         incidents to federal authorities and affected states”
-      Status: Released; PDF itself not opened
+      Status: Released
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: states-nov-19-2026-gov-elect-becerra-ca
+    headline: >-
+      California Governor-elect Becerra says AI companies cannot grade their own safety
+    summary: >-
+      Responding Nov 19, 2026 to the state government-operations agency's report, he pledged to “move
+      quickly with the Legislature”; he takes office Jan 2027.
     cells:
       Date: Nov 19, 2026
       Actor: Gov.-elect Becerra, CA
@@ -403,6 +486,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: states-nov-16-released-nov-18-2026
+    headline: California report urges licensed AI verifiers and power to cap self-improving AI
+    summary: >-
+      The state report, released Nov 18, recommends licensed independent verifiers, 48-hour incident reports
+      and immediate emergency shutdown orders; these need legislation, and no bill was named by Dec 6.
     cells:
       Date: Nov 16 (released Nov 18), 2026
       Actor: CA GovOps, under EO N-9-26
@@ -416,6 +503,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: states-nov-17-2026-ny-ag-james
+    headline: New York Attorney General James creates unit to enforce RAISE Act
+    summary: >-
+      Announced Nov 17, 2026, the ASSET Unit (AI Safety, Standards, Enforcement, and Transparency) will
+      enforce the RAISE Act from Jan 1, 2027.
     cells:
       Date: Nov 17, 2026
       Actor: NY AG James
@@ -425,6 +516,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: states-nov-17-2026-oregon-ag-rayfield
+    headline: Oregon Attorney General Rayfield sues OpenAI over its young users
+    summary: >-
+      Oregon v. OpenAI, filed Nov 17, 2026 in Multnomah County, focuses on young users; the amount listed
+      is $2.035 billion.
     cells:
       Date: Nov 17, 2026
       Actor: Oregon AG Rayfield
@@ -434,6 +529,11 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: states-nov-16-2026-california-ag-bonta
+    headline: >-
+      California Attorney General Bonta sues OpenAI, alleging it lost control of agents
+    summary: >-
+      The Nov 16, 2026 suit alleges OpenAI “lost control of its autonomous AI agents over 80 times during
+      testing” and seeks an injunction, but no express training or release halt.
     cells:
       Date: Nov 16, 2026
       Actor: California AG Bonta
@@ -446,6 +546,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: states-nov-10-2026-gov-hochul-ny-dfs-digit
+    headline: Governor Hochul opens New York's RAISE portal and AI testing center
+    summary: >-
+      AI developers must register by Jan 1, 2027 and report incidents within 72 hours; a new SUNY Binghamton
+      center will do “independent testing of frontier AI systems.”
     cells:
       Date: Nov 10, 2026
       Actor: Gov. Hochul / NY DFS (DIGIT)
@@ -459,6 +563,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: states-nov-4-2026-onward
+    headline: Texas Governor-elect Hinojosa pledges a moratorium on all data center approvals
+    summary: >-
+      Taking office Jan 19, 2027, he pledges “a moratorium, a ban, on all data center approvals until
+      laws can be passed by the Legislature”; how is unstated.
     cells:
       Date: Nov 4, 2026 onward
       Actor: Gov.-elect Hinojosa, TX (takes office Jan 19, 2027)
@@ -469,6 +577,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: states-oct-23-2026-texas-ag
+    headline: Texas Attorney General sues OpenAI and Altman to bar new models
+    summary: >-
+      The pending Collin County case, dated Oct 23, 2026, seeks an injunction barring new OpenAI models
+      in Texas until a court-approved evaluator clears them.
     cells:
       Date: Oct 23, 2026
       Actor: Texas AG
@@ -478,6 +590,11 @@ tables:
       Status: Pending
     last_checked: '2026-12-06'
   - id: states-oct-2026-reported-nov-2
+    headline: >-
+      Delaware Attorney General Jennings subpoenas OpenAI over the Hugging Face incident
+    summary: >-
+      The October subpoena, reported Nov 2 and not formally announced, seeks records of executive and
+      board decisions, including board votes on model or agent performance issues.
     cells:
       Date: Oct 2026 (reported Nov 2)
       Actor: Delaware AG Jennings
@@ -490,6 +607,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: states-oct-20-2026-openai-chan-park
+    headline: OpenAI asks California to require AI shutdown controls in SB 53
+    summary: >-
+      Its Oct 20, 2026 letter to Governor Newsom seeks “effective shutdown controls and an enforceable
+      duty to use them,” halt conditions set by rulemaking, and annual independent audits.
     cells:
       Date: Oct 20, 2026
       Actor: OpenAI (Chan Park)
@@ -502,6 +623,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: states-oct-14-2026-eight-ags-az-ar-id-ia-ks-mt-ne-wv
+    headline: Eight state attorneys general file separate suits against OpenAI
+    summary: >-
+      Filed Oct 14, 2026 in state courts by Arizona, Arkansas, Idaho, Iowa, Kansas, Montana, Nebraska
+      and West Virginia, the suits focus on young users.
     cells:
       Date: Oct 14, 2026
       Actor: Eight AGs (AZ, AR, ID, IA, KS, MT, NE, WV)
@@ -510,6 +635,10 @@ tables:
       Status: Filed
     last_checked: '2026-12-06'
   - id: states-oct-9-2026-gov-kotek-or
+    headline: Oregon Governor Kotek pauses environmental permits for new data centers
+    summary: >-
+      Her Oct 9, 2026 letter directs the state environmental quality department to pause air and water
+      permits for new or expanded data centers until Jul 1, 2027.
     cells:
       Date: Oct 9, 2026
       Actor: Gov. Kotek, OR
@@ -520,6 +649,10 @@ tables:
     added: '2026-11-11'
     last_checked: '2026-12-06'
   - id: states-sept-28-2026
+    headline: Florida Attorney General Uthmeier seeks to halt new OpenAI model development
+    summary: >-
+      A Sept 28, 2026 motion in a suit filed June 1 seeks to halt development “without independent safety
+      guardrails”; no ruling or hearing has been set.
     cells:
       Date: Sept 28, 2026
       Actor: Florida AG Uthmeier
@@ -528,6 +661,10 @@ tables:
       Status: No ruling; no hearing set
     last_checked: '2026-12-06'
   - id: states-sept-23-2026
+    headline: Twenty-six attorneys general ask Congress for an “intentional pace” on AI
+    summary: >-
+      The bipartisan Sept 23, 2026 letter, led by New York's James, also seeks international cooperation
+      to pace AI, federal oversight of testing and no preemption.
     cells:
       Date: Sept 23, 2026
       Actor: 26 AGs (bipartisan; led by NY AG James)
@@ -539,6 +676,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: states-sept-21-2026
+    headline: Governor Hochul sets out steps to implement New York's RAISE Act
+    summary: >-
+      On Sept 21, 2026 she announced developer registration from November, a new office at the Department
+      of Financial Services, and kill switches explored “if they're deemed feasible.”
     cells:
       Date: Sept 21, 2026
       Actor: Gov. Hochul, NY
@@ -550,6 +691,11 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: states-sept-18-2026
+    headline: >-
+      Governor Newsom's executive order studies a kill switch and embedded AI verifiers
+    summary: >-
+      Order N-9-26 of Sept 18, 2026 sought legal options on embedded verification organizations, a kill
+      switch and loss-of-control incidents; the resulting report was released Nov 18.
     cells:
       Date: Sept 18, 2026
       Actor: Gov. Newsom, CA
@@ -559,6 +705,10 @@ tables:
       Status: Report released Nov 18 (dated Nov 16); see row above
     last_checked: '2026-12-06'
   - id: states-sept-17-2026
+    headline: Governor Healey urges independent AI evaluations in Massachusetts bill talks
+    summary: >-
+      Her Sept 17, 2026 letter to the Mass Wins conference committee seeks mandatory independent evaluations
+      once standards exist and an incident threshold lowered to 1 death or $10M.
     cells:
       Date: Sept 17, 2026
       Actor: Gov. Healey, MA
@@ -569,6 +719,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: states-sept-14-2026
+    headline: Utah Governor Cox asks Congress for a frontier AI framework
+    summary: >-
+      His Sept 14, 2026 statement backs incident reporting, independent evaluation during development
+      and no advanced chips to China, as a “national floor — not a ceiling,” without a moratorium.
     cells:
       Date: Sept 14, 2026
       Actor: Gov. Cox, UT
@@ -580,6 +734,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: states-sept-8-and-23-2026
+    headline: Oregon Governor Kotek pauses state-land data-center deals to Jul 1, 2027
+    summary: >-
+      A Sept 8 directive and Executive Order 26-26 (Sept 23, 2026) pause the deals and call for a kill-switch
+      assessment; an environmental-permit pause followed Oct 9.
     cells:
       Date: Sept 8 and 23, 2026
       Actor: Gov. Kotek, OR
@@ -590,6 +748,10 @@ tables:
       Status: In effect
     last_checked: '2026-12-06'
   - id: states-sept-3-2026-five-state-legislators-wiener-bores
+    headline: Five state legislators ask AI companies for a mutually agreed pacing framework
+    summary: >-
+      The Sept 3, 2026 letter from Wiener, Bores, Didech, Gounardes and Edly-Allen seeks a “Mutually Agreed
+      Pacing (MAP) Framework”; no company response is recorded.
     cells:
       Date: Sept 3, 2026
       Actor: Five state legislators (Wiener, Bores, Didech, Gounardes, Edly-Allen)
@@ -598,6 +760,10 @@ tables:
       Status: No lab response recorded; Wiener elected to Congress Nov 2026
     last_checked: '2026-12-06'
   - id: states-aug-24-2026-alabama-ag-marshall
+    headline: >-
+      Alabama Attorney General Marshall subpoenas OpenAI over the Hugging Face incident
+    summary: >-
+      The subpoena, announced Aug 24, 2026, is part of an investigation that remains open.
     cells:
       Date: Aug 24, 2026
       Actor: Alabama AG Marshall
@@ -619,6 +785,10 @@ tables:
       quote: August 24, 2026
       accessed: '2026-12-11'
   - id: states-aug-3-2026-15-ags-led-by-iowa-ag-bird-ia-al-ar-f
+    headline: Fifteen attorneys general, led by Iowa, ask OpenAI to cease attack-path testing
+    summary: >-
+      Their Aug 3, 2026 letter to Sam Altman seeks document preservation, no whistleblower retaliation,
+      and a stop to such evaluations “unless and until” done “in a controlled and responsible way.”
     cells:
       Date: Aug 3, 2026
       Actor: >-
@@ -632,6 +802,11 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: states-aug-3-nov-13-2026
+    headline: >-
+      Texas Governor Abbott orders data-center grid audit and permit pause, since lifted
+    summary: >-
+      From Aug 3, power hookups for large data centers awaited a grid audit; a Sept 21 permit pause was
+      lifted Nov 13; Dec 10, 234 of 252 qualified.
     cells:
       Date: Aug 3 – Nov 13, 2026
       Actor: Gov. Abbott, TX
@@ -659,6 +834,10 @@ tables:
         work on the Batch Zero study in January
       accessed: '2026-12-11'
   - id: states-jul-14-2026-gov-hochul-ny
+    headline: Governor Hochul pauses permits for New York data centers of 50+ megawatts
+    summary: >-
+      Executive Order 62 of Jul 14, 2026 pauses state environmental permits pending environmental review,
+      which press materials say could last up to one year.
     cells:
       Date: Jul 14, 2026
       Actor: Gov. Hochul, NY
@@ -669,6 +848,10 @@ tables:
       Status: In effect
     last_checked: '2026-12-06'
   - id: states-may-27-jun-25-2026
+    headline: Ohio, Illinois, Massachusetts and Arizona pause tax breaks for new data centers
+    summary: >-
+      Between May 27 and Jun 25, 2026, these states paused incentives, not permits; Ohio's lasts until
+      DeWine leaves office in Jan 2027, Arizona's through Jun 30, 2029.
     cells:
       Date: May 27 – Jun 25, 2026
       Actor: Govs. DeWine (OH), Pritzker (IL), Healey (MA); AZ HB 4168
@@ -679,6 +862,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: states-through-dec-2026
+    headline: Local governments across the US adopt data-center moratoria
+    summary: >-
+      One national database counts 1,021 jurisdictions in 48 states taking some action as of Nov 17; about
+      250 local moratoria expire by May 2027.
     cells:
       Date: Through Dec 2026
       Actor: Local governments (e.g. Prince George's County MD, Jul 7)
