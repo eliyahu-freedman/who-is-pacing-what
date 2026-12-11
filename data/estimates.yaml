@@ -1,0 +1,458 @@
+# Published quantitative estimates of pacing measures' effects, quoted verbatim with sources.
+# Shown on the "Design a pacing proposal" page. The site does not forecast; it only quotes.
+- id: gould-bostock-60day-wait
+  design: deployment_gap
+  measure: 60-day wait before a new frontier model is used for internal AI R&D
+  parameter:
+    name: waiting period
+    value: 60
+    unit: days
+  effect: delays superintelligence by about four months (126 days)
+  effect_value:
+    value: 126
+    unit: days
+  outcome_measured: arrival of superintelligence (ASI)
+  quote: >-
+    We find that, in the AI Futures Project’s most recent takeoff model, a 60-day wait delays superintelligence
+    by about four months (126 days), and a 14-day wait by a month (37 days).
+  url: >-
+    https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days
+  source: >-
+    Dewi Gould & J Bostock, "A 60-day waiting period would delay ASI by only 126 days" (LessWrong)
+  date: '2026-12-02'
+  model_note: >-
+    AI Futures Model (Q3.5) with Lifland/Kokotajlo adjusted forecasts, 500 draws, waits starting 1 Dec
+    2026; ASI defined by AIFP effective-compute threshold
+- id: gould-bostock-14day-wait
+  design: deployment_gap
+  measure: >-
+    14-day wait before a new frontier model is used for internal AI R&D (Anthropic's adopted version)
+  parameter:
+    name: waiting period
+    value: 14
+    unit: days
+  effect: delays superintelligence by about a month (37 days)
+  effect_value:
+    value: 37
+    unit: days
+  outcome_measured: arrival of superintelligence (ASI)
+  quote: >-
+    We find that, in the AI Futures Project’s most recent takeoff model, a 60-day wait delays superintelligence
+    by about four months (126 days), and a 14-day wait by a month (37 days).
+  url: >-
+    https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days
+  source: >-
+    Dewi Gould & J Bostock, "A 60-day waiting period would delay ASI by only 126 days" (LessWrong)
+  date: '2026-12-02'
+  model_note: >-
+    AI Futures Model (Q3.5) with Lifland/Kokotajlo adjusted forecasts, 500 draws, waits starting 1 Dec
+    2026; ASI defined by AIFP effective-compute threshold
+- id: gould-bostock-60-90day-wait-sar
+  design: deployment_gap
+  measure: 60-90 day wait before a new frontier model is used for internal AI R&D
+  parameter:
+    name: waiting period
+    value: 60
+    unit: days
+  effect: delays superhuman AI researcher by 52-70 days (60 to 90 day wait)
+  effect_value: null
+  outcome_measured: arrival of superhuman AI researcher (SAR)
+  quote: >-
+    A 60–90 day waiting period delays superhuman AI researcher by 52-70 days and top-expert-dominating
+    AI by 101-136 days.
+  url: >-
+    https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days
+  source: >-
+    Dewi Gould & J Bostock, "A 60-day waiting period would delay ASI by only 126 days" (LessWrong)
+  date: '2026-12-02'
+  model_note: >-
+    AI Futures Model (Q3.5) with Lifland/Kokotajlo adjusted forecasts, 500 draws, waits starting 1 Dec
+    2026; ASI defined by AIFP effective-compute threshold; range spans 60- and 90-day waits
+- id: gould-bostock-60-90day-wait-tedai
+  design: deployment_gap
+  measure: 60-90 day wait before a new frontier model is used for internal AI R&D
+  parameter:
+    name: waiting period
+    value: 60
+    unit: days
+  effect: delays top-expert-dominating AI by 101-136 days (60 to 90 day wait)
+  effect_value: null
+  outcome_measured: arrival of top-expert-dominating AI (TED-AI)
+  quote: >-
+    A 60–90 day waiting period delays superhuman AI researcher by 52-70 days and top-expert-dominating
+    AI by 101-136 days.
+  url: >-
+    https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days
+  source: >-
+    Dewi Gould & J Bostock, "A 60-day waiting period would delay ASI by only 126 days" (LessWrong)
+  date: '2026-12-02'
+  model_note: >-
+    AI Futures Model (Q3.5) with Lifland/Kokotajlo adjusted forecasts, 500 draws, waits starting 1 Dec
+    2026; ASI defined by AIFP effective-compute threshold; range spans 60- and 90-day waits
+- id: gould-bostock-oneoff-60day-halt
+  design: full_pause
+  measure: one-off halt of all capabilities R&D (humans and AIs) for 60 days
+  parameter:
+    name: halt length
+    value: 60
+    unit: days
+  effect: delays superintelligence by only 3-6 weeks
+  effect_value: null
+  outcome_measured: arrival of superintelligence (ASI)
+  quote: >-
+    A one-off halt delays ASI by only 3-6 weeks, but repeating the halt every time effective compute grows
+    by 100-fold delays ASI by about 14 months, and halting after every model release delays ASI by about
+    three years.
+  url: >-
+    https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days
+  source: >-
+    Dewi Gould & J Bostock, "A 60-day waiting period would delay ASI by only 126 days" (LessWrong)
+  date: '2026-12-02'
+  model_note: >-
+    AI Futures Model (Q3.5) with Lifland/Kokotajlo adjusted forecasts, 500 draws, waits starting 1 Dec
+    2026; ASI defined by AIFP effective-compute threshold
+- id: gould-bostock-halt-every-100x
+  design: full_pause
+  measure: 60-day halt of all R&D repeated every time effective compute grows 100-fold
+  parameter:
+    name: halt length
+    value: 60
+    unit: days
+  effect: delays superintelligence by about 14 months
+  effect_value:
+    value: 14
+    unit: months
+  outcome_measured: arrival of superintelligence (ASI)
+  quote: >-
+    A one-off halt delays ASI by only 3-6 weeks, but repeating the halt every time effective compute grows
+    by 100-fold delays ASI by about 14 months, and halting after every model release delays ASI by about
+    three years.
+  url: >-
+    https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days
+  source: >-
+    Dewi Gould & J Bostock, "A 60-day waiting period would delay ASI by only 126 days" (LessWrong)
+  date: '2026-12-02'
+  model_note: >-
+    AI Futures Model (Q3.5) with Lifland/Kokotajlo adjusted forecasts, 500 draws, waits starting 1 Dec
+    2026; ASI defined by AIFP effective-compute threshold
+- id: gould-bostock-halt-every-release
+  design: full_pause
+  measure: >-
+    60-day halt of all R&D after every model release (release = fixed effective-compute step, median ~0.4
+    OOM)
+  parameter:
+    name: halt length
+    value: 60
+    unit: days
+  effect: delays superintelligence by about three years
+  effect_value:
+    value: 3
+    unit: years
+  outcome_measured: arrival of superintelligence (ASI)
+  quote: >-
+    A one-off halt delays ASI by only 3-6 weeks, but repeating the halt every time effective compute grows
+    by 100-fold delays ASI by about 14 months, and halting after every model release delays ASI by about
+    three years.
+  url: >-
+    https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days
+  source: >-
+    Dewi Gould & J Bostock, "A 60-day waiting period would delay ASI by only 126 days" (LessWrong)
+  date: '2026-12-02'
+  model_note: >-
+    AI Futures Model (Q3.5) with Lifland/Kokotajlo adjusted forecasts, 500 draws, waits starting 1 Dec
+    2026; ASI defined by AIFP effective-compute threshold; assumes companies do not game what counts as
+    a release
+- id: larsen-dean-15pct-reallocation
+  design: allocation
+  measure: >-
+    cap of 15% of compute on capabilities R&D (compute reallocation, verified disclosures), starting January
+    2027
+  parameter:
+    name: capabilities R&D compute cap
+    value: 15
+    unit: percent
+  effect: delays the intelligence explosion by about a year (rough estimate)
+  effect_value:
+    value: 1
+    unit: years
+  outcome_measured: intelligence explosion
+  quote: >-
+    We roughly estimate that pacing via compute reallocation starting January 2027, with a 15% cap, would
+    delay the intelligence explosion by a year.
+  url: https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation
+  source: >-
+    Thomas Larsen & Romeo Dean (AI Futures Project), "Pacing AI via Compute Reallocation"
+  date: '2026-11-18'
+  model_note: >-
+    Rough estimate; body text models ~3x cut in capabilities R&D compute in the AI Futures Model
+- id: larsen-dean-3x-cut-sar
+  design: allocation
+  measure: >-
+    one-time ~3x cut in capabilities R&D compute from January 2027 (e.g. 20% cap plus 6% exploited error
+    vs ~75% today)
+  parameter:
+    name: reduction in capabilities R&D compute
+    value: 3
+    unit: x
+  effect: delays superhuman AI researcher by about 4 months
+  effect_value:
+    value: 4
+    unit: months
+  outcome_measured: arrival of superhuman AI researcher (SAR)
+  quote: >-
+    In a run of our AI Futures Model (which, without pacing, reaches Superhuman AI Researcher (SAR) in
+    August 2027 and Top-Expert-Dominating-AI (TED-AI) in October 2027), a 3x cut from January 2027 delays
+    SAR by about 4 months and TED-AI by about 5 months
+  url: https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation
+  source: >-
+    Thomas Larsen & Romeo Dean (AI Futures Project), "Pacing AI via Compute Reallocation"
+  date: '2026-11-18'
+  model_note: >-
+    AI Futures Model (Nov 2026 code), modified Kokotajlo Aug 2026 median parameters; no-pacing SAR Aug
+    2027, TED-AI Oct 2027
+- id: larsen-dean-3x-cut-tedai
+  design: allocation
+  measure: >-
+    one-time ~3x cut in capabilities R&D compute from January 2027 (e.g. 20% cap plus 6% exploited error
+    vs ~75% today)
+  parameter:
+    name: reduction in capabilities R&D compute
+    value: 3
+    unit: x
+  effect: >-
+    delays top-expert-dominating AI by about 5 months; paced company crosses both milestones about 24%
+    slower
+  effect_value:
+    value: 5
+    unit: months
+  outcome_measured: arrival of top-expert-dominating AI (TED-AI)
+  quote: >-
+    In a run of our AI Futures Model (which, without pacing, reaches Superhuman AI Researcher (SAR) in
+    August 2027 and Top-Expert-Dominating-AI (TED-AI) in October 2027), a 3x cut from January 2027 delays
+    SAR by about 4 months and TED-AI by about 5 months
+  url: https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation
+  source: >-
+    Thomas Larsen & Romeo Dean (AI Futures Project), "Pacing AI via Compute Reallocation"
+  date: '2026-11-18'
+  model_note: >-
+    AI Futures Model (Nov 2026 code), modified Kokotajlo Aug 2026 median parameters; no-pacing SAR Aug
+    2027, TED-AI Oct 2027
+- id: larsen-dean-3x-cut-pace
+  design: allocation
+  measure: ongoing ~3x reduction in capabilities R&D compute
+  parameter:
+    name: reduction in capabilities R&D compute
+    value: 3
+    unit: x
+  effect: >-
+    slows AI progress by around 1.5-2x in the short term, converging back to the prior rate over time
+  effect_value: null
+  outcome_measured: short-term pace of AI progress
+  quote: >-
+    our best guess is that it would slow progress down by around 1.5-2x in the short term
+  url: https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation
+  source: >-
+    Thomas Larsen & Romeo Dean (AI Futures Project), "Pacing AI via Compute Reallocation"
+  date: '2026-11-18'
+  model_note: Cobb-Douglas in compute and labor with compute share 0.4-0.6 (footnote)
+- id: lifland-60-90day-wait-sar
+  design: deployment_gap
+  measure: >-
+    60-90 day waiting period before new models are used for AI R&D, from January 2027
+  parameter:
+    name: waiting period
+    value: 60
+    unit: days
+  effect: pushes back AIs that fully automate AI R&D by a median of about 2 months
+  effect_value:
+    value: 2
+    unit: months
+  outcome_measured: arrival of superhuman AI researcher (SAR)
+  quote: >-
+    We project that the recommended 60-90 day period would push back the development of AIs capable of
+    fully automating AI R&D by a median of about 2 months, and the development of AIs capable of automating
+    nearly all white-collar work by about 3.5-5 months
+  url: https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the
+  source: >-
+    Eli Lifland (AI Futures Project), "Reacting to Dario's 'We Must Pace the Frontier, Part 2'"
+  date: '2026-12-01'
+  model_note: >-
+    AI Futures Model, medians across parameter uncertainty; generously assumes wait applies to every incremental
+    model improvement from Jan 2027
+- id: lifland-60-90day-wait-tedai
+  design: deployment_gap
+  measure: >-
+    60-90 day waiting period before new models are used for AI R&D, from January 2027
+  parameter:
+    name: waiting period
+    value: 60
+    unit: days
+  effect: pushes back AIs that automate nearly all white-collar work by about 3.5-5 months
+  effect_value: null
+  outcome_measured: arrival of top-expert-dominating AI (TED-AI)
+  quote: >-
+    We project that the recommended 60-90 day period would push back the development of AIs capable of
+    fully automating AI R&D by a median of about 2 months, and the development of AIs capable of automating
+    nearly all white-collar work by about 3.5-5 months
+  url: https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the
+  source: >-
+    Eli Lifland (AI Futures Project), "Reacting to Dario's 'We Must Pace the Frontier, Part 2'"
+  date: '2026-12-01'
+  model_note: >-
+    AI Futures Model, medians across parameter uncertainty; generously assumes wait applies to every incremental
+    model improvement from Jan 2027
+- id: lifland-14day-wait-sar
+  design: deployment_gap
+  measure: 14-day waiting period (Anthropic's experiment) applied throughout takeoff
+  parameter:
+    name: waiting period
+    value: 14
+    unit: days
+  effect: median delay of roughly 2 weeks to a Superhuman AI Researcher
+  effect_value:
+    value: 14
+    unit: days
+  outcome_measured: arrival of superhuman AI researcher (SAR)
+  quote: >-
+    our modeling predicts that it results in a median delay of roughly 2 weeks to Anthropic developing
+    a Superhuman AI Researcher, and 4 weeks to Top-Expert-Dominating-AI
+  url: https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the
+  source: >-
+    Eli Lifland (AI Futures Project), "Reacting to Dario's 'We Must Pace the Frontier, Part 2'"
+  date: '2026-12-01'
+  model_note: >-
+    AI Futures Model, medians across parameter uncertainty; generously assumes wait applies to every incremental
+    model improvement from Jan 2027; may overestimate (assumes no existing gap and every increment covered)
+- id: lifland-14day-wait-tedai
+  design: deployment_gap
+  measure: 14-day waiting period (Anthropic's experiment) applied throughout takeoff
+  parameter:
+    name: waiting period
+    value: 14
+    unit: days
+  effect: median delay of roughly 4 weeks to Top-Expert-Dominating AI
+  effect_value:
+    value: 28
+    unit: days
+  outcome_measured: arrival of top-expert-dominating AI (TED-AI)
+  quote: >-
+    our modeling predicts that it results in a median delay of roughly 2 weeks to Anthropic developing
+    a Superhuman AI Researcher, and 4 weeks to Top-Expert-Dominating-AI
+  url: https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the
+  source: >-
+    Eli Lifland (AI Futures Project), "Reacting to Dario's 'We Must Pace the Frontier, Part 2'"
+  date: '2026-12-01'
+  model_note: >-
+    AI Futures Model, medians across parameter uncertainty; generously assumes wait applies to every incremental
+    model improvement from Jan 2027; may overestimate (assumes no existing gap and every increment covered)
+- id: lifland-90day-wait-takeoff
+  design: deployment_gap
+  measure: 90-day waiting period before new models are used for AI R&D
+  parameter:
+    name: waiting period
+    value: 90
+    unit: days
+  effect: makes the time from SAR to TED-AI a median of 1.6x longer
+  effect_value: null
+  outcome_measured: takeoff duration (SAR to TED-AI)
+  quote: >-
+    In our modeling, a 90 day waiting period makes the time from SAR to TED-AI a median of 1.6x longer.
+  url: https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the
+  source: >-
+    Eli Lifland (AI Futures Project), "Reacting to Dario's 'We Must Pace the Frontier, Part 2'"
+  date: '2026-12-01'
+  model_note: >-
+    AI Futures Model, medians across parameter uncertainty; generously assumes wait applies to every incremental
+    model improvement from Jan 2027
+- id: lifland-6wk-pretraining-pause
+  design: full_pause
+  measure: >-
+    6-week pause of the next pretraining run only (other R&D continues), as Anthropic did
+  parameter:
+    name: pause length
+    value: 6
+    unit: weeks
+  effect: >-
+    median delay to Superhuman AI Researcher of ~2.5 days (freed compute to non-capabilities work) or
+    ~2 days (freed compute to R&D)
+  effect_value:
+    value: 2.5
+    unit: days
+  outcome_measured: arrival of superhuman AI researcher (SAR)
+  quote: >-
+    Naively plugging a 6 week pretraining pause into our modeling yields a median Superhuman AI Researcher
+    delay of ~2.5 days assuming the freed-up compute is spent on non-capabilities-increasing activities,
+    and ~2 days assuming it goes to R&D
+  url: https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the
+  source: >-
+    Eli Lifland (AI Futures Project), "Reacting to Dario's 'We Must Pace the Frontier, Part 2'"
+  date: '2026-12-01'
+  model_note: >-
+    AI Futures Model; 'naive' estimate that may slightly underestimate (ignores pretraining-specific learning)
+- id: lifland-1.5mo-all-training-pause
+  design: full_pause
+  measure: 1.5-month pause of all training (not just pretraining)
+  parameter:
+    name: pause length
+    value: 1.5
+    unit: months
+  effect: 5-day delay to Superhuman AI Researcher
+  effect_value:
+    value: 5
+    unit: days
+  outcome_measured: arrival of superhuman AI researcher (SAR)
+  quote: >-
+    Our modeling predicts that pausing all training, rather than just pretraining, for 1.5 months would
+    be a 5 day delay to SAR.
+  url: https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the
+  source: >-
+    Eli Lifland (AI Futures Project), "Reacting to Dario's 'We Must Pace the Frontier, Part 2'"
+  date: '2026-12-01'
+  model_note: AI Futures Model (footnote)
+- id: aifp-sb27-10pct-cap-6mo-lag
+  design: allocation
+  measure: >-
+    California SB 27 combination: 10% R&D compute cap plus 6-month R&D deployment lag, from April 1, 2027
+  parameter:
+    name: R&D compute cap
+    value: 10
+    unit: percent
+  effect: >-
+    might slow down Superhuman AI Researcher by around 1 year (quite optimistic case)
+  effect_value:
+    value: 1
+    unit: years
+  outcome_measured: arrival of superhuman AI researcher (SAR)
+  quote: >-
+    a 10% compute cap + 6 month deployment lag implemented on April 1 might slow down Superhuman AI Researcher
+    (SAR) by around 1 year.
+  url: https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control
+  source: >-
+    Eli Lifland, Brendan Halstead, Zach Stein-Perlman, Alek Westover & Romeo Dean (AI Futures Project),
+    "Analyzing SB 27: Keeping Human Control of AI Act"
+  date: '2026-12-09'
+  model_note: >-
+    AI Futures Model; highly uncertain, depends on default SAR date, assumes the <1e25 FLOP loophole is
+    closed; also a deployment_gap measure
+- id: aifp-sb27-lag-circumvented
+  design: deployment_gap
+  measure: >-
+    SB 27 deployment lag (e.g. 6 months, with 10% cap) circumvented by doing AI R&D with lag-exempt models
+    under 1e25 FLOP
+  parameter: null
+  effect: >-
+    rolls back model capabilities by 3 to 6 months near-term, then takeoff only ~1.2x slower than with
+    no lag
+  effect_value: null
+  outcome_measured: frontier model capability level / takeoff speed
+  quote: >-
+    we think this would roll back model capabilities by 3 to 6 months in the near term, followed by a
+    takeoff only slightly slower (~1.2x) than would happen without any deployment lag.
+  url: https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control
+  source: >-
+    Eli Lifland, Brendan Halstead, Zach Stein-Perlman, Alek Westover & Romeo Dean (AI Futures Project),
+    "Analyzing SB 27: Keeping Human Control of AI Act"
+  date: '2026-12-09'
+  model_note: >-
+    Based on algorithmic-progress evidence and Anthropic training-run sizes; illustrative AI Futures Model
+    trajectories

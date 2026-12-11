@@ -333,6 +333,8 @@ def site_payload(d, fns, new, total_new):
         "endorsements": d["endorsements"],
         "bill_coverage": d["bill_coverage"],
         "glossary": d["glossary"],
+        "builder": d["builder"],
+        "estimates": d["estimates"],
     }
 
 
@@ -392,7 +394,8 @@ def write_pages(payload):
     pages += [("top-proposals.html", "top", "Top proposals · Who Is Pacing What?"),
               ("designs.html", "designs", "Who supports what · Who Is Pacing What?"),
               ("happened.html", "happened", "What has happened · Who Is Pacing What?"),
-              ("tracker.html", "tracker", "The full tracker · Who Is Pacing What?")]
+              ("tracker.html", "tracker", "The full tracker · Who Is Pacing What?"),
+              ("builder.html", "builder", "Design a pacing proposal · Who Is Pacing What?")]
     pages += [(s["page"], "section:" + s["page"], f"{s['order']}. {s['title']} · Who Is Pacing What?")
               for s in payload["sections"]]
     titles = {r["id"]: r["title"] for s in payload["sections"] for t in s["tables"] if t.get("kind") != "levers"

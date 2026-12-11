@@ -17971,5 +17971,1127 @@
    "term": "H100",
    "meaning": "A widely used Nvidia AI chip; \"H100-equivalents\" measures computing power."
   }
+ ],
+ "builder": {
+  "parts": [
+   {
+    "key": "scope",
+    "name": "Who and what it covers",
+    "loop": null
+   },
+   {
+    "key": "limit",
+    "name": "What it limits",
+    "loop": "limit"
+   },
+   {
+    "key": "gauge",
+    "name": "How it is measured and checked",
+    "loop": "gauge"
+   },
+   {
+    "key": "referee",
+    "name": "Who decides, and how the brake works",
+    "loop": "brake"
+   },
+   {
+    "key": "checks",
+    "name": "Checks on whoever pulls the brake",
+    "loop": "referee"
+   },
+   {
+    "key": "exit",
+    "name": "How it ends",
+    "loop": "exit"
+   },
+   {
+    "key": "vehicle",
+    "name": "How it becomes binding",
+    "loop": null
+   }
+  ],
+  "questions": [
+   {
+    "key": "model_threshold",
+    "part": "scope",
+    "label": "Which models are covered?",
+    "type": "choice",
+    "options": [
+     {
+      "value": "1e24",
+      "label": "Trained with more than 10^24 operations"
+     },
+     {
+      "value": "1e25",
+      "label": "Trained with more than 10^25 operations"
+     },
+     {
+      "value": "1e26",
+      "label": "Trained with more than 10^26 operations"
+     },
+     {
+      "value": "capability",
+      "label": "Any model with dangerous capabilities, whatever its size"
+     },
+     {
+      "value": "both",
+      "label": "More than 10^25 operations, or dangerous capabilities"
+     }
+    ],
+    "default": "1e26"
+   },
+   {
+    "key": "developer_threshold",
+    "part": "scope",
+    "label": "Which developers are covered?",
+    "type": "choice",
+    "options": [
+     {
+      "value": "all",
+      "label": "Any developer of a covered model"
+     },
+     {
+      "value": "10M",
+      "label": "Spending over $10 million a year on frontier development"
+     },
+     {
+      "value": "100M",
+      "label": "Over $100 million a year"
+     },
+     {
+      "value": "1B",
+      "label": "Over $1 billion a year (about five companies)"
+     }
+    ],
+    "default": "100M"
+   },
+   {
+    "key": "counts_finetune_rl",
+    "part": "scope",
+    "label": "Count fine-tuning and reinforcement learning toward the threshold?",
+    "type": "bool",
+    "default": true
+   },
+   {
+    "key": "covers_internal_use",
+    "part": "scope",
+    "label": "Cover a company's internal use of its own models, not just public release?",
+    "type": "bool",
+    "default": false
+   },
+   {
+    "key": "compute_cap",
+    "part": "limit",
+    "design": "compute_cap",
+    "label": "Cap the size of any single training run",
+    "type": "optional_choice",
+    "options": [
+     {
+      "value": "1e24",
+      "label": "10^24 operations"
+     },
+     {
+      "value": "1e25",
+      "label": "10^25 operations"
+     },
+     {
+      "value": "1e26",
+      "label": "10^26 operations"
+     }
+    ]
+   },
+   {
+    "key": "allocation",
+    "part": "limit",
+    "design": "allocation",
+    "label": "Cap the share of a company's computing power used to build more capable AI",
+    "type": "optional_number",
+    "unit": "% of total computing power",
+    "min": 0,
+    "max": 50,
+    "step": 1,
+    "example": 15
+   },
+   {
+    "key": "deployment_gap",
+    "part": "limit",
+    "design": "deployment_gap",
+    "label": "Make a new model wait before it can be used to build the next one",
+    "type": "optional_number",
+    "unit": "days",
+    "min": 7,
+    "max": 540,
+    "step": 1,
+    "example": 60
+   },
+   {
+    "key": "gap_restarts",
+    "part": "limit",
+    "show_if": "deployment_gap",
+    "label": "Does the wait restart every time the model is changed?",
+    "type": "bool",
+    "default": false
+   },
+   {
+    "key": "gap_allows_customers",
+    "part": "limit",
+    "show_if": "deployment_gap",
+    "label": "May customers use the model during the wait?",
+    "type": "bool",
+    "default": true
+   },
+   {
+    "key": "full_pause",
+    "part": "limit",
+    "design": null,
+    "label": "Pause all frontier training for a fixed time",
+    "type": "optional_number",
+    "unit": "months",
+    "min": 1,
+    "max": 120,
+    "step": 1,
+    "example": 6
+   },
+   {
+    "key": "loss_floor",
+    "part": "limit",
+    "design": "loss_floor",
+    "label": "Limit how good a model may get at predicting text (a pretraining-loss limit)",
+    "type": "bool",
+    "default": false
+   },
+   {
+    "key": "capability_ceiling",
+    "part": "limit",
+    "design": "capability_ceiling",
+    "label": "Stop or hold back models that reach dangerous abilities",
+    "type": "optional_multi",
+    "options": [
+     {
+      "value": "cbrn",
+      "label": "Helping make chemical, biological, radiological or nuclear weapons"
+     },
+     {
+      "value": "cyber",
+      "label": "Serious cyberattacks"
+     },
+     {
+      "value": "ai_rd",
+      "label": "Doing AI research by itself"
+     },
+     {
+      "value": "loss_of_control",
+      "label": "Evading human control"
+     }
+    ]
+   },
+   {
+    "key": "growth_rate",
+    "part": "limit",
+    "design": "growth_rate",
+    "label": "Limit how fast capabilities may grow",
+    "type": "bool",
+    "default": false
+   },
+   {
+    "key": "oversight_floor",
+    "part": "limit",
+    "design": "oversight_floor",
+    "label": "Require humans to oversee AI that does AI research",
+    "type": "bool",
+    "default": false
+   },
+   {
+    "key": "reporting",
+    "part": "gauge",
+    "label": "How often must companies report how they use their computing power?",
+    "type": "choice",
+    "options": [
+     {
+      "value": "none",
+      "label": "No reporting"
+     },
+     {
+      "value": "annual",
+      "label": "Once a year"
+     },
+     {
+      "value": "quarterly",
+      "label": "Every quarter"
+     },
+     {
+      "value": "monthly",
+      "label": "Every month"
+     }
+    ],
+    "default": "none"
+   },
+   {
+    "key": "verifier",
+    "part": "gauge",
+    "label": "Who checks that the rules are followed?",
+    "type": "choice",
+    "options": [
+     {
+      "value": "self",
+      "label": "The company itself"
+     },
+     {
+      "value": "third_party",
+      "label": "Independent auditors"
+     },
+     {
+      "value": "embedded",
+      "label": "Outside evaluators working inside the company"
+     },
+     {
+      "value": "government",
+      "label": "Government examiners inside the company"
+     }
+    ],
+    "default": "self"
+   },
+   {
+    "key": "verification_start",
+    "part": "gauge",
+    "label": "When does outside checking begin?",
+    "type": "choice",
+    "options": [
+     {
+      "value": "now",
+      "label": "From the start"
+     },
+     {
+      "value": "1y",
+      "label": "Within a year"
+     },
+     {
+      "value": "2y",
+      "label": "After one to two years"
+     },
+     {
+      "value": "later",
+      "label": "Later than two years"
+     }
+    ],
+    "default": "now"
+   },
+   {
+    "key": "who_decides",
+    "part": "referee",
+    "label": "Who decides whether a limit applies or a halt is needed?",
+    "type": "choice",
+    "options": [
+     {
+      "value": "lab",
+      "label": "The company"
+     },
+     {
+      "value": "lab_with_review",
+      "label": "The company, with mandatory outside review"
+     },
+     {
+      "value": "regulator",
+      "label": "A government regulator"
+     },
+     {
+      "value": "court",
+      "label": "A court"
+     },
+     {
+      "value": "international",
+      "label": "An international body"
+     }
+    ],
+    "default": "lab"
+   },
+   {
+    "key": "release_gate",
+    "part": "referee",
+    "label": "What must happen before a covered model is released or used?",
+    "type": "choice",
+    "options": [
+     {
+      "value": "none",
+      "label": "Nothing"
+     },
+     {
+      "value": "notice",
+      "label": "Notice to the government, then a waiting period"
+     },
+     {
+      "value": "outside_review",
+      "label": "An outside evaluator's report must be filed"
+     },
+     {
+      "value": "approval",
+      "label": "Government approval"
+     }
+    ],
+    "default": "none"
+   },
+   {
+    "key": "emergency_halt",
+    "part": "referee",
+    "label": "Can someone order an emergency halt?",
+    "type": "choice",
+    "options": [
+     {
+      "value": "none",
+      "label": "No"
+     },
+     {
+      "value": "regulator_order",
+      "label": "Yes, a regulator can order one"
+     },
+     {
+      "value": "court_order",
+      "label": "Yes, but only a court can order one"
+     }
+    ],
+    "default": "none"
+   },
+   {
+    "key": "penalties",
+    "part": "referee",
+    "label": "Penalties for breaking the rules",
+    "type": "choice",
+    "options": [
+     {
+      "value": "none",
+      "label": "None (voluntary)"
+     },
+     {
+      "value": "civil",
+      "label": "Fines or civil penalties"
+     },
+     {
+      "value": "criminal",
+      "label": "Criminal penalties"
+     }
+    ],
+    "default": "none"
+   },
+   {
+    "key": "judicial_review",
+    "part": "checks",
+    "label": "Can affected companies appeal decisions to a court?",
+    "type": "bool",
+    "default": false
+   },
+   {
+    "key": "time_limit_on_orders",
+    "part": "checks",
+    "label": "Do emergency orders expire unless renewed?",
+    "type": "bool",
+    "default": false
+   },
+   {
+    "key": "findings_required",
+    "part": "checks",
+    "label": "Must the decider publish its reasons and evidence?",
+    "type": "bool",
+    "default": false
+   },
+   {
+    "key": "sunset",
+    "part": "checks",
+    "label": "Does the whole regime expire after a set number of years unless renewed?",
+    "type": "optional_number",
+    "unit": "years",
+    "min": 1,
+    "max": 20,
+    "step": 1,
+    "example": 10
+   },
+   {
+    "key": "anti_capture",
+    "part": "checks",
+    "label": "Are the powers barred from being used to give any company a commercial advantage?",
+    "type": "bool",
+    "default": false
+   },
+   {
+    "key": "resumption",
+    "part": "exit",
+    "label": "How does a limit or pause end?",
+    "type": "choice",
+    "options": [
+     {
+      "value": "none",
+      "label": "Not stated"
+     },
+     {
+      "value": "stated",
+      "label": "Conditions for lifting it are stated"
+     },
+     {
+      "value": "verified",
+      "label": "Conditions are stated and an outside body must confirm they are met"
+     }
+    ],
+    "default": "none"
+   },
+   {
+    "key": "cost_attention",
+    "part": "exit",
+    "label": "Does it weigh the costs of pacing (for example, falling behind other countries)?",
+    "type": "bool",
+    "default": false
+   },
+   {
+    "key": "vehicle",
+    "part": "vehicle",
+    "label": "How does it take effect?",
+    "type": "choice",
+    "options": [
+     {
+      "value": "voluntary_company",
+      "label": "A single company's voluntary commitment"
+     },
+     {
+      "value": "voluntary_coalition",
+      "label": "A voluntary agreement among companies"
+     },
+     {
+      "value": "executive_action",
+      "label": "Executive action under existing law"
+     },
+     {
+      "value": "state_law",
+      "label": "A state law"
+     },
+     {
+      "value": "federal_law",
+      "label": "A federal law"
+     },
+     {
+      "value": "international",
+      "label": "An international agreement"
+     }
+    ],
+    "default": "voluntary_company"
+   },
+   {
+    "key": "start_months",
+    "part": "vehicle",
+    "label": "How many months after adoption would the limits start?",
+    "type": "number",
+    "unit": "months",
+    "min": 0,
+    "max": 60,
+    "step": 1,
+    "default": 6
+   }
+  ],
+  "rules": {
+   "D1": {
+    "name": "Acts on AI-driven AI research",
+    "two": "A computing-share cap, a wait before new models build the next, a full pause, a growth-rate limit, a human-oversight requirement, or a halt when models can do AI research by themselves.",
+    "one": "A run-size cap, other dangerous-ability limits, or reporting on computing power, but nothing aimed at AI research itself.",
+    "zero": "None of these."
+   },
+   "D2": {
+    "name": "Independent of the company",
+    "two": "A regulator, court or international body decides.",
+    "one": "The company decides but with mandatory outside review, or an outside party checks compliance.",
+    "zero": "The company decides and checks itself."
+   },
+   "D3": {
+    "name": "Checkable without trusting the company's judgment",
+    "two": "An objective limit (operations, a percentage, days or months) and outside verification.",
+    "one": "One of the two.",
+    "zero": "Neither."
+   },
+   "D4": {
+    "name": "Hard to get around",
+    "two": "All four: covers internal use, counts fine-tuning and reinforcement learning, has penalties, and is binding.",
+    "one": "Two or three of them.",
+    "zero": "One or none."
+   },
+   "D5": {
+    "name": "Checks on whoever pulls the brake",
+    "two": "At least three of: court appeal, orders that expire, published reasons, a sunset, a bar on commercial favouritism.",
+    "one": "One or two.",
+    "zero": "None."
+   },
+   "D6": {
+    "name": "Has an exit and weighs its costs",
+    "two": "Conditions for lifting it, confirmed by an outside body, and attention to costs.",
+    "one": "Stated lifting conditions, or attention to costs.",
+    "unknown": "Not stated (shown as ?)."
+   },
+   "D7": {
+    "name": "Simple and cheap to run",
+    "two": "Few moving parts (a complexity count of 2 or less).",
+    "one": "A count of 3 or 4.",
+    "zero": "5 or more. The count adds one per limit chosen, one for evaluators or examiners inside companies, one for monthly reporting, and two for an international agreement."
+   },
+   "R3": {
+    "name": "Time to start",
+    "two": "Limits and checking could start within 6 months.",
+    "one": "Within 6 to 24 months.",
+    "zero": "More than 24 months, or it needs an international agreement."
+   },
+   "readiness_note": "The other two readiness criteria (is it binding today? is there a political vehicle?) depend on politics, not on the design, so the workbench doesn't score them. Real proposals' readiness scores are on the Proposals page."
+  },
+  "presets": [
+   {
+    "key": "sb27",
+    "name": "California SB 27 (Keeping Human Control of AI Act)",
+    "row": "states-ca-keeping-human-control-of-ai-act-becker",
+    "note": "As introduced Dec 7, 2026. The bill leaves the cap percentage and the waiting-period days blank; 10% and 30 days are example values only. Independent verification of the reports starts Oct 1, 2028.",
+    "sources": [
+     "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
+    ],
+    "values": {
+     "model_threshold": "1e25",
+     "developer_threshold": "1B",
+     "counts_finetune_rl": true,
+     "covers_internal_use": true,
+     "allocation": 10,
+     "deployment_gap": 30,
+     "gap_restarts": true,
+     "gap_allows_customers": true,
+     "reporting": "monthly",
+     "verifier": "third_party",
+     "verification_start": "2y",
+     "who_decides": "regulator",
+     "release_gate": "none",
+     "emergency_halt": "none",
+     "penalties": "civil",
+     "judicial_review": false,
+     "time_limit_on_orders": true,
+     "findings_required": true,
+     "anti_capture": false,
+     "resumption": "none",
+     "cost_attention": true,
+     "vehicle": "state_law",
+     "start_months": 4
+    }
+   },
+   {
+    "key": "ab1",
+    "name": "California AB 1 (ASSURE Act)",
+    "row": "states-ca-ab-1-assure-act-bauer-kahan",
+    "note": "As introduced Dec 7, 2026. State-assigned evaluators inside large developers; a model can't be used in ways that affect third parties until the evaluator's report is filed; the state emergency office can order work stopped. Internal research use is arguably outside the evaluator gate.",
+    "sources": [
+     "https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act"
+    ],
+    "values": {
+     "model_threshold": "both",
+     "developer_threshold": "10M",
+     "counts_finetune_rl": true,
+     "covers_internal_use": false,
+     "capability_ceiling": [
+      "cbrn",
+      "cyber",
+      "ai_rd",
+      "loss_of_control"
+     ],
+     "oversight_floor": true,
+     "reporting": "quarterly",
+     "verifier": "embedded",
+     "verification_start": "now",
+     "who_decides": "regulator",
+     "release_gate": "outside_review",
+     "emergency_halt": "regulator_order",
+     "penalties": "civil",
+     "judicial_review": false,
+     "time_limit_on_orders": false,
+     "findings_required": false,
+     "anti_capture": false,
+     "resumption": "stated",
+     "cost_attention": false,
+     "vehicle": "state_law",
+     "start_months": 6
+    }
+   },
+   {
+    "key": "safe_ai",
+    "name": "SAFE AI Act (federal discussion draft)",
+    "row": "congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy",
+    "note": "Discussion draft of Dec 2, 2026, not introduced. Notice of 15 to 30 days before a new model is first used for automated AI research (shown as a 30-day wait); emergency orders lapse after 72 hours unless a court extends them; the regime sunsets after 10 years. Growth-rate and human-oversight limits are powers the regulator may use, not set in the text, so they are left off here.",
+    "sources": [
+     "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+    ],
+    "values": {
+     "model_threshold": "1e26",
+     "developer_threshold": "100M",
+     "counts_finetune_rl": true,
+     "covers_internal_use": true,
+     "deployment_gap": 30,
+     "gap_restarts": false,
+     "gap_allows_customers": true,
+     "capability_ceiling": [
+      "cbrn",
+      "cyber",
+      "ai_rd",
+      "loss_of_control"
+     ],
+     "reporting": "quarterly",
+     "verifier": "government",
+     "verification_start": "2y",
+     "who_decides": "regulator",
+     "release_gate": "notice",
+     "emergency_halt": "regulator_order",
+     "penalties": "civil",
+     "judicial_review": true,
+     "time_limit_on_orders": true,
+     "findings_required": true,
+     "sunset": 10,
+     "anti_capture": true,
+     "resumption": "stated",
+     "cost_attention": true,
+     "vehicle": "federal_law",
+     "start_months": 18
+    }
+   },
+   {
+    "key": "aifp_reallocation",
+    "name": "AI Futures Project, compute reallocation",
+    "row": "proposals-ai-futures-project-larsen-dean-pacing-ai-via-com",
+    "note": "Larsen & Dean (Nov 18, 2026): capabilities computing power capped at 15% from January 2027, verified through compute-allocation disclosures checked by outside auditors; voluntary at first among the top US companies.",
+    "sources": [
+     "https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation"
+    ],
+    "values": {
+     "model_threshold": "1e26",
+     "developer_threshold": "1B",
+     "counts_finetune_rl": true,
+     "covers_internal_use": true,
+     "allocation": 15,
+     "reporting": "quarterly",
+     "verifier": "third_party",
+     "verification_start": "now",
+     "who_decides": "lab_with_review",
+     "release_gate": "none",
+     "emergency_halt": "none",
+     "penalties": "none",
+     "resumption": "none",
+     "cost_attention": false,
+     "vehicle": "voluntary_coalition",
+     "start_months": 1
+    }
+   },
+   {
+    "key": "amodei_wait",
+    "name": "Amodei's statutory waiting period (Part 2)",
+    "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
+    "note": "Dario Amodei, \"We Must Pace the Frontier, Part 2\" (Nov 30, 2026): a \"waiting period\", \"perhaps 60 to 90 days initially\", which a qualified agency could increase, as part of federal legislation. Other details are not specified; this preset sets only the wait and the agency.",
+    "sources": [
+     "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    ],
+    "values": {
+     "model_threshold": "1e26",
+     "developer_threshold": "100M",
+     "counts_finetune_rl": true,
+     "covers_internal_use": true,
+     "deployment_gap": 60,
+     "gap_allows_customers": true,
+     "who_decides": "regulator",
+     "vehicle": "federal_law",
+     "penalties": "civil",
+     "start_months": 6
+    }
+   }
+  ]
+ },
+ "estimates": [
+  {
+   "id": "gould-bostock-60day-wait",
+   "design": "deployment_gap",
+   "measure": "60-day wait before a new frontier model is used for internal AI R&D",
+   "parameter": {
+    "name": "waiting period",
+    "value": 60,
+    "unit": "days"
+   },
+   "effect": "delays superintelligence by about four months (126 days)",
+   "effect_value": {
+    "value": 126,
+    "unit": "days"
+   },
+   "outcome_measured": "arrival of superintelligence (ASI)",
+   "quote": "We find that, in the AI Futures Project’s most recent takeoff model, a 60-day wait delays superintelligence by about four months (126 days), and a 14-day wait by a month (37 days).",
+   "url": "https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days",
+   "source": "Dewi Gould & J Bostock, \"A 60-day waiting period would delay ASI by only 126 days\" (LessWrong)",
+   "date": "2026-12-02",
+   "model_note": "AI Futures Model (Q3.5) with Lifland/Kokotajlo adjusted forecasts, 500 draws, waits starting 1 Dec 2026; ASI defined by AIFP effective-compute threshold"
+  },
+  {
+   "id": "gould-bostock-14day-wait",
+   "design": "deployment_gap",
+   "measure": "14-day wait before a new frontier model is used for internal AI R&D (Anthropic's adopted version)",
+   "parameter": {
+    "name": "waiting period",
+    "value": 14,
+    "unit": "days"
+   },
+   "effect": "delays superintelligence by about a month (37 days)",
+   "effect_value": {
+    "value": 37,
+    "unit": "days"
+   },
+   "outcome_measured": "arrival of superintelligence (ASI)",
+   "quote": "We find that, in the AI Futures Project’s most recent takeoff model, a 60-day wait delays superintelligence by about four months (126 days), and a 14-day wait by a month (37 days).",
+   "url": "https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days",
+   "source": "Dewi Gould & J Bostock, \"A 60-day waiting period would delay ASI by only 126 days\" (LessWrong)",
+   "date": "2026-12-02",
+   "model_note": "AI Futures Model (Q3.5) with Lifland/Kokotajlo adjusted forecasts, 500 draws, waits starting 1 Dec 2026; ASI defined by AIFP effective-compute threshold"
+  },
+  {
+   "id": "gould-bostock-60-90day-wait-sar",
+   "design": "deployment_gap",
+   "measure": "60-90 day wait before a new frontier model is used for internal AI R&D",
+   "parameter": {
+    "name": "waiting period",
+    "value": 60,
+    "unit": "days"
+   },
+   "effect": "delays superhuman AI researcher by 52-70 days (60 to 90 day wait)",
+   "effect_value": null,
+   "outcome_measured": "arrival of superhuman AI researcher (SAR)",
+   "quote": "A 60–90 day waiting period delays superhuman AI researcher by 52-70 days and top-expert-dominating AI by 101-136 days.",
+   "url": "https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days",
+   "source": "Dewi Gould & J Bostock, \"A 60-day waiting period would delay ASI by only 126 days\" (LessWrong)",
+   "date": "2026-12-02",
+   "model_note": "AI Futures Model (Q3.5) with Lifland/Kokotajlo adjusted forecasts, 500 draws, waits starting 1 Dec 2026; ASI defined by AIFP effective-compute threshold; range spans 60- and 90-day waits"
+  },
+  {
+   "id": "gould-bostock-60-90day-wait-tedai",
+   "design": "deployment_gap",
+   "measure": "60-90 day wait before a new frontier model is used for internal AI R&D",
+   "parameter": {
+    "name": "waiting period",
+    "value": 60,
+    "unit": "days"
+   },
+   "effect": "delays top-expert-dominating AI by 101-136 days (60 to 90 day wait)",
+   "effect_value": null,
+   "outcome_measured": "arrival of top-expert-dominating AI (TED-AI)",
+   "quote": "A 60–90 day waiting period delays superhuman AI researcher by 52-70 days and top-expert-dominating AI by 101-136 days.",
+   "url": "https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days",
+   "source": "Dewi Gould & J Bostock, \"A 60-day waiting period would delay ASI by only 126 days\" (LessWrong)",
+   "date": "2026-12-02",
+   "model_note": "AI Futures Model (Q3.5) with Lifland/Kokotajlo adjusted forecasts, 500 draws, waits starting 1 Dec 2026; ASI defined by AIFP effective-compute threshold; range spans 60- and 90-day waits"
+  },
+  {
+   "id": "gould-bostock-oneoff-60day-halt",
+   "design": "full_pause",
+   "measure": "one-off halt of all capabilities R&D (humans and AIs) for 60 days",
+   "parameter": {
+    "name": "halt length",
+    "value": 60,
+    "unit": "days"
+   },
+   "effect": "delays superintelligence by only 3-6 weeks",
+   "effect_value": null,
+   "outcome_measured": "arrival of superintelligence (ASI)",
+   "quote": "A one-off halt delays ASI by only 3-6 weeks, but repeating the halt every time effective compute grows by 100-fold delays ASI by about 14 months, and halting after every model release delays ASI by about three years.",
+   "url": "https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days",
+   "source": "Dewi Gould & J Bostock, \"A 60-day waiting period would delay ASI by only 126 days\" (LessWrong)",
+   "date": "2026-12-02",
+   "model_note": "AI Futures Model (Q3.5) with Lifland/Kokotajlo adjusted forecasts, 500 draws, waits starting 1 Dec 2026; ASI defined by AIFP effective-compute threshold"
+  },
+  {
+   "id": "gould-bostock-halt-every-100x",
+   "design": "full_pause",
+   "measure": "60-day halt of all R&D repeated every time effective compute grows 100-fold",
+   "parameter": {
+    "name": "halt length",
+    "value": 60,
+    "unit": "days"
+   },
+   "effect": "delays superintelligence by about 14 months",
+   "effect_value": {
+    "value": 14,
+    "unit": "months"
+   },
+   "outcome_measured": "arrival of superintelligence (ASI)",
+   "quote": "A one-off halt delays ASI by only 3-6 weeks, but repeating the halt every time effective compute grows by 100-fold delays ASI by about 14 months, and halting after every model release delays ASI by about three years.",
+   "url": "https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days",
+   "source": "Dewi Gould & J Bostock, \"A 60-day waiting period would delay ASI by only 126 days\" (LessWrong)",
+   "date": "2026-12-02",
+   "model_note": "AI Futures Model (Q3.5) with Lifland/Kokotajlo adjusted forecasts, 500 draws, waits starting 1 Dec 2026; ASI defined by AIFP effective-compute threshold"
+  },
+  {
+   "id": "gould-bostock-halt-every-release",
+   "design": "full_pause",
+   "measure": "60-day halt of all R&D after every model release (release = fixed effective-compute step, median ~0.4 OOM)",
+   "parameter": {
+    "name": "halt length",
+    "value": 60,
+    "unit": "days"
+   },
+   "effect": "delays superintelligence by about three years",
+   "effect_value": {
+    "value": 3,
+    "unit": "years"
+   },
+   "outcome_measured": "arrival of superintelligence (ASI)",
+   "quote": "A one-off halt delays ASI by only 3-6 weeks, but repeating the halt every time effective compute grows by 100-fold delays ASI by about 14 months, and halting after every model release delays ASI by about three years.",
+   "url": "https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days",
+   "source": "Dewi Gould & J Bostock, \"A 60-day waiting period would delay ASI by only 126 days\" (LessWrong)",
+   "date": "2026-12-02",
+   "model_note": "AI Futures Model (Q3.5) with Lifland/Kokotajlo adjusted forecasts, 500 draws, waits starting 1 Dec 2026; ASI defined by AIFP effective-compute threshold; assumes companies do not game what counts as a release"
+  },
+  {
+   "id": "larsen-dean-15pct-reallocation",
+   "design": "allocation",
+   "measure": "cap of 15% of compute on capabilities R&D (compute reallocation, verified disclosures), starting January 2027",
+   "parameter": {
+    "name": "capabilities R&D compute cap",
+    "value": 15,
+    "unit": "percent"
+   },
+   "effect": "delays the intelligence explosion by about a year (rough estimate)",
+   "effect_value": {
+    "value": 1,
+    "unit": "years"
+   },
+   "outcome_measured": "intelligence explosion",
+   "quote": "We roughly estimate that pacing via compute reallocation starting January 2027, with a 15% cap, would delay the intelligence explosion by a year.",
+   "url": "https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation",
+   "source": "Thomas Larsen & Romeo Dean (AI Futures Project), \"Pacing AI via Compute Reallocation\"",
+   "date": "2026-11-18",
+   "model_note": "Rough estimate; body text models ~3x cut in capabilities R&D compute in the AI Futures Model"
+  },
+  {
+   "id": "larsen-dean-3x-cut-sar",
+   "design": "allocation",
+   "measure": "one-time ~3x cut in capabilities R&D compute from January 2027 (e.g. 20% cap plus 6% exploited error vs ~75% today)",
+   "parameter": {
+    "name": "reduction in capabilities R&D compute",
+    "value": 3,
+    "unit": "x"
+   },
+   "effect": "delays superhuman AI researcher by about 4 months",
+   "effect_value": {
+    "value": 4,
+    "unit": "months"
+   },
+   "outcome_measured": "arrival of superhuman AI researcher (SAR)",
+   "quote": "In a run of our AI Futures Model (which, without pacing, reaches Superhuman AI Researcher (SAR) in August 2027 and Top-Expert-Dominating-AI (TED-AI) in October 2027), a 3x cut from January 2027 delays SAR by about 4 months and TED-AI by about 5 months",
+   "url": "https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation",
+   "source": "Thomas Larsen & Romeo Dean (AI Futures Project), \"Pacing AI via Compute Reallocation\"",
+   "date": "2026-11-18",
+   "model_note": "AI Futures Model (Nov 2026 code), modified Kokotajlo Aug 2026 median parameters; no-pacing SAR Aug 2027, TED-AI Oct 2027"
+  },
+  {
+   "id": "larsen-dean-3x-cut-tedai",
+   "design": "allocation",
+   "measure": "one-time ~3x cut in capabilities R&D compute from January 2027 (e.g. 20% cap plus 6% exploited error vs ~75% today)",
+   "parameter": {
+    "name": "reduction in capabilities R&D compute",
+    "value": 3,
+    "unit": "x"
+   },
+   "effect": "delays top-expert-dominating AI by about 5 months; paced company crosses both milestones about 24% slower",
+   "effect_value": {
+    "value": 5,
+    "unit": "months"
+   },
+   "outcome_measured": "arrival of top-expert-dominating AI (TED-AI)",
+   "quote": "In a run of our AI Futures Model (which, without pacing, reaches Superhuman AI Researcher (SAR) in August 2027 and Top-Expert-Dominating-AI (TED-AI) in October 2027), a 3x cut from January 2027 delays SAR by about 4 months and TED-AI by about 5 months",
+   "url": "https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation",
+   "source": "Thomas Larsen & Romeo Dean (AI Futures Project), \"Pacing AI via Compute Reallocation\"",
+   "date": "2026-11-18",
+   "model_note": "AI Futures Model (Nov 2026 code), modified Kokotajlo Aug 2026 median parameters; no-pacing SAR Aug 2027, TED-AI Oct 2027"
+  },
+  {
+   "id": "larsen-dean-3x-cut-pace",
+   "design": "allocation",
+   "measure": "ongoing ~3x reduction in capabilities R&D compute",
+   "parameter": {
+    "name": "reduction in capabilities R&D compute",
+    "value": 3,
+    "unit": "x"
+   },
+   "effect": "slows AI progress by around 1.5-2x in the short term, converging back to the prior rate over time",
+   "effect_value": null,
+   "outcome_measured": "short-term pace of AI progress",
+   "quote": "our best guess is that it would slow progress down by around 1.5-2x in the short term",
+   "url": "https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation",
+   "source": "Thomas Larsen & Romeo Dean (AI Futures Project), \"Pacing AI via Compute Reallocation\"",
+   "date": "2026-11-18",
+   "model_note": "Cobb-Douglas in compute and labor with compute share 0.4-0.6 (footnote)"
+  },
+  {
+   "id": "lifland-60-90day-wait-sar",
+   "design": "deployment_gap",
+   "measure": "60-90 day waiting period before new models are used for AI R&D, from January 2027",
+   "parameter": {
+    "name": "waiting period",
+    "value": 60,
+    "unit": "days"
+   },
+   "effect": "pushes back AIs that fully automate AI R&D by a median of about 2 months",
+   "effect_value": {
+    "value": 2,
+    "unit": "months"
+   },
+   "outcome_measured": "arrival of superhuman AI researcher (SAR)",
+   "quote": "We project that the recommended 60-90 day period would push back the development of AIs capable of fully automating AI R&D by a median of about 2 months, and the development of AIs capable of automating nearly all white-collar work by about 3.5-5 months",
+   "url": "https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the",
+   "source": "Eli Lifland (AI Futures Project), \"Reacting to Dario's 'We Must Pace the Frontier, Part 2'\"",
+   "date": "2026-12-01",
+   "model_note": "AI Futures Model, medians across parameter uncertainty; generously assumes wait applies to every incremental model improvement from Jan 2027"
+  },
+  {
+   "id": "lifland-60-90day-wait-tedai",
+   "design": "deployment_gap",
+   "measure": "60-90 day waiting period before new models are used for AI R&D, from January 2027",
+   "parameter": {
+    "name": "waiting period",
+    "value": 60,
+    "unit": "days"
+   },
+   "effect": "pushes back AIs that automate nearly all white-collar work by about 3.5-5 months",
+   "effect_value": null,
+   "outcome_measured": "arrival of top-expert-dominating AI (TED-AI)",
+   "quote": "We project that the recommended 60-90 day period would push back the development of AIs capable of fully automating AI R&D by a median of about 2 months, and the development of AIs capable of automating nearly all white-collar work by about 3.5-5 months",
+   "url": "https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the",
+   "source": "Eli Lifland (AI Futures Project), \"Reacting to Dario's 'We Must Pace the Frontier, Part 2'\"",
+   "date": "2026-12-01",
+   "model_note": "AI Futures Model, medians across parameter uncertainty; generously assumes wait applies to every incremental model improvement from Jan 2027"
+  },
+  {
+   "id": "lifland-14day-wait-sar",
+   "design": "deployment_gap",
+   "measure": "14-day waiting period (Anthropic's experiment) applied throughout takeoff",
+   "parameter": {
+    "name": "waiting period",
+    "value": 14,
+    "unit": "days"
+   },
+   "effect": "median delay of roughly 2 weeks to a Superhuman AI Researcher",
+   "effect_value": {
+    "value": 14,
+    "unit": "days"
+   },
+   "outcome_measured": "arrival of superhuman AI researcher (SAR)",
+   "quote": "our modeling predicts that it results in a median delay of roughly 2 weeks to Anthropic developing a Superhuman AI Researcher, and 4 weeks to Top-Expert-Dominating-AI",
+   "url": "https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the",
+   "source": "Eli Lifland (AI Futures Project), \"Reacting to Dario's 'We Must Pace the Frontier, Part 2'\"",
+   "date": "2026-12-01",
+   "model_note": "AI Futures Model, medians across parameter uncertainty; generously assumes wait applies to every incremental model improvement from Jan 2027; may overestimate (assumes no existing gap and every increment covered)"
+  },
+  {
+   "id": "lifland-14day-wait-tedai",
+   "design": "deployment_gap",
+   "measure": "14-day waiting period (Anthropic's experiment) applied throughout takeoff",
+   "parameter": {
+    "name": "waiting period",
+    "value": 14,
+    "unit": "days"
+   },
+   "effect": "median delay of roughly 4 weeks to Top-Expert-Dominating AI",
+   "effect_value": {
+    "value": 28,
+    "unit": "days"
+   },
+   "outcome_measured": "arrival of top-expert-dominating AI (TED-AI)",
+   "quote": "our modeling predicts that it results in a median delay of roughly 2 weeks to Anthropic developing a Superhuman AI Researcher, and 4 weeks to Top-Expert-Dominating-AI",
+   "url": "https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the",
+   "source": "Eli Lifland (AI Futures Project), \"Reacting to Dario's 'We Must Pace the Frontier, Part 2'\"",
+   "date": "2026-12-01",
+   "model_note": "AI Futures Model, medians across parameter uncertainty; generously assumes wait applies to every incremental model improvement from Jan 2027; may overestimate (assumes no existing gap and every increment covered)"
+  },
+  {
+   "id": "lifland-90day-wait-takeoff",
+   "design": "deployment_gap",
+   "measure": "90-day waiting period before new models are used for AI R&D",
+   "parameter": {
+    "name": "waiting period",
+    "value": 90,
+    "unit": "days"
+   },
+   "effect": "makes the time from SAR to TED-AI a median of 1.6x longer",
+   "effect_value": null,
+   "outcome_measured": "takeoff duration (SAR to TED-AI)",
+   "quote": "In our modeling, a 90 day waiting period makes the time from SAR to TED-AI a median of 1.6x longer.",
+   "url": "https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the",
+   "source": "Eli Lifland (AI Futures Project), \"Reacting to Dario's 'We Must Pace the Frontier, Part 2'\"",
+   "date": "2026-12-01",
+   "model_note": "AI Futures Model, medians across parameter uncertainty; generously assumes wait applies to every incremental model improvement from Jan 2027"
+  },
+  {
+   "id": "lifland-6wk-pretraining-pause",
+   "design": "full_pause",
+   "measure": "6-week pause of the next pretraining run only (other R&D continues), as Anthropic did",
+   "parameter": {
+    "name": "pause length",
+    "value": 6,
+    "unit": "weeks"
+   },
+   "effect": "median delay to Superhuman AI Researcher of ~2.5 days (freed compute to non-capabilities work) or ~2 days (freed compute to R&D)",
+   "effect_value": {
+    "value": 2.5,
+    "unit": "days"
+   },
+   "outcome_measured": "arrival of superhuman AI researcher (SAR)",
+   "quote": "Naively plugging a 6 week pretraining pause into our modeling yields a median Superhuman AI Researcher delay of ~2.5 days assuming the freed-up compute is spent on non-capabilities-increasing activities, and ~2 days assuming it goes to R&D",
+   "url": "https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the",
+   "source": "Eli Lifland (AI Futures Project), \"Reacting to Dario's 'We Must Pace the Frontier, Part 2'\"",
+   "date": "2026-12-01",
+   "model_note": "AI Futures Model; 'naive' estimate that may slightly underestimate (ignores pretraining-specific learning)"
+  },
+  {
+   "id": "lifland-1.5mo-all-training-pause",
+   "design": "full_pause",
+   "measure": "1.5-month pause of all training (not just pretraining)",
+   "parameter": {
+    "name": "pause length",
+    "value": 1.5,
+    "unit": "months"
+   },
+   "effect": "5-day delay to Superhuman AI Researcher",
+   "effect_value": {
+    "value": 5,
+    "unit": "days"
+   },
+   "outcome_measured": "arrival of superhuman AI researcher (SAR)",
+   "quote": "Our modeling predicts that pausing all training, rather than just pretraining, for 1.5 months would be a 5 day delay to SAR.",
+   "url": "https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the",
+   "source": "Eli Lifland (AI Futures Project), \"Reacting to Dario's 'We Must Pace the Frontier, Part 2'\"",
+   "date": "2026-12-01",
+   "model_note": "AI Futures Model (footnote)"
+  },
+  {
+   "id": "aifp-sb27-10pct-cap-6mo-lag",
+   "design": "allocation",
+   "measure": "California SB 27 combination: 10% R&D compute cap plus 6-month R&D deployment lag, from April 1, 2027",
+   "parameter": {
+    "name": "R&D compute cap",
+    "value": 10,
+    "unit": "percent"
+   },
+   "effect": "might slow down Superhuman AI Researcher by around 1 year (quite optimistic case)",
+   "effect_value": {
+    "value": 1,
+    "unit": "years"
+   },
+   "outcome_measured": "arrival of superhuman AI researcher (SAR)",
+   "quote": "a 10% compute cap + 6 month deployment lag implemented on April 1 might slow down Superhuman AI Researcher (SAR) by around 1 year.",
+   "url": "https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control",
+   "source": "Eli Lifland, Brendan Halstead, Zach Stein-Perlman, Alek Westover & Romeo Dean (AI Futures Project), \"Analyzing SB 27: Keeping Human Control of AI Act\"",
+   "date": "2026-12-09",
+   "model_note": "AI Futures Model; highly uncertain, depends on default SAR date, assumes the <1e25 FLOP loophole is closed; also a deployment_gap measure"
+  },
+  {
+   "id": "aifp-sb27-lag-circumvented",
+   "design": "deployment_gap",
+   "measure": "SB 27 deployment lag (e.g. 6 months, with 10% cap) circumvented by doing AI R&D with lag-exempt models under 1e25 FLOP",
+   "parameter": null,
+   "effect": "rolls back model capabilities by 3 to 6 months near-term, then takeoff only ~1.2x slower than with no lag",
+   "effect_value": null,
+   "outcome_measured": "frontier model capability level / takeoff speed",
+   "quote": "we think this would roll back model capabilities by 3 to 6 months in the near term, followed by a takeoff only slightly slower (~1.2x) than would happen without any deployment lag.",
+   "url": "https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control",
+   "source": "Eli Lifland, Brendan Halstead, Zach Stein-Perlman, Alek Westover & Romeo Dean (AI Futures Project), \"Analyzing SB 27: Keeping Human Control of AI Act\"",
+   "date": "2026-12-09",
+   "model_note": "Based on algorithmic-progress evidence and Anthropic training-run sizes; illustrative AI Futures Model trajectories"
+  }
  ]
 }

@@ -9,7 +9,7 @@
 <meta name="description" content="A daily-updated record of efforts to slow down or put limits on the most advanced AI systems: what has happened, what is proposed, and who supports what.">
 <script>
 var PAGE = "analysis:states-me-ld-307-data-center-moratorium";
-document.documentElement.className = PAGE === "home" ? "is-home" : "is-inner";
+document.documentElement.className = PAGE === "home" ? "is-home" : PAGE === "builder" ? "is-inner is-builder" : "is-inner";
 </script>
 <style>
 :root{--bg:#fbf8f2;--panel:#fff;--ink:#1c1915;--ink2:#4a443b;--rule:#d8d0c2;--grid:#ebe6dc;--accent:#1c5a45;--tint:#f3eee4;--hit:#fdf0c4;
@@ -376,6 +376,114 @@ tbody th{font-weight:700}
 .backs .b p a{display:inline-block;padding:4px 0}
 h3.sub{font-size:24px;margin:30px 0 4px}
 
+/* ---- workbench: design a proposal ---- */
+.is-builder{--page:1240px}
+.subnav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 26px;font:600 17px/1.2 var(--ui);border-bottom:1px solid var(--rule)}
+.subnav a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-decoration:none}
+.subnav a:hover{text-decoration:underline;text-underline-offset:5px}
+.subnav a[aria-current]{color:var(--accent);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.b-lead{max-width:860px}
+.b-how{margin:10px 0 0;max-width:42em}
+.b-how .defs dt{font-size:20px}
+.b-how .defs dd{font:17px/1.55 var(--ui)}
+.b-how .defs dd b{color:var(--accent)}
+.b-presets{margin-top:30px;border-top:1.5px solid var(--ink);padding-top:16px}
+.b-h{font:700 15.5px/1.5 var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);margin:0 0 10px}
+.b-pbtns{display:flex;flex-wrap:wrap;gap:10px}
+.b-pbtns .btn{min-height:48px;text-align:left;line-height:1.25;padding:6px 16px}
+.b-pnote{margin:16px 0 0;padding:16px 20px 10px;background:var(--tint);border-left:5px solid var(--accent);font:18px/1.5 var(--ui)}
+.b-pnote h3{font-size:23px;margin:0 0 6px}
+.b-pnote p{margin:0 0 8px;max-width:50em}
+.b-pnote a{display:inline-block;padding:5px 0;overflow-wrap:anywhere}
+.b-pnote .chg{font-weight:600}
+.b-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;margin-top:34px;align-items:start}
+.b-ctl-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;margin:0 0 14px}
+.b-ctl-top h2,.b-result h2{font-size:28px}
+.b-part{border-top:1.5px solid var(--ink);padding:16px 0 10px}
+.b-part>h3{font-size:25px;margin:0 0 4px}
+.b-role{font:700 15.5px/1.5 var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin:0 0 2px}
+.b-q{border:0;margin:0;padding:12px 0 10px;border-top:1px solid var(--rule);min-width:0;font-family:var(--ui)}
+.b-part>.b-q:first-of-type{border-top:0}
+.b-q legend,.b-lbl{font:700 18px/1.35 var(--ui);padding:0;margin:0 0 4px}
+.b-q legend{float:left;width:100%}
+.b-q legend+*{clear:both}
+.b-opt{display:flex;align-items:flex-start;gap:12px;min-height:44px;padding:9px 0;font:18px/1.4 var(--ui);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.b-opt input{flex:none;width:24px;height:24px;margin:1px 0 0;accent-color:var(--accent);cursor:pointer}
+.b-opt:hover span{text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:4px}
+.b-inc>span,.b-sw>span{font-weight:700}
+.b-sw>span{flex:1}
+.b-sw input{-webkit-appearance:none;appearance:none;width:48px;height:28px;margin:-1px 0 0;border:1.5px solid var(--ink2);border-radius:14px;background:#fff;position:relative;transition:background .12s}
+.b-sw input::after{content:"";position:absolute;left:3px;top:3px;width:19px;height:19px;border-radius:50%;background:var(--ink2);transition:transform .12s}
+.b-sw input:checked{background:var(--accent);border-color:var(--accent)}
+.b-sw input:checked::after{background:#fff;transform:translateX(20px)}
+.b-yn{flex:none;min-width:2.2em;text-align:right;font:600 17px/1.5 var(--ui);color:var(--ink2)}
+.b-sw input:checked~.b-yn{color:var(--accent)}
+.b-sub{margin:0 0 4px 36px}
+.b-sub fieldset{border:0;margin:0;padding:0;min-width:0}
+.b-dep{margin-left:36px}
+.b-hint{font:600 16px/1.5 var(--ui);color:#8a1c1c;margin:0 0 6px}
+.b-num{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+.b-num input[type=range]{flex:1 1 170px;min-width:0;height:44px;margin:0;accent-color:var(--accent);cursor:pointer}
+.b-num input[type=number]{width:92px;height:46px;padding:0 8px 0 12px;font:600 18px var(--ui);color:var(--ink);border:1.5px solid var(--ink2);border-radius:4px;background:#fff}
+.b-num .u{font:17px/1.3 var(--ui);color:var(--ink2)}
+.b-result{background:var(--panel);border:1px solid var(--rule);border-top:5px solid var(--accent);border-radius:0 0 6px 6px;padding:22px 28px 20px;font:18px/1.5 var(--ui);scroll-margin-top:8px}
+.b-result p{margin:0 0 8px}
+.b-sec{border-top:1.5px solid var(--ink);margin-top:22px;padding-top:18px}
+.b-sec:first-child{border-top:0;margin-top:0;padding-top:0}
+.b-sec>h2{margin:0 0 8px}
+.b-sec>h3{font-size:22px;margin:16px 0 4px}
+.b-total{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:0 0 6px}
+.b-total .n{font:700 68px/1 var(--serif);color:var(--accent)}
+.b-total .of{font:600 20px/1.3 var(--ui)}
+.b-meter{display:block;height:16px;background:var(--grid);border:1px solid var(--rule);border-radius:3px;overflow:hidden;margin:0 0 10px;max-width:420px}
+.b-meter b{display:block;height:100%;background:var(--accent);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.b-c{padding:11px 0 7px;border-top:1px solid var(--rule)}
+.b-c p{margin:0}
+.b-c .nm{font-weight:700;font-size:19px}
+.b-c .sc b{color:var(--accent)}
+.b-c .det{color:var(--ink2);font-size:17px}
+.b-pips{display:inline-flex;gap:3px;margin-right:9px;vertical-align:-1px}
+.b-pips i{width:13px;height:13px;border:1.5px solid var(--accent);border-radius:2px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.b-pips i.f{background:var(--accent)}
+.b-pips.q i{border-style:dashed;border-color:var(--ink2)}
+.b-small{font:17px/1.5 var(--ui);color:var(--ink2)}
+.b-loop{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:8px;list-style:none;padding:0;margin:10px 0 12px}
+.b-loop li{border:1.5px solid var(--accent);border-radius:4px;padding:9px 6px;text-align:center;font:700 17px/1.3 var(--ui);background:var(--accent);color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.b-loop li span{display:block;font-weight:600;font-size:15.5px}
+.b-loop li.off{border:1.5px dashed var(--ink2);background:var(--bg);color:var(--ink)}
+.b-list{list-style:none;margin:0 0 8px;padding:0}
+.b-list li{padding:7px 0;border-top:1px solid var(--rule)}
+.b-list li:first-child{border-top:0}
+.b-list a{display:inline-block;padding:3px 0}
+.b-sec a{overflow-wrap:anywhere}
+.b-sec details{margin:4px 0 0}
+.b-est{padding:12px 0 6px;border-top:1px solid var(--rule)}
+.b-est blockquote{margin:6px 0;padding:0 0 0 16px;border-left:3px solid var(--rule);font:italic 18px/1.5 var(--serif)}
+.b-est .warn{font-weight:600;padding:8px 12px;border:1.5px solid var(--ink2);border-radius:4px;background:var(--bg);margin:8px 0}
+.b-para{font:20px/1.6 var(--serif);margin:0 0 10px}
+.b-acts{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0}
+.b-status{font:600 17px/1.5 var(--ui);color:var(--accent);margin:8px 0 0;min-height:1.5em}
+.b-choices{font-size:16px}
+.b-choices th,.b-choices td{padding:8px 10px}
+.b-fn{margin-top:48px;border-top:1px solid var(--rule);padding-top:14px;font:17px/1.55 var(--ui);color:var(--ink2);max-width:46em}
+.b-bar{display:none}
+@media (min-width:1000px){
+  .b-grid{grid-template-columns:minmax(0,10fr) minmax(0,12fr);gap:44px}
+  .b-result{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow-y:auto;overscroll-behavior:contain}
+}
+@media (max-width:999px){
+  .b-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:15;align-items:center;justify-content:space-between;gap:12px;padding:8px 16px calc(8px + env(safe-area-inset-bottom));background:#fff;border-top:1.5px solid var(--ink);font:600 17px/1.3 var(--ui)}
+  .b-bar b{color:var(--accent);white-space:nowrap}
+  .is-builder .foot{padding-bottom:110px}
+}
+@media (max-width:600px){
+  .b-result{padding:18px 16px 16px;margin:0 -8px}
+  .b-pnote{padding:14px 14px 8px}
+  .b-sub,.b-dep{margin-left:14px}
+  .b-total .n{font-size:56px}
+}
+@media (prefers-reduced-motion:reduce){.b-sw input,.b-sw input::after{transition:none}}
+
 /* ---- footer ---- */
 .foot-links{display:flex;flex-wrap:wrap;gap:0 30px;list-style:none;margin:0 0 10px;padding:0}
 @media (max-width:600px){.foot-links{flex-direction:column}}
@@ -416,7 +524,15 @@ h3.sub{font-size:24px;margin:30px 0 4px}
 @media print{
   @page{margin:18mm}
   html,body{background:#fff!important;color:#000!important;font-size:12pt}
-  .hdr-nav,.search,.mbtns,.skip,.d-nav,.linkbtn,.chart-sub .tap,.toolbar .btn,.pn,.scrollhint,.noprint{display:none!important}
+  .hdr-nav,.search,.mbtns,.skip,.d-nav,.linkbtn,.chart-sub .tap,.toolbar .btn,.pn,.scrollhint,.noprint,.subnav,.b-pbtns,.b-h,.b-controls,.b-acts,.b-status,.b-bar,.b-how>summary{display:none!important}
+  .b-grid{display:block}
+  .b-result{position:static!important;max-height:none!important;overflow:visible!important;border:0!important;padding:0!important}
+  .b-presets{border:0;margin:0;padding:0}
+  .b-loop li{background:#fff!important;border:1.5px solid #000!important}
+  .b-loop li.off{border-style:dashed!important}
+  .b-pips i.f,.b-meter b{background:#000!important}
+  .b-pips i{border-color:#000!important}
+  .b-c,.b-est,.b-list li{break-inside:avoid}
   *{color:#000!important;box-shadow:none!important}
   a{text-decoration:none}
   a[data-d]::after{content:" [" attr(data-d) "]";font-size:.85em;font-weight:400}
@@ -463,6 +579,7 @@ h3.sub{font-size:24px;margin:30px 0 4px}
 <div class="hdr-nav"><nav class="nav" id="nav" aria-label="Main">
 <a href="index.html" data-p="home">Overview</a><a href="happened.html" data-p="happened">What has happened</a><a href="top-proposals.html" data-p="top">Proposals</a><a href="designs.html" data-p="designs">Who supports what</a><a href="tracker.html" data-p="tracker">Full tracker</a>
 </nav></div>
+<nav class="subnav" id="subnav" aria-label="Proposals" hidden><a href="top-proposals.html" data-s="top">Ranked proposals</a><a href="builder.html" data-s="builder">Design a proposal</a></nav>
 </div></header>
 <main id="main" class="wrap" tabindex="-1"><p class="small" style="padding:48px 0">Loading the tracker…</p></main>
 <footer class="foot"><div class="wrap">
@@ -620,7 +737,10 @@ function toggler(btn,panel,focusSel){
 }
 toggler(byId("b-menu"), byId("nav")); toggler(byId("b-search"), byId("search"), "input");
 function setNav(p){ $$("#nav a").forEach(a => { if (a.dataset.p === p) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); }); }
-setNav(["home","happened","top","designs"].includes(PAGE) ? PAGE : "tracker");
+setNav(["home","happened","top","designs"].includes(PAGE) ? PAGE : PAGE === "builder" ? "top" : "tracker");
+/* The Proposals area has two pages; a second row of links shows on both, and on the analysis of a scored proposal. */
+function setSub(p){ const n = byId("subnav"); if (!n) return; n.hidden = false; $$("a", n).forEach(a => { if (a.dataset.s === p) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); }); }
+if (PAGE === "top" || PAGE === "builder") setSub(PAGE);
 
 function setupSearch(idx){
   const q = byId("q"), res = byId("res"); if (!q) return;
@@ -878,7 +998,7 @@ function renderTop(D, idx, A){
   h += '<p class="answer two"><span>Best designed: <a href="' + SELF + "#p-" + esc(top.row) + '">' + esc(itHead(idx,top)) + "</a> (" + (top.kind ? esc(lcFirst(top.kind)) + ", " : "") + top.design + "/14).</span>" +
     '<span>Closest to happening: <a href="' + SELF + "#p-" + esc(ready.row) + '">' + esc(itHead(idx,ready)) + "</a> (" + ready.readiness + "/6).</span></p>" +
     '<p class="rest">The tracker follows ' + esc(S.congress_items) + " bills, hearings and drafts in Congress, " + esc(S.state_bills_pending) + " pending state bills and " + esc(S.proposals) + " proposals from researchers and advocates. " +
-    items.length + " of the most detailed have been scored on two questions: how well designed is the plan, and how ready is it to happen? " + (nForce ? nForce + " of the " + items.length + " are binding today." : "None of the " + items.length + " is binding yet.") + "</p></section>";
+    items.length + " of the most detailed have been scored on two questions: how well designed is the plan, and how ready is it to happen? " + (nForce ? nForce + " of the " + items.length + " are binding today." : "None of the " + items.length + " is binding yet.") + '</p><p class="more">Try your own: <a href="builder.html">Design a proposal →</a></p></section>';
   h += '<section class="sec" aria-labelledby="h-how"><h2 id="h-how">How we scored</h2><div class="measure"><p><strong>Design</strong> asks 7 questions about the plan itself, for example: who decides when to slow down, can outsiders check it, and is there a way out? Each answer earns 0, 1 or 2 points, so the most a plan can get is 14.</p>' +
     "<p><strong>Readiness</strong> asks 3 questions about how close the plan is to taking effect: is it binding, is there a route to adopting it, and how soon could it start? The most a plan can get is 6.</p>" +
     '<p class="note">Scores by Claude, an AI system, using a published rubric; every score cites its source. Where a text says nothing on a question, it is marked “Not stated” and earns no points. Read <a href="about.html#rubric">the rubric</a>.</p></div></section>';
@@ -1053,6 +1173,391 @@ function backersHTML(D, idx, id){
       (sup.length ? GR.map(g => { const ps = sup.filter(e => g[1].includes(e.type) || (g[0][0] === "R" && !known.includes(e.type))); return ps.length ? "<p><strong>" + g[0] + ":</strong> " + ps.map(link).join(", ") + "</p>" : ""; }).join("") : "<p>No one in the tracker has proposed it outright.</p>") +
       "<p><strong>Concerns or opposition:</strong> " + (ag.length ? ag.map(link).join(", ") : "none recorded") + '</p><p class="more" style="margin:0"><a href="designs.html#' + esc(d.key) + '" aria-label="See everyone who supports this approach: ' + esc(dName(d)) + '">See everyone →</a></p></div>';
   }).join("") + "</section>";
+}
+
+/* ----- workbench: design a pacing proposal -----
+   No model and no forecast. The score comes from the fixed rules in data.json (builder.rules); everything else is a lookup in the tracker. */
+const sup = s => esc(s).replace(/10\^(\d+)/g, "10<sup>$1</sup>");
+const B_LIMITS = ["compute_cap","allocation","deployment_gap","full_pause","loss_floor","capability_ceiling","growth_rate","oversight_floor"];
+const B_LNAME = {compute_cap:"a cap on the size of training runs", allocation:"a cap on the share of computing power", deployment_gap:"a wait before a model builds the next", full_pause:"a fixed pause",
+  loss_floor:"a pretraining-loss limit", capability_ceiling:"a stop at dangerous abilities", growth_rate:"a growth-rate limit", oversight_floor:"required human oversight"};
+const B_ROLE = {limit:"the limit", gauge:"the gauge", brake:"the brake", referee:"the referee", exit:"the exit"};
+const B_PSHORT = {sb27:"SB 27", ab1:"AB 1", safe_ai:"SAFE AI draft", aifp_reallocation:"AI Futures compute reallocation", amodei_wait:"Amodei’s waiting period"};
+const B_CODES = ["D1","D2","D3","D4","D5","D6","D7"];
+const bLc = s => { s = String(s || ""); return /^[A-Z](?![A-Z])/.test(s) ? s[0].toLowerCase() + s.slice(1) : s; };
+const B_WORD = s => SCORE_WORD[s] || "Not stated";
+const B_BINDING = ["executive_action","state_law","federal_law","international"];
+const B_VSTART = {now:0, "1y":12, "2y":24, later:36};
+const ordinal = n => n + (n % 100 >= 11 && n % 100 <= 13 ? "th" : ({1:"st",2:"nd",3:"rd"}[n % 10] || "th"));
+const bUnit = (n, u) => { u = String(u || ""); if (!u) return String(n); if (u[0] === "%") return n + u; return n + " " + (n === 1 ? u.replace(/^(day|month|year)s\b/, "$1") : u); };
+const bOpt = (q, val) => { const o = ((q && q.options) || []).find(o => o.value === val); return o ? o.label : String(val == null ? "" : val); };
+const bOn = (v, k) => v[k] != null && v[k] !== false && !(Array.isArray(v[k]) && !v[k].length);
+function bDefaults(B){
+  const v = {};
+  for (const q of B.questions) v[q.key] = /^optional_/.test(q.type) ? null : q.default !== undefined ? q.default : q.type === "bool" ? false : q.type === "number" ? (q.min || 0) : (q.options && q.options[0] ? q.options[0].value : null);
+  return v;
+}
+function bClean(q, x){
+  const opts = (q.options || []).map(o => o.value);
+  const num = n => { if (n === "" || n === null || n === true) return null; n = Number(n); if (!isFinite(n)) return null; const st = q.step || 1; n = Math.round(n / st) * st; if (q.min != null) n = Math.max(q.min, n); if (q.max != null) n = Math.min(q.max, n); return +n.toFixed(6); };
+  if (q.type === "bool") return x === true || x === 1 || x === "1";
+  if (q.type === "choice") return opts.includes(x) ? x : undefined;
+  if (q.type === "number"){ const n = num(x); return n == null ? undefined : n; }
+  if (q.type === "optional_number") return x == null || x === false ? null : num(x);
+  if (q.type === "optional_choice") return opts.includes(x) ? x : null;
+  if (q.type === "optional_multi") return Array.isArray(x) ? opts.filter(o => x.includes(o)) : null;
+  return undefined;
+}
+function bApply(B, vals){
+  const v = bDefaults(B);
+  for (const q of B.questions) if (vals && vals[q.key] !== undefined){ const c = bClean(q, vals[q.key]); if (c !== undefined) v[q.key] = c; }
+  return v;
+}
+const bFirst = q => q.type === "optional_number" ? (q.example != null ? q.example : (q.min || 0)) : q.type === "optional_multi" ? (q.options && q.options[0] ? [q.options[0].value] : []) : (q.example != null ? q.example : (q.options && q.options[0] ? q.options[0].value : null));
+const bSame = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+/* The design is kept in the address, in readable form, so that a copied link reproduces it. */
+function bEncode(B, st){
+  const p = [];
+  if (st.preset) p.push("p=" + encodeURIComponent(st.preset));
+  for (const q of B.questions){
+    const x = st.v[q.key]; if (x == null) continue;
+    p.push(q.key + "=" + encodeURIComponent(q.type === "bool" ? (x ? 1 : 0) : Array.isArray(x) ? x.join(",") : x));
+  }
+  return "design?" + p.join("&");
+}
+function bDecode(B, hash){
+  const m = /^#?design\?(.*)$/.exec(hash || ""); if (!m) return null;
+  let sp; try { sp = new URLSearchParams(m[1]); } catch (e) { return null; }
+  const vals = {};
+  /* A link that names a preset but carries no settings (e.g. #design?p=sb27) loads that preset's values. */
+  const pk0 = sp.get("p"), pre = (B.presets || []).find(p => p.key === pk0);
+  const onlyPreset = pre && B.questions.every(q => !sp.has(q.key));
+  if (onlyPreset){
+    for (const q of B.questions) vals[q.key] = Object.prototype.hasOwnProperty.call(pre.values || {}, q.key) ? pre.values[q.key] : (/^optional_/.test(q.type) ? null : q.default);
+    return {v:bApply(B, vals), preset:pk0};
+  }
+  for (const q of B.questions){
+    if (!sp.has(q.key)){ if (/^optional_/.test(q.type)) vals[q.key] = null; continue; }
+    const x = sp.get(q.key);
+    vals[q.key] = q.type === "optional_multi" ? x.split(",").filter(Boolean) : x;
+  }
+  const pk = sp.get("p");
+  return {v:bApply(B, vals), preset:(B.presets || []).some(p => p.key === pk) ? pk : null};
+}
+/* The fixed rules. Each result carries the score, and a plain note on which of the choices produced it. */
+function bScore(B, v){
+  const QK = {}; for (const q of B.questions) QK[q.key] = q;
+  const on = k => bOn(v, k), L = B_LIMITS.filter(on), cc = on("capability_ceiling") ? v.capability_ceiling : [];
+  const names = ks => listWords(ks.map(k => B_LNAME[k]));
+  const out = {L, s:{}, det:{}};
+  /* D1 */
+  const d1two = ["allocation","deployment_gap","full_pause","growth_rate","oversight_floor"].filter(on), aiRd = cc.includes("ai_rd");
+  if (d1two.length || aiRd){ out.s.D1 = 2; out.det.D1 = "Your design has " + listWords(d1two.map(k => B_LNAME[k]).concat(aiRd ? ["a stop when models can do AI research by themselves"] : [])) + "."; }
+  else if (on("compute_cap") || cc.length || v.reporting !== "none"){ out.s.D1 = 1; out.det.D1 = "Your design has " + listWords([].concat(on("compute_cap") ? [B_LNAME.compute_cap] : [], cc.length ? ["limits on other dangerous abilities"] : [], v.reporting !== "none" ? ["reporting on computing power"] : [])) + "."; }
+  else { out.s.D1 = 0; out.det.D1 = on("loss_floor") ? "A pretraining-loss limit alone is not counted here." : ""; }
+  /* D2 */
+  const outside = v.verifier !== "self";
+  out.s.D2 = ["regulator","court","international"].includes(v.who_decides) ? 2 : (v.who_decides === "lab_with_review" || outside) ? 1 : 0;
+  out.det.D2 = "Decided by: " + bLc(bOpt(QK.who_decides, v.who_decides)) + ". Checked by: " + bLc(bOpt(QK.verifier, v.verifier)) + ".";
+  /* D3 */
+  const objs = ["compute_cap","allocation","deployment_gap","full_pause","loss_floor"].filter(on);
+  out.s.D3 = (objs.length ? 1 : 0) + (outside ? 1 : 0);
+  out.det.D3 = "Objective limit: " + (objs.length ? "yes (" + names(objs) + ")" : "no") + ". Outside checking: " + (outside ? "yes" : "no") + ".";
+  /* D4 */
+  const d4 = [["covers internal use", v.covers_internal_use === true], ["counts fine-tuning and reinforcement learning", v.counts_finetune_rl === true], ["has penalties", v.penalties !== "none"], ["is binding", B_BINDING.includes(v.vehicle)]];
+  const d4y = d4.filter(x => x[1]).map(x => x[0]), d4n = d4.filter(x => !x[1]).map(x => x[0]);
+  out.s.D4 = d4y.length === 4 ? 2 : d4y.length >= 2 ? 1 : 0;
+  out.det.D4 = d4y.length + " of 4" + (d4y.length ? ": " + listWords(d4y) : "") + "." + (d4n.length ? " Missing: " + listWords(d4n) + "." : "");
+  /* D5 */
+  const d5 = [["court appeal", v.judicial_review === true], ["orders that expire", v.time_limit_on_orders === true], ["published reasons", v.findings_required === true], ["a sunset", on("sunset")], ["a bar on commercial favouritism", v.anti_capture === true]];
+  const d5y = d5.filter(x => x[1]).map(x => x[0]), d5n = d5.filter(x => !x[1]).map(x => x[0]);
+  out.s.D5 = d5y.length >= 3 ? 2 : d5y.length >= 1 ? 1 : 0;
+  out.det.D5 = d5y.length + " of 5" + (d5y.length ? ": " + listWords(d5y) : "") + "." + (d5n.length ? " Missing: " + listWords(d5n) + "." : "");
+  /* D6 */
+  out.s.D6 = v.resumption === "verified" && v.cost_attention === true ? 2 : (v.resumption === "stated" || v.resumption === "verified" || v.cost_attention === true) ? 1 : "?";
+  out.det.D6 = "Ending: " + bLc(bOpt(QK.resumption, v.resumption)) + ". Weighs the costs of pacing: " + (v.cost_attention === true ? "yes" : "no") + ".";
+  /* D7 */
+  const cx = [[L.length, plural(L.length, "limit")], [["embedded","government"].includes(v.verifier) ? 1 : 0, "1 for evaluators or examiners inside companies"], [v.reporting === "monthly" ? 1 : 0, "1 for monthly reporting"], [v.vehicle === "international" ? 2 : 0, "2 for an international agreement"]];
+  const cn = cx.reduce((a, x) => a + x[0], 0);
+  out.complexity = cn;
+  out.s.D7 = cn <= 2 ? 2 : cn <= 4 ? 1 : 0;
+  out.det.D7 = "Complexity count: " + cn + " (" + cx.filter((x, i) => i === 0 || x[0]).map(x => x[1]).join(", plus ") + ").";
+  /* R3 */
+  const add = outside ? (B_VSTART[v.verification_start] || 0) : 0, months = (Number(v.start_months) || 0) + add;
+  out.months = months;
+  out.s.R3 = v.vehicle === "international" ? 0 : months <= 6 ? 2 : months <= 24 ? 1 : 0;
+  out.det.R3 = v.vehicle === "international" ? "It needs an international agreement." :
+    "Limits start " + bUnit(Number(v.start_months) || 0, "months") + " after adoption" + (outside ? "; outside checking begins " + bLc(bOpt(QK.verification_start, v.verification_start)) + (add ? ", counted as " + add + " more months" : "") : "; the company checks itself, so no wait for outside checking is added") + ". Total: " + bUnit(months, "months") + ".";
+  out.total = B_CODES.reduce((a, c) => a + (typeof out.s[c] === "number" ? out.s[c] : 0), 0);
+  return out;
+}
+const bRuleText = (R, c, s) => { const r = (R || {})[c] || {}; return (s === 2 ? r.two : s === 1 ? r.one : s === 0 ? r.zero : r.unknown) || ""; };
+/* What the choices say, sentence by sentence. Plain text; "10^26" is turned into a superscript where it is shown as HTML. */
+function bSummary(B, v){
+  const QK = {}; for (const q of B.questions) QK[q.key] = q;
+  const on = k => bOn(v, k), S = [];
+  const model = {capability:"any model with dangerous capabilities, whatever its size", both:"models trained with more than 10^25 operations, or with dangerous capabilities"}[v.model_threshold] || "models trained with more than " + String(v.model_threshold).replace(/^1e(\d+)$/, "10^$1") + " operations";
+  const dev = {all:"any developer", "10M":"developers spending over $10 million a year on frontier development", "100M":"developers spending over $100 million a year", "1B":"developers spending over $1 billion a year"}[v.developer_threshold] || bLc(bOpt(QK.developer_threshold, v.developer_threshold));
+  S.push("Covers " + model + " at " + dev + ".");
+  S.push("Fine-tuning and reinforcement learning " + (v.counts_finetune_rl ? "count" : "do not count") + " toward the threshold, and a company’s internal use of its own models is " + (v.covers_internal_use ? "covered" : "not covered") + ".");
+  const lim = [];
+  if (on("compute_cap")) lim.push("Caps any single training run at " + bOpt(QK.compute_cap, v.compute_cap) + ".");
+  if (on("allocation")) lim.push("Caps the share of a company’s computing power used to build more capable AI at " + v.allocation + "%.");
+  if (on("deployment_gap")) lim.push("Makes a new model wait " + bUnit(v.deployment_gap, "days") + " before it can be used to build the next one; the wait " + (v.gap_restarts ? "restarts every time the model is changed" : "does not restart when the model is changed") + ", and customers " + (v.gap_allows_customers ? "may" : "may not") + " use the model meanwhile.");
+  if (on("full_pause")) lim.push("Pauses all frontier training for " + bUnit(v.full_pause, "months") + ".");
+  if (on("loss_floor")) lim.push("Limits how good a model may get at predicting text (a pretraining-loss limit).");
+  if (on("capability_ceiling")) lim.push("Stops or holds back models that reach these abilities: " + v.capability_ceiling.map(x => bLc(bOpt(QK.capability_ceiling, x))).join("; ") + ".");
+  if (on("growth_rate")) lim.push("Limits how fast capabilities may grow.");
+  if (on("oversight_floor")) lim.push("Requires humans to oversee AI that does AI research.");
+  S.push(lim.length ? lim.join(" ") : "Sets no limit of its own.");
+  S.push(v.reporting === "none" ? "Requires no reporting on computing power." : "Companies report how they use their computing power " + {annual:"once a year", quarterly:"every quarter", monthly:"every month"}[v.reporting] + ".");
+  S.push(v.verifier === "self" ? "The company itself checks that the rules are followed." : "Checked by " + bLc(bOpt(QK.verifier, v.verifier)) + ", " + {now:"from the start", "1y":"within a year", "2y":"after one to two years", later:"later than two years after adoption"}[v.verification_start] + ".");
+  S.push({lab:"The company", lab_with_review:"The company, with mandatory outside review,", regulator:"A government regulator", court:"A court", international:"An international body"}[v.who_decides] + " decides whether a limit applies or a halt is needed.");
+  S.push({none:"Nothing is required before a covered model is released or used.", notice:"Before a covered model is released or used, the government must be given notice, followed by a waiting period.", outside_review:"Before a covered model is released or used, an outside evaluator’s report must be filed.", approval:"A covered model needs government approval before it is released or used."}[v.release_gate]);
+  S.push({none:"No one can order an emergency halt.", regulator_order:"A regulator can order an emergency halt.", court_order:"Only a court can order an emergency halt."}[v.emergency_halt]);
+  S.push({none:"There are no penalties; compliance is voluntary.", civil:"Breaking the rules brings fines or civil penalties.", criminal:"Breaking the rules brings criminal penalties."}[v.penalties]);
+  const ch = [].concat(v.judicial_review ? ["companies can appeal to a court"] : [], v.time_limit_on_orders ? ["emergency orders expire unless renewed"] : [], v.findings_required ? ["the decider must publish its reasons and evidence"] : [],
+    on("sunset") ? ["the whole regime expires after " + bUnit(v.sunset, "years") + " unless renewed"] : [], v.anti_capture ? ["the powers may not be used to give any company a commercial advantage"] : []);
+  S.push(ch.length ? "Checks on the decider: " + listWords(ch) + "." : "It sets no checks on whoever decides.");
+  S.push({none:"It does not say how a limit or pause ends", stated:"Conditions for lifting a limit are stated", verified:"Conditions for lifting a limit are stated, and an outside body must confirm they are met"}[v.resumption] + (v.cost_attention ? ", and it weighs the costs of pacing." : ", and it does not weigh the costs of pacing."));
+  S.push("Takes effect as " + bLc(bOpt(QK.vehicle, v.vehicle)) + ", with limits starting " + (Number(v.start_months) ? bUnit(Number(v.start_months), "months") + " after adoption." : "on adoption."));
+  return S.filter(Boolean);
+}
+function bChoiceText(q, v){
+  const x = v[q.key];
+  if (q.type === "bool") return x ? "Yes" : "No";
+  if (q.type === "choice") return bOpt(q, x);
+  if (q.type === "number") return bUnit(x, q.unit);
+  if (!bOn(v, q.key)) return "Not included";
+  if (q.type === "optional_number") return bUnit(x, q.unit);
+  if (q.type === "optional_choice") return bOpt(q, x);
+  return x.map(y => bOpt(q, y)).join("; ");
+}
+const bChoices = (B, v) => B.questions.filter(q => !q.show_if || bOn(v, q.show_if)).map(q => [(B.parts.find(p => p.key === q.part) || {}).name || "", q.label, bChoiceText(q, v)]);
+function bRankHTML(D, idx, total){
+  const items = ((D.scores && D.scores.items) || []).filter(i => typeof i.design === "number"); if (!items.length) return "";
+  const link = it => '<a href="top-proposals.html#p-' + esc(it.row) + '">' + esc(shortTitle(itHead(idx, it))) + "</a>";
+  const some = (a, n) => { const s = a.slice(0, n).map(link); return a.length > n ? s.join(", ") + " and " + plural(a.length - n, "other") : listWords(s); };
+  const above = items.filter(i => i.design > total), tie = items.filter(i => i.design === total), below = items.filter(i => i.design < total);
+  let h = "<p>At " + total + " of 14, your design would rank <strong>" + ordinal(above.length + 1) + "</strong> among the " + items.length + ' <a href="top-proposals.html">scored proposals</a>' + (tie.length ? ", level with " + (tie.length > 2 ? plural(tie.length, "proposal") + " at " + total + " of 14, including " + some(tie, 2) : some(tie, 2)) : "") + ".";
+  if (above.length){ const nx = Math.min.apply(null, above.map(i => i.design)), g = above.filter(i => i.design === nx); h += " Next above: " + some(g, 2) + " (" + nx + ")."; }
+  else h += " None of them scores higher" + (tie.length ? "." : "; the best is " + link(items.slice().sort((a, b) => b.design - a.design)[0]) + " (" + Math.max.apply(null, items.map(i => i.design)) + ").");
+  if (below.length && above.length){ const nx = Math.max.apply(null, below.map(i => i.design)), g = below.filter(i => i.design === nx); h += " Next below: " + some(g, 2) + " (" + nx + ")."; }
+  return h + '</p><p class="b-small">A rough comparison. The scored proposals were scored by reading their full texts; the workbench applies the short rules to your choices only, and counts only design, not readiness.</p>';
+}
+function bResultHTML(D, idx, B, st){
+  const v = st.v, R = B.rules || {}, sc = bScore(B, v), QK = {}; for (const q of B.questions) QK[q.key] = q;
+  const on = k => bOn(v, k), L = sc.L;
+  const pips = s => '<span class="b-pips' + (s === "?" ? " q" : "") + '" aria-hidden="true"><i' + (s >= 1 ? ' class="f"' : "") + "></i><i" + (s >= 2 ? ' class="f"' : "") + "></i></span>";
+  const crit = c => { const s = sc.s[c], r = R[c] || {}; return '<div class="b-c"><p class="nm">' + esc(r.name || critLabel(c)[0]) + '</p><p class="sc">' + pips(s) + "<b>" + B_WORD(s) + "</b> (" + (s === "?" ? "no points" : s + " of 2") + "), because: " + sup(bLc(bRuleText(R, c, s))) + "</p>" + (sc.det[c] ? '<p class="det">' + sup(sc.det[c]) + "</p>" : "") + "</div>"; };
+  /* 1. report card */
+  let h = '<section class="b-sec" aria-labelledby="b-h1"><h2 id="b-h1">Report card</h2><p class="b-total"><span class="n">' + sc.total + '</span><span class="of">of 14 on design</span></p><span class="b-meter" aria-hidden="true"><b style="width:' + (sc.total / 14 * 100).toFixed(0) + '%"></b></span>' +
+    '<p class="b-small">7 criteria, up to 2 points each, from fixed rules. Not a forecast.</p>' + B_CODES.map(crit).join("") +
+    '<h3>Time to start</h3><div class="b-c" style="border-top:0;padding-top:0">' + '<p class="sc">' + pips(sc.s.R3) + "<b>" + B_WORD(sc.s.R3) + "</b> (" + sc.s.R3 + " of 2, not part of the 14), because: " + esc(bLc(bRuleText(R, "R3", sc.s.R3))) + '</p><p class="det">' + esc(sc.det.R3) + "</p></div>" +
+    (R.readiness_note ? '<p class="b-small" style="margin-top:8px">' + esc(R.readiness_note) + "</p>" : "") +
+    "<h3>Where your design would rank</h3>" + (bRankHTML(D, idx, sc.total) || '<p class="b-small">No proposals have been scored yet.</p>') + "</section>";
+  /* 2. the loop */
+  const rep = {annual:"reporting once a year", quarterly:"reporting every quarter", monthly:"reporting every month"}[v.reporting];
+  const loop = [
+    ["Gauge", [].concat(rep ? [rep] : [], v.verifier !== "self" ? ["checking by " + bLc(bOpt(QK.verifier, v.verifier))] : []), "Nobody outside the company measures what is happening, so no one can tell whether a limit is being kept or is needed."],
+    ["Limit", L.map(k => B_LNAME[k]), "Nothing is capped, delayed or stopped. The design watches but does not slow anything."],
+    ["Brake", [].concat(v.emergency_halt === "regulator_order" ? ["a regulator can order a halt"] : v.emergency_halt === "court_order" ? ["a court can order a halt"] : [], v.release_gate === "approval" ? ["government approval before release"] : [], on("full_pause") ? ["a fixed pause"] : []), "No one can stop work or hold back a release when the gauge shows trouble."],
+    ["Referee", v.who_decides !== "lab" ? [bLc(bOpt(QK.who_decides, v.who_decides)) + " decides"] : [], "The company judges its own case: it alone decides whether a limit applies to it."],
+    ["Exit", [].concat(v.resumption !== "none" ? [bLc(bOpt(QK.resumption, v.resumption))] : [], on("sunset") ? ["the regime expires after " + bUnit(v.sunset, "years") + " unless renewed"] : []), "Nothing says when a limit or pause ends, so it could last indefinitely or be dropped at will."]];
+  const nOn = loop.filter(x => x[1].length).length;
+  h += '<section class="b-sec" aria-labelledby="b-h2"><h2 id="b-h2">The full loop</h2><p>' + (nOn === 5 ? "All 5 parts of a working loop are present." : nOn + " of the 5 parts of a working loop are present; " + listWords(loop.filter(x => !x[1].length).map(x => "the " + x[0].toLowerCase())) + (5 - nOn === 1 ? " is" : " are") + " missing.") + "</p>" +
+    '<ol class="b-loop">' + loop.map(x => "<li" + (x[1].length ? "" : ' class="off"') + ">" + x[0] + "<span>" + (x[1].length ? "Present" : "Missing") + "</span></li>").join("") + '</ol><ul class="b-list">' +
+    loop.map(x => "<li><strong>" + x[0] + ": " + (x[1].length ? "present.</strong> " + esc(x[1].join("; ").replace(/^./, c => c.toUpperCase())) + "." : "missing.</strong> " + x[2]) + "</li>").join("") + "</ul></section>";
+  /* 3. who already does this */
+  const DS = D.designs || [], E = D.endorsements || [];
+  h += '<section class="b-sec" aria-labelledby="b-h3"><h2 id="b-h3">Who already does this</h2>';
+  if (!L.length) h += '<p class="b-small">Switch on a limit under “What it limits” to see which bills contain it and who supports it.</p>';
+  for (const k of L){
+    const q = QK[k] || {}, d = q.design ? DS.find(x => x.key === q.design) : null;
+    h += "<h3>" + sup(d ? dName(d) : q.label || k) + "</h3>";
+    if (!d){ h += k === "full_pause" ? '<p>No bill in the tracker sets a fixed pause; see <a href="top-proposals.html">the proposals page</a>.</p>' : '<p class="b-small">The tracker has no entry for this kind of limit.</p>'; continue; }
+    const bills = d.bills || [];
+    h += bills.length ? '<ul class="b-list">' + bills.map(b => { const hr = rowHref(idx, b.row); return "<li>" + (hr ? '<a href="' + hr + '">' + esc(b.bill) + "</a>" : b.url ? '<a href="' + esc(b.url) + '" target="_blank" rel="noopener">' + esc(b.bill) + "</a>" : "<strong>" + esc(b.bill) + "</strong>") + " " + (BILL_DOES[b.status] || esc(b.status || "")) + (b.section ? " (" + esc(b.section) + ")" : "") + ".</li>"; }).join("") + "</ul>" : "";
+    const es = E.filter(e => e.design === d.key).sort((a, b) => STANCE_ORDER.indexOf(a.stance) - STANCE_ORDER.indexOf(b.stance));
+    const eli = e => "<li>" + (e.url ? '<a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + esc(e.who) + "</a>" : "<strong>" + esc(e.who) + "</strong>") + (e.work ? ", <em>" + esc(e.work) + "</em>" : "") + ". " + esc((STANCE[e.stance] || ["", e.stance || ""])[1]) + (e.specifics ? ": " + sup(bLc(e.specifics)).replace(/\.$/, "") : "") + "." + (e.date ? ' <span class="b-small">' + esc(fd(e.date)) + "</span>" : "") + "</li>";
+    const FIRST = 3;
+    h += es.length ? '<p style="margin:6px 0 0"><strong>' + plural(es.length, "person or group", "people or groups") + " in the tracker " + (es.length === 1 ? "has" : "have") + ' taken a position on it:</strong></p><ul class="b-list">' + es.slice(0, FIRST).map(eli).join("") + "</ul>" +
+      (es.length > FIRST ? '<details id="b-more-' + esc(k) + '"><summary>Show the other ' + (es.length - FIRST) + '</summary><ul class="b-list">' + es.slice(FIRST).map(eli).join("") + "</ul></details>" : "") : '<p class="b-small">No one in the tracker has taken a position on it.</p>';
+    h += '<p style="margin:2px 0 0"><a href="designs.html#' + esc(d.key) + '">See it on “Who supports what” →</a></p>';
+  }
+  h += "</section>";
+  /* 4. published estimates */
+  const EST = (D.estimates || []).filter(e => e && typeof e === "object");
+  const match = EST.map(e => [e, L.find(k => e.design === k || (QK[k] && QK[k].design && e.design === QK[k].design))]).filter(x => x[1]);
+  h += '<section class="b-sec" aria-labelledby="b-h4"><h2 id="b-h4">What research estimates</h2><p><strong>Published estimates, quoted. This page doesn’t forecast.</strong></p>';
+  if (!EST.length) h += '<p class="b-small">No published estimates have been added to the tracker yet. When they are, the ones that match your limits will be quoted here with their sources.</p>';
+  else if (!L.length) h += '<p class="b-small">Switch on a limit to see the published estimates for it. The tracker holds ' + plural(EST.length, "estimate") + ".</p>";
+  else if (!match.length) h += '<p class="b-small">None of the ' + plural(EST.length, "published estimate") + " in the tracker is about the limits you chose.</p>";
+  const unitWord = s => String(s || "").trim().toLowerCase().replace(/^%/, "percent ").split(/\s+/)[0].replace(/s$/, "");
+  const pTxt = (n, u) => u === "percent" ? n + "%" : u === "x" ? n + "x" : bUnit(n, u);
+  /* How an estimate's own setting compares with the user's: 0 the same, 1 a different value in the same unit, 2 not comparable. */
+  const compare = (e, k) => {
+    const q = QK[k], u = v[k], P = e.parameter && typeof e.parameter === "object" && e.parameter.value != null ? e.parameter : null;
+    if (!P) return {rank:2, html:""};
+    const nm = P.name ? " (" + bLc(P.name) + ")" : "";
+    if (typeof u !== "number" && typeof u !== "string") return {rank:2, html:'<p class="b-small">This estimate assumes ' + sup(pTxt(P.value, P.unit)) + esc(nm) + ".</p>"};
+    const utxt = typeof u === "number" ? bUnit(u, q.unit) : bOpt(q, u);
+    if (typeof u === "number" && P.unit && unitWord(P.unit) !== unitWord(q.unit)) return {rank:2, html:'<p class="warn">This estimate is for ' + sup(pTxt(P.value, P.unit)) + esc(nm) + "; you chose " + sup(utxt) + ". We don’t convert or extrapolate.</p>"};
+    const rg = typeof u === "number" ? /(\d+(?:\.\d+)?)\s*(?:-|–|to)\s*(\d+(?:\.\d+)?)[\s-]*(?:day|week|month|year|percent|%)/i.exec(e.measure || "") : null;
+    if (rg && Number(rg[1]) === Number(P.value) && Number(rg[2]) > Number(rg[1])){
+      const lo = Number(rg[1]), hi = Number(rg[2]), span = lo + " to " + pTxt(hi, P.unit);
+      return u >= lo && u <= hi ? {rank:0, html:'<p class="b-small">This estimate is for a range, ' + esc(span) + ", which includes the " + sup(utxt) + " you chose. Check its other assumptions above.</p>"} :
+        {rank:1, dist:Math.min(Math.abs(u - lo), Math.abs(u - hi)), html:'<p class="warn">This estimate is for ' + esc(span) + esc(nm) + "; you chose " + sup(utxt) + ". We don’t extrapolate.</p>"};
+    }
+    const same = String(P.value) === String(u) || (isFinite(Number(P.value)) && isFinite(Number(u)) && Number(P.value) === Number(u));
+    return same ? {rank:0, html:'<p class="b-small">This estimate’s main setting matches yours (' + sup(utxt) + "). Check its other assumptions above.</p>"} :
+      {rank:1, dist:Math.abs(Number(P.value) - Number(u)) || 0, html:'<p class="warn">This estimate is for ' + sup(typeof u === "number" ? pTxt(P.value, P.unit) : bOpt(q, String(P.value))) + esc(nm) + "; you chose " + sup(utxt) + ". We don’t extrapolate.</p>"};
+  };
+  const dot = s => { s = String(s || "").trim(); return s && !/[.!?]$/.test(s) ? s + "." : s; };
+  const estHTML = (e, k, c) => '<div class="b-est"><p><strong>' + sup(String(e.measure || B_LNAME[k]).replace(/^./, x => x.toUpperCase())) + "</strong></p>" +
+    (e.effect ? "<p><strong>Estimated effect:</strong> " + sup(dot(e.effect)) + (e.outcome_measured ? ' <span class="b-small">Measured: ' + sup(dot(bLc(e.outcome_measured))) + "</span>" : "") + "</p>" : "") +
+    (e.quote ? "<blockquote>“" + esc(rmQ(e.quote)) + "”</blockquote>" : "") +
+    '<p class="b-small">' + (e.url ? '<a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + esc(e.source || "Source") + "</a>" : esc(e.source || "")) + (e.date ? ", " + esc(fd(e.date)) : "") + "." + (e.model_note ? " How it was estimated: " + sup(dot(bLc(e.model_note))) : "") + "</p>" + c.html + "</div>";
+  for (const k of L){
+    const g = match.filter(x => x[1] === k).map(x => [x[0], compare(x[0], k)]); if (!g.length) continue;
+    g.sort((a, b) => a[1].rank - b[1].rank || (a[1].dist || 0) - (b[1].dist || 0));
+    const q = QK[k], d = q.design ? DS.find(x => x.key === q.design) : null, FIRST = 2;
+    h += "<h3>" + sup(d ? dName(d) : q.label) + '</h3><p class="b-small">' + plural(g.length, "published estimate") + (g.length > 1 ? ", closest to your setting first." : ".") + "</p>" + g.slice(0, FIRST).map(x => estHTML(x[0], k, x[1])).join("") +
+      (g.length > FIRST ? '<details id="b-est-' + esc(k) + '"><summary>Show the other ' + plural(g.length - FIRST, "estimate") + "</summary>" + g.slice(FIRST).map(x => estHTML(x[0], k, x[1])).join("") + "</details>" : "");
+  }
+  if (EST.length && L.length){ const none = L.filter(k => !match.some(x => x[1] === k)); if (match.length && none.length) h += '<p class="b-small" style="margin-top:12px">No published estimate in the tracker for: ' + esc(listWords(none.map(k => B_LNAME[k]))) + ".</p>"; }
+  h += "</section>";
+  /* 5. one paragraph */
+  h += '<section class="b-sec" aria-labelledby="b-h5"><h2 id="b-h5">Your proposal in one paragraph</h2><p class="b-para">' + sup(bSummary(B, v).join(" ")) + "</p>" +
+    '<details id="b-all"><summary>Show every choice as a table</summary><div class="tbox"><table class="b-choices"><thead><tr><th scope="col">Question</th><th scope="col">Choice</th></tr></thead><tbody>' + bChoices(B, v).map(c => "<tr><td>" + sup(c[1]) + "</td><td>" + sup(c[2]) + "</td></tr>").join("") + "</tbody></table></div></details></section>";
+  return {html:h, sc};
+}
+function bMarkdown(D, B, st, link){
+  const v = st.v, R = B.rules || {}, sc = bScore(B, v), cellMd = s => String(s == null ? "" : s).replace(/\|/g, "\\|").replace(/\s+/g, " ").trim();
+  const p = (B.presets || []).find(x => x.key === st.preset), base = p ? bApply(B, p.values) : null, nch = base ? B.questions.filter(q => !bSame(base[q.key], v[q.key])).length : 0;
+  let m = "## Pacing proposal design" + (p ? " (from the preset: " + p.name + (nch ? ", with " + plural(nch, "change") : "") + ")" : "") + "\n\n" + bSummary(B, v).join(" ") + "\n\n" +
+    "Design score: **" + sc.total + " of 14**. Scored by the fixed rules of the Who Is Pacing What workbench (tracker data as of " + D.as_of + "); not a forecast.\n" + (link ? "Link to this design: " + link + "\n" : "") + "\n" +
+    "| Criterion | Score | Rule that applied | In this design |\n|---|---|---|---|\n";
+  for (const c of B_CODES){ const s = sc.s[c]; m += "| " + cellMd((R[c] || {}).name || c) + " | " + (s === "?" ? "? (Not stated)" : s + " (" + B_WORD(s) + ")") + " | " + cellMd(bRuleText(R, c, s)) + " | " + cellMd(sc.det[c]) + " |\n"; }
+  m += "| **Design total** | **" + sc.total + " of 14** | | |\n| " + cellMd((R.R3 || {}).name || "Time to start") + " (not in the total) | " + sc.s.R3 + " (" + B_WORD(sc.s.R3) + ") | " + cellMd(bRuleText(R, "R3", sc.s.R3)) + " | " + cellMd(sc.det.R3) + " |\n\n";
+  m += "| Part | Question | Choice |\n|---|---|---|\n" + bChoices(B, v).map(c => "| " + c.map(cellMd).join(" | ") + " |").join("\n") + "\n";
+  return m;
+}
+function bControlsHTML(B, v){
+  const radios = (q, cur) => q.options.map(o => '<label class="b-opt"><input type="radio" name="b-' + esc(q.key) + '" data-k="' + esc(q.key) + '" data-role="radio" value="' + esc(o.value) + '"' + (cur === o.value ? " checked" : "") + "><span>" + sup(o.label) + "</span></label>").join("");
+  const num = (q, cur) => { const a = ' data-k="' + esc(q.key) + '" min="' + (q.min != null ? q.min : 0) + '" max="' + (q.max != null ? q.max : 100) + '" step="' + (q.step || 1) + '" value="' + esc(cur) + '"';
+    return '<div class="b-num"><input type="range" data-role="range"' + a + ' aria-label="' + esc(q.label) + '"><input type="number" inputmode="decimal" data-role="num"' + a + ' aria-label="' + esc(q.label + (q.unit ? ", in " + q.unit : "")) + '"><span class="u">' + esc(q.unit || "") + "</span></div>"; };
+  const qHTML = q => {
+    const k = esc(q.key), x = v[q.key], lab = sup(q.label), dep = q.show_if ? ' data-showif="' + esc(q.show_if) + '"' + (bOn(v, q.show_if) ? "" : " hidden") : "", cls = "b-q" + (q.show_if ? " b-dep" : "");
+    if (q.type === "choice") return '<fieldset class="' + cls + '"' + dep + "><legend>" + lab + "</legend>" + radios(q, x) + "</fieldset>";
+    if (q.type === "bool" && B_LIMITS.includes(q.key)) return '<div class="' + cls + '"' + dep + '><label class="b-opt b-inc"><input type="checkbox" data-k="' + k + '" data-role="bool"' + (x ? " checked" : "") + "><span>" + lab + "</span></label></div>";
+    if (q.type === "bool") return '<div class="' + cls + '"' + dep + '><label class="b-opt b-sw"><input type="checkbox" role="switch" data-k="' + k + '" data-role="bool"' + (x ? " checked" : "") + "><span>" + lab + '</span><b class="b-yn" aria-hidden="true">' + (x ? "Yes" : "No") + "</b></label></div>";
+    if (q.type === "number") return '<div class="' + cls + '"' + dep + '><p class="b-lbl">' + lab + "</p>" + num(q, x) + "</div>";
+    const isOn = x != null, cur = isOn ? x : bFirst(q);
+    let inner = "";
+    if (q.type === "optional_number") inner = num(q, cur);
+    else if (q.type === "optional_choice") inner = '<fieldset><legend class="vh">' + lab + "</legend>" + radios(q, cur) + "</fieldset>";
+    else if (q.type === "optional_multi") inner = '<fieldset><legend class="vh">' + lab + '</legend><p class="b-hint" data-empty="' + k + '"' + (isOn && !x.length ? "" : " hidden") + ">Choose at least one, or this limit is not counted.</p>" + q.options.map(o => '<label class="b-opt"><input type="checkbox" data-k="' + k + '" data-role="multi" value="' + esc(o.value) + '"' + (cur.includes(o.value) ? " checked" : "") + "><span>" + sup(o.label) + "</span></label>").join("") + "</fieldset>";
+    return '<div class="' + cls + '"' + dep + '><label class="b-opt b-inc"><input type="checkbox" data-k="' + k + '" data-role="opt"' + (isOn ? " checked" : "") + ' aria-controls="b-sub-' + k + '" aria-expanded="' + isOn + '"><span>' + lab + '</span></label><div class="b-sub" id="b-sub-' + k + '"' + (isOn ? "" : " hidden") + ">" + inner + "</div></div>";
+  };
+  return B.parts.map((p, i) => '<section class="b-part" aria-labelledby="b-p-' + esc(p.key) + '"><p class="b-role">Part ' + (i + 1) + " of " + B.parts.length + (p.loop && B_ROLE[p.loop] ? " · " + B_ROLE[p.loop] + " in the loop" : "") + '</p><h3 id="b-p-' + esc(p.key) + '">' + esc(p.name) + "</h3>" +
+    B.questions.filter(q => q.part === p.key).map(qHTML).join("") + "</section>").join("");
+}
+function renderBuilder(D){
+  const B = D.builder;
+  let h = '<section class="lead b-lead"><p class="kicker">Proposals · a workbench for researchers</p><h1>Design a pacing proposal</h1>';
+  if (!B || !Array.isArray(B.questions) || !Array.isArray(B.parts)) return h + '<p class="rest">The workbench data did not load. <a href="top-proposals.html">See the ranked proposals</a>.</p></section>';
+  const R = B.rules || {};
+  h += '<p class="rest" style="max-width:40em">For researchers drafting and comparing pacing designs. Put a proposal together part by part and a report card updates as you go: a design score, the parts of a working loop that are present or missing, the bills and people already behind each limit, and published estimates quoted with their sources. The score comes from fixed, published rules, a mechanical version of <a href="about.html#rubric">the rubric</a> used to score real proposals. <strong>This page doesn’t forecast:</strong> there is no model behind it and it predicts nothing about timelines. The layout is inspired by the AI Futures Project’s Policy Explorer.<sup><a href="' + SELF + '#b-fn" aria-label="Note 1">1</a></sup></p>' +
+    '<details class="b-how" id="b-how"><summary>How scoring works</summary><p class="note" style="margin:8px 0 0">Each of the 7 design criteria earns 2, 1 or 0 points from your choices, by the rules below, for a total out of 14. “Time to start” is scored the same way but kept out of the total.</p><dl class="defs">' +
+    B_CODES.concat(["R3"]).map(c => { const r = R[c]; if (!r) return ""; return "<dt>" + esc(r.name) + (c === "R3" ? " (not in the total)" : "") + "</dt><dd>" + (r.two ? "<b>Strong, 2 points:</b> " + sup(r.two) + "<br>" : "") + (r.one ? "<b>Partly, 1 point:</b> " + sup(r.one) + "<br>" : "") + (r.zero ? "<b>No, 0 points:</b> " + sup(r.zero) : "") + (r.unknown ? "<b>Not stated, no points:</b> " + sup(r.unknown) : "") + "</dd>"; }).join("") + "</dl>" +
+    (R.readiness_note ? '<p class="note" style="margin:14px 0 0">' + esc(R.readiness_note) + "</p>" : "") + "</details></section>";
+  h += '<div data-nogl><section class="b-presets noprint-btns" aria-labelledby="b-ph"><h2 class="b-h" id="b-ph">Start from a real proposal, or from blank</h2><div class="b-pbtns" id="b-pbtns"><button type="button" class="btn" data-preset="">Start blank</button>' +
+    (B.presets || []).map(p => '<button type="button" class="btn" data-preset="' + esc(p.key) + '">' + esc(B_PSHORT[p.key] || p.name) + "</button>").join("") + '</div><div id="b-pnote"></div></section>' +
+    '<div class="b-grid"><section class="b-controls" aria-labelledby="b-ch"><div class="b-ctl-top"><h2 id="b-ch">Your design</h2><button type="button" class="btn" id="b-reset">Reset</button></div><form id="b-form" autocomplete="off" onsubmit="return false"></form></section>' +
+    '<section class="b-result" id="b-result" aria-label="Results for your design" tabindex="-1"><div id="b-live"></div><div class="b-acts"><button type="button" class="btn" data-act="summary">Copy summary</button><button type="button" class="btn" data-act="md">Copy as Markdown table</button><button type="button" class="btn" data-act="link">Copy link</button><button type="button" class="btn" data-act="print">Print</button></div><p class="b-status" id="b-status" role="status"></p></section></div>' +
+    '<div class="b-bar" id="b-bar" hidden><span>Design score: <b id="b-bar-n"></b></span><button type="button" class="btn" id="b-bar-go" style="white-space:nowrap">See results</button></div></div>' +
+    '<p class="b-fn" id="b-fn">1. The two-pane layout, with the controls on one side, a live result on the other and presets at the top, is inspired by the AI Futures Project’s <a href="https://www.aifuturesmodel.com/policy-explorer" target="_blank" rel="noopener">Policy Explorer</a>. That tool runs a forecasting model. This page does not: it applies fixed scoring rules and looks things up in the tracker.</p>';
+  return h;
+}
+function mountBuilder(D, idx){
+  const B = D.builder, form = byId("b-form"), live = byId("b-live"); if (!B || !form || !live) return;
+  const QK = {}; for (const q of B.questions) QK[q.key] = q;
+  const presets = B.presets || [], status = byId("b-status"), pane = byId("b-result"), bar = byId("b-bar");
+  let st = bDecode(B, location.hash) || {v:bDefaults(B), preset:null}, mem = {}, lastHash = null;
+  const say = t => { status.textContent = ""; setTimeout(() => { status.textContent = t; }, 30); };
+  function presetNote(){
+    const p = presets.find(x => x.key === st.preset), blank = !p && bSame(st.v, bDefaults(B));
+    const base = p ? bApply(B, p.values) : null, changed = base ? B.questions.filter(q => !bSame(base[q.key], st.v[q.key])) : [];
+    $$("#b-pbtns button").forEach(b => b.setAttribute("aria-pressed", b.dataset.preset ? String(!!p && b.dataset.preset === p.key && !changed.length) : String(blank)));
+    const box = byId("b-pnote"); if (!p){ box.innerHTML = ""; return; }
+    const hr = rowHref(idx, p.row), own = SCORES[p.row];
+    box.innerHTML = '<div class="b-pnote"><h3>' + esc(p.name) + "</h3>" + (p.note ? "<p><strong>Assumptions and blanks:</strong> " + sup(p.note) + "</p>" : "") +
+      "<p>" + (p.sources || []).map((u, i) => '<a href="' + esc(u) + '" target="_blank" rel="noopener">Source' + ((p.sources || []).length > 1 ? " " + (i + 1) : "") + "</a>").join(" · ") + (hr ? ((p.sources || []).length ? " · " : "") + '<a href="' + hr + '">See it in the tracker</a>' : "") + "</p>" +
+      (own ? '<p class="b-small" style="color:var(--ink)">The tracker scored this proposal itself, from its full text, at <a href="top-proposals.html#p-' + esc(p.row) + '">' + own.design + " of 14 on design</a>. The workbench score can differ, because it applies short fixed rules to the settings below and nothing else.</p>" : "") +
+      (changed.length ? '<p class="chg">You have changed ' + plural(changed.length, "setting") + ' since loading this preset. <button type="button" class="linkbtn" data-preset="' + esc(p.key) + '" style="min-height:0;display:inline">Load it again</button></p>' : "") + "</div>";
+    decorate(box);
+  }
+  function result(){
+    const open = $$("details[open]", live).map(d => d.id).filter(Boolean);
+    const r = bResultHTML(D, idx, B, st);
+    live.innerHTML = r.html;
+    open.forEach(id => { const d = byId(id); if (d) d.open = true; });
+    decorate(live);
+    byId("b-bar-n").textContent = r.sc.total + " of 14";
+    presetNote();
+    const hs = bSame(st.v, bDefaults(B)) && !st.preset ? "" : "#" + bEncode(B, st);
+    if (hs !== lastHash){ lastHash = hs; try { history.replaceState(null, "", location.pathname + location.search + hs); } catch (e) {} }
+  }
+  function controls(focusSel){
+    form.innerHTML = bControlsHTML(B, st.v);
+    if (focusSel){ const f = $(focusSel, form); if (f) f.focus({preventScroll:true}); }
+  }
+  function load(key){
+    const p = presets.find(x => x.key === key);
+    st = {v:bApply(B, p ? p.values : null), preset:p ? p.key : null}; mem = {};
+    controls(); result();
+    say(p ? "Loaded " + (B_PSHORT[p.key] || p.name) + ". Design score " + bScore(B, st.v).total + " of 14." : "Cleared. All settings are back to their starting values.");
+  }
+  function onCtl(e){
+    const t = e.target, k = t.dataset && t.dataset.k, role = t.dataset && t.dataset.role, q = QK[k]; if (!q) return;
+    if (role === "radio"){ if (!t.checked) return; st.v[k] = t.value; }
+    else if (role === "bool"){ st.v[k] = t.checked; const yn = $(".b-yn", t.parentNode); if (yn) yn.textContent = t.checked ? "Yes" : "No"; }
+    else if (role === "opt"){
+      if (e.type !== "change") return;
+      if (t.checked) st.v[k] = mem[k] != null ? mem[k] : bFirst(q); else { mem[k] = st.v[k]; st.v[k] = null; }
+      controls('[data-role="opt"][data-k="' + k + '"]');
+    }
+    else if (role === "range" || role === "num"){
+      const c = bClean({type:"number", min:q.min, max:q.max, step:q.step}, t.value);
+      if (c === undefined){ if (e.type === "change") t.value = st.v[k]; return; }
+      if (role === "num" && e.type !== "change" && String(c) !== String(Number(t.value))) return; /* still typing a value outside the range */
+      st.v[k] = c;
+      $$('[data-k="' + k + '"]', form).forEach(el => { if ((el.dataset.role === "range" || el.dataset.role === "num") && (el !== t || e.type === "change")) el.value = c; });
+    }
+    else if (role === "multi"){ st.v[k] = q.options.map(o => o.value).filter(val => { const el = $('[data-role="multi"][data-k="' + k + '"][value="' + val + '"]', form); return el && el.checked; }); const hint = $('[data-empty="' + k + '"]', form); if (hint) hint.hidden = st.v[k].length > 0; }
+    else return;
+    result();
+  }
+  form.addEventListener("input", onCtl); form.addEventListener("change", onCtl);
+  main.addEventListener("click", e => { const b = e.target.closest("[data-preset]"); if (b) load(b.dataset.preset); });
+  byId("b-reset").addEventListener("click", () => load(""));
+  function copy(text, done){
+    const ok = () => say(done), fallback = () => { const ta = document.createElement("textarea"); ta.value = text; ta.setAttribute("readonly", ""); ta.style.cssText = "position:fixed;left:-999px;top:0"; document.body.appendChild(ta); ta.select(); let good = false; try { good = document.execCommand("copy"); } catch (e) {} ta.remove(); say(good ? done : "Copying is blocked in this browser. Select the text and copy it by hand."); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(ok, fallback); else fallback();
+  }
+  const linkNow = () => location.href.split("#")[0] + "#" + bEncode(B, st);
+  $(".b-acts", pane).addEventListener("click", e => {
+    const b = e.target.closest("[data-act]"); if (!b) return; const a = b.dataset.act;
+    if (a === "summary") copy(bSummary(B, st.v).join(" ") + "\n\nDesign score: " + bScore(B, st.v).total + " of 14 (fixed rules; not a forecast). " + linkNow(), "Summary copied.");
+    else if (a === "md") copy(bMarkdown(D, B, st, linkNow()), "Markdown table copied.");
+    else if (a === "link") copy(linkNow(), "Link copied. Opening it reproduces this design.");
+    else if (a === "print") window.print();
+  });
+  window.addEventListener("hashchange", () => { if (location.hash === lastHash) return; const d = bDecode(B, location.hash); if (d){ st = d; mem = {}; controls(); result(); } });
+  byId("b-bar-go").addEventListener("click", () => { pane.scrollIntoView({block:"start"}); pane.focus({preventScroll:true}); });
+  if ("IntersectionObserver" in window){ bar.hidden = false; new IntersectionObserver(en => { bar.hidden = en[0].isIntersecting; }).observe(pane); }
+  controls(); result();
 }
 
 /* ----- tracker hub ----- */
@@ -1291,11 +1796,12 @@ Promise.all(need).then(res => {
   else if (PAGE === "happened") h = renderHappened(D, idx);
   else if (PAGE === "top") h = renderTop(D, idx, A);
   else if (PAGE === "designs") h = renderDesigns(D, idx);
+  else if (PAGE === "builder") h = renderBuilder(D);
   else if (PAGE === "tracker") h = renderTracker(D);
   else if (PAGE === "sources") h = renderSources(D);
   else if (PAGE === "changes") h = renderChanges(D, idx, A);
   else if (PAGE === "about") h = renderAbout(D);
-  else if (PAGE.startsWith("analysis:")){ const id = PAGE.slice(9); h = renderAnalysis(D, idx, A, id, AN[id]); if (SCORES[id]) setNav("top"); }
+  else if (PAGE.startsWith("analysis:")){ const id = PAGE.slice(9); h = renderAnalysis(D, idx, A, id, AN[id]); if (SCORES[id]){ setNav("top"); setSub(""); } }
   else { sec = D.sections.find(s => "section:" + s.page === PAGE); h = sec ? renderSection(D, sec, idx, A) : '<section class="lead"><h1>Page not found</h1><p class="rest"><a href="tracker.html">Go to the full tracker</a></p></section>'; }
   main.innerHTML = h;
   if (D.repo){ byId("repo").href = D.repo; byId("report").href = D.repo + "/issues/new"; }
@@ -1303,6 +1809,7 @@ Promise.all(need).then(res => {
   if (PAGE === "happened") mountTimeline(D.events, idx, true);
   if (PAGE === "top") mountTop(D, idx, A);
   if (PAGE === "designs") mountDesigns(D, idx);
+  if (PAGE === "builder") mountBuilder(D, idx);
   if (sec) mountSection(D, sec, A);
   setupSearch(idx);
   setupGloss(); glossarize(main); decorate(document); headRules();
