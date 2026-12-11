@@ -1,0 +1,78 @@
+legend: >-
+  ● in force or used · ◐ voluntary or partial · ○ proposed only · blank = nothing in the tracker
+columns:
+- Group
+- Compute cap
+- Training gate
+- Deployment limit
+- Internal AI R&D
+- Evals or audits
+- Incident reports
+- Halt or pause
+- Chips and data centers
+rows:
+- group: US states
+  levers:
+    compute_cap: ○
+    training_gate: ○
+    deployment_limit: ○
+    internal_ai_rd: ○
+    evals_audits: ◐
+    incident_reports: ◐
+    halt_pause: ○
+    chips_data_centers: ●
+- group: Frontier labs
+  levers:
+    compute_cap: ○
+    training_gate: ●
+    deployment_limit: ●
+    internal_ai_rd: ●
+    evals_audits: ●
+    incident_reports: ●
+    halt_pause: ●
+- group: Compute supply chain
+  levers:
+    deployment_limit: ●
+    evals_audits: ◐
+    chips_data_centers: ●
+- group: US executive branch
+  levers:
+    deployment_limit: ●
+    internal_ai_rd: ◐
+    evals_audits: ◐
+    incident_reports: ◐
+    chips_data_centers: ●
+- group: Congress
+  levers:
+    compute_cap: ○
+    training_gate: ○
+    deployment_limit: ○
+    internal_ai_rd: ○
+    evals_audits: ○
+    incident_reports: ○
+    halt_pause: ○
+    chips_data_centers: ○
+- group: Non-governmental proposals
+  levers:
+    compute_cap: ○
+    training_gate: ○
+    deployment_limit: ○
+    internal_ai_rd: ○
+    evals_audits: ○
+    incident_reports: ○
+    halt_pause: ○
+    chips_data_centers: ○
+- group: International
+  levers:
+    compute_cap: ○
+    training_gate: ○
+    deployment_limit: ●
+    internal_ai_rd: ◐
+    evals_audits: ●
+    incident_reports: ◐
+    halt_pause: ●
+- group: Courts
+  levers:
+    deployment_limit: ○
+    incident_reports: ○
+    halt_pause: ○

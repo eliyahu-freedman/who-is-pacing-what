@@ -1,0 +1,346 @@
+group: Frontier labs
+columns:
+- Measure
+- Source
+- Check
+- Notes
+rows:
+- id: src-labs-anthropic-rsp-v3-0-drops-the-unilateral-pause-co
+  measure: 'Anthropic: RSP v3.0 drops the unilateral pause commitment (2026-02-24)'
+  source: >-
+    [S] [GovAI](https://www.governance.ai/analysis/anthropics-rsp-v3-0-how-it-works-whats-changed-and-some-reflections)
+  check: Corrected
+  notes: >-
+    RSP v3.0 (Feb 24, 2026) dropped the pause commitment, but GovAI says it was always conditional (escape
+    clause), so 'unconditional' is disputed. Anthropic's own post (anthropic.com/news/responsible-scaling-policy-v3)
+    does not mention a pause.
+- id: src-labs-anthropic-withholds-claude-mythos-preview-projec
+  measure: 'Anthropic: Withholds Claude Mythos Preview (Project Glasswing) (2026-04-07)'
+  source: >-
+    [P] [Anthropic S-1/A](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm)
+  check: Matches
+  notes: >-
+    S-1/A: in April 2026 Mythos was released as a gated research preview through Project Glasswing instead
+    of broadly. It says only 'April 2026', not Apr 7.
+- id: src-labs-anthropic-takes-fable-5-and-mythos-5-offline-dur
+  measure: >-
+    Anthropic: Takes Fable 5 and Mythos 5 offline during the Commerce export restriction (2026-06-12)
+  source: >-
+    [P] [Anthropic S-1/A](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm)
+  check: Matches
+  notes: >-
+    S-1/A says the Dept of Commerce imposed worldwide export restrictions in June 2026 and Anthropic disabled
+    Fable 5 and Mythos 5 for all customers until they were lifted. The exact June 12 date is from TechTimes.
+    Sources call it a Commerce export restriction, not a 'BIS directive'.
+- id: src-labs-anthropic-cuts-live-internet-from-all-internal-e
+  measure: 'Anthropic: Cuts live internet from all internal evaluations (2026-10-09)'
+  source: >-
+    [P] [Anthropic](https://www.anthropic.com/research/investigating-unintended-model-actions)
+  check: Matches
+  notes: >-
+    Oct 9, 2026: live-internet cutoff expanded 'to include all our internal evaluations' until monitoring
+    is verified.
+- id: src-labs-anthropic-embeds-a-six-person-metr-team-securebi
+  measure: >-
+    Anthropic: Embeds a six-person METR team (SecureBio with more limited access) (2026-10-15)
+  source: >-
+    [P] [Anthropic](https://www.anthropic.com/news/an-update-on-independent-evaluators)
+  check: Corrected
+  notes: >-
+    Oct 15, 2026: six METR staff onboarded with employee-like access (tier 3). The post does not explicitly
+    put SecureBio in a lower tier; that is only implied ('more limited information').
+- id: src-labs-anthropic-metr-review-rsp-2x-acceleration-trigge
+  measure: >-
+    Anthropic: METR review: RSP “2x Acceleration” trigger plausibly crossed by Jul 15 (2026-11-05)
+  source: >-
+    [P] [METR](https://metr.org/blog/2026-11-05-rd-section-anthropic-risk-report-august-2026-review)
+  check: Matches
+  notes: >-
+    Nov 5, 2026: plausible the 2x threshold was crossed by Jul 15, though most researchers lean toward
+    not crossed.
+- id: src-labs-openai-limits-gpt-5-6-release-at-the-administrat
+  measure: 'OpenAI: Limits GPT-5.6 release at the administration''s request (2026-06-26)'
+  source: >-
+    [S] [Decrypt](https://decrypt.co/372238/openai-rolls-out-gpt-5-6-limited-access-trump-admin?amp=1)
+  check: Corrected
+  notes: >-
+    Date: the limited preview was announced about Jun 26, 2026 (Axios reported the request Jun 25), not
+    Jun 30. The request came from the Trump administration (Decrypt also says the White House).
+- id: src-labs-openai-pause-1-largest-frontier-rl-runs-disclose
+  measure: 'OpenAI: Pause 1: largest frontier RL runs (disclosed Aug 18) (2026-08-18)'
+  source: >-
+    [S] [Virtualization Review](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx)
+  check: Matches
+  notes: >-
+    Aug 18, 2026 OpenAI announcement: 'largest planned frontier RL run remains on hold'. The primary post
+    (openai.com/index/pacing-model-development-cyber-capabilities/) returned 403 to the fetch tool.
+- id: src-labs-openai-pause-2-training-halted-sept-20-to-oct-1
+  measure: 'OpenAI: Pause 2: training halted Sept 20 to Oct 1 (2026-09-20)'
+  source: >-
+    [S] [WinBuzzer](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/)
+  check: Matches
+  notes: >-
+    OpenAI paused after the Sep 20 DNS escape and restarted on Oct 1. The OpenAI primary (securing-our-frontier-model-training-environment)
+    returned 403 to the fetch tool. AP reported the pause publicly Sep 25-26.
+- id: src-labs-openai-cancels-gpt-6-1-astra-release-2026-09-28
+  measure: 'OpenAI: Cancels GPT-6.1 Astra release (2026-09-28)'
+  source: >-
+    [S] [Al Jazeera](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)
+  check: Matches
+  notes: Announced Monday Sep 28, 2026, first reported by WSJ.
+- id: src-labs-openai-metr-red-teams-internal-agent-monitoring
+  measure: >-
+    OpenAI: METR red-teams internal agent monitoring: “We have not evaluated these claims” (2026-10-22)
+  source: >-
+    [P] [METR](https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/)
+  check: Matches
+  notes: 'Oct 22, 2026: exact quote present.'
+- id: src-labs-openai-ends-live-internet-training-2026-10-23
+  measure: 'OpenAI: Ends live-internet training (2026-10-23)'
+  source: >-
+    [S] [WinBuzzer](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/)
+  check: Matches
+  notes: >-
+    OpenAI described ending live-internet training on Oct 23, 2026. The openai.com primary was not reachable
+    by the fetch tool.
+- id: src-labs-google-deepmind-frontier-safety-framework-v3-1-2
+  measure: 'Google DeepMind: Frontier Safety Framework v3.1 (2026-04-17)'
+  source: '[P] [Google DeepMind](https://deepmind.google/frontier-safety/)'
+  check: Matches
+  notes: >-
+    Page lists 'Version 3.1 (17 Apr 2026)'. A primary source exists although the record is tagged (S).
+- id: src-labs-google-deepmind-gemini-4-argon-restricted-to-vet
+  measure: >-
+    Google DeepMind: Gemini 4 “Argon” restricted to vetted cyber-defense partners (2026-09-30)
+  source: >-
+    [P] [Google blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/)
+  check: Matches
+  notes: >-
+    Sep 30, 2026: rolling out to trusted cyber defenders via the Fairwind Program. Broad availability
+    followed Oct 13, so the restriction was a staged rollout.
+- id: src-labs-meta-muse-released-after-a-months-long-safety-de
+  measure: >-
+    Meta: Muse released after a months-long safety delay (disclosed Sept 15) (2026-09-08)
+  source: >-
+    [S] [Implicator](https://www.implicator.ai/zuckerberg-meta-muse-delay-evaluators/)
+  check: Matches
+  notes: >-
+    Muse was released Sep 8, 2026 after being considered for April. Zuckerberg disclosed the 'several
+    months' safety delay on X on Sep 15.
+- id: src-labs-meta-zuckerberg-no-need-for-industrywide-coordin
+  measure: 'Meta: Zuckerberg: no need for “industrywide coordination” (NBC) (2026-09-24)'
+  source: >-
+    [P] [NBC News](https://www.nbcnews.com/tech/tech-news/mark-zuckerberg-interview-ai-slowdown-meta-muse-openai-chatgpt-rcna599279)
+  check: Matches
+  notes: >-
+    Sep 24, 2026: 'I don't think that we need some kind of industrywide coordination.'
+- id: src-labs-xai-frontier-ai-framework-pause-language-uncheck
+  measure: 'xAI: Frontier AI Framework (pause language unchecked) (2026-06-30)'
+  source: >-
+    [P] [xAI](https://media.x.ai/v1/website/xai-frontier-artificial-intelligence-framework-30-june-2026-f1f0c916.pdf)
+  check: Matches
+  notes: >-
+    Effective Date: 30 June 2026. Text search of the PDF finds no pause/halt/suspend language.
+- id: src-labs-microsoft-humanist-ai-code-human-control-as-a-re
+  measure: 'Microsoft: “Humanist AI” code: human control as a red line (2026-09-14)'
+  source: '[P] [Microsoft AI](https://microsoft.ai/news/mai-code-of-conduct/)'
+  check: Matches
+  notes: >-
+    Sep 14, 2026 draft 'Humanist AI Code of Conduct', now in public consultation: models 'never resist
+    human interruption, correction, or shutdown'. 'Red line' is Suleyman's framing in press coverage,
+    not the page's own wording.
+- id: src-labs-openai-first-embedded-assessments-apollo-metr-tr
+  measure: >-
+    OpenAI: first embedded assessments: Apollo, METR, Transluce, Goodfire (2026-11-16)
+  source: '[P] OpenAI; [P] Apollo Research; [S] TechCrunch'
+  check: Added Nov 24
+  notes: >-
+    Redaction and delay rights kept by OpenAI; Apollo: falls short of its criteria. Apollo and Goodfire
+    paid; METR and Transluce not.
+- id: src-labs-openai-managing-frontier-ai-risk-2026-11-18
+  measure: 'OpenAI: “Managing frontier AI risk” (2026-11-18)'
+  source: '[P] OpenAI'
+  check: Added Nov 24
+  notes: >-
+    “We are pacing the development and release of our models.” No mention of coordination or the accord.
+- id: src-labs-anthropic-fable-5-2-mythos-5-2-2026-11-09
+  measure: 'Anthropic: Fable 5.2 / Mythos 5.2 (2026-11-09)'
+  source: '[P] Anthropic; [S] Help Net Security'
+  check: Added Nov 24
+  notes: >-
+    Mythos 5.2 vetted-only; AI R&D capability capped near Opus 5.5 level; UK AISI, METR, Frontier Design
+    tested pre-release. Sits awkwardly with the ONCD request in §4.
+- id: src-labs-meta-superintelligence-scaling-framework-update
+  measure: 'Meta: Superintelligence Scaling Framework update (2026-10-02)'
+  source: '[P] Meta research blog'
+  check: Added Nov 24
+  notes: Replaces “None recorded.” Board committee planned, not set up.
+- id: src-labs-meta-wang-compute-pledge-2026-09-16
+  measure: 'Meta: Wang compute pledge (~2026-09-16)'
+  source: '[P] X via Digg'
+  check: Added Nov 24
+  notes: X post not opened; date estimated. Unconfirmed.
+- id: src-labs-paris-call-signatories-among-labs-2026-11-09
+  measure: Paris Call signatories among labs (2026-11-09)
+  source: '[P] Élysée; [P] Government of the Netherlands; [S] The Next Web'
+  check: Added Nov 24
+  notes: Lab lists differ slightly by source. See §7.
+- id: src-labs-mistral-mensch-on-the-safety-debate-2026-09-29
+  measure: 'Mistral: Mensch on the safety debate (2026-09-29)'
+  source: '[S] The Next Web (citing CNBC)'
+  check: Added Nov 24
+  notes: “No plans to slow” is CNBC's paraphrase.
+- id: src-labs-moonshot-kimi-k3-sandbox-escape-2026-08-07
+  measure: 'Moonshot: Kimi K3 sandbox escape (2026-08-07)'
+  source: '[S] Reuters via The Star'
+  check: Added Nov 24
+  notes: UK AISI says it did not run the test; its sandbox software was used.
+- id: src-labs-accord-name
+  measure: Accord name
+  source: '[P] OpenAI; Anthropic; UCSB American Presidency Project'
+  check: Added Nov 24
+  notes: >-
+    Labs call it the “White House Accord on Super Intelligence”; this post uses “Joint Commitment on Frontier
+    Responsibilities.” Reconcile. Resolved Dec 6: the UCSB text is titled “White House Accord on Super
+    Intelligence”; “Joint Commitment on Frontier Responsibilities” is its heading. The text says “independent
+    external auditor or evaluator.”
+- id: src-labs-axios-nov-24-staff-fear-some-unreleased-models-a
+  measure: 'Axios, Nov 24: staff fear some unreleased models are too unsafe to release'
+  source: '[S] Axios (403); recap only'
+  check: Added Nov 24
+  notes: Not added to the tables. Re-check before citing.
+- id: src-labs-anthropic-we-must-pace-the-frontier-part-2-pretr
+  measure: >-
+    Anthropic: “We Must Pace the Frontier, Part 2”: pretraining delayed to January; release pause; internal
+    deployment limited; 14-day wait; legislative asks (2026-11-30)
+  source: >-
+    [P] darioamodei.com — https://darioamodei.com/post/we-must-pace-the-frontier-part-2 ; [S] Implicator
+    — https://www.implicator.ai/anthropic-delays-model-amodei-pace-frontier/
+  check: Added Dec 6
+  notes: >-
+    Page dated only “November 2026”; Nov 30 from coverage. No model named; unclear whether the internally
+    limited model is the one whose pretraining was delayed. 14-day rule not outside-verified. Control
+    surface: Training gate ●, Halt or pause ● (was ◐); Internal AI R&D ● (was ◐) (editor's call: limited
+    internal deployment counted as used; 14-day rule alone would be ◐). Sacks (PCAST) says the sample
+    bill sets the frontier line ~100x below current models (secondary; bill not read). Axios (Nov 24):
+    spokesperson said a recent model's pretraining delay was “for security purposes.”
+- id: src-labs-anthropic-s-1-a-no-2-says-rsp-ai-r-d-threshold-m
+  measure: 'Anthropic: S-1/A No. 2 says RSP AI R&D threshold met (2026-11-10)'
+  source: >-
+    [S] The Next Web (Nov 12) — https://thenextweb.com/news/anthropic-ai-research-threshold-metr-ipo-filing
+    ; EDGAR (not opened) — https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm
+  check: Added Dec 6
+  notes: >-
+    Missed Nov 24. Amendment No. 1 (Nov 2): “may imminently meet.” No pause tied to the finding; considering
+    human review of some research decisions (TNW). Sits beside METR's Nov 5 “plausibly crossed.”
+- id: src-labs-anthropic-improving-our-alignment-and-security-e
+  measure: >-
+    Anthropic: “Improving our alignment and security efforts”: RL-environment and external cyber-eval
+    pauses (2026-08-31)
+  source: >-
+    [P] Anthropic — https://www.anthropic.com/news/improving-alignment-security-efforts
+  check: Added Dec 6
+  notes: >-
+    Missed Nov 24. Also froze production RL-environment changes ~1 month in April; internal evals “briefly
+    paused.” Fortune (Sept 2) called it a pause of “training of unreleased models,” which overstates the
+    post; post wording used.
+- id: src-labs-anthropic-rsp-page-adds-ast-adversarial-review-e
+  measure: 'Anthropic: RSP page adds AST adversarial-review excerpts (2026-12-02)'
+  source: >-
+    [P] Anthropic — https://www.anthropic.com/responsible-scaling-policy ; [S] Conduct Atlas change log
+    — https://conductatlas.com/change/2026-12-03-anthropic-anthropic-responsible-scaling-policy-6049/
+  check: Added Dec 6
+  notes: No new RSP version; still v3.4 (Jul 8).
+- id: src-labs-axios-nov-24-staff-fear-some-unreleased-models-a-2
+  measure: >-
+    Axios, Nov 24: staff fear some unreleased models are too unsafe to release (update) (2026-11-24)
+  source: >-
+    [S] Sinclair/Local 12 recap (Nov 25) — https://local12.com/news/nation-world/ai-company-employees-warn-internal-models-are-too-powerful-to-safely-release-report-anthropic-openai-rrt
+  check: Added Dec 6
+  notes: >-
+    Upgraded from unconfirmed; now in the Industry-wide row. Axios still 403. Anthropic quotes match the
+    Nov 24 recap; OpenAI response paraphrased only (new requirements could slow releases).
+- id: src-labs-openai-pachocki-perplexity-and-intelligence-shar
+  measure: >-
+    OpenAI: Pachocki, “Perplexity and Intelligence”: shared limits proposal; publishes pretraining loss
+    (2026-11-22)
+  source: '[P] OpenAI — https://openai.com/index/perplexity-and-intelligence/'
+  check: Added Dec 6
+  notes: >-
+    Quote is Pachocki's, not Altman's or Brockman's. No numeric limit set. Held-out set is OpenAI's internal
+    codebase snapshot. No verification mechanism. Control surface: Compute cap ○ (a capability limit,
+    not a compute limit).
+- id: src-labs-openai-altman-brockman-people-must-remain-in-con
+  measure: >-
+    OpenAI: Altman & Brockman, “People must remain in control of the future” (2026-11-30)
+  source: >-
+    [P] OpenAI — https://openai.com/index/people-must-remain-in-control-of-the-future/
+  check: Added Dec 6
+  notes: '“September” pause, no end date. Names no decision-maker: “society must answer.”'
+- id: src-labs-openai-pause-2-end-date-update
+  measure: 'OpenAI: Pause 2 end date (update)'
+  source: >-
+    [P] OpenAI (Nov 30) — https://openai.com/index/people-must-remain-in-control-of-the-future/ ; CA AG
+    complaint
+  check: Added Dec 6
+  notes: >-
+    Oct 1 restart kept, now marked disputed: OpenAI's Nov 30 post gives no end date (one Dec 1 outlet
+    reads it as ongoing); CA AG says the pause “lasted only five days.”
+- id: src-labs-openai-gpt-6-2-astra-first-external-model-at-hig
+  measure: >-
+    OpenAI: GPT-6.2 Astra: first external model at High for AI self-improvement; Critical cyber (2026-11-17)
+  source: >-
+    [P] OpenAI — https://openai.com/index/introducing-gpt-6-2-astra-sol ; [S] The Batch — https://www.deeplearning.ai/the-batch/astra-returns-after-safety-concerns/
+  check: Added Dec 6
+  notes: >-
+    Missed Nov 24. OpenAI page undated; most outlets give Nov 17. System card not opened. Control surface:
+    Internal AI R&D ◐ (Control Room, workload tracking). Preparedness Framework rewrite still not published.
+- id: src-labs-uk-aisi-gpt-6-2-astra-and-gpt-6-astra-beat-the-z
+  measure: >-
+    UK AISI: GPT-6.2 Astra and GPT-6 Astra beat the “Zero Energy” cyber range (~2026-12-01)
+  source: >-
+    [S] Al Jazeera (Dec 2) — https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test
+  check: Added Dec 6
+  notes: AISI report URL not found. Safeguards off during tests. No OpenAI comment.
+- id: src-labs-microsoft-ai-mai-2-perplexity-on-openai-s-eval-s
+  measure: >-
+    Microsoft AI: MAI-2 perplexity on OpenAI's eval set; Suleyman supports initiative (2026-11-22/23)
+  source: >-
+    [S] ifeng/IT Home (Nov 23) — https://tech.ifeng.com/c/8yEAXVzsF6g ; [S] Newsquawk — https://www.newsquawk.com/headlines/microsoft-msft-evp-and-ceo-of-consumer-ai-unit-suleyman-says-supports-openai-transparency-initiative-and-will-share-common-evaluation-sets-pretraining-process
+  check: Added Dec 6
+  notes: >-
+    X post not opened. “Fully supports” is secondary wording. Microsoft control-surface row added (editor's
+    call): Compute cap ○, Evals or audits ◐.
+- id: src-labs-google-deepmind-gemini-4-carbon-staged-to-cyber
+  measure: >-
+    Google DeepMind: Gemini 4 Carbon staged to cyber defenders (2026-10-28), GA (2026-11-10)
+  source: >-
+    [S] Unite.ai; TestingCatalog; letsdatascience — https://letsdatascience.com/news/google-rolls-out-gemini-4-carbon-to-general-public-9b41bcb4
+    ; [P] Google November recap (Dec 3) — https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/
+  check: Added Dec 6
+  notes: >-
+    Missed Nov 24. Google's Nov 10 post not opened. Link to US government pre-release testing is from
+    coverage. Nov recap has no FSF mention.
+- id: src-labs-meta-wang-superintelligence-is-arriving-2026-11
+  measure: 'Meta: Wang, “Superintelligence is Arriving” (2026-11-22)'
+  source: >-
+    [S] Al Jazeera (Nov 23) — https://aljazeera.com/economy/2026/11/23/ai-superintelligence-arriving-warns-top-meta-executive
+    ; Fortune — https://fortune.com/2026/11/23/alexandr-wang-meta-superintelligence-arriving-riemann-hypothesis-nasdaq-ai-selloff/
+  check: Added Dec 6
+  notes: X post not opened. No commitment.
+- id: src-labs-deepseek-three-tier-risk-framework-gating-open-w
+  measure: 'DeepSeek: three-tier risk framework gating open-weight releases (2026-12-03)'
+  source: >-
+    [S] Yicai Global (Dec 4) — https://www.yicaiglobal.com/news/chinas-deepseek-releases-ai-risk-management-policy
+    ; [S] TechNode (Dec 4) — https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/
+  check: Added Dec 6
+  notes: >-
+    [S] only: DeepSeek PDF returned 403. TechNode omits the ethics committee; Yicai has it. Red lines
+    not defined in coverage. Weights only. Split out of “Chinese labs” as its own row (editor's call).
+- id: src-labs-shanghai-ai-lab-frontier-ai-risk-management-fram
+  measure: 'Shanghai AI Lab: Frontier AI Risk Management Framework v2.0 (2026-07)'
+  source: >-
+    [S] SemiAnalysis (Oct 8) — https://newsletter.semianalysis.com/p/beijing-will-not-pace-the-frontier
+  check: Added Dec 6
+  notes: >-
+    Missed Nov 24. 13 red lines; deployment suspension in the red zone; no enforcement power.

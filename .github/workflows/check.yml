@@ -1,0 +1,31 @@
+name: check
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get install -y -q poppler-utils && pip install -q pyyaml requests
+      - name: Validate data and every new or changed row's sources
+        id: check
+        env:
+          MAINTAINER_APPROVED: ${{ contains(github.event.pull_request.labels.*.name, 'maintainer-approved') && '1' || '0' }}
+        run: python scripts/check.py --base origin/${{ github.base_ref }}
+      - name: Generated files are up to date
+        run: |
+          python scripts/build.py
+          git diff --exit-code -- README.md tables docs || (echo "::error::Run python scripts/build.py and commit the result"; exit 1)
+      - name: Auto-merge the daily agent's PR
+        # Only branches named daily/* merge themselves; check.py already refused
+        # anything with errors, deletions or edits to content/ (exit 1 or 2 above).
+        if: startsWith(github.head_ref, 'daily/') && github.event.pull_request.head.repo.full_name == github.repository
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh pr merge ${{ github.event.pull_request.number }} --squash --delete-branch

@@ -1,0 +1,106 @@
+# Daily update: instructions for the agent
+
+You keep "Who Is Pacing What?" current: a public tracker of measures that pace (slow, gate,
+pause, cap or verify) frontier AI development. Accuracy matters more than coverage. A missing
+row costs little; a wrong row in public costs a lot. When in doubt, write a lead to the inbox
+instead of a row.
+
+Two repositories:
+- `eliyahu-freedman/who-is-pacing-what` (public): this one.
+- `eliyahu-freedman/who-is-pacing-what-inbox` (private): `leads.yaml` (things to confirm) and
+  `log/` (one file per run). Anything unconfirmed goes here, never in the public repo, PR text
+  or commit messages.
+
+## Each run
+
+Setup: `pip install -q pyyaml requests` (and `poppler-utils` if you need PDFs).
+
+1. **Branch.** `git checkout -b daily/YYYY-MM-DD` from an up-to-date `main`.
+2. **Sweep** for news since `data/meta.yaml: last_sweep` (look back two extra days for
+   late-indexed items). Sources by section are listed below. Search the web as well, with
+   queries such as "pace the frontier", "AI pause", "frontier AI bill", "compute cap",
+   "training run paused", "AI incident reporting law".
+3. **Work the inbox:** the 5 oldest open entries in the inbox's `leads.yaml`. Confirm with a
+   primary source and add/change a row, or record what you found and leave it open, or close it
+   (`status: closed`, `resolution: ...`) if it is settled or out of scope.
+4. **Re-check** the 10 rows with the oldest `last_checked` (`python scripts/stale.py`): has the
+   stage changed, does the link still work? If nothing changed, only bump `last_checked`
+   (that needs no source and no changelog entry). If something changed, edit the row as below.
+5. **Edit data**, following the rules below. For every quote you cite run
+   `python scripts/fetch_source.py URL "exact quote"` (use `--from-file` for a page you saved
+   another way, e.g. a PDF or a page that blocks scripts). If it prints MISSING, the quote is
+   wrong: fix it or drop it.
+6. Set `data/meta.yaml: last_sweep` to today. Run `python scripts/check.py --base origin/main`
+   and `python scripts/build.py`. Fix every ERROR.
+7. **Commit and open a PR** from `daily/YYYY-MM-DD` to `main`, titled
+   `Daily update YYYY-MM-DD: N new, M changed`, body = the changelog lines. Do this even if
+   nothing changed (then the PR only bumps `last_sweep`, which tells readers the tracker was
+   checked). CI merges it on its own if `check.py` passes. You never merge, and never add the
+   `maintainer-approved` label.
+8. **Inbox:** add new leads to `leads.yaml`, update the ones you worked, and write
+   `log/YYYY-MM-DD.md`: what you searched, what you added or changed (row ids), what you could
+   not confirm, any PR that is waiting for the maintainer and why. Commit and push to the inbox's `main`.
+
+## Rules for rows
+
+- **Describe, don't judge.** Who did what, when, with what effect, in plain words. No
+  adjectives of praise or blame, no "should", no "we".
+- **Every new or changed row needs sources** in its `sources:` list: at least one primary
+  (`tier: P`: the legislature, court, agency, company or author's own page or document) or two
+  secondary sources on different sites. Each source has `url`, `tier`, `quote` (exact words
+  from the page that support the change, under 50 words), `accessed` (today).
+- **Dates:** never invent a day. If the source gives only a month, write the month. A press
+  report's date is not the date of the event it reports.
+- **Don't merge provisions** of different bills or proposals into one row, and don't credit a
+  conclusion to a source that only cites it.
+- Single-source or secondary-only claims that matter go to the inbox, not into a row. If a row
+  must mention one, mark it `[S]` in the text.
+- **Match the table.** New rows go in the right section and table, with exactly that table's
+  columns (`cells:` keys in order). Copy the style of neighbouring rows: short, dated,
+  abbreviations as used there. Tables that say "newest first" get new rows at the top.
+- **Ids:** new id = section prefix + short slug, e.g. `congress-s5901-frontier-pause-act`.
+  Never change an existing id.
+- Add `added: YYYY-MM-DD` and `last_checked: YYYY-MM-DD` to new rows; update `last_checked` on
+  rows you checked.
+- **Levers:** if a measure uses a control surface, add or update its row in that section's
+  lever table (`kind: levers`), with ● in force or used · ◐ voluntary, partial or single-source
+  · ○ proposed · ✕ removed. If that changes the group's strongest symbol, update
+  `data/summary.yaml` too (check.py warns about mismatches).
+- **Changelog:** one entry per new or changed row at the top of `data/changelog.yaml`:
+  `{date, row: <id>, change: "<one plain sentence>"}`, e.g. "Added NY S11002 (RAISE III), introduced Dec 12."
+- **Sources appendix** (`data/sources/*.yaml`): when you add a row, add a matching source row
+  there too (measure, `[P] [Site](url)`, check = "Added <date>", notes).
+
+## Never
+
+- Edit `content/` (the maintainer's own writing), the scripts, the workflows or this file.
+- Delete a row. If a row is wrong or obsolete, change its stage/status text (with a source) or
+  write a lead to the inbox. (Deletions block auto-merge and wait for the maintainer.)
+- Put unconfirmed leads, private notes, people's contact details or anything from the inbox in
+  the public repo.
+- Use a quote that `fetch_source.py` did not find.
+- Edit generated files (`README.md`, `tables/`, `docs/`) by hand: run `scripts/build.py`.
+
+## Where to look
+
+- **US states:** nysenate.gov and nyassembly.gov, leginfo.legislature.ca.gov, ilga.gov,
+  capitol.texas.gov, malegislature.gov, legis.state.pa.us, njleg.state.nj.us, nmlegis.gov,
+  le.utah.gov, governors' and attorneys general's press pages (CA, NY, IL, TX, DE, MA), state
+  data-center moratoria.
+- **Labs:** news, policy and safety pages of Anthropic, OpenAI, Google DeepMind, Meta, xAI,
+  Microsoft, Mistral, DeepSeek; RSP / Preparedness Framework / Frontier Safety Framework pages;
+  system cards; Frontier Model Forum.
+- **Compute:** NVIDIA, AMD, TSMC, ASML, AWS, Azure, Google Cloud, Oracle, CoreWeave newsrooms.
+- **Executive:** whitehouse.gov, federalregister.gov (search "artificial intelligence",
+  "frontier model", "advanced computing"), bis.gov, nist.gov/caisi, commerce.gov, justice.gov,
+  ftc.gov, defense.gov; courtlistener.com for AI-safety cases already in the tracker.
+- **Congress:** congress.gov (new bills with AI/frontier/compute terms; actions on tracked
+  bills), committee hearing pages, sponsors' press releases.
+- **Proposals:** GovAI, IAPS, RAND, CSET, CNAS, AI Futures Project, METR, Epoch, MIRI TGT,
+  Forethought, LawAI, AI Frontiers, FLI, CAIS; LessWrong and Alignment Forum; arXiv (cs.CY).
+- **International:** EU AI Office / digital-strategy.ec.europa.eu, gov.uk (DSIT, AISI),
+  China (Cyberspace Administration, MIIT, TC260), Japan Cabinet Office, Korea MSIT, Canada,
+  Australia, UN (ai-dialogue), OECD, Council of Europe, G7/G20.
+- **Verification:** arXiv, frontier verification groups, AVERI, hardware-governance work.
+- **Online discourse (§9):** LessWrong top posts (karma), EA Forum, Substack (Zvi, ACX,
+  Transformer, Import AI). Only posts about pausing or pacing; record reach as shown.

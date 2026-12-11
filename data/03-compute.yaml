@@ -1,0 +1,177 @@
+order: 3
+title: Compute supply chain
+group: Compute supply chain
+tables:
+- id: compute-t1
+  title: Firms, commitments and stances
+  columns:
+  - Firm
+  - Role in the chain
+  - Commitments and controls
+  - Actions in 2026
+  - Stance on pacing
+  rows:
+  - id: compute-nvidia-designs-the-chips-behind-over-60-of-globa
+    cells:
+      Firm: NVIDIA
+      Role in the chain: >-
+        Designs the chips behind over 60% of global AI compute (Epoch). Trains open-weight models (Nemotron
+        3 Ultra, ~550B, Jun 4). Investor in OpenAI (~$30B, round closed Mar 31), Anthropic (up to $10B,
+        Nov 2025) and xAI.
+      Commitments and controls: >-
+        Signed the WH accord (Sept 29); no chip-specific terms; Fortune: Huang helped gather signatures.
+        “No back doors… No kill switches. No spyware” (Aug 2025). Fleet Intelligence (opt-in fleet software
+        announced Dec 2025; GA reportedly May 2026) required for non-US neocloud providers from Nov 30:
+        signed GPU attestation of identity and location for BIS audits; start date and enforcement not
+        stated. Board National Security and Export Control Oversight Committee (Nov 17). New chief compliance
+        officer, CSO and VP of global intelligence and national security (Nov 30). No frontier safety
+        framework.
+      Actions in 2026: >-
+        Complies with BIS H200 licensing (Jan 13: case-by-case, 25% take, volume cap). Cut over half of
+        Asian buyers after BIS guidance (May–Jul). Will not support or repair smuggled chips (Jun 24).
+        Q3 lobbying $2.15M, reported against the Chip Security, AI OVERWATCH and MATCH Acts. 10-Q (Jul
+        26): up to $105B in lease guarantees for an OpenAI affiliate. Halted licensed H200 shipments to
+        China (Kress, Nov 17 earnings call). Reportedly won't sell to operators renting over 50% of their
+        GPUs to Chinese firms (CNBC sources). Huang resigned ~Nov 12–13 amid the Megaspeed probe; reinstated
+        Nov 23 after “input from senior levels of the United States government”; Senate Banking hearing
+        Dec 3. Told Dell, Supermicro and others to halt AI server shipments to Malaysia, Singapore, Thailand
+        and Indonesia after the Nov 19 licence rule (FT, Nov 26; no NVIDIA comment). Megaspeed on the
+        Entity List, Nov 23. Senate Banking, Dec 3: “Regretfully, I do believe that computers are being
+        smuggled with our chips in it”; has “started” imposing Fleet Intelligence on customers' customers,
+        but “Not all of them will accept it.”
+      Stance on pacing: >-
+        Huang: “Slowing down is definitely the wrong strategy… Pausing, pacing, those are all the voluntary
+        things that they could do” (All-In, Sept 14). “We don't need any new laws” (Dreamforce, Sept 15).
+        If labs cannot contain experiments, “we have to shut the labs down” (Ezra Klein, Sept 23). No
+        pacing statement at the House (Dec 1) or Senate (Dec 3) hearings. On export policy: “whatever
+        policy the United States decides, we will comply with it fully” (Dec 3).
+    last_checked: '2026-12-06'
+  - id: compute-amd-second-gpu-supplier
+    cells:
+      Firm: AMD
+      Role in the chain: Second GPU supplier.
+      Commitments and controls: None found.
+      Actions in 2026: Plans substantially higher supply in 2027.
+      Stance on pacing: >-
+        Su: “we work together as an ecosystem”; prefers industry cooperation to a regulator (Taipei, Oct
+        6).
+    last_checked: '2026-12-06'
+  - id: compute-tsmc-fabricates-nearly-all-frontier-accelerators
+    cells:
+      Firm: TSMC
+      Role in the chain: Fabricates nearly all frontier accelerators.
+      Commitments and controls: >-
+        BIS foundry due-diligence rule (Jan 2025), binding. After the Nov 16 BIS remote-access rule, reportedly
+        halted China orders at 16nm and below without US licences and tightened customer checks (Reuters
+        sources). TSMC to Reuters: “will comply with them where applicable”; in-transit shipments under
+        old terms until Dec 21.
+      Actions in 2026: >-
+        Nanjing fab lost validated end-user status (Dec 31, 2025). Sophgo/Huawei probe: no 2026 resolution
+        found. Taiwan weighing China-wide AI chip curbs (Jun); nine charged over B300 server exports (Aug
+        24).
+      Stance on pacing: 'No pacing statement. Wei: AI demand will outrun supply for years.'
+    last_checked: '2026-12-06'
+  - id: compute-asml-sole-maker-of-euv-lithography-tools
+    cells:
+      Firm: ASML
+      Role in the chain: Sole maker of EUV lithography tools.
+      Commitments and controls: >-
+        Remotely monitors every EUV system: detects “any interruption, abnormal behavior, or loss of connectivity”;
+        customers cannot relocate one “without ASML involvement” (Jun).
+      Actions in 2026: >-
+        Rebutted Lutnick's claim that an EUV tool reached China (314 systems, none in China; ~Jun 18–19).
+        The MATCH Act would end servicing of immersion DUV tools in China; the Dutch government is lobbying
+        against it.
+      Stance on pacing: >-
+        Fouquet: tighter curbs push China to build its own tools (May 21; single source, Chinese state
+        media).
+    last_checked: '2026-12-06'
+  - id: compute-amazon-aws-largest-cloud-anthropic-s-main-host
+    cells:
+      Firm: Amazon / AWS
+      Role in the chain: Largest cloud; Anthropic's main host.
+      Commitments and controls: >-
+        Did not sign the WH accord (attended the lunch). No run-reporting, location or suspension commitment
+        found. Nov 16 BIS rule: licences needed to give China-headquartered firms remote access above
+        12M TPP.
+      Actions in 2026: >-
+        Reportedly flagged a Mythos jailbreak to officials before the Jun 12 BIS directive; revoked Fable
+        5 and Mythos 5 access “for all users in all regions” at Anthropic's request. Opposed Oregon's
+        data-center permit pause (“issued abruptly”). $1B host-community commitment (Oct). Claude can
+        run in customers' own data centres via AWS AI Factories (re:Invent, Dec 1); weight-protection
+        terms not found.
+      Stance on pacing: >-
+        “We don't see it as a choice between progress and safety” (Sept 17); declined to call for a slowdown.
+    last_checked: '2026-12-06'
+  - id: compute-microsoft-azure
+    cells:
+      Firm: Microsoft / Azure
+      Role in the chain: Cloud; Foundry hosts OpenAI, Anthropic, Meta and xAI models.
+      Commitments and controls: >-
+        Did not sign the WH accord (attended). The Humanist AI code covers MAI models only; Foundry “appears
+        not to be bound” (Computerworld).
+      Actions in 2026: >-
+        Community-First AI Infrastructure (Jan 13): pays full power costs, water replenishment. Azure
+        to triple capacity to 38+ GW by 2032 (Bloomberg). Foundry access to Fable 5 and Mythos 5 cut in
+        June. Exiting some Oracle-rented compute; declined a 700 MW Nscale option (Bloomberg, Nov 5–6;
+        commercial reasons given).
+      Stance on pacing: >-
+        Nadella (X, Sept 14): superintelligence “has to be grounded in…” (quote truncated; outlets disagree
+        on whether he backed a slowdown).
+    last_checked: '2026-12-06'
+  - id: compute-google-cloud-cloud-designs-tpus
+    cells:
+      Firm: Google Cloud
+      Role in the chain: Cloud; designs TPUs.
+      Commitments and controls: Covered only as Google (accord signatory). No cloud-specific commitment
+        found.
+      Actions in 2026: >-
+        Backed long-term contracts and minimum demand charges in the FERC large-load docket (Jun). Fable
+        5 and Mythos 5 access cut in June. $1B host-community commitment by 2027.
+      Stance on pacing: No statement separate from Google DeepMind found.
+    last_checked: '2026-12-06'
+  - id: compute-oracle-coreweave
+    cells:
+      Firm: Oracle; CoreWeave
+      Role in the chain: Stargate host; neocloud.
+      Commitments and controls: None found.
+      Actions in 2026: >-
+        Abilene 600 MW expansion dropped for financial reasons (Mar); Oracle called October reports of
+        scrapping Abilene “false.”
+      Stance on pacing: >-
+        Intrator (CoreWeave) on moratoria: “There was no reduction in orders at all” (CNBC, ~Sept 29).
+    last_checked: '2026-12-06'
+- id: compute-t2
+  title: Control surfaces each firm has used
+  kind: levers
+  row_label: Lab
+  rows:
+  - id: compute-lv-nvidia
+    name: NVIDIA
+    levers:
+      evals_audits: ◐
+      chips_data_centers: ●
+    last_checked: '2026-12-06'
+  - id: compute-lv-aws-azure-google-cloud
+    name: AWS, Azure, Google Cloud
+    levers:
+      deployment_limit: ●
+      chips_data_centers: ●
+    last_checked: '2026-12-06'
+  - id: compute-lv-tsmc
+    name: TSMC
+    levers:
+      chips_data_centers: ●
+    last_checked: '2026-12-06'
+  - id: compute-lv-asml
+    name: ASML
+    levers:
+      chips_data_centers: ◐
+    last_checked: '2026-12-06'
+  - id: compute-lv-amd-oracle-coreweave
+    name: AMD, Oracle, CoreWeave
+    levers: {}
+    last_checked: '2026-12-06'
+lever_legend: >-
+  ● binding or used · ◐ voluntary, partial, or single-source · ○ proposed · ✕ removed · blank = nothing
+  in the tracker

@@ -1,0 +1,190 @@
+"""Validate the tracker data. Run on every pull request (and locally before one).
+
+usage:
+  python scripts/check.py                 # schema checks only
+  python scripts/check.py --base origin/main   # also check what changed since base
+
+Exit codes: 0 ok · 1 errors (never merge) · 2 needs the maintainer's review (deletions or
+edits to content/); CI lets 2 through only when the PR has the label maintainer-approved.
+
+Rules for every row that is new or whose cells/levers changed since base:
+  * it has `sources`: at least one with tier P, or two tier-S sources on different sites
+  * every source has url, tier, quote, accessed; the quote is on the page, checked live,
+    or else in the excerpt file that scripts/fetch_source.py wrote
+  * last_checked is set to a date in the PR, and data/changelog.yaml has an entry for its id
+"""
+import argparse
+import datetime as dt
+import os
+import re
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+from urllib.parse import urlparse
+
+import yaml
+
+sys.path.insert(0, str(Path(__file__).parent))
+from lib import LEVERS, ROOT, SYMBOLS, all_rows, excerpt_path, load_all, norm  # noqa: E402
+
+ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+errors, warnings, review = [], [], []
+
+
+def err(m):
+    errors.append(m)
+
+
+def schema(d):
+    ids = {}
+    for where, r in all_rows(d):
+        rid = r.get("id")
+        if not rid or not re.match(r"^[a-z0-9-]+$", rid):
+            err(f"{where}: bad or missing id {rid!r}")
+            continue
+        if rid in ids:
+            err(f"{where}: duplicate id {rid} (also in {ids[rid]})")
+        ids[rid] = where
+        if "last_checked" in r and not ISO.match(str(r["last_checked"])):
+            err(f"{rid}: last_checked must be YYYY-MM-DD")
+        for s in r.get("sources", []) or []:
+            for k in ("url", "tier", "quote", "accessed"):
+                if not s.get(k):
+                    err(f"{rid}: source missing {k}")
+            if s.get("tier") not in ("P", "S"):
+                err(f"{rid}: source tier must be P or S")
+            if s.get("accessed") and not ISO.match(str(s["accessed"])):
+                err(f"{rid}: source accessed must be YYYY-MM-DD")
+    for s in d["sections"]:
+        for t in s["tables"]:
+            if t.get("kind") == "levers":
+                for r in t["rows"]:
+                    for k, v in (r.get("levers") or {}).items():
+                        if k not in LEVERS:
+                            err(f"{r['id']}: unknown lever {k}")
+                        if v not in SYMBOLS:
+                            err(f"{r['id']}: lever {k} has {v!r}; use ● ◐ ○ ✕ or leave it out")
+                    if not r.get("name"):
+                        err(f"{r['id']}: lever row needs a name")
+            else:
+                cols = t.get("columns") or []
+                for r in t["rows"]:
+                    if list((r.get("cells") or {}).keys()) != cols:
+                        err(f"{r['id']}: cells must have exactly the table's columns, in order: {cols}")
+    for e in d["changelog"]:
+        if not ISO.match(str(e.get("date", ""))) or not e.get("change"):
+            err(f"changelog entry needs date and change: {e}")
+    if not ISO.match(str(d["meta"].get("last_sweep", ""))):
+        err("data/meta.yaml: last_sweep must be YYYY-MM-DD")
+    return ids
+
+
+def summary_consistency(d):
+    rank = {"✕": 0, "○": 1, "◐": 2, "●": 3}
+    tables = {s["group"]: t for s in d["sections"] for t in s["tables"]
+              if t.get("kind") == "levers" and s.get("group")}
+    for r in d["summary"]["rows"]:
+        t = tables.get(r["group"])
+        if not t:
+            continue
+        for k in LEVERS:
+            vals = [x["levers"][k] for x in t["rows"] if (x.get("levers") or {}).get(k)]
+            best = max(vals, key=rank.get) if vals else ""
+            if best != (r.get("levers") or {}).get(k, ""):
+                warnings.append(f"summary row {r['group']} / {k}: summary has "
+                                f"{(r.get('levers') or {}).get(k) or 'blank'}, its table's strongest is {best or 'blank'}")
+
+
+def load_base(ref):
+    tmp = Path(tempfile.mkdtemp())
+    files = subprocess.run(["git", "ls-tree", "-r", "--name-only", ref, "data", "content"],
+                           cwd=ROOT, capture_output=True, text=True, check=True).stdout.split()
+    for f in files:
+        p = tmp / f
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_bytes(subprocess.run(["git", "show", f"{ref}:{f}"], cwd=ROOT,
+                                     capture_output=True, check=True).stdout)
+    return tmp
+
+
+def fingerprint(r):
+    return yaml.safe_dump({k: r.get(k) for k in ("cells", "levers", "name", "measure", "source",
+                                                  "check", "notes")}, sort_keys=True, allow_unicode=True)
+
+
+def quote_ok(src):
+    from fetch_source import get_text
+    q = norm(src["quote"])
+    try:
+        if q in norm(get_text(src["url"])[0]):
+            return "live"
+    except Exception:
+        pass
+    ex = excerpt_path(src["url"])
+    if ex.exists():
+        rec = yaml.safe_load(ex.read_text()) or {}
+        for quote, text in (rec.get("quotes") or {}).items():
+            if norm(quote) == q and q in norm(text):
+                return "excerpt"
+    return None
+
+
+def changes(d, base_root, live):
+    base = load_all(base_root)
+    old = {r["id"]: r for _, r in all_rows(base) if r.get("id")}
+    new = {r["id"]: r for _, r in all_rows(d) if r.get("id")}
+    for rid in old.keys() - new.keys():
+        review.append(f"row deleted: {rid}")
+    if subprocess.run(["diff", "-rq", str(base_root / "content"), str(ROOT / "content")],
+                      capture_output=True).returncode:
+        review.append("content/ changed (the maintainer's own writing): needs their review")
+    logged = {e.get("row") for e in d["changelog"]} | {
+        x for e in d["changelog"] for x in (e.get("rows") or [])}
+    changed = [rid for rid in new if rid not in old or fingerprint(new[rid]) != fingerprint(old[rid])]
+    for rid in changed:
+        r = new[rid]
+        srcs = r.get("sources") or []
+        p = [s for s in srcs if s.get("tier") == "P"]
+        s_domains = {urlparse(s.get("url", "")).netloc for s in srcs if s.get("tier") == "S"}
+        if not p and len(s_domains) < 2:
+            err(f"{rid}: new/changed row needs a tier-P source or two tier-S sources on different sites")
+        if rid not in logged:
+            err(f"{rid}: new/changed row needs an entry in data/changelog.yaml (row: {rid})")
+        old_srcs = {(s.get("url"), s.get("quote")) for s in (old.get(rid, {}).get("sources") or [])}
+        for s in srcs:
+            if (s.get("url"), s.get("quote")) in old_srcs or not s.get("quote"):
+                continue
+            how = quote_ok(s) if live else ("skipped" if excerpt_path(s["url"]).exists() else None)
+            if not how:
+                err(f"{rid}: quote not found at {s['url']}: {s['quote'][:80]!r} "
+                    f"(run scripts/fetch_source.py on it)")
+    print(f"{len(changed)} rows new or changed since base")
+    return changed
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--base")
+    ap.add_argument("--no-live", action="store_true", help="don't refetch pages (offline)")
+    a = ap.parse_args()
+    d = load_all()
+    schema(d)
+    summary_consistency(d)
+    if a.base:
+        changes(d, load_base(a.base), not a.no_live)
+    for w in warnings:
+        print("warning:", w)
+    for r in review:
+        print("NEEDS REVIEW:", r)
+    for e in errors:
+        print("ERROR:", e)
+    if errors:
+        sys.exit(1)
+    if review and os.environ.get("MAINTAINER_APPROVED") != "1":
+        sys.exit(2)
+    print("ok")
+
+
+if __name__ == "__main__":
+    main()

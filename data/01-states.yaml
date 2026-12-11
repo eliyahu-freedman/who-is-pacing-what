@@ -1,0 +1,544 @@
+order: 1
+title: US states
+group: US states
+tables:
+- id: states-t1
+  columns:
+  - State
+  - Measure
+  - Stage
+  - Date and next step
+  rows:
+  - id: states-ny-raise-act-chapter-amendment-s8828-a9449-ch-96
+    cells:
+      State: NY
+      Measure: RAISE Act chapter amendment, S8828/A9449 (Ch. 96 of 2026)
+      Stage: Enacted
+      Date and next step: Signed Mar 27, 2026; effective Jan 1, 2027
+    last_checked: '2026-12-06'
+  - id: states-il-sb-315-ai-safety-measures-act
+    cells:
+      State: IL
+      Measure: SB 315, AI Safety Measures Act
+      Stage: Enacted
+      Date and next step: >-
+        Signed Jul 6, 2026; most provisions effective Jan 1, 2027, framework and audit duties Jan 1, 2028
+        (confirm against enrolled text)
+    last_checked: '2026-12-06'
+  - id: states-ca-sb-813-ab-1405-verification-organizations-and
+    cells:
+      State: CA
+      Measure: SB 813 / AB 1405, verification organizations and auditor registry
+      Stage: Enacted
+      Date and next step: Signed Sept 9, 2026
+    last_checked: '2026-12-06'
+  - id: states-ny-responsible-data-center-development-act-s1064
+    cells:
+      State: NY
+      Measure: Responsible Data Center Development Act, S10642/A11560
+      Stage: Passed both houses
+      Date and next step: >-
+        Passed Jun 4, 2026; not yet delivered to the governor, so it dies at session end unless delivered
+    last_checked: '2026-12-06'
+  - id: states-me-ld-307-data-center-moratorium
+    cells:
+      State: ME
+      Measure: LD 307, data-center moratorium
+      Stage: Vetoed
+      Date and next step: Vetoed Apr 24, 2026; override reportedly failed
+    last_checked: '2026-12-06'
+  - id: states-ny-s10731-raise-ii-gounardes-fahy
+    cells:
+      State: NY
+      Measure: >-
+        [S10731, “RAISE II”](https://www.nysenate.gov/legislation/bills/2025/S10731) (Gounardes, Fahy)
+      Stage: Pre-filed
+      Date and next step: Oct 28, 2026; Senate Rules; carries into 2027
+    last_checked: '2026-12-06'
+  - id: states-ny-s10701-terminator-act-fahy
+    cells:
+      State: NY
+      Measure: S10701, “TERMINATOR Act” (Fahy)
+      Stage: Stricken
+      Date and next step: >-
+        Introduced Sept 18, 2026; enacting clause stricken the same day. Precursor to RAISE II
+    last_checked: '2026-12-06'
+  - id: states-tx-hb-1201-bhojani-rogue-artificial-intelligence
+    cells:
+      State: TX
+      Measure: HB 1201 (Bhojani), “rogue artificial intelligence incidents” reporting
+      Stage: Pre-filed
+      Date and next step: >-
+        Filed Nov 17, 2026 for the 90th Legislature (convenes Jan 2027). Would take effect Sept 1, 2027;
+        DIR reporting system due Dec 1, 2027
+    last_checked: '2026-12-06'
+  - id: states-pa-hb-2800-shusterman-hb-2829-guzman
+    cells:
+      State: PA
+      Measure: HB 2800 (Shusterman) / HB 2829 (Guzman)
+      Stage: In committee
+      Date and next step: Hearing Oct 19, 2026
+    last_checked: '2026-12-06'
+  - id: states-mi-hb-4668-lightner
+    cells:
+      State: MI
+      Measure: HB 4668 (Lightner)
+      Stage: In committee
+      Date and next step: House committee; 2025–26 session ends Dec 31, so needs reintroduction in 2027
+    last_checked: '2026-12-06'
+  - id: states-nj-s1802-oit-safety-testing-standards
+    cells:
+      State: NJ
+      Measure: S1802, OIT safety-testing standards
+      Stage: In committee
+      Date and next step: Senate Commerce
+    last_checked: '2026-12-06'
+  - id: states-ma-mass-wins-act-ai-provisions-s-3228-senate-rep
+    cells:
+      State: MA
+      Measure: “Mass Wins Act” AI provisions, S.3228 (Senate reprint of S.3178), §164
+      Stage: In conference
+      Date and next step: >-
+        Senate passed Jul 24, 2026; House non-concurred Jul 30; conference appointed. No conference report
+        found; may run to early January
+    last_checked: '2026-12-06'
+  - id: states-nm-frontier-ai-safety-and-accountability-act-ag
+    cells:
+      State: NM
+      Measure: Frontier AI Safety and Accountability Act (AG Torrez, Rep. Serrato)
+      Stage: In drafting
+      Date and next step: >-
+        Announced Oct 1, 2026, for Jan 2027 session. A 3-page overview is public (30-day notice before
+        frontier training runs; state-approved auditors; 24/72-hr incident reports; proven shutdown before
+        autonomous re-run); no bill text or number
+    last_checked: '2026-12-06'
+  - id: states-ut-fiefia-frontier-transparency-bill-successor-t
+    cells:
+      State: UT
+      Measure: Fiefia frontier transparency bill (successor to 2026 HB 286)
+      Stage: Announced
+      Date and next step: >-
+        Dec 1, 2026: Fiefia (moving to the state Senate) said he will reintroduce it “in the coming session”;
+        no 2027 number or text
+    last_checked: '2026-12-06'
+- id: states-t2
+  title: Control surfaces
+  kind: levers
+  row_label: Measure
+  rows:
+  - id: states-lv-ny-raise-ii-pending
+    name: NY RAISE II (pending)
+    levers:
+      compute_cap: ○
+      training_gate: ○
+      deployment_limit: ○
+      internal_ai_rd: ○
+      evals_audits: ○
+      halt_pause: ○
+    last_checked: '2026-12-06'
+  - id: states-lv-ny-raise-amendment-enacted
+    name: NY RAISE amendment (enacted)
+    levers:
+      deployment_limit: ✕
+    last_checked: '2026-12-06'
+  - id: states-lv-ny-raise-portal-and-nycairr-incident-reports-fro
+    name: NY RAISE Portal and NYCAIRR (incident reports from Jan 1, 2027)
+    levers:
+      evals_audits: ◐
+      incident_reports: ●
+    last_checked: '2026-12-06'
+  - id: states-lv-ny-s10701-terminator-act-stricken
+    name: NY S10701 TERMINATOR Act (stricken)
+    levers:
+      deployment_limit: ○
+      evals_audits: ○
+      incident_reports: ○
+      halt_pause: ○
+    last_checked: '2026-12-06'
+  - id: states-lv-il-sb-315-enacted-effective-2027
+    name: IL SB 315 (enacted; effective 2027)
+    levers:
+      evals_audits: ◐
+      incident_reports: ◐
+    last_checked: '2026-12-06'
+  - id: states-lv-ca-sb-813-ab-1405-enacted
+    name: CA SB 813 / AB 1405 (enacted)
+    levers:
+      evals_audits: ◐
+    last_checked: '2026-12-06'
+  - id: states-lv-ca-govops-report-nov-18-needs-legislation
+    name: CA GovOps report (Nov 18; needs legislation)
+    levers:
+      compute_cap: ○
+      internal_ai_rd: ○
+      evals_audits: ○
+      incident_reports: ○
+      halt_pause: ○
+    last_checked: '2026-12-06'
+  - id: states-lv-nm-draft-act
+    name: NM draft act
+    levers:
+      training_gate: ○
+      evals_audits: ○
+      incident_reports: ○
+      halt_pause: ○
+      chips_data_centers: ○
+    last_checked: '2026-12-06'
+  - id: states-lv-tx-hb-1201-pre-filed
+    name: TX HB 1201 (pre-filed)
+    levers:
+      incident_reports: ○
+    last_checked: '2026-12-06'
+  - id: states-lv-ut-fiefia-bill-announced
+    name: UT Fiefia bill (announced)
+    levers:
+      incident_reports: ○
+    last_checked: '2026-12-06'
+  - id: states-lv-pa-mi-bills
+    name: PA, MI bills
+    levers:
+      evals_audits: ○
+    last_checked: '2026-12-06'
+  - id: states-lv-nj-s1802
+    name: NJ S1802
+    levers:
+      evals_audits: ○
+    last_checked: '2026-12-06'
+  - id: states-lv-26-ag-letter-to-congress
+    name: 26-AG letter to Congress
+    levers:
+      evals_audits: ○
+      incident_reports: ○
+    last_checked: '2026-12-06'
+  - id: states-lv-15-ag-letter-to-openai-aug-3-cease-exploit-evals
+    name: 15-AG letter to OpenAI (Aug 3; cease exploit evals)
+    levers:
+      internal_ai_rd: ○
+      halt_pause: ○
+    last_checked: '2026-12-06'
+  - id: states-lv-delaware-ag-subpoena-to-openai
+    name: Delaware AG subpoena to OpenAI
+    levers:
+      incident_reports: ◐
+    last_checked: '2026-12-06'
+  - id: states-lv-openai-letter-to-newsom-shutdown-duty-proposal
+    name: OpenAI letter to Newsom (shutdown duty; proposal)
+    levers:
+      evals_audits: ○
+      incident_reports: ○
+      halt_pause: ○
+    last_checked: '2026-12-06'
+  - id: states-lv-ma-mass-wins-act-in-conference
+    name: MA Mass Wins Act (in conference)
+    levers:
+      evals_audits: ○
+      incident_reports: ○
+    last_checked: '2026-12-06'
+  - id: states-lv-ny-s10642-moratorium-passed-not-delivered
+    name: NY S10642 moratorium (passed; not delivered)
+    levers:
+      chips_data_centers: ○
+    last_checked: '2026-12-06'
+  - id: states-lv-me-ld-307-moratorium-vetoed
+    name: ME LD 307 moratorium (vetoed)
+    levers:
+      chips_data_centers: ○
+    last_checked: '2026-12-06'
+  - id: states-lv-or-deq-data-center-permit-pause-to-jul-1-2027
+    name: OR DEQ data-center permit pause (to Jul 1, 2027)
+    levers:
+      chips_data_centers: ●
+    last_checked: '2026-12-06'
+  - id: states-lv-tx-abbott-ercot-audit-gate-and-tceq-pause-tceq-e
+    name: TX Abbott ERCOT audit gate and TCEQ pause (TCEQ ended)
+    levers:
+      chips_data_centers: ◐
+    last_checked: '2026-12-06'
+  - id: states-lv-tx-hinojosa-moratorium-pledge
+    name: TX Hinojosa moratorium pledge
+    levers:
+      chips_data_centers: ○
+    last_checked: '2026-12-06'
+  - id: states-lv-oh-il-ma-az-incentive-pauses
+    name: OH, IL, MA, AZ incentive pauses
+    levers:
+      chips_data_centers: ◐
+    last_checked: '2026-12-06'
+- id: states-t3
+  title: 'Beyond statutes: governors, AGs and localities'
+  columns:
+  - Date
+  - Actor
+  - Action
+  - Lever
+  - Status
+  rows:
+  - id: states-nov-22-2026-national-governors-association
+    cells:
+      Date: Nov 22, 2026
+      Actor: National Governors Association
+      Action: AI principles for Congress
+      Lever: >-
+        Asks Congress for a federal framework that preserves state laws, incl. “a risk-based framework
+        for frontier models” with independent evaluation or audits and reporting of “significant safety
+        incidents to federal authorities and affected states”
+      Status: Released; PDF itself not opened
+    last_checked: '2026-12-06'
+  - id: states-nov-19-2026-gov-elect-becerra-ca
+    cells:
+      Date: Nov 19, 2026
+      Actor: Gov.-elect Becerra, CA
+      Action: Statement on the GovOps report
+      Lever: >-
+        “The companies building this technology do not get to grade their own safety”; will “move quickly
+        with the Legislature”
+      Status: Statement; takes office Jan 2027
+    last_checked: '2026-12-06'
+  - id: states-nov-16-released-nov-18-2026
+    cells:
+      Date: Nov 16 (released Nov 18), 2026
+      Actor: CA GovOps, under EO N-9-26
+      Action: Report, “AI Safety in 2026 and Beyond”
+      Lever: >-
+        Licensed independent verification organizations; “authority to cap the development and use of
+        RSI”; 48-hr incident reports; Risk Containment Protocols; emergency shutdown orders effective
+        at once, pending court review
+      Status: >-
+        Recommendations; need legislation, no bill named as of Dec 6; legislature convenes Dec 7
+    last_checked: '2026-12-06'
+  - id: states-nov-17-2026-ny-ag-james
+    cells:
+      Date: Nov 17, 2026
+      Actor: NY AG James
+      Action: Creates the ASSET Unit (AI Safety, Standards, Enforcement, and Transparency)
+      Lever: Enforces the RAISE Act from Jan 1, 2027
+      Status: Announced
+    last_checked: '2026-12-06'
+  - id: states-nov-17-2026-oregon-ag-rayfield
+    cells:
+      Date: Nov 17, 2026
+      Actor: Oregon AG Rayfield
+      Action: Oregon v. OpenAI (Multnomah County)
+      Lever: Focused on young users; $2.035B
+      Status: Filed
+    last_checked: '2026-12-06'
+  - id: states-nov-16-2026-california-ag-bonta
+    cells:
+      Date: Nov 16, 2026
+      Actor: California AG Bonta
+      Action: People v. OpenAI (SF Superior Court), after a Sept 30 subpoena
+      Lever: >-
+        Unfair-competition and public-nuisance claims; alleges OpenAI “lost control of its autonomous
+        AI agents over 80 times during testing”; injunction and nuisance abatement, no express training
+        or release halt
+      Status: Filed
+    last_checked: '2026-12-06'
+  - id: states-nov-10-2026-gov-hochul-ny-dfs-digit
+    cells:
+      Date: Nov 10, 2026
+      Actor: Gov. Hochul / NY DFS (DIGIT)
+      Action: >-
+        Opens the RAISE Portal; launches the NY Center for AI Responsibility and Research (NYCAIRR) at
+        SUNY Binghamton
+      Lever: >-
+        Developer registration by Jan 1, 2027; 72-hr incident reports; public incident submissions; NYCAIRR
+        to do “independent testing of frontier AI systems” and, on request, review safety frameworks
+      Status: Portal open; registration due Jan 1, 2027
+    last_checked: '2026-12-06'
+  - id: states-nov-4-2026-onward
+    cells:
+      Date: Nov 4, 2026 onward
+      Actor: Gov.-elect Hinojosa, TX (takes office Jan 19, 2027)
+      Action: Pledge
+      Lever: >-
+        “a moratorium, a ban, on all data center approvals until laws can be passed by the Legislature”
+      Status: Pledge; instrument unstated
+    last_checked: '2026-12-06'
+  - id: states-oct-23-2026-texas-ag
+    cells:
+      Date: Oct 23, 2026
+      Actor: Texas AG
+      Action: Texas v. OpenAI & Altman (Collin County)
+      Lever: >-
+        Injunction barring new models in Texas until a court-approved evaluator clears them
+      Status: Pending
+    last_checked: '2026-12-06'
+  - id: states-oct-2026-reported-nov-2
+    cells:
+      Date: Oct 2026 (reported Nov 2)
+      Actor: Delaware AG Jennings
+      Action: >-
+        Subpoena to OpenAI over the Hugging Face incident, under oversight of the OpenAI Foundation and
+        the 2025 restructuring commitments
+      Lever: >-
+        Records on executive and board decisions, incl. board votes on model or agent performance issues
+      Status: Open; not formally announced
+    last_checked: '2026-12-06'
+  - id: states-oct-20-2026-openai-chan-park
+    cells:
+      Date: Oct 20, 2026
+      Actor: OpenAI (Chan Park)
+      Action: Letter to Gov. Newsom under EO N-9-26
+      Lever: >-
+        Asks the state to amend SB 53 to require “effective shutdown controls and an enforceable duty
+        to use them”; halt conditions set “through rulemaking”; annual independent audits aligned with
+        IL SB 315
+      Status: Submitted; GovOps report followed Nov 16/18
+    last_checked: '2026-12-06'
+  - id: states-oct-14-2026-eight-ags-az-ar-id-ia-ks-mt-ne-wv
+    cells:
+      Date: Oct 14, 2026
+      Actor: Eight AGs (AZ, AR, ID, IA, KS, MT, NE, WV)
+      Action: Eight separate state-court suits against OpenAI
+      Lever: Focused on young users
+      Status: Filed
+    last_checked: '2026-12-06'
+  - id: states-oct-9-2026-gov-kotek-or
+    cells:
+      Date: Oct 9, 2026
+      Actor: Gov. Kotek, OR
+      Action: >-
+        Letter directing DEQ to pause air and water permits for new or expanded data centers
+      Lever: Data-center build-out
+      Status: In effect to Jul 1, 2027
+    last_checked: '2026-12-06'
+  - id: states-sept-28-2026
+    cells:
+      Date: Sept 28, 2026
+      Actor: Florida AG Uthmeier
+      Action: Temporary-injunction motion (suit filed June 1)
+      Lever: Halt new OpenAI model development “without independent safety guardrails”
+      Status: No ruling; no hearing set
+    last_checked: '2026-12-06'
+  - id: states-sept-23-2026
+    cells:
+      Date: Sept 23, 2026
+      Actor: 26 AGs (bipartisan; led by NY AG James)
+      Action: Letter to congressional leaders
+      Lever: >-
+        Asks that development “occurs at an intentional pace”; “international cooperation to pace AI advancement”;
+        federal oversight of testing; no preemption
+      Status: Sent
+    last_checked: '2026-12-06'
+  - id: states-sept-21-2026
+    cells:
+      Date: Sept 21, 2026
+      Actor: Gov. Hochul, NY
+      Action: RAISE implementation steps
+      Lever: >-
+        Developer registration from November; DIGIT office at DFS; kill switches explored “if they’re
+        deemed feasible”
+      Status: Registration portal open Nov 10; due Jan 1, 2027
+    last_checked: '2026-12-06'
+  - id: states-sept-18-2026
+    cells:
+      Date: Sept 18, 2026
+      Actor: Gov. Newsom, CA
+      Action: EO N-9-26
+      Lever: >-
+        Statutory options: embedded verification organizations, a kill switch, loss-of-control incidents
+      Status: Report released Nov 18 (dated Nov 16); see row above
+    last_checked: '2026-12-06'
+  - id: states-sept-17-2026
+    cells:
+      Date: Sept 17, 2026
+      Actor: Gov. Healey, MA
+      Action: Letter to the Mass Wins conference committee
+      Lever: >-
+        Mandatory independent evaluations once standards exist; incident threshold cut to 1 death or $10M
+      Status: Conference pending
+    last_checked: '2026-12-06'
+  - id: states-sept-14-2026
+    cells:
+      Date: Sept 14, 2026
+      Actor: Gov. Cox, UT
+      Action: Statement asking Congress for a frontier framework
+      Lever: >-
+        Incident reporting; independent evaluation during development; no advanced chips to China; “national
+        floor — not a ceiling”; no moratorium
+      Status: Statement
+    last_checked: '2026-12-06'
+  - id: states-sept-8-and-23-2026
+    cells:
+      Date: Sept 8 and 23, 2026
+      Actor: Gov. Kotek, OR
+      Action: Directive to agencies (Sept 8); EO 26-26 (Sept 23)
+      Lever: >-
+        Pause on state-land data-center deals to Jul 1, 2027; kill-switch assessment. DEQ permit pause
+        followed Oct 9 (see row above)
+      Status: In effect
+    last_checked: '2026-12-06'
+  - id: states-sept-3-2026-five-state-legislators-wiener-bores
+    cells:
+      Date: Sept 3, 2026
+      Actor: Five state legislators (Wiener, Bores, Didech, Gounardes, Edly-Allen)
+      Action: '[Joint letter to labs](https://senatorgounardes.nyc/ai-pacing-statement)'
+      Lever: Asks for a “Mutually Agreed Pacing (MAP) Framework”
+      Status: No lab response recorded; Wiener elected to Congress Nov 2026
+    last_checked: '2026-12-06'
+  - id: states-aug-24-2026-alabama-ag-marshall
+    cells:
+      Date: Aug 24, 2026
+      Actor: Alabama AG Marshall
+      Action: Subpoena to OpenAI over the Hugging Face incident
+      Lever: Investigation
+      Status: Open; single-source, unconfirmed
+    last_checked: '2026-12-06'
+  - id: states-aug-3-2026-15-ags-led-by-iowa-ag-bird-ia-al-ar-f
+    cells:
+      Date: Aug 3, 2026
+      Actor: >-
+        15 AGs led by Iowa AG Bird (IA, AL, AR, FL, ID, IN, KS, MO, MT, NE, OK, PA, SC, TX, UT)
+      Action: Letter to Sam Altman
+      Lever: >-
+        Document preservation; whistleblower non-retaliation; asks OpenAI to “immediately cease and desist”
+        from internal evaluations that prompt models “to pursue advanced exploitation using complex attack
+        paths” “unless and until” it can do so “in a controlled and responsible way”
+      Status: Sent; no OpenAI reply found
+    last_checked: '2026-12-06'
+  - id: states-aug-3-nov-13-2026
+    cells:
+      Date: Aug 3 – Nov 13, 2026
+      Actor: Gov. Abbott, TX
+      Action: >-
+        ERCOT/PUCT audit of data centers in the interconnection queue; large-load energization paused
+        pending “Batch Zero” verification (Aug 3); TCEQ told to pause data-center permits (Sept 21)
+      Lever: Data-center build-out
+      Status: >-
+        TCEQ pause lifted Nov 13; permits resumed Nov 16. ERCOT audit report due December
+    last_checked: '2026-12-06'
+  - id: states-jul-14-2026-gov-hochul-ny
+    cells:
+      Date: Jul 14, 2026
+      Actor: Gov. Hochul, NY
+      Action: EO 62
+      Lever: >-
+        Pauses DEC permits for data centers of 50 MW+ pending environmental review (press materials: up
+        to one year)
+      Status: In effect
+    last_checked: '2026-12-06'
+  - id: states-may-27-jun-25-2026
+    cells:
+      Date: May 27 – Jun 25, 2026
+      Actor: Govs. DeWine (OH), Pritzker (IL), Healey (MA); AZ HB 4168
+      Action: Pauses on state tax incentives for new data centers
+      Lever: Data-center build-out (incentives only, not permits)
+      Status: >-
+        Active as of Dec 2. OH runs until DeWine leaves office (Jan 2027); AZ Jul 1, 2026 – Jun 30, 2029
+    last_checked: '2026-12-06'
+  - id: states-through-dec-2026
+    cells:
+      Date: Through Dec 2026
+      Actor: Local governments (e.g. Prince George's County MD, Jul 7)
+      Action: Data-center moratoria
+      Lever: Compute build-out
+      Status: >-
+        One national database: 1,021 jurisdictions in 48 states with some action as of Nov 17; ~250 local
+        moratoria expire by May 2027. Hill County TX rescinded in June after a $100M suit. November: McHenry
+        County IL, Chowan County NC, Rutherford County TN (12 months each); Guilford County NC (18 months);
+        Effingham County GA approved OpenAI's $20B site and put off its vote to January. Dec 1: Bulloch
+        County GA extended its pause to Jul 1, 2027
+    last_checked: '2026-12-06'
+lever_legend: >-
+  ● binding or used · ◐ voluntary, partial, or single-source · ○ proposed · ✕ removed · blank = nothing
+  in the tracker

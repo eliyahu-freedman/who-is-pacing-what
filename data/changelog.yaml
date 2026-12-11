@@ -1,0 +1,5 @@
+# Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
+# Optional: section, source (url).
+- date: '2026-12-06'
+  row: launch
+  change: Tracker moved from the Dec 6 Google Doc ("Who Is Pacing What? updated Dec 6") into this repository.

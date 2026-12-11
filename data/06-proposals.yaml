@@ -1,0 +1,704 @@
+order: 6
+title: Non-governmental proposals
+group: Non-governmental proposals
+tables:
+- id: proposals-t1
+  title: Domestic pacing designs
+  columns:
+  - Proposal
+  - Date
+  - Pace what?
+  - Pace how?
+  - Then what?
+  rows:
+  - id: proposals-gould-bostock-a-60-day-waiting-period-would-dela
+    cells:
+      Proposal: >-
+        Gould & Bostock, “A 60-day waiting period would delay ASI by only 126 days,” LessWrong
+      Date: Dec 2, 2026
+      Pace what?: Use of the newest model for internal AI R&D
+      Pace how?: >-
+        Model (from AI Futures Project): a 60-day wait delays ASI ~126 days, a 14-day wait ~37 days; a
+        one-off 60-day halt of all R&D, 3–6 weeks; a halt at every 100× effective-compute increase, ~14
+        months; after every release, ~3 years
+      Then what?: >-
+        Labs to publish in advance the thresholds at which waits lengthen, and define “internal R&D.”
+        Trigger: lab-published capability thresholds; exit: not addressed
+    last_checked: '2026-12-06'
+  - id: proposals-ai-futures-project-larsen-lifland-westover-analy
+    cells:
+      Proposal: >-
+        AI Futures Project (Larsen, Lifland, Westover), “Analysis of limiting pre-training perplexity
+        as a pacing proposal”
+      Date: Dec 2, 2026
+      Pace what?: Pre-training capability (OpenAI’s perplexity limit); algorithmic progress
+      Pace how?: >-
+        Assesses OpenAI’s “common limits, based on perplexity and other measurements”: “would be good,
+        but less good than other pacing proposals.” Auditors review pre-training algorithms and data and
+        run elicitation. Alternatives modeled: pre-training pause; 5% R&D compute cap; 18-month deployment
+        lag
+      Then what?: >-
+        Restrict “the buildup of unused algorithmic progress.” Trigger: modeled from Jan 2027; exit: limits
+        “could be lifted gradually”
+    last_checked: '2026-12-06'
+  - id: proposals-dwarkesh-patel-anthropic-openai-should-release-t
+    cells:
+      Proposal: Dwarkesh Patel, “Anthropic & OpenAI should release their secret internal models”
+      Date: Dec 2, 2026
+      Pace what?: Use of a model to build its successor
+      Pace how?: >-
+        “No model can be used to build its successor until it has been publicly deployed to users for
+        at least 90 days.” Voluntary near-term ask: Anthropic’s next model to outside customers ≥14 days
+        before internal R&D use
+      Then what?: >-
+        No enforcer or verifier named. Trigger: none, clock starts at public release; exit: fixed 90 days
+    last_checked: '2026-12-06'
+  - id: proposals-ai-futures-project-lifland-reacting-to-dario-s-w
+    cells:
+      Proposal: >-
+        AI Futures Project (Lifland), “Reacting to Dario’s ‘We Must Pace the Frontier, Part 2’”
+      Date: Dec 1, 2026
+      Pace what?: All AI R&D
+      Pace how?: >-
+        Backs Part 2’s risk assessments, testing, embedded evaluators and blocking power; 60–90-day wait
+        “a good first step” but too short; prefers R&D compute caps to safety-case conditioning; pause
+        AI R&D now and negotiate an international deal
+      Then what?: >-
+        If a deal fails and China races: “resume development as slowly as possible without losing to China.”
+        Trigger: pre-emptive; exit: “high confidence” of safe development
+    last_checked: '2026-12-06'
+  - id: proposals-westover-sheffield-safety-case-based-pacing-is-n
+    cells:
+      Proposal: >-
+        Westover & Sheffield, “Safety-case-based pacing is not the right way to pace right now,” AI Futures
+        Project blog
+      Date: Nov 30, 2026
+      Pace what?: AI R&D progress, not individual deployments
+      Pace how?: >-
+        Against safety-case-based pacing (“safetywashing or regulatory capture,” inconsistent judgments,
+        late action). Stop-gaps: 6-month lag before AI R&D use; no AI R&D use of models made after Jan
+        2026; AI R&D compute capped at 0 or 10% of end-2026 spend
+      Then what?: >-
+        Meanwhile security, alignment work, risk-assessment science; then an international ban or Plan
+        B. Trigger: start now; exit: “a science of how to safely build powerful AI”
+    last_checked: '2026-12-06'
+  - id: proposals-govai-charnock-verifying-frontier-ai-pause-claim
+    cells:
+      Proposal: >-
+        GovAI (Charnock), “Verifying Frontier AI Pause Claims Through Embedded Assessments”
+      Date: Nov 24, 2026
+      Pace what?: Company-declared pauses
+      Pace how?: >-
+        Embedded evaluators onsite check compute records, job and training logs, transcripts and checkpoint
+        hashes, and interview staff; employee-like access; minimally redacted public reports
+      Then what?: >-
+        No consequence for a failed claim. Trigger: company-declared; exit: company-stated criteria, verified
+        by evaluators
+    last_checked: '2026-12-06'
+  - id: proposals-iaps-ensure-oversight-of-high-risk-ai-developmen
+    cells:
+      Proposal: >-
+        IAPS, “Ensure Oversight of High-Risk AI Development” (memo for the 120th Congress)
+      Date: Nov 23, 2026
+      Pace what?: >-
+        Training runs, evaluations and internal use of automated R&D agents above 10²⁵ FLOP or automated
+        AI R&D / CBRN thresholds
+      Pace how?: >-
+        Prior approval by “a designated federal authority”; CAISSI, NSA or accredited third parties get
+        employee-level access before and during internal deployment; unredacted evaluations inform “thresholds
+        for government action, including temporary pauses”; DPA reauthorization and narrow antitrust exemptions
+        for a coordinated slowdown; possible licensing commission
+      Then what?: >-
+        Corrective orders; DOJ civil penalties and injunctions; criminal liability for willful violations
+        if Congress provides. Trigger: 10²⁵ FLOP or capability thresholds; exit: not addressed
+    last_checked: '2026-12-06'
+  - id: proposals-ai-futures-project-larsen-dean-pacing-ai-via-com
+    cells:
+      Proposal: AI Futures Project (Larsen & Dean), “Pacing AI via Compute Reallocation”
+      Date: Nov 18, 2026
+      Pace what?: Compute for capabilities R&D
+      Pace how?: >-
+        Capabilities compute capped at 15% from Jan 2027, shifted to serving customers and safety; verified
+        compute allocation disclosures checked by third-party auditors; voluntary with top 2 US labs,
+        then top 5, all US, international
+      Then what?: Cap later tied to safety triggers; buys about a year to build “Plan A or Plan S”
+    last_checked: '2026-12-06'
+  - id: proposals-westover-sheffield-redwood-how-should-we-define
+    cells:
+      Proposal: >-
+        Westover & Sheffield (Redwood), “How should we define ‘capabilities activities’ for the purpose
+        of pacing?”
+      Date: Nov 17, 2026
+      Pace what?: Compute spent on capabilities
+      Pace how?: >-
+        All compute counts as capabilities by default, except idle, customer serving, narrow product work
+        and a closed list of safety work; auditors measure and report
+      Then what?: >-
+        Definition updated as companies game it; no cap size See also Nov 30 AI Futures Project post.
+    last_checked: '2026-12-06'
+  - id: proposals-ai-futures-project-lifland-verified-compute-allo
+    cells:
+      Proposal: AI Futures Project (Lifland), “Verified Compute Allocation Disclosures”
+      Date: Nov 10, 2026
+      Pace what?: Compute split across AI R&D, safety, inference
+      Pace how?: >-
+        Regular disclosures verified by third-party auditors; optional board- and CEO-signed reports to
+        Congress
+      Then what?: Basis for reallocation, R&D compute caps, internal-deployment lags
+    last_checked: '2026-12-06'
+  - id: proposals-arbel-goldstein-salib-instead-of-nationalizing-a
+    cells:
+      Proposal: >-
+        Arbel, Goldstein & Salib, “Instead of Nationalizing AI, Give the Government a Pause Button,” AI
+        Frontiers
+      Date: Nov 6, 2026
+      Pace what?: Frontier training or deployment
+      Pace how?: >-
+        Statutory government “halt right” limited to catastrophic risk; observers with employee-like access;
+        deferential court review
+      Then what?: Halts lapse after 30 or 60 days unless renewed
+    last_checked: '2026-12-06'
+  - id: proposals-orthonormal-minimum-required-pacing-finish-align
+    cells:
+      Proposal: >-
+        Orthonormal, “Minimum required pacing: finish aligning it before you train the next one,” LessWrong
+      Date: Oct 11, 2026
+      Pace what?: Each new model generation
+      Pace how?: >-
+        Independent orgs red-team checkpoints with full access; restricted deployment first
+      Then what?: Pull, root-cause and retrain on any significant issue
+    last_checked: '2026-12-06'
+  - id: proposals-secure-ai-project-how-california-can-pace-the-fr
+    cells:
+      Proposal: Secure AI Project, “How California can ‘pace the frontier’”
+      Date: Oct 9, 2026
+      Pace what?: Share of frontier compute for training and AI R&D
+      Pace how?: >-
+        Cal OES sets a Fed-like “maximum safe rate”; independent verification organizations check
+      Then what?: ''
+    last_checked: '2026-12-06'
+  - id: proposals-rosenbacke-et-al-who-can-say-no-arxiv-2610-13340
+    cells:
+      Proposal: Rosenbacke et al., “Who Can Say No?” arXiv 2610.13340
+      Date: Oct 9, 2026
+      Pace what?: Gap between building and checking
+      Pace how?: >-
+        Published “time to build” and “time to check” clocks; a named decision-maker; a supervisor with
+        stop authority
+      Then what?: One lab can start alone; shared contract and legislation later
+    last_checked: '2026-12-06'
+  - id: proposals-li-gan-three-economics-papers-arxiv-2610-11093-2
+    cells:
+      Proposal: Li Gan, three economics papers (arXiv 2610.11093, 2610.14305, 2611.04266)
+      Date: Oct 8 – Nov 3, 2026
+      Pace what?: Research share of frontier compute
+      Pace how?: >-
+        Models a common research-share rule across labs, customer-funded safety compute, a risk ceiling
+        plus deadline
+      Then what?: Common rule stretches takeoff from 18 to 69 months in one calibration
+    last_checked: '2026-12-06'
+  - id: proposals-hanley-rao-open-markets-washington-monthly
+    cells:
+      Proposal: Hanley & Rao (Open Markets), Washington Monthly
+      Date: Oct 7, 2026
+      Pace what?: Industry pacing standards
+      Pace how?: >-
+        Representative standard-setting body supervised by state enforcers, instead of an antitrust waiver
+      Then what?: ''
+    last_checked: '2026-12-06'
+  - id: proposals-bodkin-sokhansanj-hadfield-comprehension-audits
+    cells:
+      Proposal: Bodkin, Sokhansanj & Hadfield, “Comprehension Audits,” arXiv 2610.10064
+      Date: Oct 7, 2026
+      Pace what?: AI-generated R&D contributions
+      Pace how?: Responsible humans must explain each contribution to auditors embedded in teams
+      Then what?: Work pauses until remediated; escalating consequences
+    last_checked: '2026-12-06'
+  - id: proposals-antitrust-pathways-vinson-elkins-itif-american-a
+    cells:
+      Proposal: 'Antitrust pathways: Vinson & Elkins; ITIF; American Action Forum'
+      Date: Sept 17 – Oct 7, 2026
+      Pace what?: Lab-to-lab coordination
+      Pace how?: >-
+        V&E: rule of reason, a statutory exemption (S.5105) or DPA §708 agreements. ITIF: shared safety
+        standards not inherently anticompetitive. AAF: no exemption; standards bodies and liability
+      Then what?: 'V&E: an exemption needs public notice and a sunset'
+    last_checked: '2026-12-06'
+  - id: proposals-hastings-woodhouse-what-would-it-mean-to-ban-rsi
+    cells:
+      Proposal: Hastings-Woodhouse, “What would it mean to ban RSI?”
+      Date: Oct 2, 2026
+      Pace what?: Recursive self-improvement (six definitions)
+      Pace how?: >-
+        9-month lag rule (from AI Futures Project); caps on autonomous agent-hours; caps on compute for
+        autonomous R&D
+      Then what?: ''
+    last_checked: '2026-12-06'
+  - id: proposals-cambridge-casp-chan-pachocki-hinton-bengio-clark
+    cells:
+      Proposal: >-
+        Cambridge CASP (Chan, Pachocki, Hinton, Bengio, Clark et al.), “What if automating AI R&D triggers
+        an intelligence explosion?”
+      Date: Sept 28, 2026
+      Pace what?: R&D automation; high-stakes experiments
+      Pace how?: >-
+        Embedded auditors; mandatory reporting of R&D-automation indicators; monitoring that can shut
+        experiments down
+      Then what?: Possible limits on capability growth
+    last_checked: '2026-12-06'
+  - id: proposals-trout-kvist-dattani-bootstrapping-frontier-ai-go
+    cells:
+      Proposal: >-
+        Trout, Kvist & Dattani, “Bootstrapping Frontier AI Governance by Mutualizing Risk,” Lawfare
+      Date: Sept 22, 2026
+      Pace what?: Deployment by member labs
+      Pace how?: >-
+        Lab-owned mutual insurer sets safety standards and testing periods, 24–72-hr incident notice,
+        third-party evaluators; uses the McCarran-Ferguson antitrust carve-out
+      Then what?: Coverage suspension or expulsion; mandatory insurance could follow
+    last_checked: '2026-12-06'
+  - id: proposals-ezra-klein-nyt
+    cells:
+      Proposal: Ezra Klein, NYT
+      Date: Sept 20, 2026
+      Pace what?: Recursive self-improvement
+      Pace how?: Ban
+      Then what?: ''
+    last_checked: '2026-12-06'
+  - id: proposals-pacing-tech-douglas-dillon-leech-avin-kulveit-du
+    cells:
+      Proposal: >-
+        Pacing.tech (Douglas, Dillon, Leech, Avin, Kulveit, Duvenaud et al.), “Pacing the Frontier: A
+        Framework & Research Agenda”
+      Date: Sept 17, 2026
+      Pace what?: Development, deployment and diffusion
+      Pace how?: >-
+        Research agenda: incentives, limited interventions, cryptographic and LLM-based oversight, buyouts,
+        liability, taxes
+      Then what?: Map how interventions end; dry runs and wargames
+    last_checked: '2026-12-06'
+  - id: proposals-wheeler-brookings-why-ai-safety-requires-more-th
+    cells:
+      Proposal: Wheeler (Brookings), “Why AI safety requires more than industry self-regulation”
+      Date: Sept 16, 2026
+      Pace what?: Frontier development
+      Pace how?: >-
+        Government sets standards; rules on how embedded evaluators are chosen, paid and empowered to
+        delay or deny release
+      Then what?: US–China coordination on release schedules
+    last_checked: '2026-12-06'
+  - id: proposals-leicht-singer-carnegie-what-would-need-to-happen
+    cells:
+      Proposal: Leicht & Singer (Carnegie), “What Would Need to Happen to Slow AI Development?”
+      Date: Sept 15, 2026
+      Pace what?: Capability thresholds or compute allocation
+      Pace how?: >-
+        Industry standard for “paced” development; embedded evaluators; verification; federal incident
+        reporting
+      Then what?: Government endorses, codifies against defectors, then internationalizes
+    last_checked: '2026-12-06'
+  - id: proposals-dario-amodei-we-must-pace-the-frontier
+    cells:
+      Proposal: Dario Amodei, “We Must Pace the Frontier”
+      Date: Sept 12, 2026
+      Pace what?: Rate of AI self-improvement
+      Pace how?: >-
+        Regulation of all US frontier companies; “checkpoints”; a “speed limit” in an international agreement
+      Then what?: >-
+        Part 2 (Nov 30) adds a 60–90-day wait before new models are used for AI R&D, extendable by an
+        agency
+    last_checked: '2026-12-06'
+  - id: proposals-iaps-priorities-for-frontier-ai-policy
+    cells:
+      Proposal: IAPS, “Priorities for Frontier AI Policy”
+      Date: Sept 11, 2026
+      Pace what?: Full AI R&D automation; internal deployment
+      Pace how?: >-
+        Antitrust safe harbor; industry limits; mandatory evaluation before consequential internal deployment
+      Then what?: Rehearsed shutdown drills
+    last_checked: '2026-12-06'
+  - id: proposals-institute-for-progress-23-recommendations
+    cells:
+      Proposal: Institute for Progress, 23 recommendations
+      Date: Aug 6, 2026
+      Pace what?: Automated AI R&D
+      Pace how?: If-then thresholds; infrastructure built now
+      Then what?: >-
+        If thresholds are crossed, compute and researchers move to diffusion and safety; CAISI co-leads
+        an AI Verification Consortium
+    last_checked: '2026-12-06'
+  - id: proposals-ai-futures-project-how-to-pace-the-us-frontier
+    cells:
+      Proposal: AI Futures Project, “How to Pace the US Frontier”
+      Date: Aug 5, 2026
+      Pace what?: Arrival of AIs above a set capability level
+      Pace how?: >-
+        Four federal options: temporary pause; compute shares (~70% inference, ~25% safety); 9-month lag
+        rule for AI R&D; risk cap (~1%/month) set by third-party assessors; embedded auditors verify
+      Then what?: >-
+        Pace aggressively at “Automated Coder”; move to an international deal as early as possible
+    last_checked: '2026-12-06'
+  - id: proposals-wildeford-pacing-the-frontier-the-power-law
+    cells:
+      Proposal: Wildeford, “Pacing the Frontier,” The Power Law
+      Date: Jul 31, 2026
+      Pace what?: RSI; share of compute for safety (e.g. 20% or 50%)
+      Pace how?: >-
+        Thresholds in H100-equivalents; inspections, satellite and thermal monitoring, chip census, remote
+        attestation; DARPA and NIST verification R&D
+      Then what?: Start with “minimum viable slapdash deals”
+    last_checked: '2026-12-06'
+  - id: proposals-hassabis-finra-style-standards-body
+    cells:
+      Proposal: Hassabis, FINRA-style standards body
+      Date: Jul 14, 2026
+      Pace what?: Release
+      Pace how?: Models submitted 30 days before release
+      Then what?: Body can escalate to “coordinating a slowdown”
+    last_checked: '2026-12-06'
+  - id: proposals-anthropic-clark-favaro-when-ai-builds-itself
+    cells:
+      Proposal: Anthropic / Clark & Favaro, “When AI builds itself”
+      Date: Jun 4, 2026
+      Pace what?: AI building AI
+      Pace how?: >-
+        Keep the option to slow or pause; Anthropic would pause if others verifiably did; verification
+        research
+      Then what?: No concrete pause mechanism
+    last_checked: '2026-12-06'
+  - id: proposals-felstead-lawfare-miazad-orbach-patel-cls-blue-sk
+    cells:
+      Proposal: Felstead, Lawfare; Miazad, Orbach & Patel, CLS Blue Sky
+      Date: Jun 29 / Oct 5, 2026
+      Pace what?: Lab-to-lab pause agreements
+      Pace how?: >-
+        Antitrust analysis; Miazad et al.: a bare slowdown agreement is “clearly precluded”
+      Then what?: ''
+    last_checked: '2026-12-06'
+  - id: proposals-richert-stanford-vienna-ttlf-working-paper-no-16
+    cells:
+      Proposal: >-
+        Richert (Stanford-Vienna TTLF Working Paper No. 164), “The Antitrust Concerns with AI Pacing Agreements:
+        A Comparative Study of EU and U.S. Law”
+      Date: Nov 24, 2026
+      Pace what?: Lab-to-lab pacing agreements (prompted by Amodei, Sept 12)
+      Pace how?: >-
+        Analysis: coordinated R&D limits are horizontal output restrictions on innovation; likely an object
+        restriction under Art. 101 TFEU and per se unlawful under Sherman Act §1; safety justifications
+        mostly “repackage” the view that competition is unreasonable
+      Then what?: >-
+        Safety goals can be pursued under existing law; a broad antitrust exemption is unnecessary
+    last_checked: '2026-12-06'
+  - id: proposals-jurkovic-we-urgently-need-to-practice-before-we
+    cells:
+      Proposal: Jurkovic, “We urgently need to practice before we can pause”
+      Date: Nov 6, 2026
+      Pace what?: Pause readiness
+      Pace how?: >-
+        Staged drills Q1 2027–Q1 2028: third-party checks, then cross-company, then US–China
+      Then what?: Resumption not addressed
+    last_checked: '2026-12-06'
+- id: proposals-t2
+  title: International and treaty designs
+  columns:
+  - Proposal
+  - Date
+  - Pace what?
+  - Pace how?
+  - Then what?
+  rows:
+  - id: proposals-corvino-carnegie-if-us-ai-slows-down-what-happen
+    cells:
+      Proposal: Corvino (Carnegie), “If US AI slows down, what happens?” ChinaTalk
+      Date: Dec 3, 2026
+      Pace what?: US frontier compute and release timing
+      Pace how?: >-
+        Slowing “is more compatible with sustaining the US lead than many people currently think”: ~6.5
+        of China’s ~7–9-month gap is “drafting” (IFP estimate). Favors compute caps, a 70% inference share,
+        a ~9-month lag for R&D models (per AIFP) and longer release delays, phased in with export controls
+        and cloud-access limits; not caps as low as 1%
+      Then what?: >-
+        Release delays mainly preserve the gap; antitrust guidance for lab coordination (per IFP). Trigger:
+        phased start; exit: not addressed
+    last_checked: '2026-12-06'
+  - id: proposals-pilz-khan-center-for-technology-statecraft-a-us
+    cells:
+      Proposal: >-
+        Pilz & Khan (Center for Technology & Statecraft), “A US-China Net Assessment in AI Compute”
+      Date: Dec 4, 2026
+      Pace what?: Assessment of the compute gap; not a pacing proposal
+      Pace how?: >-
+        US has ~8× China’s usable AI compute (11× installed; 73× chip production with allies); this “has
+        translated to a lead of less than a year in AI model capabilities”. Imports, legal and smuggled,
+        ≈57% of Chinese installed capacity by end-2026
+      Then what?: >-
+        7-measure package cuts China’s 2030 compute from 45M to 23M B300e; 17-measure package to ~4.2M.
+        Does not discuss pacing
+    last_checked: '2026-12-06'
+  - id: proposals-sheehan-zhuang-carnegie-what-does-china-think-ab
+    cells:
+      Proposal: Sheehan & Zhuang (Carnegie), “What Does China Think About an AI Slowdown?”
+      Date: Nov 19, 2026
+      Pace what?: Chinese reactions (assessment, not a proposal)
+      Pace how?: >-
+        Official reaction harsh (“fearmongering,” “Cold War script”); tech and policy community skeptical.
+        Xiao Qian (Tsinghua): “How would compliance be verified and who would do it?”
+      Then what?: China joining a US pacing arrangement “far-fetched” for now
+    last_checked: '2026-12-06'
+  - id: proposals-chinese-ai-advisers-at-the-international-ai-coop
+    cells:
+      Proposal: >-
+        Chinese AI advisers at the International AI Cooperation and Governance Forum (HKUST), reported
+        by SCMP [S]
+      Date: Dec 2, 2026 (forum); Dec 3–4 (report)
+      Pace what?: Chinese reactions to Anthropic/OpenAI pacing calls (assessment, not a proposal)
+      Pace how?: >-
+        Gao Wen (Peng Cheng Lab): “Development is paramount”; restrict systems that may exceed design
+        parameters or alter their own objectives, not progress itself. Gong Ke (CINGAI): pace set by evidence
+        and market forces; mandatory incident reporting on the civil-aviation model. Xue Lan (Tsinghua):
+        “RSI was already happening”
+      Then what?: >-
+        Back US–China cooperation on common AI-accident definitions and reportable incidents; status of
+        the Sept dialogue and channel unclear
+    last_checked: '2026-12-06'
+  - id: proposals-li-gan-agreements-have-a-clock-arxiv-2611-04272
+    cells:
+      Proposal: Li Gan, “Agreements Have a Clock,” arXiv 2611.04272
+      Date: Nov 3, 2026
+      Pace what?: Mutual restraint while compute grows
+      Pace how?: >-
+        Model: verified matched safety research and cheaper monitoring lengthen how long cooperation holds
+      Then what?: >-
+        Holds to month 18.9; 25.5 with matched safety research; 31.8 with monitoring cost halved
+    last_checked: '2026-12-06'
+  - id: proposals-goldstein-salib-trade-throttling-for-pacing-lawf
+    cells:
+      Proposal: Goldstein & Salib, “Trade Throttling for Pacing,” Lawfare
+      Date: Oct 6, 2026
+      Pace what?: AI-automated AI R&D (joint ban)
+      Pace how?: US lifts chip throttling in exchange for China pacing
+      Then what?: ''
+    last_checked: '2026-12-06'
+  - id: proposals-hsu-hudson-why-the-us-should-pace-the-risk-but-n
+    cells:
+      Proposal: >-
+        Hsu (Hudson), “Why the US Should Pace the Risk but Not the Speed of the AI Race with China”
+      Date: Sept 23, 2026
+      Pace what?: Risk, not speed
+      Pace how?: >-
+        Unilateral US embedded evaluators, audits, incident reporting; keep export controls; narrow verifiable
+        deals
+      Then what?: Rejects a jointly monitored cap on self-improvement as unverifiable
+    last_checked: '2026-12-06'
+  - id: proposals-fudenberg-koh-cooperating-against-catastrophe-ar
+    cells:
+      Proposal: Fudenberg & Koh, “Cooperating against Catastrophe,” arXiv 2609.28291
+      Date: Sept 23, 2026
+      Pace what?: Two-firm capability race
+      Pace how?: 'Game-theory model: pacing equilibria hold at high payoffs or high risk'
+      Then what?: Hidden internal capabilities make pacing harder
+    last_checked: '2026-12-06'
+  - id: proposals-pauseai-the-us-china-pause-button
+    cells:
+      Proposal: PauseAI, “The US-China Pause Button”
+      Date: Sept 2026
+      Pace what?: Frontier training compute
+      Pace how?: >-
+        Global chip registry and chain of custody; production quotas; supplier states enforce via licensing
+      Then what?: >-
+        Asks Trump and Xi for a joint loss-of-control statement and a verification working group
+    last_checked: '2026-12-06'
+  - id: proposals-cnas-scanlon-egan
+    cells:
+      Proposal: CNAS (Scanlon & Egan)
+      Date: Sept 22, 2026
+      Pace what?: Compute thresholds
+      Pace how?: Layered verification for US–China limits
+      Then what?: ''
+    last_checked: '2026-12-06'
+  - id: proposals-center-for-american-progress-conner-murphy-fritz
+    cells:
+      Proposal: Center for American Progress (Conner, Murphy, Fritz)
+      Date: Sept 10, 2026
+      Pace what?: ''
+      Pace how?: Use the US–China dialogue to explore pacing
+      Then what?: ''
+    last_checked: '2026-12-06'
+  - id: proposals-choussat-khoja-ai-frontiers
+    cells:
+      Proposal: Choussat & Khoja, AI Frontiers
+      Date: Aug 5, 2026
+      Pace what?: Lab activity
+      Pace how?: Inspectors inside frontier labs
+      Then what?: ''
+    last_checked: '2026-12-06'
+  - id: proposals-finke-international-agreements-to-limit-frontier
+    cells:
+      Proposal: 'Finke, “International Agreements to Limit Frontier AI: Objectives and Exit”'
+      Date: Jun 19, 2026
+      Pace what?: Frontier capabilities
+      Pace how?: International agreement
+      Then what?: Sets out objectives and exit
+    last_checked: '2026-12-06'
+  - id: proposals-ai-futures-project-ai-2040-plan-a
+    cells:
+      Proposal: 'AI Futures Project, “AI 2040: Plan A”'
+      Date: Jul 9, 2026
+      Pace what?: All AI R&D
+      Pace how?: 2029 US–China deal makes R&D verifiable
+      Then what?: Pause at top-expert level, 2035–2040
+    last_checked: '2026-12-06'
+  - id: proposals-miri-tgt-international-asi-agreement
+    cells:
+      Proposal: MIRI TGT, international ASI agreement
+      Date: Nov 2025; v3 May 2026
+      Pace what?: Training compute; clusters; ASI research
+      Pace how?: >-
+        Monitoring at ~10^22 FLOP, cap ~10^24; unmonitored facilities limited to 16 H100-equivalents;
+        international verification
+      Then what?: ''
+    last_checked: '2026-12-06'
+  - id: proposals-landemore-tang-noema
+    cells:
+      Proposal: Landemore & Tang, Noema
+      Date: Sept 23, 2026
+      Pace what?: Pacing decisions
+      Pace how?: Global citizens' body
+      Then what?: ''
+    last_checked: '2026-12-06'
+- id: proposals-t3
+  title: Civil society asks
+  columns:
+  - Group
+  - Date
+  - Ask
+  - Src
+  rows:
+  - id: proposals-civai-andrew-yoon-lawai-charlie-bullock-on-amode
+    cells:
+      Group: CivAI (Andrew Yoon); LawAI (Charlie Bullock), on Amodei’s Part 2
+      Date: Nov 30 – Dec 1, 2026
+      Ask: >-
+        Yoon: the 60–90-day and 14-day waits are “too fast.” Bullock: “Let’s write the strong federal
+        bill that Dario’s essay describes,” and Anthropic to say whether it supports it
+      Src: '[S]'
+    last_checked: '2026-12-06'
+  - id: proposals-protest-outside-anthropic-san-francisco-after-it
+    cells:
+      Group: Protest outside Anthropic, San Francisco (after its IPO)
+      Date: Nov 19, 2026
+      Ask: >-
+        Ban RSI; slow development; strict regulation (“ASI is not a race, build it at a human pace”)
+      Src: '[S]'
+    last_checked: '2026-12-06'
+  - id: proposals-connor-williams-effective-altruism-is-too-tied-t
+    cells:
+      Group: >-
+        Connor Williams, “Effective Altruism is Too Tied to the AI Industry to Stop It,” AI Frontiers
+      Date: Nov 19, 2026
+      Ask: >-
+        “A permanent, international ban on artificial superintelligence, recursive self-improvement” and
+        near precursors, enforced by law
+      Src: '[P]'
+    last_checked: '2026-12-06'
+  - id: proposals-fli-and-signatories-pinker-bregman-babuschkin-wo
+    cells:
+      Group: >-
+        FLI and signatories (Pinker, Bregman, Babuschkin, Wolf, Tegmark, Aguirre), statement condemning
+        Anthropic’s “race to recursive self-improvement”
+      Date: Nov 18, 2026
+      Ask: >-
+        “Curb Anthropic’s political influence.” Aguirre: Anthropic should “immediately stop the drive
+        for RSI and push for binding legislation” covering competitors
+      Src: '[P]'
+    last_checked: '2026-12-06'
+  - id: proposals-pour-demain-the-future-society-cesia-and-meps-op
+    cells:
+      Group: >-
+        Pour Demain, The Future Society, CeSIA and MEPs, open letter to the European Council
+      Date: Nov 12, 2026
+      Ask: AI Act enforcement and verification capacity
+      Src: '[P]'
+    last_checked: '2026-12-06'
+  - id: proposals-pauseai-brussels-london-washington-dc-rally-apr
+    cells:
+      Group: >-
+        PauseAI (Brussels, London; Washington DC rally Apr 13; London march to Downing Street Nov 21)
+      Date: Feb–Nov 2026
+      Ask: Treaty for a global pause; international body over all frontier training
+      Src: '[S]'
+    last_checked: '2026-12-06'
+  - id: proposals-controlai-70-uk-mps-and-peers
+    cells:
+      Group: ControlAI; 70+ UK MPs and peers
+      Date: Sept 2026
+      Ask: Statutory ban on superintelligence; UK to lead an international prohibition
+      Src: '[S]'
+    last_checked: '2026-12-06'
+  - id: proposals-fli-brakel-sept-28-2026
+    cells:
+      Group: FLI (Brakel)
+      Date: Sept 28, 2026
+      Ask: >-
+        Limit recursive self-improvement now; fund hardware verification for a US–China deal; binding
+        independent oversight; no liability shield
+      Src: '[P]'
+    last_checked: '2026-12-06'
+  - id: proposals-fli-aguirre-on-guterres-s-responsible-pacing-cal
+    cells:
+      Group: FLI (Aguirre), on Guterres's “responsible pacing” call
+      Date: Sept 24, 2026
+      Ask: >-
+        Licensing before development and release; liability; halt the most hazardous capabilities, esp.
+        self-improving systems
+      Src: '[P]'
+    last_checked: '2026-12-06'
+  - id: proposals-miri-sept-23-2026
+    cells:
+      Group: MIRI
+      Date: Sept 23, 2026
+      Ask: >-
+        Endorses the Sanders–Casar ASI ban; adds mandatory chip tracking and compute thresholds updated
+        more than yearly
+      Src: '[P]'
+    last_checked: '2026-12-06'
+  - id: proposals-ari-brad-carson-fortune
+    cells:
+      Group: ARI (Brad Carson), Fortune
+      Date: Sept 17, 2026
+      Ask: >-
+        Mandatory incident reporting incl. internal training; independent audits with government examiners
+      Src: '[P]'
+    last_checked: '2026-12-06'
+  - id: proposals-stop-the-ai-race-marches-san-francisco-20-cities
+    cells:
+      Group: “Stop the AI Race” marches (San Francisco; ~20 cities on Nov 14)
+      Date: Mar 21 – Nov 14, 2026
+      Ask: >-
+        Each CEO pauses if every other major lab verifiably does Nov 14: Trump–Xi treaty at APEC on the
+        MIRI TGT model (FLOP thresholds, chip tracking)
+      Src: '[S]'
+    last_checked: '2026-12-06'
+  - id: proposals-pacing-the-frontier-open-letter
+    cells:
+      Group: Pacing the Frontier open letter
+      Date: Jul 28, 2026
+      Ask: >-
+        US to support an international effort to build tools to “deliberately pace the frontier of automated
+        AI development”; 1,386 lab-employee signatories; no pause asked
+      Src: ★
+    last_checked: '2026-12-06'
+  - id: proposals-pope-leo-xiv-magnifica-humanitas
+    cells:
+      Group: Pope Leo XIV, Magnifica Humanitas
+      Date: May 15, 2026
+      Ask: “Fair rules and effective safeguards”; slowdown language unconfirmed
+      Src: '[P] partial'
+    last_checked: '2026-12-06'
+  - id: proposals-pro-human-ai-declaration-fli-coalition-afl-cio-t
+    cells:
+      Group: Pro-Human AI Declaration (FLI coalition, AFL-CIO Tech Institute)
+      Date: Mar 4, 2026
+      Ask: “Keeping humans in charge”
+      Src: '[S]'
+    last_checked: '2026-12-06'

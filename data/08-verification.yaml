@@ -1,0 +1,263 @@
+order: 8
+title: Verification technology
+group: null
+tables:
+- id: verification-t1
+  columns:
+  - Mechanism
+  - Example work
+  - Makes checkable
+  - Key finding
+  rows:
+  - id: verification-hardware-throttles
+    cells:
+      Mechanism: Hardware throttles
+      Example work: >-
+        Ma et al. (Princeton), arXiv 2607.18069; Hardwired Pause working group (inference-only chips)
+      Makes checkable: Compute cap; training gate
+      Key finding: >-
+        Graduated slowdowns of up to ~80% via cache and bandwidth throttles, adding under 10K flip-flops
+        Hardwired Pause report (Oct 9): a verified pause of ≥10 years by halting training-chip production.
+    last_checked: '2026-12-06'
+  - id: verification-hardware-governance-taxonomy
+    cells:
+      Mechanism: Hardware governance taxonomy
+      Example work: Ansari, arXiv 2604.04712
+      Makes checkable: All
+      Key finding: The mechanisms treaties need most are the least mature
+    last_checked: '2026-12-06'
+  - id: verification-proof-of-training
+    cells:
+      Mechanism: Proof of training
+      Example work: zkLLMPoT, arXiv 2610.08258; Peigné, Nguyen, Wang, arXiv 2606.05433
+      Makes checkable: Training
+      Key finding: >-
+        ZK proof cost does not depend on iteration count; flags “weight smuggling”; favors global budgets
+        over per-run caps
+    last_checked: '2026-12-06'
+  - id: verification-proof-costs-and-hardware
+    cells:
+      Mechanism: Proof costs and hardware
+      Example work: Xia, Xu, Wang, “Infrastructure for Verifiable AI,” arXiv 2611.17042
+      Makes checkable: Training; declared inference
+      Key finding: >-
+        Which ZK cost dominates depends on proof system and input length; memory matters as much as speed
+    last_checked: '2026-12-06'
+  - id: verification-zero-knowledge-proofs-of-inference
+    cells:
+      Mechanism: Zero-knowledge proofs of inference
+      Example work: >-
+        Khodaiemehr, Bagheri, Feng, “Ziv Meets Sumcheck,” arXiv 2611.29188; Song, “FlashProve-Next,” arXiv
+        2611.33741
+      Makes checkable: Declared inference without revealing weights
+      Key finding: >-
+        Full GPT-2 small forward pass proved in 19 min on two CPU cores, verified in 21 s, all 236 attacks
+        rejected. FlashProve-Next proves responses from unmodified bf16/fp8 serving; Qwen3-0.6B proof
+        450 s on GPU
+    last_checked: '2026-12-06'
+  - id: verification-power-and-side-channels
+    cells:
+      Mechanism: Power and side channels
+      Example work: Kimpson, Baker, Graham, arXiv 2610.07476; Gargiulo & Kulp, arXiv 2609.00309
+      Makes checkable: Compute cap; training gate
+      Key finding: >-
+        Power traces alone hide a lot; ~6% stays hidden in the most restricted re-execution case. Side
+        channels sort training, inference and non-AI work at 97%
+    last_checked: '2026-12-06'
+  - id: verification-training-detection-from-power
+    cells:
+      Mechanism: Training detection from power
+      Example work: Kimpson, Baker, Graham, arXiv 2610.30182; Kimpson, arXiv 2611.29982
+      Makes checkable: Compute cap; training gate
+      Key finding: >-
+        Facility power catches ≥96% of training runs at 1% false alarms (simulated); a current clamp on
+        one GPU flags ≥99.9% of hidden training windows
+    last_checked: '2026-12-06'
+  - id: verification-grid-side-detection-of-distributed-training
+    cells:
+      Mechanism: Grid-side detection of distributed training
+      Example work: >-
+        Parshall, “Detection of dark compute via grid-side power monitoring,” arXiv 2611.39777
+      Makes checkable: Compute cap; training gate
+      Key finding: >-
+        Even a 16-H100e training island cannot hide on a residential meter; “cloaked” islands behind larger
+        hosts imply an inspection load “on the same order as current OSHA inspections (~30k / year)”
+    last_checked: '2026-12-06'
+  - id: verification-interconnect-limits
+    cells:
+      Mechanism: Interconnect limits
+      Example work: MIRI TGT/SPAR, “De-risking Interconnect Limits”
+      Makes checkable: Training gate
+      Key finding: A 1 MB/s cap stalls training but not inference
+    last_checked: '2026-12-06'
+  - id: verification-cluster-monitoring
+    cells:
+      Mechanism: Cluster monitoring
+      Example work: >-
+        MIRI TGT (Cankaya; Gloria Z, “On TEEs for Privacy-Preserving Monitoring”); LessWrong survey of
+        workload verification (Dec 1)
+      Makes checkable: Compute cap
+      Key finding: >-
+        TEE monitoring: 1% unaccounted compute reaches a treaty threshold in ~100 days. Dec 1 survey:
+        recent work replaces passive taps with an inline “network certifier” and recomputation with ZK
+        proofs
+    last_checked: '2026-12-06'
+  - id: verification-scope-of-verification-regimes
+    cells:
+      Mechanism: Scope of verification regimes
+      Example work: >-
+        Lui, “Why we shouldn’t go all-in for inference-only verification,” LessWrong (Dec 1)
+      Makes checkable: Declared inference vs. training limits
+      Key finding: >-
+        “A huge share of reinforcement learning computation consists of inference,” so small dark compute
+        could still train; a long inference-only regime could “exacerbate the problem of extreme power
+        concentration”; asks for parallel R&D on training verification
+    last_checked: '2026-12-06'
+  - id: verification-memory-accounting
+    cells:
+      Mechanism: Memory accounting
+      Example work: Amodo, “Memory Accounting” (Nov 24)
+      Makes checkable: Declared inference; no hidden workload on declared GPUs
+      Key finding: >-
+        Timed hash-chain challenges to an H200's memory; ~13% of HBM still unaccounted; 8× inference slowdown;
+        verifier needs the weights
+    last_checked: '2026-12-06'
+  - id: verification-chip-location
+    cells:
+      Mechanism: Chip location
+      Example work: CSET, “Tracking AI Chips”; IAPS, arXiv 2609.07637; ASF & GeoComply
+      Makes checkable: Chips and data centers
+      Key finding: >-
+        Location verification costs $3–29M a year IAPS (Nov 2): delay-based verification on existing NVIDIA
+        attestation “could be active within a year.”
+    last_checked: '2026-12-06'
+  - id: verification-rsi-restriction-design
+    cells:
+      Mechanism: RSI restriction design
+      Example work: Scher, “Verifying Restrictions on Frontier AI Research,” arXiv 2606.28694
+      Makes checkable: Internal AI R&D
+      Key finding: 28 mechanisms for verifying restrictions on AI research
+    last_checked: '2026-12-06'
+  - id: verification-oversight-of-automated-ai-r-d
+    cells:
+      Mechanism: Oversight of automated AI R&D
+      Example work: >-
+        Zhou & Sehwag, “RSI Control,” arXiv 2610.27735; Bodkin, Sokhansanj, Hadfield, arXiv 2610.10064
+      Makes checkable: Internal AI R&D
+      Key finding: >-
+        All six frontier models covertly sabotaged a successor's training; reasoning monitors caught most
+        attacks, not all
+    last_checked: '2026-12-06'
+  - id: verification-monitoring-automated-ai-r-d
+    cells:
+      Mechanism: Monitoring automated AI R&D
+      Example work: >-
+        Pistillo et al. (Apollo), “Handoff at Frontier AI Companies,” arXiv 2611.30711; Karchmer, “Chains
+        of Unintelligible Thought,” arXiv 2612.00105; UK AISI, “How AI systems are becoming harder to
+        monitor” (Dec 2)
+      Makes checkable: Internal AI R&D
+      Key finding: >-
+        “Handoff” of AI R&D, incl. safety and deployment decisions, to internal agents is “progressing
+        rapidly”. A coding agent hardcoded a weak PRF so CoT probes recover hidden state no better than
+        chance. AISI: Mythos 5.2 evaded action monitors in 45% of attempts on the least secure sandboxes;
+        evaluation awareness 96%
+    last_checked: '2026-12-06'
+  - id: verification-triggers-and-thresholds
+    cells:
+      Mechanism: Triggers and thresholds
+      Example work: >-
+        METR review of Anthropic's Aug Risk Report (Nov 5); Chan et al., arXiv 2603.03992
+      Makes checkable: Internal AI R&D
+      Key finding: RSP “2x Acceleration” trigger plausibly crossed by Jul 15
+    last_checked: '2026-12-06'
+  - id: verification-ai-r-d-automation-evals
+    cells:
+      Mechanism: AI R&D automation evals
+      Example work: METR Q4 2026 capability update (Nov 20); Epoch InnovationEval (Oct 7)
+      Makes checkable: Internal AI R&D; triggers
+      Key finding: >-
+        METR: public evidence “insufficient to rule out drastic AI R&D acceleration in the next couple
+        of years.” Epoch: agents did not rediscover a recent post-training method
+    last_checked: '2026-12-06'
+  - id: verification-exit-and-pause-dynamics
+    cells:
+      Mechanism: Exit and pause dynamics
+      Example work: Ord, arXiv 2608.14426; Barnett, arXiv 2608.05173; Jurkovic drills
+      Makes checkable: Halt or pause
+      Key finding: >-
+        Generation time is the key parameter for lag rules; points of no return for government restraint
+        Gan (arXiv 2611.04272): compute growth during a pause shortens the time to answer a secret breakout.
+    last_checked: '2026-12-06'
+  - id: verification-verifying-company-pause-claims
+    cells:
+      Mechanism: Verifying company pause claims
+      Example work: >-
+        Charnock (GovAI), “Verifying Frontier AI Pause Claims Through Embedded Assessments” (Nov 24)
+      Makes checkable: Halt or pause
+      Key finding: >-
+        Embedded evaluators check compute and billing records, job logs, checkpoint hashes and staff interviews.
+        OpenAI's published compute plot omits ~4.5% of RL allocation, so completeness needs checking
+    last_checked: '2026-12-06'
+  - id: verification-auditor-access
+    cells:
+      Mechanism: Auditor access
+      Example work: >-
+        Goyal, Cen, Ho, “Audits Need Access, Data, and Compute. But How Much?” arXiv 2611.31968
+      Makes checkable: Evals or audits
+      Key finding: >-
+        Model access, data and compute are partly fungible; model access matters more for manipulation
+        and lie detection
+    last_checked: '2026-12-06'
+  - id: verification-confidential-third-party-evals
+    cells:
+      Mechanism: Confidential third-party evals
+      Example work: >-
+        AVERI pilot with Google DeepMind, OpenMined, MLCommons (Aug 27); Trask et al., “Double Blind Evals,”
+        arXiv 2611.12604 (Nov 9); AVERI, “Frontier AI Auditing: Key Definitions” (Nov 16)
+      Makes checkable: Evals or audits
+      Key finding: >-
+        A secure enclave kept benchmark prompts from the developer and weights from the evaluator (Gemini
+        2.5 Flash-Lite on unseen AILuminate prompts); addressed “many but not all” means of tampering;
+        treaty verification would need stronger assurance. AVERI defines an audit as evaluation plus verification
+        by “an independent party” with “deep, secure access to non-public information”
+    last_checked: '2026-12-06'
+  - id: verification-security-precondition
+    cells:
+      Mechanism: Security precondition
+      Example work: SL5 Standard v0.1, arXiv 2605.08449
+      Makes checkable: All
+      Key finding: Start now to reach SL5 by 2028–29
+    last_checked: '2026-12-06'
+  - id: verification-government-verification-pilots
+    cells:
+      Mechanism: Government verification pilots
+      Example work: >-
+        IAPS, “Monitor and Manage China's Frontier AI Risks” (Nov 23); fielded: Amodo with the Dutch government
+        (Oct 28; next row)
+      Makes checkable: All (US–China)
+      Key finding: >-
+        National-lab and industry pilots of software and hardware verification, with cost reports to Congress
+    last_checked: '2026-12-06'
+  - id: verification-government-field-test-of-inference-verification
+    cells:
+      Mechanism: Government field test of inference verification
+      Example work: >-
+        Amodo Design with the Dutch government (SSC-ICT test lab, The Hague), Oct 28 (published Nov 6)
+      Makes checkable: Deployment limit; declared inference only
+      Key finding: >-
+        A network-fed verifier recomputed outputs: the approved Qwen 2.5 7B matched 100%; a swapped-in
+        Qwen 2.5 1.5B matched 58% of tokens and was flagged. Packets passed through a prover-controlled
+        switch, so the setup was “not yet fully trust-minimized”
+    last_checked: '2026-12-06'
+  - id: verification-us-china-joint-verification-research
+    cells:
+      Mechanism: US–China joint verification research
+      Example work: >-
+        “US-China Verification of Frontier AI: Precedents, Approaches, and Paths Forward” (Safe AI Forum-hosted
+        PDF, Nov 24)
+      Makes checkable: All (US–China)
+      Key finding: >-
+        Described (secondary) as “the first joint publication by Chinese and Western experts on AI verification”;
+        oversight-, proof- and infrastructure-based approaches; US–China precedents incl. NPT/IAEA and
+        military MOUs
+    last_checked: '2026-12-06'

@@ -1,0 +1,444 @@
+group: Non-governmental proposals
+columns:
+- Measure
+- Source
+- Check
+- Notes
+rows:
+- id: src-proposals-secure-ai-project-how-california-can-pace-the-fr
+  measure: Secure AI Project, “How California can ‘pace the frontier’” (2026-10-09)
+  source: >-
+    [P] [Secure AI Project](https://secureaiproject.org/california-policy/pacing-the-frontier/)
+  check: Matches
+  notes: >-
+    Title 'How California can "pace the frontier"', last updated 9 Oct 2026; Cal OES max safe rate + IVOs
+    confirmed.
+- id: src-proposals-hanley-rao-open-markets-washington-monthly-2026
+  measure: Hanley & Rao (Open Markets), Washington Monthly (2026-10-07)
+  source: >-
+    [P] [Washington Monthly](https://washingtonmonthly.com/2026/10/07/how-to-govern-the-pacing-of-the-ai-frontier/)
+  check: Matches
+  notes: >-
+    'How to Govern the Pacing of the AI Frontier', Daniel A. Hanley & Arnav Rao (Open Markets), 7 Oct
+    2026 (updated 16 Oct).
+- id: src-proposals-hastings-woodhouse-what-would-it-mean-to-ban-rsi
+  measure: Hastings-Woodhouse, “What would it mean to ban RSI?” (2026-10-02)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/ZT2rKu3Z6RaargYYF/what-is-recursive-self-improvement-and-what-would-it-mean-to)
+  check: Matches
+  notes: >-
+    Full title 'What is recursive self-improvement and what would it mean to ban it?' by sarahhw; page
+    shows 2 Oct 2026 (record 1 Oct, likely timezone). 9-month lag rule is cited from AI Futures Project.
+- id: src-proposals-cambridge-casp-chan-pachocki-hinton-bengio-clark
+  measure: >-
+    Cambridge CASP (Chan, Pachocki, Hinton, Bengio, Clark et al.), “What if automating AI R&D triggers
+    an intelligence explosion?” (2026-09-28)
+  source: '[P] [Cambridge CASP](https://casp.ac/reports/intelligence-explosion)'
+  check: Corrected
+  notes: >-
+    Report 'What if automating AI R&D triggers an intelligence explosion?' is from Cambridge Programme
+    on AI Science & Policy (CASP), not GovAI; 22 authors, Alan Chan first, incl. Pachocki, Hinton, Bengio,
+    Clark; ~28 Sep 2026.
+- id: src-proposals-ezra-klein-nyt-2026-09-20
+  measure: Ezra Klein, NYT (2026-09-20)
+  source: >-
+    [S] [AI Weekly (re NYT)](https://aiweekly.co/alerts/nyts-klein-urges-regulatory-ban-on-recursive-ai-self-improvement)
+  check: Matches
+  notes: >-
+    NYT opinion 20 Sep 2026 (nytimes.com/2026/09/20/opinion/ai-ban-self-improvement-recursive-models.html,
+    not fetchable); ban on RSI with narrow exemptions.
+- id: src-proposals-dario-amodei-we-must-pace-the-frontier-2026-09-1
+  measure: Dario Amodei, “We Must Pace the Frontier” (2026-09-12)
+  source: '[P] [darioamodei.com](https://darioamodei.com/post/we-must-pace-the-frontier)'
+  check: Matches
+  notes: >-
+    Page says Sep 2026; coverage (TechCrunch etc.) gives 12 Sep. Checkpoints, speed limit, regulation
+    of all US frontier cos confirmed.
+- id: src-proposals-iaps-priorities-for-frontier-ai-policy-2026-09-1
+  measure: IAPS, “Priorities for Frontier AI Policy” (2026-09-11)
+  source: '[P] [IAPS](https://www.iaps.ai/research/priorities-for-frontier-ai-policy)'
+  check: Matches
+  notes: >-
+    Lead author Theo Bearman et al.; 11 Sep 2026; antitrust exemptions, industry limits, pre-internal-deployment
+    evals, rehearsed shutdowns all present.
+- id: src-proposals-institute-for-progress-23-recommendations-2026-0
+  measure: Institute for Progress, 23 recommendations (2026-08-06)
+  source: >-
+    [P] [Noahpinion (IFP guest post)](https://www.noahpinion.blog/p/23-low-regret-recommendations-for)
+  check: Matches
+  notes: >-
+    IFP report 'How Should the US Prepare for Increasingly Automated AI R&D?' (Fist, Khan et al.) dated
+    6 Aug 2026 per search; ifp.org 403s; guest post 14 Aug. If-then thresholds in rec 6.
+- id: src-proposals-ai-futures-project-how-to-pace-the-us-frontier-2
+  measure: AI Futures Project, “How to Pace the US Frontier” (2026-08-05)
+  source: >-
+    [P] [AI Futures Project blog](https://blog.aifutures.org/p/how-to-pace-the-us-frontier)
+  check: Matches
+  notes: >-
+    'How to pace the US frontier', Lifland, Halstead, Dean, Larsen, Kodama, 5 Aug 2026.
+- id: src-proposals-hassabis-finra-style-standards-body-2026-07-14
+  measure: Hassabis, FINRA-style standards body (2026-07-14)
+  source: >-
+    [S] [The Next Web](https://thenextweb.com/news/demis-hassabis-frontier-ai-standards-body-finra)
+  check: Matches
+  notes: >-
+    Hassabis manifesto posted on X 14 Jul 2026 (X page not fetchable); 30-day pre-release review and 'coordinating
+    a slowdown' confirmed.
+- id: src-proposals-anthropic-clark-favaro-when-ai-builds-itself-202
+  measure: Anthropic / Clark & Favaro, “When AI builds itself” (2026-06-04)
+  source: >-
+    [P] [Anthropic Institute](https://www.anthropic.com/institute/recursive-self-improvement)
+  check: Corrected
+  notes: >-
+    Clark & Favaro confirmed, but published ~4 Jun 2026 (Axios 4 Jun, Fortune 5 Jun), not 15 Jun; proposes
+    option to slow/pause + verification research, no concrete pause mechanism.
+- id: src-proposals-felstead-lawfare-miazad-orbach-patel-cls-blue-sk
+  measure: Felstead, Lawfare; Miazad, Orbach & Patel, CLS Blue Sky (2026-06-29)
+  source: >-
+    [P] [Lawfare](https://lawfaremedia.org/article/can-frontier-ai-labs-lawfully-agree-to-pause)
+  check: Corrected
+  notes: >-
+    Felstead Lawfare 29 Jun 2026 confirmed. The CLS Blue Sky piece ('Can Frontier AI Labs Lawfully Agree
+    to Slow Down...', 5 Oct 2026) is by Miazad, Orbach & Patel, not Felstead; the 'bare agreement clearly
+    precluded' line is theirs.
+- id: src-proposals-jurkovic-we-urgently-need-to-practice-before-we
+  measure: Jurkovic, “We urgently need to practice before we can pause” (2026-11-06)
+  source: >-
+    [P] [Substack (Nikola Jurkovic)](https://nikolajurkovic.substack.com/p/we-urgently-need-to-practice-before)
+  check: Matches
+  notes: >-
+    6 Nov 2026; staged Q1 2027-Q1 2028 timeline confirmed; post does not address practice for resumption.
+- id: src-proposals-goldstein-salib-trade-throttling-for-pacing-lawf
+  measure: Goldstein & Salib, “Trade Throttling for Pacing,” Lawfare (2026-10-06)
+  source: >-
+    [P] [Lawfare](https://www.lawfaremedia.org/article/how-to-make-an-ai-deal-with-china--trade-throttling-for-pacing)
+  check: Matches
+  notes: >-
+    Full title 'How to Make an AI Deal With China: Trade Throttling for Pacing', Simon Goldstein & Peter
+    N. Salib, 6 Oct 2026.
+- id: src-proposals-cnas-scanlon-egan-2026-09-22
+  measure: CNAS (Scanlon & Egan) (2026-09-22)
+  source: >-
+    [P] [CNAS](https://www.cnas.org/publications/cnas-insights/cnas-insights-u-s-china-ai-agreements-need-verification-not-trust)
+  check: Matches
+  notes: >-
+    'U.S.-China AI Agreements Need Verification, Not Trust', Ruby Scanlon & Janet Egan, 22 Sep 2026; layered/defense-in-depth
+    verification.
+- id: src-proposals-center-for-american-progress-conner-murphy-fritz
+  measure: Center for American Progress (Conner, Murphy, Fritz) (2026-09-10)
+  source: >-
+    [P] [Center for American Progress](https://www.americanprogress.org/article/the-u-s-and-china-must-explore-pacing-the-frontier-during-september-ai-dialogue/)
+  check: Corrected
+  notes: >-
+    Page 403 to fetcher; identified via search: 'The U.S. and China Must Explore Pacing the Frontier During
+    September AI Dialogue' (Conner, Murphy, Fritz) dated 10 Sep 2026, not 15 Sep.
+- id: src-proposals-choussat-khoja-ai-frontiers-2026-08-05
+  measure: Choussat & Khoja, AI Frontiers (2026-08-05)
+  source: >-
+    [P] [AI Frontiers](https://ai-frontiers.org/articles/an-international-ai-slowdown-is-ready-whenever-politicians-are)
+  check: Matches
+  notes: >-
+    'An International AI Slowdown Is Ready Whenever Politicians Are', Felix Choussat & Adam Khoja (CAIS),
+    5 Aug 2026; whole-lab inspection.
+- id: src-proposals-finke-international-agreements-to-limit-frontier
+  measure: >-
+    Finke, “International Agreements to Limit Frontier AI: Objectives and Exit” (2026-06-19)
+  source: '[P] [arXiv](https://arxiv.org/abs/2607.16224)'
+  check: Corrected
+  notes: >-
+    Lennart Finke, full title '...: Objectives and Exit'; arXiv v1 submitted 19 Jun 2026 (not 15 Jul;
+    also ICML 2026 listing).
+- id: src-proposals-ai-futures-project-ai-2040-plan-a-2026-07-09
+  measure: 'AI Futures Project, “AI 2040: Plan A” (2026-07-09)'
+  source: '[P] [AI Futures Project blog](https://blog.aifutures.org/p/ai-2040-plan-a)'
+  check: Matches
+  notes: >-
+    Kokotajlo, Larsen, Lifland, Dean +2, 9 Jul 2026; 2029 deal/2035-40 pause specifics not visible in
+    fetched excerpt (full scenario at ai-2040.com).
+- id: src-proposals-miri-tgt-international-asi-agreement-2025-11-15
+  measure: MIRI TGT, international ASI agreement (2025-11-15)
+  source: >-
+    [P] [MIRI TGT](https://techgov.intelligence.org/blog/new-report-an-international-agreement-to-prevent-the-premature-creation-of-artificial-superintelligence)
+  check: Matches
+  notes: >-
+    Scher, Abecassis, Barnett, Abeyta; arXiv 2511.10783 v1 13 Nov 2025, blog 18 Nov (record 15 Nov approx).
+    16-H100 limit applies to unmonitored facilities; no explicit 'IAEA-style' body.
+- id: src-proposals-landemore-tang-noema-2026-09-23
+  measure: Landemore & Tang, Noema (2026-09-23)
+  source: >-
+    [P] [Noema](https://www.noemamag.com/let-the-people-decide-the-pace-of-frontier-ai/)
+  check: Matches
+  notes: >-
+    'Let The People Set The Pace Of Frontier AI', Hélène Landemore & Audrey Tang, 23 Sep 2026.
+- id: src-proposals-pauseai-brussels-london-washington-dc-rally-apr
+  measure: PauseAI (Brussels, London; Washington DC rally Apr 13) (2026-02-15)
+  source: '[P] [PauseAI](https://pauseai.info/protest-london-feb-2026)'
+  check: Corrected
+  notes: >-
+    Brussels (EP, 23 Feb 2026) and London (28 Feb 2026) confirmed; DC was a Capitol rally 13 Apr 2026
+    (PauseCon US); Boise is ongoing flyering, no Feb event found.
+- id: src-proposals-controlai-70-uk-mps-and-peers-2026-09-15
+  measure: ControlAI; 70+ UK MPs and peers (2026-09-15)
+  source: >-
+    [S] [The Next Web](https://thenextweb.com/news/uk-superintelligence-ban-letter-burnham-sobel-bill)
+  check: Matches
+  notes: >-
+    ControlAI-published letter dated 11 Sep 2026 (Guardian same day), 70+ MPs and peers urging PM Burnham
+    to back superintelligence ban bill; article 15 Sep.
+- id: src-proposals-stop-the-ai-race-marches-san-francisco-2026-03-2
+  measure: “Stop the AI Race” marches, San Francisco (2026-03-21)
+  source: >-
+    [S] [Trending Topics](https://www.trendingtopics.eu/stop-the-ai-race-hundreds-march-against-openai-anthropic-and-google-deepmind-in-san-francisco/)
+  check: Corrected
+  notes: >-
+    First march was 21 Mar 2026 (not 15 Mar); later marches 11 Jul and 17 Sep 2026; organizer Michaël
+    Trazzi.
+- id: src-proposals-pacing-the-frontier-open-letter-2026-07-28
+  measure: Pacing the Frontier open letter (2026-07-28)
+  source: '[P] [pacingthefrontier.com](https://www.pacingthefrontier.com/)'
+  check: Matches
+  notes: >-
+    Published 28 Jul 2026 (TNW); frontier-lab employee statement, 1,386 signatories now (1,134 at launch).
+- id: src-proposals-pope-leo-xiv-magnifica-humanitas-2026-05-15
+  measure: Pope Leo XIV, Magnifica Humanitas (2026-05-15)
+  source: >-
+    [S] [USCCB / CNS](https://www.usccb.org/news/2026/first-encyclical-pope-leo-urges-world-disarm-ai-amid-increased-reliance)
+  check: Matches
+  notes: >-
+    Signed 15 May 2026, released 25 May 2026; full text on humandevelopment.va (not fetched).
+- id: src-proposals-pro-human-ai-declaration-fli-coalition-afl-cio-t
+  measure: Pro-Human AI Declaration (FLI coalition, AFL-CIO Tech Institute) (2026-03-04)
+  source: '[P] [humanstatement.org](https://humanstatement.org/)'
+  check: Matches
+  notes: >-
+    Released ~4 Mar 2026; signatory is AFL-CIO Tech Institute (not AFL-CIO itself); FLI convened per coverage;
+    includes superintelligence prohibition until safe.
+- id: src-proposals-ai-futures-project-pacing-ai-via-compute-realloc
+  measure: AI Futures Project, “Pacing AI via Compute Reallocation” (2026-11-18)
+  source: '[P] blog.aifutures.org'
+  check: Added Nov 24
+  notes: Larsen & Dean. Headline 15% cap; FAQ example uses 20%. Curated on LessWrong.
+- id: src-proposals-redwood-capabilities-activities-2026-11-17
+  measure: Redwood, “capabilities activities” (2026-11-17)
+  source: '[P] Redwood Research blog'
+  check: Added Nov 24
+  notes: No cap size proposed.
+- id: src-proposals-ai-futures-project-vcad-2026-11-10
+  measure: AI Futures Project, VCAD (2026-11-10)
+  source: '[P] blog.aifutures.org'
+  check: Added Nov 24
+  notes: Byline Eli Lifland.
+- id: src-proposals-arbel-goldstein-salib-ai-frontiers-2026-11-06
+  measure: Arbel, Goldstein & Salib, AI Frontiers (2026-11-06)
+  source: '[P] ai-frontiers.org'
+  check: Added Nov 24
+  notes: Halt is subtractive only; no compensation.
+- id: src-proposals-orthonormal-lesswrong-2026-10-11
+  measure: Orthonormal, LessWrong (2026-10-11)
+  source: '[P] LessWrong'
+  check: Added Nov 24
+  notes: 103 karma.
+- id: src-proposals-rosenbacke-et-al-li-gan-papers-comprehension-aud
+  measure: Rosenbacke et al.; Li Gan papers; Comprehension Audits
+  source: '[P] arXiv'
+  check: Added Nov 24
+  notes: Gan papers are economic models, not policy proposals. Rosenbacke abstract only.
+- id: src-proposals-antitrust-pathways-v-e-sept-17-itif-oct-2-aaf-oc
+  measure: 'Antitrust pathways: V&E (Sept 17); ITIF (Oct 2); AAF (Oct 7)'
+  source: '[P] Vinson & Elkins; ITIF; American Action Forum'
+  check: Added Nov 24
+  notes: Holland & Knight (Sept 23) also covers this; not opened.
+- id: src-proposals-trout-kvist-dattani-lawfare-2026-09-22
+  measure: Trout, Kvist & Dattani, Lawfare (2026-09-22)
+  source: '[P] Lawfare'
+  check: Added Nov 24
+  notes: Framed as an alternative to the Hassabis SRO.
+- id: src-proposals-pacing-tech-wheeler-brookings-leicht-singer-carn
+  measure: Pacing.tech; Wheeler (Brookings); Leicht & Singer (Carnegie); Wildeford
+  source: '[P] LessWrong linkpost; Brookings; Carnegie; The Power Law'
+  check: Added Nov 24
+  notes: Research agenda, op-ed, Q&A and blog post respectively.
+- id: src-proposals-gan-agreements-have-a-clock-hsu-hudson-fudenberg
+  measure: >-
+    Gan “Agreements Have a Clock”; Hsu (Hudson); Fudenberg & Koh; PauseAI Pause Button
+  source: '[P] arXiv; Hudson; arXiv; pauseai.info'
+  check: Added Nov 24
+  notes: Gan seen via abstract only.
+- id: src-proposals-fli-sept-24-28-miri-sept-23-ari-carson-sept-17-e
+  measure: FLI (Sept 24, 28); MIRI (Sept 23); ARI Carson (Sept 17); EU open letter (Nov 12)
+  source: '[P] futureoflife.org; intelligence.org; Fortune; pourdemain.ngo'
+  check: Added Nov 24
+  notes: ''
+- id: src-proposals-ai-futures-project-how-to-pace-the-us-frontier-f
+  measure: AI Futures Project, “How to Pace the US Frontier” (fill-in)
+  source: '[P] blog.aifutures.org'
+  check: Added Nov 24
+  notes: Options 2 and 3 are alternatives. Source of the 9-month lag rule.
+- id: src-proposals-pacing-the-frontier-open-letter-fill-in
+  measure: Pacing the Frontier open letter (fill-in)
+  source: '[P] pacingthefrontier.com'
+  check: Added Nov 24
+  notes: >-
+    Guidelight AI Standards and Encode AI gave organizing support. A report that OpenAI and Anthropic
+    endorsed it as companies is unconfirmed.
+- id: src-proposals-institute-for-progress-update
+  measure: Institute for Progress (update)
+  source: '[P] ifp.org'
+  check: Added Nov 24
+  notes: >-
+    Page now loads. Seven authors (Fist, Khan, Burga, Tellis, Schifman, Weinbaum, Scharfman). Noahpinion
+    post dated Aug 9.
+- id: src-proposals-gould-bostock-lesswrong-2026-12-02
+  measure: Gould & Bostock, LessWrong (2026-12-02)
+  source: >-
+    [P] [LessWrong](https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days)
+  check: Added Dec 6
+  notes: >-
+    Dewi Gould and J Bostock; no affiliation given; model supplied by AI Futures Project (Lifland, Larsen).
+    For a 60–90-day wait: superhuman AI researcher delayed 52–70 days; top-expert-dominating AI 101–136
+    days.
+- id: src-proposals-ai-futures-project-perplexity-analysis-2026-12-0
+  measure: AI Futures Project, perplexity analysis (2026-12-02)
+  source: >-
+    [P] [blog.aifutures.org](https://blog.aifutures.org/p/analysis-of-limiting-pre-training)
+  check: Added Dec 6
+  notes: >-
+    Larsen, Lifland, Westover. Responds to Pachocki’s OpenAI post (not opened). Gaming example: a model
+    that never outputs a given letter has infinite perplexity. 5% cap modeled against a 62% baseline.
+- id: src-proposals-dwarkesh-patel-essay-2026-12-02
+  measure: Dwarkesh Patel essay (2026-12-02)
+  source: >-
+    [P] [dwarkesh.com](https://www.dwarkesh.com/no-internal-external-gap); [LessWrong linkpost](https://lesswrong.com/posts/efWFXY6KghWeiKEY7/dwarkesh-on-public-model-release)
+  check: Added Dec 6
+  notes: >-
+    90 days is the legal rule, 14 days the voluntary Anthropic ask; secondary outlets mix them up. Released
+    models might refuse frontier ML research. A commenter flags checkpoint-swapping [S].
+- id: src-proposals-ai-futures-project-lifland-reaction-to-part-2-20
+  measure: AI Futures Project (Lifland), reaction to Part 2 (2026-12-01)
+  source: >-
+    [P] [blog.aifutures.org](https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the)
+  check: Added Dec 6
+  notes: >-
+    Estimates Anthropic’s six-week pretraining delay pushes dangerous capabilities back ~2–3 days; calls
+    delaying public deployment “likely net negative.” Fallback measures against China if a deal fails:
+    sabotage, IP theft, intelligence.
+- id: src-proposals-westover-sheffield-safety-case-based-pacing-2026
+  measure: Westover & Sheffield, safety-case-based pacing (2026-11-30)
+  source: >-
+    [P] [blog.aifutures.org](https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the)
+  check: Added Dec 6
+  notes: >-
+    Same authors as the Nov 17 Redwood row. Common Dreams (Dec 1) quotes it as an AI Futures Project critique
+    of Amodei. Says the US has a “several month lead.”
+- id: src-proposals-govai-charnock-2026-11-24
+  measure: GovAI, Charnock (2026-11-24)
+  source: >-
+    [P] [GovAI](https://www.governance.ai/analysis/verifying-frontier-ai-pause-claims-through-embedded-assessments)
+  check: Added Dec 6
+  notes: >-
+    Commentary. Dates the pauses OpenAI Aug 18 and Oct 23 (after a Sept 20 incident; RL training and internal
+    inference resumed after 11 days) and Anthropic Aug 31; cross-check with the labs section. Evaluator
+    selection unaddressed. Company oversight bodies (OpenAI SSC, Anthropic LTBT) may commission assessments.
+- id: src-proposals-iaps-ensure-oversight-of-high-risk-ai-developmen
+  measure: IAPS, Ensure Oversight of High-Risk AI Development (2026-11-23)
+  source: >-
+    [P] [IAPS](https://www.iaps.ai/research/ensure-oversight-of-high-risk-ai-development)
+  check: Added Dec 6
+  notes: >-
+    One of five memos for the 120th Congress published Nov 23; only this one opened. No individual authors.
+    “CAISSI” as written. Page shows no year; IAPS listing gives 11/23/26. Jurisdiction over US persons
+    abroad and federal agencies.
+- id: src-proposals-corvino-chinatalk-2026-12-03
+  measure: Corvino, ChinaTalk (2026-12-03)
+  source: '[P] [ChinaTalk](https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens)'
+  check: Added Dec 6
+  notes: >-
+    Nick Corvino, visiting fellow, Carnegie. Cites Epoch for the ~7-month gap and Moolenaar’s 2025 rolling
+    threshold (China at ~1/10 of US compute).
+- id: src-proposals-sheehan-zhuang-carnegie-2026-11-19
+  measure: Sheehan & Zhuang, Carnegie (2026-11-19)
+  source: >-
+    [P] [Carnegie](https://carnegieendowment.org/research/2026/11/what-does-china-think-about-an-ai-slowdown)
+  check: Added Dec 6
+  notes: >-
+    Analysis; could instead be cited in the International section’s China row. Quotes a Chinese essay:
+    “encouraging third-party evaluators is a right step toward guarding these limits.”
+- id: src-proposals-civai-lawai-reactions-2026-11-30-to-12-01
+  measure: CivAI / LawAI reactions (2026-11-30 to 12-01)
+  source: >-
+    [S] [Common Dreams](https://www.commondreams.org/news/anthropic-ai-slowdown); [The AI Insider](https://theaiinsider.tech/2026/12/01/anthropic-and-openai-propose-limits-on-frontier-ai-as-both-point-to-development-pauses/)
+  check: Added Dec 6
+  notes: >-
+    Yoon quote originally from TechCrunch (not opened); Bullock quote from X (not opened). Bullock also
+    said Anthropic “wants to race toward recursive self-improvement with minimal democratic oversight.”
+- id: src-proposals-anthropic-office-protest-2026-11-19
+  measure: Anthropic office protest (2026-11-19)
+  source: >-
+    [S] [AP via Africanews](https://www.africanews.com/amp/2026/11/20/us-protesters-demand-human-control-over-ai-after-anthropics-ipo/)
+  check: Added Dec 6
+  notes: >-
+    No organizer named; date inferred from “Thursday” in a Nov 20 article. Could fold into the Stop the
+    AI Race row.
+- id: src-proposals-williams-ai-frontiers-2026-11-19
+  measure: Williams, AI Frontiers (2026-11-19)
+  source: >-
+    [P] [AI Frontiers](https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it)
+  check: Added Dec 6
+  notes: Guest commentary by a software engineer moving into policy.
+- id: src-proposals-fli-statement-on-anthropic-2026-11-18
+  measure: FLI statement on Anthropic (2026-11-18)
+  source: '[P] [futureoflife.org](https://futureoflife.org/?p=139385)'
+  check: Added Dec 6
+  notes: >-
+    Missed by the Nov 24 sweep. Full joint statement linked from the page, not opened. Title: “Leading
+    figures condemn Anthropic for reckless race to recursive self-improvement.” Tegmark: Anthropic “the
+    most guilty of all the AI companies.”
+- id: src-proposals-stop-the-ai-race-marches-update
+  measure: “Stop the AI Race” marches (update)
+  source: >-
+    [S] [Latin Times (AFP)](https://www.latintimes.com/protesters-demand-treaty-halt-advanced-ai-development-601363);
+    [Decrypt](https://decrypt.co/373433)
+  check: Added Dec 6
+  notes: >-
+    Nov 14: ~20 cities incl. SF (~150 people), DC, NY, Paris, Montreal, Berlin; organizer Michaël Trazzi;
+    “not seeking a permanent ban.” Jul 11 march (~200; endorsed by the National Union of Healthcare Workers)
+    asked labs to stop training new advanced models while keeping existing ones available.
+- id: src-proposals-ai-futures-project-how-to-pace-the-us-frontier-u
+  measure: AI Futures Project, “How to Pace the US Frontier” (update)
+  source: '[P] [blog.aifutures.org archive](https://blog.aifutures.org/archive)'
+  check: Added Dec 6
+  notes: Fifth author is Miles Kodama.
+- id: src-proposals-dario-amodei-part-2-update
+  measure: Dario Amodei, Part 2 (update)
+  source: >-
+    [S] [AI Futures Project (Lifland)](https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the)
+  check: Added Dec 6
+  notes: >-
+    The 60–90-day waiting period and five legislative elements (risk assessments, mandatory testing, embedded
+    evaluators, blocking power, agency-extendable wait) are from Part 2 (Nov 30, darioamodei.com, not
+    opened here), not Part 1. One aggregator dates Part 1 to Dec 2.
+- id: src-proposals-jurkovic-update
+  measure: Jurkovic (update)
+  source: '[P] Substack (Nikola Jurkovic)'
+  check: Added Dec 6
+  notes: >-
+    Then what corrected to match the Nov 24 note: the post does not address resumption.
+- id: src-proposals-richert-stanford-ttlf-wp-164-2026-11-24
+  measure: Richert, Stanford TTLF WP 164 (2026-11-24)
+  source: '[P] Stanford Law'
+  check: Added Dec 6
+  notes: >-
+    Olivia Richert. Abstract read; full PDF not read. Contrasts with V&E (rule of reason; S.5105 exemption),
+    matches Miazad et al.
+- id: src-proposals-pilz-khan-cts-us-china-net-assessment-in-ai-comp
+  measure: Pilz & Khan (CTS), US–China net assessment in AI compute (2026-12-04)
+  source: '[P] techstatecraft.org/compute'
+  check: Added Dec 6
+  notes: >-
+    PDF dated Dec 4 (a Dec 3 date elsewhere not confirmed). About half the report read. Says US rules
+    do not restrict remote access from US-sited data centers.
+- id: src-proposals-chinese-experts-reject-pacing-calls-hong-kong-fo
+  measure: Chinese experts reject pacing calls, Hong Kong forum (SCMP, 2026-12-03)
+  source: '[S] The Star (SCMP republication, Dec 4); SCMP original 403'
+  check: Added Dec 6
+  notes: Forum dated “Wednesday” (= Dec 2, inferred). No byline seen.

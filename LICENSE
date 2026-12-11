@@ -1,0 +1,6 @@
+Data and text in this repository (data/, content/, tables/, README.md, docs/) are licensed under
+the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Quoted material from cited sources remains the property of its authors and is quoted for
+reference. Code in scripts/ and .github/ is under the MIT License: see LICENSE-CODE.
