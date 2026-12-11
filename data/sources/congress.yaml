@@ -378,3 +378,59 @@ rows:
     scope and exit beyond “until federal safety regulations are established” not specified.
   for:
   - congress-ban-artificial-superintelligence-act-h-r-10538-s
+- id: src-congress-hr11157-rsi-safety-act
+  measure: RSI Safety Act of 2026, H.R.11157 (Gottheimer, Moran) (2026-11-24)
+  source: >-
+    [P] [GovInfo](https://www.govinfo.gov/content/pkg/BILLS-119hr11157ih/html/BILLS-119hr11157ih.htm)
+  check: Added Dec 11
+  notes: Found via the Brennan Center AI Legislation Tracker; text confirmed on GovInfo.
+  for:
+  - congress-hr11157-rsi-safety-act
+- id: src-congress-hr10981-american-ai-security-act
+  measure: American AI Security Act, H.R.10981 (Gottheimer, Lawler) (2026-11-10)
+  source: >-
+    [P] [GovInfo](https://www.govinfo.gov/content/pkg/BILLS-119hr10981ih/html/BILLS-119hr10981ih.htm)
+  check: Added Dec 11
+  notes: Found via the Brennan Center AI Legislation Tracker; text confirmed on GovInfo.
+  for:
+  - congress-hr10981-american-ai-security-act
+- id: src-congress-hr9965-ai-threat-output-monitoring-incident-containment-act
+  measure: >-
+    AI Threat Output and Monitoring Incident Containment Act, H.R.9965 (Maloy, Jacobs) (2026-07-27)
+  source: >-
+    [P] [GovInfo](https://www.govinfo.gov/content/pkg/BILLS-119hr9965ih/html/BILLS-119hr9965ih.htm)
+  check: Added Dec 11
+  notes: Found via the Brennan Center AI Legislation Tracker; text confirmed on GovInfo.
+  for:
+  - congress-hr9965-ai-threat-output-monitoring-incident-containment-act
+- id: src-congress-hr9477-ai-incident-reporting-act
+  measure: AI Incident Reporting Act, H.R.9477 (Moran) (2026-06-25)
+  source: >-
+    [P] [GovInfo](https://www.govinfo.gov/content/pkg/BILLS-119hr9477ih/html/BILLS-119hr9477ih.htm)
+  check: Added Dec 11
+  notes: Found via the Brennan Center AI Legislation Tracker; text confirmed on GovInfo.
+  for:
+  - congress-hr9477-ai-incident-reporting-act
+- id: src-congress-hr9363-ai-security-and-innovation-act
+  measure: AI Security and Innovation Act, H.R.9363 (Obernolte et al.) (2026-06-18)
+  source: >-
+    [P] [GovInfo](https://www.govinfo.gov/content/pkg/BILLS-119hr9363ih/html/BILLS-119hr9363ih.htm)
+  check: Added Dec 11
+  notes: >-
+    Found via the Brennan Center AI Legislation Tracker; text confirmed on GovInfo. Section names the
+    Center for AI Security and Innovation; the clerical amendment calls it the Center for AI Standards
+    and Innovation.
+  for:
+  - congress-hr9363-ai-security-and-innovation-act
+- id: src-congress-s3952-future-of-ai-innovation-act
+  measure: >-
+    Future of Artificial Intelligence Innovation Act of 2026, S.3952 (Young, Cantwell, Blackburn, Hickenlooper)
+    (2026-02-26)
+  source: >-
+    [P] [GovInfo](https://www.govinfo.gov/content/pkg/BILLS-119s3952is/html/BILLS-119s3952is.htm)
+  check: Added Dec 11
+  notes: >-
+    Found via the Brennan Center AI Legislation Tracker; text confirmed on GovInfo. The tracker's title
+    gives S.3592; its link and the GovInfo text are S.3952.
+  for:
+  - congress-s3952-future-of-ai-innovation-act

@@ -29,6 +29,10 @@ sys.path.insert(0, str(Path(__file__).parent))
 from lib import LEVERS, ROOT, SYMBOLS, all_rows, excerpt_path, load_all, norm  # noqa: E402
 
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+STATUSES = {"In force", "Enacted, not yet in effect", "Voluntary commitment", "Introduced bill",
+            "Draft or announced bill", "Vetoed or failed", "Proposal", "Statement or commentary",
+            "Investigation or lawsuit", "Report or hearing", "Research",
+            "Government request or guidance", "Passed, not yet law"}
 errors, warnings, review = [], [], []
 
 
@@ -72,6 +76,16 @@ def schema(d):
                 for r in t["rows"]:
                     if not r.get("headline") or not r.get("summary"):
                         err(f"{r['id']}: needs a plain-English headline (6-12 words) and one-sentence summary")
+                    bad = [a for a in (r.get("actions") or []) if a not in LEVERS]
+                    if bad:
+                        err(f"{r['id']}: unknown actions {bad}")
+                    if r.get("status") not in STATUSES:
+                        err(f"{r['id']}: status must be one of {sorted(STATUSES)}")
+                    if r.get("date_iso") and not re.match(r"^\d{4}(-\d{2}(-\d{2})?)?$", str(r["date_iso"])):
+                        err(f"{r['id']}: date_iso must be YYYY, YYYY-MM or YYYY-MM-DD")
+                    b = r.get("bill")
+                    if b is not None and (not isinstance(b, dict) or not b.get("numbers")):
+                        err(f"{r['id']}: bill needs numbers")
                     if list((r.get("cells") or {}).keys()) != cols:
                         err(f"{r['id']}: cells must have exactly the table's columns, in order: {cols}")
     table_ids = {r["id"] for s in d["sections"] for t in s["tables"] if t.get("kind") != "levers"

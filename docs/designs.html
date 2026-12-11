@@ -245,6 +245,53 @@ tr.hit,.cells>.hit{box-shadow:none}
 .addgrp{border-top:1px solid var(--accent);padding:4px 0}
 .addgrp>summary{font-size:19px;min-height:52px}
 
+/* ---- filters: chips with counts, sort, the count line; tags and the standard bill fields ---- */
+.fbar{margin:28px 0 0;padding:18px 0 0;border-top:1px solid var(--accent);font:17px/1.5 var(--ui)}
+.fb-toggle{display:none;margin:0 0 14px}
+.fb-facet{border:0;margin:0 0 14px;padding:0;min-width:0}
+.fb-facet legend,.fb-lab{display:block;padding:0;margin:0 0 8px;font:600 14.5px/1.6 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--link)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:3px 15px;background:transparent;border:1.5px solid var(--accent);border-radius:22px;font:600 16px/1.25 var(--ui);color:var(--link);cursor:pointer;text-align:left;text-decoration:none}
+.chip .c{font-weight:400}
+.chip:hover{background:var(--tint)}
+.chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.chip[aria-pressed=true]:hover{background:var(--link)}
+.chip:disabled{opacity:.45;cursor:default;background:transparent}
+.fb-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;margin:2px 0 14px}
+.fb-row label{display:inline-flex;align-items:center;gap:10px;font-weight:600;color:var(--ink)}
+.fb-row select,.fb-find input{height:44px;padding:0 12px;font:17px var(--ui);color:var(--ink);background:var(--bg2);border:1.5px solid var(--accent);border-radius:0;max-width:100%}
+.fb-row a{display:inline-block;padding:9px 0}
+.fb-find{margin:0 0 14px}
+.fb-find input{display:block;width:min(420px,100%)}
+.fb-count{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;margin:0;padding:6px 0;border-top:1px solid var(--soft);color:var(--ink);font-weight:600;min-height:57px}
+.fb-count .linkbtn{font-size:17px}
+.empty{margin:28px 0 0;padding:22px 0;border-top:1px solid var(--accent);border-bottom:1px solid var(--accent);font:600 19px/1.5 var(--ui)}
+.empty .linkbtn,.tsec>.note .linkbtn{display:inline;min-height:0;font-size:inherit}
+.stat{font:600 19px/1.45 var(--mono);color:var(--link);margin:0 0 16px;max-width:34em}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px;padding:0;list-style:none}
+.tag{display:inline-block;padding:1px 11px 2px;border:1px solid var(--accent);border-radius:14px;font:400 15px/1.45 var(--ui);color:var(--link)}
+.tag.st{background:var(--accent);color:var(--on);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.billf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:4px 0 16px;border-top:1px solid var(--accent);border-left:1px solid var(--accent);max-width:1000px;font:17px/1.5 var(--ui)}
+.billf>div{min-width:0;padding:12px 16px 14px;border-right:1px solid var(--accent);border-bottom:1px solid var(--accent)}
+.billf dt{font:600 14.5px/1.6 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--link)}
+.billf dd{margin:0}
+.billf .sub{display:block;color:var(--ink2)}
+.billf .tags{margin:4px 0 0}
+.billf a{overflow-wrap:anywhere}
+.hubres .entry{padding:18px 0 14px}
+.hubres .entry>h3{font-size:20px;margin-bottom:4px}
+.hubres .entry .meta{margin-bottom:8px}
+.hubres .tags{margin-bottom:0}
+@media (max-width:1000px){.billf{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:820px){
+  .fb-toggle{display:inline-flex}
+  .fb-panel{display:none}
+  .fb-panel.open{display:block}
+  .chip{min-height:44px}
+  .billf{grid-template-columns:minmax(0,1fr)}
+}
+@media (pointer:coarse){.chip{min-height:44px}}
+
 /* ---- tables ---- */
 .tbox{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--accent);margin:18px 0 0}
 table{border-collapse:collapse;width:100%;font:17px/1.5 var(--ui)}
@@ -507,7 +554,7 @@ h3.sub{font-size:22px;margin:30px 0 4px}
 @media print{
   @page{margin:18mm}
   html,body{background:#fff!important;color:#000!important;font-size:12pt}
-  .px,.hdr-rule,.hdr-tools,.search,.mbtns,.skip,.d-nav,.linkbtn,.chart-sub .tap,.toolbar .btn,.pn,.scrollhint,.noprint,.subnav,.b-pbtns,.b-h,.b-controls,.b-acts,.b-status,.b-bar,.b-how>summary{display:none!important}
+  .px,.hdr-rule,.hdr-tools,.search,.mbtns,.skip,.d-nav,.linkbtn,.chart-sub .tap,.toolbar .btn,.fb-toggle,.fb-row,.fb-find,.chip:not([aria-pressed=true]),.pn,.scrollhint,.noprint,.subnav,.b-pbtns,.b-h,.b-controls,.b-acts,.b-status,.b-bar,.b-how>summary{display:none!important}
   .hdr-row,.is-home .hdr-row{padding:0 0 6pt;border-bottom:2pt solid #000}
   .brand,.is-home .brand{font-size:16pt;min-height:0;max-width:none}
   .band{border-image:none!important;background:#fff!important;padding:12pt 0 0;margin:0}
@@ -541,6 +588,8 @@ h3.sub{font-size:22px;margin:30px 0 4px}
   .sc-pt span{color:#fff!important}
   .detail{display:none}
   #chart-list[hidden],.prop[hidden]{display:block!important}
+  .fb-panel{display:block!important}
+  .tag,.chip{border-color:#000!important;color:#000!important;background:#fff!important}
   .chart,.fact,.cells>*,.evlist li,.entry,.crit .c,tr{break-inside:avoid}
   h2,h3,h4{break-after:avoid}
   .wrap{max-width:none;padding:0}
@@ -575,7 +624,7 @@ h3.sub{font-size:22px;margin:30px 0 4px}
 <main id="main" class="wrap" tabindex="-1"><p class="small" style="padding:48px 0">Loading the tracker…</p></main>
 <footer class="foot"><div class="wrap">
 <p>Updated every day by an AI agent (Claude). Every change cites a published source.<span class="upd"> Last updated Dec 11, 2026.</span></p>
-<ul class="foot-links"><li><a href="sources.html">Sources</a></li><li><a href="changes.html">What changed</a></li><li><a href="about.html">About</a></li><li><a href="about.html#glossary">Glossary</a></li><li><a href="data.json" id="repo">Data and code</a></li><li><a href="about.html" id="report">Report an error</a></li></ul>
+<ul class="foot-links"><li><a href="sources.html">Sources</a></li><li><a href="changes.html">What changed</a></li><li><a href="about.html">About</a></li><li><a href="about.html#scope">What we track</a></li><li><a href="about.html#glossary">Glossary</a></li><li><a href="data.json" id="repo">Data and code</a></li><li><a href="about.html" id="report">Report an error</a></li></ul>
 </div></footer>
 <script>
 (function(){
@@ -880,6 +929,110 @@ function fieldsOf(t, r, all){
     fields += '<div class="field"><span class="k">' + esc(colName(c)) + "</span><p>" + cell(raw) + "</p></div>";
   });
   return {meta: meta.join('<span class="sep"> · </span>'), fields, formal: formal.join(": ")};
+}
+
+/* ---------- filters: type of action, status, sort ----------
+   The state lives in the query string (?action=…&status=…&sort=…&q=…), so a filtered view can be shared and #row-id anchors keep working. */
+const STATUS_ORDER = ["In force","Enacted, not yet in effect","Passed, not yet law","Voluntary commitment","Government request or guidance","Introduced bill","Draft or announced bill","Vetoed or failed","Proposal","Investigation or lawsuit","Report or hearing","Research","Statement or commentary"];
+const SORTS = [["newest","Newest first"],["oldest","Oldest first"],["listed","As listed"]];
+const slug = s => String(s||"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const dateKey = r => { const d = String((r && r.date_iso) || ""); return /^\d{4}/.test(d) ? (d + "-00-00").slice(0,10) : ""; };
+function sortRows(rows, how){
+  if (how !== "newest" && how !== "oldest") return rows;
+  const dir = how === "oldest" ? 1 : -1;
+  return rows.slice().sort((a,b) => { const x = dateKey(a), y = dateKey(b); if (!x || !y) return x ? -1 : y ? 1 : 0; return x < y ? -dir : x > y ? dir : 0; });
+}
+const rowText = r => r._t || (r._t = (plain(r.headline||"") + " " + plain(r.summary||"") + " " + plain(r.title||"") + " " + Object.values(r.cells||{}).map(plain).join(" ") + " " + (r.bill ? (r.bill.numbers||[]).join(" ") + " " + (r.bill.sponsor||"") : "")).toLowerCase());
+const fActive = F => !!(F.action.size || F.status.size || F.q);
+function fMatch(r, F, skip){
+  if (skip !== "action" && F.action.size && !(r.actions||[]).some(a => F.action.has(a))) return false;
+  if (skip !== "status" && F.status.size && !F.status.has(slug(r.status))) return false;
+  if (F.q){ const t = rowText(r); if (!F.q.toLowerCase().split(/\s+/).filter(Boolean).every(w => t.includes(w))) return false; }
+  return true;
+}
+function tagsHTML(D, r, noStatus){
+  const st = r.status && !noStatus ? '<li class="tag st">' + esc(r.status) + "</li>" : "";
+  const a = (r.actions||[]).map(k => '<li class="tag">' + esc(leverName(D,k)) + "</li>").join("");
+  return st || a ? '<ul class="tags" data-nogl aria-label="' + (noStatus ? "Types of action" : "Status and types of action") + '">' + st + a + "</ul>" : "";
+}
+function filterBarHTML(o){
+  return '<section class="fbar" id="filters" aria-label="Filter the entries">' +
+    '<button type="button" class="btn fb-toggle" id="fb-toggle" aria-expanded="false" aria-controls="fb-panel">Show filters</button>' +
+    '<div class="fb-panel" id="fb-panel">' +
+    (o.find ? '<div class="fb-find"><label class="fb-lab" for="fb-q">Find by name or word</label><input id="fb-q" type="search" autocomplete="off"></div>' : "") +
+    '<fieldset class="fb-facet"><legend>Type of action</legend><div class="chips" id="fb-action"></div></fieldset>' +
+    '<fieldset class="fb-facet"><legend>Status</legend><div class="chips" id="fb-status"></div></fieldset>' +
+    '<div class="fb-row"><label for="fb-sort">Sort <select id="fb-sort">' + SORTS.map(x => '<option value="' + x[0] + '">' + x[1] + "</option>").join("") + "</select></label>" +
+    '<a href="about.html#scope">' + (o.scopeText || "What counts as an entry") + "</a></div></div>" +
+    '<p class="fb-count"><span id="fb-n" role="status"></span><button type="button" class="linkbtn" id="fb-clear" hidden>Clear filters</button></p></section>';
+}
+/* Wires a filter bar to a set of rows. onChange(F, shown) redraws the list; the returned object lets the page clear the filters. */
+function mountFilters(D, rows, defSort, onChange){
+  const F = {action:new Set(), status:new Set(), sort:defSort, q:""};
+  const aKeys = (D.levers || Object.keys(D.lever_defs||{})).filter(k => rows.some(r => (r.actions||[]).includes(k)));
+  const sHave = new Set(rows.map(r => r.status).filter(Boolean));
+  const sKeys = STATUS_ORDER.filter(x => sHave.has(x)).concat(Array.from(sHave).filter(x => !STATUS_ORDER.includes(x)).sort());
+  try {
+    const P = new URLSearchParams(location.search);
+    P.getAll("action").forEach(v => { if (aKeys.includes(v)) F.action.add(v); });
+    P.getAll("status").forEach(v => { if (sKeys.some(k => slug(k) === v)) F.status.add(v); });
+    if (SORTS.some(x => x[0] === P.get("sort"))) F.sort = P.get("sort");
+    if (byId("fb-q")) F.q = (P.get("q") || "").trim();
+  } catch (e) {}
+  const chip = (f,v,name) => '<button type="button" class="chip" data-f="' + f + '" data-v="' + esc(v) + '" aria-pressed="false">' + esc(name) + ' <span class="c"></span></button>';
+  byId("fb-action").innerHTML = aKeys.map(k => chip("action", k, leverName(D,k))).join("");
+  byId("fb-status").innerHTML = sKeys.map(k => chip("status", slug(k), k)).join("");
+  const bar = byId("filters"), panel = byId("fb-panel"), tog = byId("fb-toggle"), sort = byId("fb-sort"), q = byId("fb-q"), clearBtn = byId("fb-clear");
+  sort.value = F.sort; if (q) q.value = F.q;
+  function save(){
+    try {
+      const P = new URLSearchParams();
+      F.action.forEach(v => P.append("action", v)); F.status.forEach(v => P.append("status", v));
+      if (F.sort !== defSort) P.set("sort", F.sort);
+      if (F.q) P.set("q", F.q);
+      const qs = P.toString(); history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
+    } catch (e) {}
+  }
+  function update(){
+    const shown = rows.filter(r => fMatch(r, F)), n = F.action.size + F.status.size;
+    $$(".chip", bar).forEach(b => {
+      const f = b.dataset.f, v = b.dataset.v, on = F[f].has(v);
+      const c = rows.filter(r => fMatch(r, F, f) && (f === "action" ? (r.actions||[]).includes(v) : slug(r.status) === v)).length;
+      b.setAttribute("aria-pressed", on); b.disabled = !c && !on; $(".c", b).textContent = "(" + c + ")";
+    });
+    byId("fb-n").textContent = "Showing " + shown.length + " of " + plural(rows.length, "entry", "entries");
+    clearBtn.hidden = !fActive(F);
+    tog.textContent = (panel.classList.contains("open") ? "Hide filters" : "Show filters") + (n ? " (" + n + " on)" : "");
+    onChange(F, shown);
+  }
+  function clear(){ F.action.clear(); F.status.clear(); F.q = ""; if (q) q.value = ""; save(); update(); }
+  bar.addEventListener("click", e => {
+    const b = e.target.closest(".chip"); if (!b || b.disabled) return;
+    const set = F[b.dataset.f], v = b.dataset.v; if (set.has(v)) set.delete(v); else set.add(v);
+    save(); update();
+  });
+  sort.addEventListener("change", () => { F.sort = sort.value; save(); update(); });
+  if (q) q.addEventListener("input", () => { F.q = q.value.trim(); save(); update(); });
+  clearBtn.addEventListener("click", () => { clear(); (window.matchMedia && window.matchMedia("(max-width:820px)").matches ? tog : $(".chip", bar) || sort).focus(); });
+  tog.addEventListener("click", () => { const open = !panel.classList.contains("open"); panel.classList.toggle("open", open); tog.setAttribute("aria-expanded", open); update(); });
+  update();
+  return {F, clear, update};
+}
+/* The standard fields of a federal bill, the same for every bill. */
+function billHTML(D, t, r){
+  const b = r.bill, nums = b.numbers || [];
+  const sc = t.columns.find(c => STATUS_COL.test(c)), note = sc ? plain(r.cells[sc] || "").trim() : "";
+  const cell1 = (k, v) => v ? "<div><dt>" + k + "</dt><dd>" + v + "</dd></div>" : "";
+  const numH = nums.map(n => b.text_url ? '<a href="' + esc(b.text_url) + '" target="_blank" rel="noopener" aria-label="' + esc(n) + ', bill text">' + esc(n) + "</a>" : esc(n)).join(" / ");
+  const cos = typeof b.cosponsors === "number" ? '<span class="sub">' + (b.cosponsors ? '<span aria-hidden="true">▸ </span>' + plural(b.cosponsors, "cosponsor") : "No cosponsors") + "</span>" : "";
+  const stat = [b.status, b.status_date ? fd(b.status_date) : ""].filter(Boolean).map(esc).join(", ") || esc(r.status || "");
+  return '<dl class="billf" data-nogl>' +
+    cell1("Bill", numH + (b.title ? '<span class="sub">' + esc(b.title) + "</span>" : "")) +
+    cell1("Date introduced", b.introduced ? esc(fd(b.introduced)) : "") +
+    cell1("Sponsor", b.sponsor ? esc(b.sponsor) + (b.party_state ? " (" + esc(b.party_state) + ")" : "") + cos : "") +
+    cell1((b.committees||[]).length === 1 ? "Committee" : "Committees", (b.committees||[]).map(esc).join("; ")) +
+    cell1("Status", stat + (note && note.toLowerCase() !== String(b.status||"").toLowerCase() ? '<span class="sub">' + inline(r.cells[sc]) + "</span>" : "")) +
+    cell1("Type of action", tagsHTML(D, r, true)) + "</dl>";
 }
 
 /* ---------- pages ---------- */
@@ -1592,7 +1745,8 @@ function renderTracker(D){
   const rowsN = s => s.tables.reduce((a,t) => a + (t.kind === "levers" ? 0 : t.rows.length), 0);
   const total = D.sections.reduce((a,s) => a + rowsN(s), 0);
   let h = '<section class="lead"><p class="kicker">Full tracker · ' + esc(D.as_of) + "</p><h1>The full tracker</h1>" +
-    '<p class="rest">Everything the tracker records: ' + total + " entries in " + D.sections.length + " sections, each with its sources. Every section opens as readable entries and can also be shown as a table. To find a bill, company or person by name, use the search at the top of the page.</p></section>";
+    '<p class="rest">Everything the tracker records: ' + total + " entries in " + D.sections.length + " sections, each with its sources. Every section opens as readable entries and can also be shown as a table. To find a bill, company or person by name, use the search at the top of the page. <a href=\"about.html#scope\">What counts →</a></p></section>";
+  h += filterBarHTML({find:true}) + '<div id="hub-res"></div>';
   h += '<section class="sec" aria-labelledby="h-secs"><h2 id="h-secs">The ' + D.sections.length + ' sections</h2><ul class="cells c3">' + D.sections.map(s => {
     const main = s.tables.filter(t => t.kind !== "levers"), first = main[0];
     const others = s.tables.filter(t => t !== first).map(tableTitle).filter(Boolean);
@@ -1606,26 +1760,50 @@ function renderTracker(D){
   return h;
 }
 
+function mountTracker(D, idx){
+  const out = byId("hub-res"), rows = Object.keys(idx).map(id => idx[id].r);
+  const FB = mountFilters(D, rows, "newest", (F, shown) => {
+    if (!fActive(F)){ out.innerHTML = ""; return; }
+    out.innerHTML = '<section class="tsec hubres" id="results"><h2>Matching entries</h2>' + (shown.length ? '<ul class="entries">' + sortRows(shown, F.sort).map(r => { const x = idx[r.id];
+      return '<li class="entry"><h3><a href="' + x.s.page + "#" + esc(r.id) + '">' + esc(head(r)) + '</a></h3><p class="meta">' + esc(secShort(x.s)) + (r.date_iso ? '<span class="sep"> · </span>' + esc(fd(r.date_iso)) : "") + "</p>" + tagsHTML(D, r) + "</li>"; }).join("") + "</ul>"
+      : '<p class="empty">No entries match. <button type="button" class="linkbtn" data-clear>Clear filters</button>.</p>') + "</section>";
+  });
+  out.addEventListener("click", e => { if (e.target.closest("[data-clear]")){ FB.clear(); byId("filters").scrollIntoView({block:"start"}); } });
+}
+
 /* ----- section pages ----- */
 function renderSection(D, s, idx, A){
   const i = D.sections.indexOf(s), prev = D.sections[i-1], next = D.sections[i+1];
   const n = s.tables.reduce((a,t) => a + (t.kind === "levers" ? 0 : t.rows.length), 0);
   const heads = s.tables.map((t,j) => tableTitle(t) || (s.tables.length > 1 ? "Main list" : ""));
-  let h = '<section class="lead"><p class="crumbs"><a href="tracker.html">Full tracker</a> › Section ' + esc(s.order) + " of " + D.sections.length + "</p><h1>" + esc(s.title) + "</h1>" +
+  let stat = "";
+  if (s.page === "congress.html"){
+    const bills = []; for (const t of s.tables) if (t.kind !== "levers") for (const r of t.rows) if (r.bill || r.status === "Draft or announced bill") bills.push(r);
+    const law = bills.filter(r => r.status === "In force").length;
+    stat = '<p class="stat">We track ' + plural(bills.length, "federal bill or draft", "federal bills and drafts") + "; " + (law ? law + (law === 1 ? " has" : " have") : "none have") + " become law.</p>";
+  }
+  let h = '<section class="lead"><p class="crumbs"><a href="tracker.html">Full tracker</a> › Section ' + esc(s.order) + " of " + D.sections.length + "</p><h1>" + esc(s.title) + "</h1>" + stat +
     '<p class="rest">' + (s.description ? esc(s.description) + " " : "") + plural(n,"entry","entries") + ", each ending with links to its sources.</p>" +
     '<div class="toolbar"><button type="button" class="btn" id="b-view" aria-pressed="false">Show as a table</button><span id="view-note">Tables are denser and are meant for specialists.</span></div>' +
     (s.tables.length > 1 ? '<ul class="onpage" aria-label="On this page">' + s.tables.map((t,j) => '<li><a href="' + SELF + "#" + esc(t.id) + '">' + esc(heads[j]) + " (" + t.rows.length + ")</a></li>").join("") + "</ul>" : "") + "</section>";
   h += (s.notes||[]).filter(nn => !nn.under).map(nn => '<p class="note" style="margin-top:24px">' + inline(nn.text) + "</p>").join("");
-  h += '<div id="sec-body"></div>';
+  h += filterBarHTML({}) + '<div id="sec-body"></div>';
   h += '<nav class="pn" aria-label="Other sections"><ul class="cells ' + (prev && next ? "c2" : "c1") + '">' + (prev ? '<li class="lk"><a class="blk" href="' + prev.page + '"><span class="n">← Previous section</span><b>' + esc(secShort(prev)) + "</b></a></li>" : "") + (next ? '<li class="lk"><a class="blk nx" href="' + next.page + '"><span class="n">Next section →</span><b>' + esc(secShort(next)) + "</b></a></li>" : "") + "</ul></nav>";
   return h;
 }
-function sectionBody(D, s, A, asTable){
+function sectionBody(D, s, A, asTable, F){
   const NEW = new Set((D.new||[]).map(n => n.row));
-  return s.tables.map((t,j) => {
+  F = F || {action:new Set(), status:new Set(), sort:"listed", q:""};
+  const on = fActive(F), clearBtn = '<button type="button" class="linkbtn" data-clear>Clear filters</button>';
+  if (on && !s.tables.some(t => t.kind !== "levers" && t.rows.some(r => fMatch(r, F)))) return '<p class="empty">No entries match. ' + clearBtn + ".</p>";
+  return s.tables.map((t0,j) => {
+    let t = t0;
+    if (t.kind !== "levers") t = Object.assign({}, t0, {rows: sortRows(t0.rows.filter(r => fMatch(r, F)), F.sort)});
     const title = tableTitle(t) || (s.tables.length > 1 ? "Main list" : "");
     let h = '<section class="tsec" id="' + esc(t.id) + '">' + (title ? "<h2>" + esc(title) + "</h2>" : "") +
       (s.notes||[]).filter(nn => nn.under && nn.under === t.title).map(nn => '<p class="note">' + inline(nn.text) + "</p>").join("");
+    if (t.kind === "levers" && on) return h + '<p class="note">The filters do not apply to this list. ' + clearBtn + " to see it.</p></section>";
+    if (t.kind !== "levers" && !t.rows.length) return h + '<p class="note">Nothing in this list matches the filters.</p></section>';
     if (t.kind === "levers"){
       const keys = (D.levers || []).filter(k => t.rows.some(r => (r.levers||{})[k]));
       const co = isCo(s);
@@ -1645,7 +1823,10 @@ function sectionBody(D, s, A, asTable){
     } else {
       h += '<ul class="entries">' + t.rows.map(r => {
         const f = fieldsOf(t, r), isNew = NEW.has(r.id);
-        return '<li class="entry" id="' + esc(r.id) + '"><h3>' + esc(head(r)) + "</h3>" + (r.summary ? '<p class="sum">' + inline(r.summary) + "</p>" : "") + (f.formal ? '<p class="formal">' + f.formal + "</p>" : "") +
+        if (r.bill) return '<li class="entry" id="' + esc(r.id) + '"><h3>' + esc(head(r)) + "</h3>" + (r.summary ? '<p class="sum">' + inline(r.summary) + "</p>" : "") +
+          (isNew ? '<p class="meta"><strong>Recently added or updated</strong></p>' : "") + billHTML(D, t, r) + f.fields + srcHTML(r.fn) +
+          (A.has(r.id) ? '<p class="more"><a href="analysis/' + esc(r.id) + '.html" aria-label="Read the analysis of ' + esc(head(r)) + '">Read the analysis of this entry</a></p>' : "") + "</li>";
+        return '<li class="entry" id="' + esc(r.id) + '"><h3>' + esc(head(r)) + "</h3>" + (r.summary ? '<p class="sum">' + inline(r.summary) + "</p>" : "") + (f.formal ? '<p class="formal">' + f.formal + "</p>" : "") + tagsHTML(D, r) +
           (f.meta || isNew ? '<p class="meta">' + (isNew ? "<strong>Recently added or updated</strong>" + (f.meta ? '<span class="sep"> · </span>' : "") : "") + f.meta + "</p>" : "") + f.fields + srcHTML(r.fn) +
           (A.has(r.id) ? '<p class="more"><a href="analysis/' + esc(r.id) + '.html" aria-label="Read the analysis of ' + esc(head(r)) + '">Read the analysis of this entry</a></p>' : "") + "</li>";
       }).join("") + "</ul>";
@@ -1656,12 +1837,18 @@ function sectionBody(D, s, A, asTable){
 function mountSection(D, s, A){
   const body = byId("sec-body"), btn = byId("b-view"), note = byId("view-note"); let asTable = false;
   try { asTable = sessionStorage.getItem("wipw-view") === "table"; } catch (e) {}
+  const rows = []; for (const t of s.tables) if (t.kind !== "levers") for (const r of t.rows) rows.push(r);
+  const dated = s.tables.some(t => t.kind !== "levers" && t.columns.some(c => DATE_COL.test(c)));
+  let F = null;
   function draw(){
-    body.innerHTML = sectionBody(D, s, A, asTable); glossarize(body); decorate(body);
+    body.innerHTML = sectionBody(D, s, A, asTable, F); glossarize(body); decorate(body);
     btn.setAttribute("aria-pressed", asTable); btn.textContent = asTable ? "Show as readable entries" : "Show as a table";
     note.textContent = asTable ? "You are seeing the dense table view." : "Tables are denser and are meant for specialists.";
   }
-  draw();
+  const FB = mountFilters(D, rows, dated ? "newest" : "listed", f => { F = f; draw(); });
+  body.addEventListener("click", e => { if (e.target.closest("[data-clear]")){ FB.clear(); byId("filters").scrollIntoView({block:"start"}); byId("fb-toggle").focus({preventScroll:true}); } });
+  /* A link to an entry that the filters are hiding clears them first. */
+  window.__reveal = id => { if (fActive(FB.F) && !byId(id) && s.tables.some(t => t.rows.some(r => r.id === id))) FB.clear(); };
   btn.addEventListener("click", () => { asTable = !asTable; try { sessionStorage.setItem("wipw-view", asTable ? "table" : "entries"); } catch (e) {} draw(); });
 }
 
@@ -1734,7 +1921,8 @@ function glossaryHTML(D){
 }
 function renderAbout(D){
   const nTypes = Object.keys(D.lever_defs||{}).length;
-  return '<section class="lead" style="padding-bottom:0"><p class="crumbs"><a href="tracker.html">Full tracker</a> › About this tracker</p></section><article class="prose">' + md(D.intro, {prefix:"i"}) + "</article>" + groupSummary(D) +
+  return '<section class="lead" style="padding-bottom:0"><p class="crumbs"><a href="tracker.html">Full tracker</a> › About this tracker</p></section><article class="prose">' + md(D.intro, {prefix:"i"}) + "</article>" +
+    (D.scope ? '<section class="sec" aria-labelledby="scope"><h2 id="scope">What we track and how</h2><div class="prose">' + md(D.scope, {shift:1, prefix:"s"}) + "</div></section>" : "") + groupSummary(D) +
     '<section class="sec" aria-labelledby="types"><h2 id="types">The ' + nTypes + ' types of action</h2><p class="intro">A law, a company policy or a proposal can limit advanced AI in ' + nTypes + " ways. The tracker sorts every measure by which of these " + nTypes + " types of action it uses.</p>" + leverDefs(D) + "</section>" +
     rubricHTML() + glossaryHTML(D) +
     '<section class="sec" aria-labelledby="h-made"><h2 id="h-made">How it is made</h2><div class="measure"><p>The tracker is updated every day by an AI agent (Claude). A change is accepted only when each quoted source can be found on the page it cites. The introduction above is written by a person.</p>' +
@@ -1858,6 +2046,7 @@ Promise.all(need).then(res => {
   if (PAGE === "designs") mountDesigns(D, idx);
   if (PAGE === "builder") mountBuilder(D, idx);
   if (sec) mountSection(D, sec, A);
+  if (PAGE === "tracker") mountTracker(D, idx);
   setupSearch(idx);
   setupGloss(); glossarize(main); decorate(document);
   main.addEventListener("toggle", e => { if (e.target.open){ glossarize(e.target); decorate(e.target); } }, true);

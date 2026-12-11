@@ -2,6 +2,58 @@
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
 - date: '2026-12-11'
+  row: congress-hr11157-rsi-safety-act
+  change: >-
+    The RSI Safety Act, H.R.11157, introduced Nov 24, would require large AI companies to report every
+    quarter on how much of their AI research is done by AI.
+- date: '2026-12-11'
+  row: congress-hr10981-american-ai-security-act
+  change: >-
+    The American AI Security Act, H.R.10981, introduced Nov 10, would bar release of covered AI models
+    until the National Security Agency has tested them.
+- date: '2026-12-11'
+  row: congress-hr9965-ai-threat-output-monitoring-incident-containment-act
+  change: >-
+    H.R.9965, introduced Jul 27, would require the largest AI companies to take part in Energy Department
+    testing for nuclear and loss-of-control risks.
+- date: '2026-12-11'
+  row: congress-hr9477-ai-incident-reporting-act
+  change: >-
+    The AI Incident Reporting Act, H.R.9477, introduced Jun 25, would require AI companies to report serious
+    AI incidents to the Commerce Department within seven days.
+- date: '2026-12-11'
+  row: congress-hr9363-ai-security-and-innovation-act
+  change: >-
+    The AI Security and Innovation Act, H.R.9363, introduced Jun 18, would set up a federal AI testing
+    center that works through voluntary agreements.
+- date: '2026-12-11'
+  row: congress-s3952-future-of-ai-innovation-act
+  change: >-
+    The Future of Artificial Intelligence Innovation Act, S.3952, introduced Feb 26, would write the federal
+    AI testing center into law with voluntary standards.
+- date: '2026-12-11'
+  row: congress-lv-h-r-11157-rsi-safety-act
+  change: >-
+    Added lever row for H.R.11157 (proposed reporting on AI-automated AI research, records audits).
+  kind: correction
+- date: '2026-12-11'
+  row: congress-lv-h-r-10981-american-ai-security-act
+  change: Added lever row for H.R.10981 (proposed release gate after government testing).
+  kind: correction
+- date: '2026-12-11'
+  row: congress-lv-h-r-9965-nuclear-evaluation-program
+  change: Added lever row for H.R.9965 (proposed mandatory government testing).
+  kind: correction
+- date: '2026-12-11'
+  row: congress-lv-h-r-9477-ai-incident-reporting-act
+  change: >-
+    Added lever row for H.R.9477 (proposed incident reports, incl. AI speeding up AI research).
+  kind: correction
+- date: '2026-12-11'
+  row: congress-lv-h-r-9363-s-3952-caisi-codification
+  change: Added lever row for H.R.9363 and S.3952 (proposed voluntary government testing).
+  kind: correction
+- date: '2026-12-11'
   row: states-ca-keeping-human-control-of-ai-act-becker
   change: 'Added the bill number: SB 27 (Legislature bill text; GovInfoSecurity).'
   kind: correction

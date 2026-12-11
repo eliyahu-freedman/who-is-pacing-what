@@ -334,6 +334,7 @@ def site_payload(d, fns, new, total_new):
         "bill_coverage": d["bill_coverage"],
         "glossary": d["glossary"],
         "builder": d["builder"],
+        "scope": (ROOT / "content" / "scope.md").read_text() if (ROOT / "content" / "scope.md").exists() else "",
         "estimates": d["estimates"],
     }
 
