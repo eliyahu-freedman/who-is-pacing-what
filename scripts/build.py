@@ -142,10 +142,15 @@ def whats_new(d):
     items, seen = [], set()
     for e in d["changelog"]:
         rid = e.get("row")
+        if e.get("kind") == "correction":
+            continue  # source or wording fixes stay off the front page (they're on changes.html)
         if rid in rows and (last - dt.date.fromisoformat(str(e["date"]))).days <= NEW_WINDOW_DAYS:
             if rid not in seen:
                 seen.add(rid)
-                items.append({"row": rid, "date": str(e["date"]), "change": e["change"]})
+                is_new = str(rows[rid][2].get("added", "")) == str(e["date"]) or \
+                    str(e["change"]).startswith(("Added", rows[rid][2].get("headline", "")[:12] or "\0"))
+                items.append({"row": rid, "date": str(e["date"]), "change": e["change"],
+                              "status": "new" if is_new else "updated"})
     added = [(str(r.get("added")), s, t, r) for s, t, r in rows.values() if r.get("added")]
     if added:
         newest = max(a[0] for a in added)
@@ -166,7 +171,7 @@ def whats_new(d):
                 for q in queues:
                     if q:
                         iso, s, t, r = q.pop(0)
-                        items.append({"row": r["id"], "date": iso, "change": None})
+                        items.append({"row": r["id"], "date": iso, "change": None, "status": "new"})
     total = len(items)
     return items[:NEW_MAX], total
 

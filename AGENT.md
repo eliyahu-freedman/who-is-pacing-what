@@ -68,7 +68,7 @@ Setup: `pip install -q pyyaml requests` (and `poppler-utils` if you need PDFs).
   · ○ proposed · ✕ removed. If that changes the group's strongest symbol, update
   `data/summary.yaml` too (check.py warns about mismatches).
 - **Changelog:** one entry per new or changed row at the top of `data/changelog.yaml`:
-  `{date, row: <id>, change: "<one plain sentence>"}`, e.g. "Added NY S11002 (RAISE III), introduced Dec 12."
+  `{date, row: <id>, change: "<one plain sentence a general reader understands>"}`, e.g. "New York's RAISE III bill, S11002, was introduced on Dec 12." Add `kind: correction` when the change only fixes a source, date, number or wording rather than reporting something that happened; corrections stay off the front page.
 - **Sources appendix** (`data/sources/*.yaml`): when you add or change a row, add a matching
   entry there too: `measure`, `source` as `[P] [Site](url)` (one link per outlet, separated by
   `; `), `check` = "Added <date>" or "Updated <date>", `notes`, and `for: [<row id>]` naming the

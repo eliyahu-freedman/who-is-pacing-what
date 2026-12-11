@@ -796,9 +796,12 @@ function renderHome(D, idx, A, AN){
     '<li class="door"><a href="designs.html"><span><b>Who supports what</b><span class="d">The ' + (D.designs||[]).length + " main ways to draw a limit, explained in a sentence each, and which companies, lawmakers and researchers back each one.</span></span></a></li></ul></section>";
   const items = (D.new || []).filter(n => idx[n.row]).slice(0,5);
   if (items.length) h += '<section class="sec" aria-labelledby="h-new"><h2 id="h-new">Recently added or updated</h2><ul class="news">' + items.map(n => {
-    const r = idx[n.row].r, t = head(r), an = A.has(n.row), txt = newText(n, r, A, AN), upd = n.change ? plain(n.change) : "";
-    const date = r.date ? r.date : "Added " + fd(r.added || n.date);
-    return '<li><h3><a href="' + bestHref(idx,A,n.row) + '">' + esc(t) + "</a></h3>" + (txt ? "<p>" + esc(txt) + "</p>" : "") + (upd && upd !== txt ? '<p class="small">Update, ' + esc(fd(n.date)) + ": " + esc(upd) + "</p>" : "") +
+    const r = idx[n.row].r, t = head(r), an = A.has(n.row), isNew = n.status !== "updated";
+    // New items: what it is. Updates: what changed, dated by the update, with the original action's date for context.
+    const txt = isNew ? newText(n, r, A, AN) : plain(n.change || "");
+    const date = isNew ? "New · " + (r.date ? r.date : "added " + fd(r.added || n.date))
+                       : "Updated " + fd(n.date) + (r.date ? " · original action " + r.date : "");
+    return '<li><h3><a href="' + bestHref(idx,A,n.row) + '">' + esc(t) + "</a></h3>" + (txt ? "<p>" + esc(txt) + "</p>" : "") +
       '<p class="meta">' + esc(date) + '<span class="sep"> · </span><a href="' + bestHref(idx,A,n.row) + '" aria-label="' + (an ? "Read the analysis of " : "Read more about ") + esc(t) + '">' + (an ? "Read the analysis" : "Read more") + "</a></p></li>";
   }).join("") + '</ul><p class="more"><a href="changes.html">See everything that changed</a></p></section>';
   return h;

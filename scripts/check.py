@@ -144,6 +144,8 @@ def schema(d):
     for e in d["changelog"]:
         if not ISO.match(str(e.get("date", ""))) or not e.get("change"):
             err(f"changelog entry needs date and change: {e}")
+        if e.get("kind", "news") not in ("news", "correction"):
+            err(f"changelog kind must be news or correction: {e}")
     if not ISO.match(str(d["meta"].get("last_sweep", ""))):
         err("data/meta.yaml: last_sweep must be YYYY-MM-DD")
     return ids
