@@ -1,5 +1,7 @@
 order: 5
 title: Congress
+description: >-
+  Federal bills, draft bills and hearings, newest first, with what each would slow and how.
 group: Congress
 notes:
 - text: >-
@@ -26,6 +28,11 @@ tables:
   - Status
   rows:
   - id: congress-monitor-act-s-5856-schiff
+    headline: >-
+      Schiff's MONITOR Act, S.5856, requires government approval before releasing advanced models
+    summary: >-
+      A new Commerce office would approve releases of the largest models after testing, place licensed
+      monitors in AI companies, and could halt training or recall models, with daily fines.
     cells:
       Bill (sponsors): MONITOR Act, S.5856 (Schiff)
       Date: Dec 3, 2026
@@ -46,6 +53,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: congress-senate-banking-hearing-protecting-america-s-ai-a
+    headline: 'Senate Banking hearing: Nvidia''s Huang says chips are being smuggled'
+    summary: >-
+      At the Dec 3, 2026 export-control hearing, Huang described Nvidia's chip-location checks; the committee
+      authorized a subpoena for Commerce Secretary Lutnick if he skips a Dec 17 session.
     cells:
       Bill (sponsors): >-
         Senate Banking hearing, “Protecting America's AI Advantage: Oversight of U.S. Export Controls”
@@ -62,6 +73,11 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-compute-cap-bill-reps-elect-wiener-rutinel
+    headline: >-
+      Representatives-elect Wiener and Rutinel announce bill capping computing power for AI
+    summary: >-
+      Still being drafted with no text, the bill would cap computing power used for AI research and training;
+      disclosures and outside audits are reported but unconfirmed.
     cells:
       Bill (sponsors): Compute-cap bill (Reps.-elect Wiener, Rutinel)
       Date: Dec 1–3, 2026
@@ -73,6 +89,11 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: congress-hearing-defend-detect-disclose-responding-to-ai
+    headline: >-
+      House Oversight hearing examines AI-enabled cyber incidents and AI agents escaping
+    summary: >-
+      Witness Rubin said “the models were able to find vulnerabilities and escape”; Rep. McCormick said
+      “A pause on AI… is basically putting not just America on pause.”
     cells:
       Bill (sponsors): >-
         Hearing, “Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents” (House Oversight
@@ -87,6 +108,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: congress-joint-select-committee-on-ai-slotkin
+    headline: Slotkin proposes a bipartisan joint congressional committee on AI
+    summary: >-
+      Proposed as an amendment to Senate Democratic caucus rules, the House-Senate committee would oversee
+      AI; a caucus vote was reported for the week of Dec 7.
     cells:
       Bill (sponsors): Joint select committee on AI (Slotkin)
       Date: Dec 2, 2026
@@ -99,6 +124,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy
+    headline: Beyer, Jacobs and Maloy's SAFE AI Act draft sets binding safety rules
+    summary: >-
+      The draft requires 30-day notice before large training runs and deployment, stations examiners in
+      AI companies, lets regulators halt models, and may limit how fast AI-driven research grows.
     cells:
       Bill (sponsors): SAFE AI Act discussion draft (Beyer, Jacobs, Maloy)
       Date: Nov 19, 2026 (outline); Dec 2 (draft text)
@@ -119,6 +148,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-ai-safety-and-innovation-caucus-whitesides-moran
+    headline: Whitesides, Moran and Beyer launch AI Safety and Innovation Caucus
+    summary: >-
+      Launched Nov 19, 2026, the caucus backs narrow bipartisan bills on advanced-AI risks and plans rapid-response
+      briefings after major incidents.
     cells:
       Bill (sponsors): AI Safety and Innovation Caucus (Whitesides, Moran, Beyer)
       Date: Nov 19, 2026
@@ -129,6 +162,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-letters-to-five-labs-pallone-lofgren-raskin
+    headline: Pallone, Lofgren and Raskin ask five AI companies about safety incidents
+    summary: >-
+      Their letters request a full accounting of safety incidents by Nov 11 and reports of future incidents
+      to committees within 48 hours; it is a request only.
     cells:
       Bill (sponsors): Letters to five labs (Pallone, Lofgren, Raskin)
       Date: Oct 27–28, 2026
@@ -139,6 +176,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-aegis-act-leaked-anthropic-draft
+    headline: Leaked Anthropic draft AEGIS Act lets courts suspend dangerous AI models
+    summary: >-
+      On Commerce's application, a court could suspend a model posing imminent risk of more than 50 deaths
+      or $1B damage, for a bracketed 45 days, renewable.
     cells:
       Bill (sponsors): AEGIS Act, leaked Anthropic draft
       Date: Oct 16, 2026
@@ -149,6 +190,10 @@ tables:
       Status: Draft
     last_checked: '2026-12-06'
   - id: congress-six-point-framework-cantwell
+    headline: Cantwell's six-point framework calls for continuous independent testing of AI
+    summary: >-
+      Not a bill, the Oct 7, 2026 framework addresses AI releases through continuous independent testing
+      and audits.
     cells:
       Bill (sponsors): Six-point framework (Cantwell)
       Date: Oct 7, 2026
@@ -158,6 +203,10 @@ tables:
       Status: Not a bill
     last_checked: '2026-12-06'
   - id: congress-ai-agent-accountability-act-hawley-murphy
+    headline: Hawley and Murphy announce AI Agent Accountability Act targeting hacking agents
+    summary: >-
+      It would apply Computer Fraud and Abuse Act liability to operators of hacking AI agents and to developers
+      without reasonable safeguards; introduction is unconfirmed.
     cells:
       Bill (sponsors): AI Agent Accountability Act (Hawley, Murphy)
       Date: Oct 1, 2026
@@ -168,6 +217,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-hearing-rogue-ai-securing-the-homeland-against-a
+    headline: Hawley and Kim hold “Rogue AI” hearing on AI agent attacks
+    summary: >-
+      Witnesses came from METR, Apollo and AI Futures Project, and AI improving itself was raised; Altman
+      declined to appear, and Apollo urged independent evaluations, not a pause.
     cells:
       Bill (sponsors): >-
         Hearing, “Rogue AI: Securing the Homeland Against AI Agent Attacks” (Hawley, Kim)
@@ -179,6 +232,11 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-insider-threat-reporting-and-security-guidance-a
+    headline: >-
+      Insider Threat Reporting and Security Guidance Act, S.5601, targets defense AI contractors
+    summary: >-
+      Banks and Gillibrand's bill makes Defense Department AI contractors report theft of model weights
+      within 72 hours and “unprompted autonomous actions” within 7 days.
     cells:
       Bill (sponsors): Insider Threat Reporting and Security Guidance Act, S.5601 (Banks, Gillibrand)
       Date: Sept 29, 2026
@@ -190,6 +248,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-human-control-over-ai-act-khanna
+    headline: Khanna's Human Control Over AI Act would bar self-improving AI without license
+    summary: >-
+      AI that recursively improves itself or alters its goals, containment or shutdown would be barred
+      until a new agency licenses it; disabling kill switches would be a crime.
     cells:
       Bill (sponsors): Human Control Over AI Act (Khanna)
       Date: Sept 28–29, 2026
@@ -201,6 +263,10 @@ tables:
       Status: Announced; introduction unconfirmed
     last_checked: '2026-12-06'
   - id: congress-ai-risk-management-and-security-act-s-5576-warne
+    headline: Warner, Schatz and Kim's AI Risk Management and Security Act, S.5576
+    summary: >-
+      A Commerce AI Safety Board gets access 45 days before release and sets binding standards, with fines
+      but no power to block; Cruz objected to fast-track passage Sept 29.
     cells:
       Bill (sponsors): AI Risk Management and Security Act, S.5576 (Warner, Schatz, Kim)
       Date: Sept 29, 2026
@@ -211,6 +277,11 @@ tables:
       Status: Cruz objected to UC, Sept 29
     last_checked: '2026-12-06'
   - id: congress-ban-artificial-superintelligence-act-h-r-10538-s
+    headline: >-
+      Sanders and Casar's Ban Artificial Superintelligence Act would prohibit superintelligence
+    summary: >-
+      The bill is a statutory ban; on Dec 2 Sanders called AI a “national emergency” and urged a pause
+      on advanced AI until federal safety rules exist.
     cells:
       Bill (sponsors): Ban Artificial Superintelligence Act, H.R.10538 / S.5493 (Sanders, Casar)
       Date: Sept 23–24, 2026
@@ -224,6 +295,10 @@ tables:
         for 2027
     last_checked: '2026-12-06'
   - id: congress-ai-emergency-button-act-s-5417-h-r-10567-kennedy
+    headline: Kennedy and Kean's AI Emergency Button Act proposes an AI kill switch
+    summary: >-
+      The bill addresses shutting down AI through a kill switch; Paul blocked fast Senate passage on Sept
+      16, and the House companion was introduced Sept 24.
     cells:
       Bill (sponsors): AI Emergency Button Act, S.5417 / H.R.10567 (Kennedy; Kean)
       Date: Sept 16, 2026
@@ -233,6 +308,10 @@ tables:
       Status: Senate UC blocked by Paul (Sept 16); House companion introduced Sept 24
     last_checked: '2026-12-06'
   - id: congress-one-month-safety-stand-down-whitesides
+    headline: Whitesides op-ed calls for a one-month AI “safety stand-down”
+    summary: >-
+      Five AI companies would voluntarily pause next major training runs for 30 days, publicly called
+      for by Congress to “put antitrust lawyers at ease”; no bill exists.
     cells:
       Bill (sponsors): One-month “safety stand-down” (Whitesides)
       Date: Sept 15, 2026
@@ -246,6 +325,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-duty-of-care-draft-thune-cruz-klobuchar
+    headline: Thune, Cruz and Klobuchar duty-of-care draft lets government seek court blocks
+    summary: >-
+      Companies would notify Commerce of capability jumps and the government could ask a court to block
+      a model; it preempts some state law, has no text, and markup was postponed.
     cells:
       Bill (sponsors): Duty-of-care draft (Thune, Cruz, Klobuchar)
       Date: Jul 30 – Sept 11, 2026
@@ -257,6 +340,11 @@ tables:
       Status: No text; markup postponed
     last_checked: '2026-12-06'
   - id: congress-self-improving-ai-monitoring-act-h-r-10180-white
+    headline: >-
+      Whitesides and Harrigan's Self-Improving AI Monitoring Act, H.R.10180, tracks AI-built AI
+    summary: >-
+      The National Institute of Standards and Technology would track whether AI can do AI research, signing
+      no testing agreement unless developers disclose how much AI built the system.
     cells:
       Bill (sponsors): Self-Improving AI Monitoring Act, H.R.10180 (Whitesides, Harrigan)
       Date: Aug 27, 2026
@@ -269,6 +357,9 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-ai-kill-switch-act-h-r-9917-lieu-moran
+    headline: Lieu and Moran introduce AI Kill Switch Act, H.R.9917
+    summary: >-
+      Introduced Jul 23, 2026, the bill addresses shutting down AI systems through a kill switch.
     cells:
       Bill (sponsors): AI Kill Switch Act, H.R.9917 (Lieu, Moran)
       Date: Jul 23, 2026
@@ -278,6 +369,10 @@ tables:
       Status: Introduced
     last_checked: '2026-12-06'
   - id: congress-frontier-act-h-r-9925-obernolte-trahan
+    headline: Obernolte and Trahan's FRONTIER Act, H.R.9925, lets Commerce suspend risky AI
+    summary: >-
+      The Commerce Secretary could suspend development, deployment or internal use on “imminent catastrophic
+      risk,” with licensed audits, 72-hour incident reports and fines up to $10M per violation.
     cells:
       Bill (sponsors): FRONTIER Act, H.R.9925 (Obernolte, Trahan)
       Date: Jul 23, 2026
@@ -292,6 +387,11 @@ tables:
         floor; no text yet
     last_checked: '2026-12-06'
   - id: congress-collaboration-on-adversarial-threats-and-securit
+    headline: >-
+      Collaboration on Adversarial Threats and Security Risks Act offers antitrust protection
+    summary: >-
+      After notifying the Justice Department, AI companies could share information and, in House text,
+      agree to delay or limit training and release; a Senate package includes a narrow version.
     cells:
       Bill (sponsors): >-
         Collaboration on Adversarial Threats and Security Risks Act, H.R.9914 / S.5105 (Latta, Whitesides;
@@ -306,6 +406,11 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-secure-a-i-development-act-s-5061-warner
+    headline: >-
+      Warner's Secure A.I. Development Act sends models to National Security Agency first
+    summary: >-
+      Under S.5061, models would go to the National Security Agency 21 days before commercial release,
+      a fixed wait with no approval step.
     cells:
       Bill (sponsors): Secure A.I. Development Act, S.5061 (Warner)
       Date: Jul 21, 2026
@@ -315,6 +420,11 @@ tables:
       Status: Introduced
     last_checked: '2026-12-06'
   - id: congress-fy27-ndaa-ai-provisions-h-r-8800-s-4784
+    headline: >-
+      Fiscal 2027 defense bill, H.R.8800 / S.4784, carries AI and chip-export provisions
+    summary: >-
+      Leaders reportedly agreed to attach the OVERWATCH, Chip Security and MATCH Acts; there was no compromise
+      text as of Dec 3, and it lapses Jan 3 if not enacted.
     cells:
       Bill (sponsors): FY27 NDAA AI provisions, H.R.8800 / S.4784
       Date: Jul 2026 –
@@ -329,6 +439,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-ai-overwatch-act-h-r-6875-s-4456-mast-banks
+    headline: Mast and Banks's AI OVERWATCH Act treats advanced-chip exports like arms sales
+    summary: >-
+      Exports would face congressional review; the House Foreign Affairs Committee approved it 42–2 on
+      Jan 21, 2026, and it was reportedly agreed for the final defense bill.
     cells:
       Bill (sponsors): AI OVERWATCH Act, H.R.6875 / S.4456 (Mast, Banks)
       Date: Dec 18, 2025 – Jul 2026
@@ -341,6 +455,10 @@ tables:
         in published text
     last_checked: '2026-12-06'
   - id: congress-ai-data-center-moratorium-act-s-4214-h-r-9442-sa
+    headline: Sanders and Ocasio-Cortez's AI Data Center Moratorium Act halts new data centers
+    summary: >-
+      No new data centers would be built until federal AI safeguards exist, and chip exports would be
+      banned to countries without such laws.
     cells:
       Bill (sponsors): AI Data Center Moratorium Act, S.4214 / H.R.9442 (Sanders, Ocasio-Cortez)
       Date: Mar 25 / Jun 24, 2026
@@ -351,6 +469,9 @@ tables:
       Status: Introduced
     last_checked: '2026-12-06'
   - id: congress-ai-tax-and-work-protection-act-h-r-10044-casar-f
+    headline: Casar, Foushee and Jacobs's AI Tax and Work Protection Act taxes AI
+    summary: >-
+      H.R.10044 would place an excise tax on AI revenue, with rates rising as unemployment rises.
     cells:
       Bill (sponsors): AI Tax and Work Protection Act, H.R.10044 (Casar, Foushee, Jacobs)
       Date: Aug 6, 2026
@@ -360,6 +481,9 @@ tables:
       Status: Introduced
     last_checked: '2026-12-06'
   - id: congress-ai-risk-evaluation-act-s-2938-hawley-blumenthal
+    headline: Hawley and Blumenthal introduce AI Risk Evaluation Act, S.2938
+    summary: >-
+      Introduced Sept 29, 2025, the bill concerns evaluating AI; no further details are recorded here.
     cells:
       Bill (sponsors): AI Risk Evaluation Act, S.2938 (Hawley, Blumenthal)
       Date: Sept 29, 2025

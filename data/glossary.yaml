@@ -1,0 +1,115 @@
+# Plain explanations of terms and acronyms, shown on tap/hover and on the glossary page. Agent may add entries.
+- term: AI
+  meaning: Artificial intelligence.
+- term: Frontier AI
+  meaning: >-
+    The most capable AI systems, built by a handful of companies such as OpenAI, Anthropic, Google DeepMind
+    and Meta.
+- term: Pacing
+  meaning: >-
+    Deliberately slowing down, or setting conditions on, the development of the most capable AI.
+- term: AG
+  meaning: Attorney General.
+- term: BIS
+  meaning: >-
+    Bureau of Industry and Security, the Commerce Department office that runs export controls.
+- term: CAISI
+  meaning: >-
+    Center for AI Standards and Innovation, a US government AI testing center at NIST (later called CAISSI).
+- term: CAISSI
+  meaning: The renamed US government AI testing center at NIST (formerly CAISI).
+- term: NIST
+  meaning: National Institute of Standards and Technology, a US Commerce Department agency.
+- term: OES
+  meaning: California's Office of Emergency Services (also CalOES or Cal OES).
+- term: CalOES
+  meaning: California's Office of Emergency Services.
+- term: ONCD
+  meaning: The White House Office of the National Cyber Director.
+- term: OSTP
+  meaning: The White House Office of Science and Technology Policy.
+- term: NSA
+  meaning: National Security Agency.
+- term: DOJ
+  meaning: Department of Justice.
+- term: DoD
+  meaning: Department of Defense.
+- term: FTC
+  meaning: Federal Trade Commission.
+- term: DPA
+  meaning: Defense Production Act.
+- term: SIF
+  meaning: Super Intelligence Force, a White House body set up in October 2026.
+- term: AISI
+  meaning: The UK's AI Security Institute, a government AI testing body.
+- term: UK AISI
+  meaning: The UK's AI Security Institute, a government AI testing body.
+- term: EU
+  meaning: European Union.
+- term: NDAA
+  meaning: National Defense Authorization Act, the annual defense bill.
+- term: ERCOT
+  meaning: The operator of most of Texas's power grid.
+- term: PUCT
+  meaning: Public Utility Commission of Texas.
+- term: TCEQ
+  meaning: Texas Commission on Environmental Quality.
+- term: DEQ
+  meaning: Department of Environmental Quality.
+- term: GovOps
+  meaning: California's Government Operations Agency.
+- term: RSP
+  meaning: Responsible Scaling Policy, Anthropic's own safety rules.
+- term: METR
+  meaning: An independent AI testing organization.
+- term: IAPS
+  meaning: Institute for AI Policy and Strategy, a think tank.
+- term: IFP
+  meaning: Institute for Progress, a think tank.
+- term: MIRI
+  meaning: Machine Intelligence Research Institute.
+- term: GovAI
+  meaning: Centre for the Governance of AI, a research organization.
+- term: FLI
+  meaning: Future of Life Institute, an advocacy group.
+- term: AIFP
+  meaning: AI Futures Project, a research group.
+- term: VCAD
+  meaning: >-
+    Verified Compute Allocation Disclosures, a proposal for checked reports on how AI companies use computing
+    power.
+- term: RSI
+  meaning: >-
+    Recursive self-improvement: AI systems doing the research that improves AI itself.
+- term: AI R&D
+  meaning: Research and development of AI, increasingly done with the help of AI itself.
+- term: Compute
+  meaning: Computing power, mostly specialized chips in data centers.
+- term: FLOP
+  meaning: A count of computer operations; used to measure the size of AI training runs.
+- term: RL
+  meaning: Reinforcement learning, a way of training AI by rewarding desired behavior.
+- term: Pretraining
+  meaning: The first, largest stage of training an AI model on vast amounts of text.
+- term: Perplexity
+  meaning: A measure of how well a model predicts text; lower means more capable.
+- term: CBRN
+  meaning: Chemical, biological, radiological and nuclear weapons.
+- term: CBRNE
+  meaning: Chemical, biological, radiological, nuclear and explosive weapons.
+- term: Embedded evaluator
+  meaning: An outside tester who works inside an AI company to check its models.
+- term: Internal deployment
+  meaning: A company using its own AI models internally, including to do AI research.
+- term: Open weights
+  meaning: Releasing a model's internal parameters publicly so anyone can run or modify it.
+- term: Kill switch
+  meaning: A way to shut an AI system down quickly.
+- term: Safety case
+  meaning: A company's written argument that its AI system is safe enough to use.
+- term: ASI
+  meaning: 'Artificial superintelligence: AI more capable than humans at nearly everything.'
+- term: Neocloud
+  meaning: A newer company renting out AI computing power.
+- term: H100
+  meaning: A widely used Nvidia AI chip; "H100-equivalents" measures computing power.

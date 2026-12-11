@@ -1,5 +1,8 @@
 order: 2
 title: Frontier AI companies
+description: >-
+  What the leading AI companies have promised and done: safety policies, outside testing, models held
+  back, and where they stand on slowing down together.
 group: Frontier labs
 tables:
 - id: labs-t1
@@ -11,6 +14,10 @@ tables:
   - Stance on coordinated pacing
   rows:
   - id: labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
+    headline: Anthropic delays its next model's training and asks Congress for blocking powers
+    summary: >-
+      On Nov 30 Anthropic delayed pretraining its next model “by at least six weeks,” not due to incidents,
+      and asked Congress for power to block releases and internal training.
     cells:
       Lab: Anthropic
       Framework and pause commitment: >-
@@ -49,6 +56,10 @@ tables:
         MATCH, AI OVERWATCH and Chip Security in the NDAA. Welcomes OpenAI's perplexity measure.
     last_checked: '2026-12-06'
   - id: labs-openai-preparedness-framework-no-v3-found-restru
+    headline: OpenAI says it is pacing its models after two 2026 training pauses
+    summary: >-
+      OpenAI says it will “pause training or withhold release” until safety requirements are met; GPT-6.2
+      Astra is its first released model at its High self-improvement threshold.
     cells:
       Lab: OpenAI
       Framework and pause commitment: >-
@@ -85,6 +96,10 @@ tables:
         role.
     last_checked: '2026-12-06'
   - id: labs-google-deepmind
+    headline: Google DeepMind gives cyber defenders first access to new Gemini 4 models
+    summary: >-
+      Gemini 4 Argon was restricted to vetted cyber-defense partners Sept 30; Carbon went to defenders
+      first, then general release Nov 10; Google did not sign the Paris Call.
     cells:
       Lab: Google DeepMind
       Framework and pause commitment: Frontier Safety Framework v3.1 (Apr 17), with Tracked Capability
@@ -98,6 +113,10 @@ tables:
         a slowdown (Jul 14). Pichai signed the WH accord. Google did not sign the Paris Call (Nov 9).
     last_checked: '2026-12-06'
   - id: labs-meta-superintelligence-scaling-framework-updated
+    headline: Meta's updated framework lets automated monitors halt high-risk training runs
+    summary: >-
+      Updated Oct 2, the framework also checks whether a model could compromise its environment before
+      certain training; Zuckerberg says industrywide coordination is not needed.
     cells:
       Lab: Meta
       Framework and pause commitment: >-
@@ -115,14 +134,22 @@ tables:
         from the ‘default path’”; no Meta commitment.
     last_checked: '2026-12-06'
   - id: labs-xai-frontier-ai-framework-jun-30-pause-language
+    headline: xAI has a Frontier AI Framework and signed the White House accord
+    summary: >-
+      Its framework dates from Jun 30; no outside evaluators or 2026 pauses are recorded, and Musk responded
+      to Amodei on Sept 12–13.
     cells:
       Lab: xAI
-      Framework and pause commitment: Frontier AI Framework (Jun 30); pause language unchecked (PDF 404).
+      Framework and pause commitment: Frontier AI Framework (Jun 30).
       Embedded or third-party evaluators: None recorded.
       Pauses and withheld releases (2026): None recorded.
       Stance on coordinated pacing: Musk responded to Amodei (Sept 12–13). Signed the WH accord.
     last_checked: '2026-12-06'
   - id: labs-microsoft-humanist-ai-code-sept-14-human-control
+    headline: Microsoft's “Humanist AI” code makes human control a red line
+    summary: >-
+      The Sept 14 code covers only Microsoft's own MAI models; Microsoft signed the Paris Call and published
+      a training score under OpenAI's perplexity initiative.
     cells:
       Lab: Microsoft
       Framework and pause commitment: >-
@@ -136,6 +163,10 @@ tables:
         progress on it.
     last_checked: '2026-12-06'
   - id: labs-mistral-no-frontier-safety-framework-found-signe
+    headline: Mistral signs the Paris Call but has no frontier safety framework
+    summary: >-
+      Mistral has “no plans to slow” (CNBC paraphrase, Sept 29), and Mensch called the US safety debate
+      a cover for competitors' negligence.
     cells:
       Lab: Mistral
       Framework and pause commitment: No frontier safety framework found. Signed the Paris Call (Nov 9).
@@ -147,6 +178,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: labs-chinese-labs-no-training-pause-commitment-found
+    headline: Chinese AI companies have made no commitments to pause training
+    summary: >-
+      A Shanghai AI Lab framework sets 13 non-binding red lines; SemiAnalysis found 3.6% of 857 Chinese
+      releases had safety evaluations; China called Amodei's essay “fearmongering.”
     cells:
       Lab: Chinese labs
       Framework and pause commitment: >-
@@ -162,6 +197,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: labs-deepseek-risk-management-framework-dec-3-the-fir
+    headline: DeepSeek issues the first Chinese AI risk framework, limiting open releases
+    summary: >-
+      Its Dec 3 framework says DeepSeek will not release the most capable models' open weights if risks
+      are unacceptable; it covers weight release only.
     cells:
       Lab: DeepSeek
       Framework and pause commitment: >-
@@ -176,6 +215,11 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: labs-industry-wide
+    headline: >-
+      Six companies sign White House superintelligence accord without pause or penalties
+    summary: >-
+      The Sept 29 accord commits Anthropic, OpenAI, Google, Meta, xAI and NVIDIA to monitoring and outside
+      auditors; separately, eleven firms committed to shutdown mechanisms in the Paris Call.
     cells:
       Lab: Industry-wide
       Framework and pause commitment: >-

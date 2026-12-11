@@ -21,6 +21,10 @@ SITE = "https://eliyahu-freedman.github.io/who-is-pacing-what/"
 REPO = "https://github.com/eliyahu-freedman/who-is-pacing-what"
 SOURCE_GROUPS = ["states", "labs", "compute", "executive", "congress", "proposals",
                  "international", "courts", "verification", "discourse"]
+SOURCE_GROUP_NAMES = {"states": "US states", "labs": "Frontier AI companies", "compute": "Compute supply chain",
+                      "executive": "US executive branch", "congress": "Congress", "proposals": "Non-governmental proposals",
+                      "international": "International", "courts": "Courts (see US states and US executive branch)",
+                      "verification": "Verification technology", "discourse": "Online discourse"}
 NEW_WINDOW_DAYS = 14
 NEW_MAX = 8
 NEW_PRIORITY = ["06-", "05-", "02-", "01-", "07-", "04-", "03-", "08-", "09-"]
@@ -56,10 +60,18 @@ def row_title(t, r):
     return clip(first, 130)
 
 
+DATE_AT_START = re.compile(r"^((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)[a-z]*\.? \d{1,2}, \d{4})")
+
+
 def row_date(t, r):
     for c in t["columns"]:
         if c.lower() == "date":
             return r["cells"][c]
+    for c in t["columns"]:  # e.g. "Date and next step": "Dec 7, 2026, first day of ..."
+        if c.lower().startswith("date"):
+            m = DATE_AT_START.match(r["cells"][c] or "")
+            if m:
+                return m.group(1)
     return ""
 
 
@@ -89,6 +101,10 @@ def footnotes(d):
     for key in SOURCE_GROUPS:
         for e in (d["sources"].get(key) or {}).get("rows", []):
             links = LINK.findall(e["source"] or "")
+            if not links:
+                # older entries use "[S] Outlet (date) — https://url ; [S] Other — https://url"
+                links = [("", t, re.sub(r"\s*\(.*?\)\s*$", "", lab).strip(" ;"), u)
+                         for t, lab, u in re.findall(r"\[(P|S)\]\s*([^—\[]+?)\s*—\s*(https?://\S+?)(?=\s*;|\s*$|\s+\[)", e["source"] or "")]
             tier0 = (re.match(r"\s*\\?\[(P|S)\\?\]", e["source"] or "") or [None, ""])[1]
             for rid in e.get("for") or []:
                 if links:
@@ -284,7 +300,7 @@ def site_payload(d, fns, new, total_new):
         for t in s["tables"]:
             t2 = dict(t)
             if t.get("kind") != "levers":
-                t2["rows"] = [dict(r, fn=fns.get(r["id"], []), title=row_title(t, r), date=row_date(t, r), blurb=row_blurb(t, r))
+                t2["rows"] = [dict(r, fn=[{k: f[k] for k in ("url", "tier", "label")} for f in fns.get(r["id"], [])], title=row_title(t, r), date=row_date(t, r), blurb=row_blurb(t, r))
                               for r in t["rows"]]
             s2["tables"].append(t2)
         sections.append(s2)
@@ -298,7 +314,8 @@ def site_payload(d, fns, new, total_new):
         "sections": sections,
         "new": new, "new_total": total_new,
         "picks": picks(d),
-        "sources": [d["sources"][k] for k in SOURCE_GROUPS if k in d["sources"]],
+        "sources": [dict(d["sources"][k], group=SOURCE_GROUP_NAMES.get(k, d["sources"][k]["group"]))
+                    for k in SOURCE_GROUPS if k in d["sources"]],
         "changelog": d["changelog"],
         "repo": REPO,
         "verdict": d["verdict"],
@@ -310,6 +327,7 @@ def site_payload(d, fns, new, total_new):
         "designs": d["designs"],
         "endorsements": d["endorsements"],
         "bill_coverage": d["bill_coverage"],
+        "glossary": d["glossary"],
     }
 
 
@@ -367,7 +385,9 @@ def write_pages(payload):
              ("changes.html", "changes", "What changed · Who Is Pacing What?"),
              ("about.html", "about", "Why this tracker · Who Is Pacing What?")]
     pages += [("top-proposals.html", "top", "Top proposals · Who Is Pacing What?"),
-              ("designs.html", "designs", "Pacing designs: who endorses what · Who Is Pacing What?")]
+              ("designs.html", "designs", "Who supports what · Who Is Pacing What?"),
+              ("happened.html", "happened", "What has happened · Who Is Pacing What?"),
+              ("tracker.html", "tracker", "The full tracker · Who Is Pacing What?")]
     pages += [(s["page"], "section:" + s["page"], f"{s['order']}. {s['title']} · Who Is Pacing What?")
               for s in payload["sections"]]
     titles = {r["id"]: r["title"] for s in payload["sections"] for t in s["tables"] if t.get("kind") != "levers"

@@ -48,6 +48,7 @@ def load_all(root=ROOT):
         "designs": opt("designs.yaml") or [],
         "endorsements": opt("endorsements.yaml") or [],
         "bill_coverage": opt("bill_coverage.yaml") or [],
+        "glossary": opt("glossary.yaml") or [],
         "scores": opt("scores.yaml") or [],
         "analyses": analyses,
         "levers": load_yaml(content / "levers.yaml") if (content / "levers.yaml").exists() else [],

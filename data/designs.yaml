@@ -21,18 +21,22 @@
       models
     url: >-
       https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure
+    row: states-ca-keeping-human-control-of-ai-act-becker
   - bill: AB 1
     status: notice
     section: §22757.12.7(a)(1)
     quote: ''
     url: >-
       https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
+    row: states-ca-ab-1-assure-act-bauer-kahan
   - bill: SAFE AI
     status: power_only
     section: §203(b)(1)
     quote: >-
       bounds on the rate of growth in capabilities or on inputs to the development of frontier models
     url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+    row: congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy
+  plain_name: Limit the size of training runs
 - key: allocation
   name: Compute allocation floor
   rule: >-
@@ -56,12 +60,14 @@
       a very large frontier developer shall not use more than ____ percent of the total computing power
     url: >-
       https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure
+    row: states-ca-keeping-human-control-of-ai-act-becker
   - bill: AB 1
     status: disclosure_only
     section: §22757.12(c)
     quote: dedicated to evaluating or mitigating catastrophic risks
     url: >-
       https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
+    row: states-ca-ab-1-assure-act-bauer-kahan
   - bill: SAFE AI
     status: disclosure_only
     section: §501(l)(3)(B)
@@ -69,6 +75,8 @@
       the amounts and percentages of that total used for covered activities and for automated AI research
       and development
     url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+    row: congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy
+  plain_name: Limit the share of computing power spent on building more capable AI
 - key: deployment_gap
   name: Internal deployment gap
   rule: You can't use a new model for AI R&D for n days.
@@ -87,18 +95,22 @@
     quote: during the first ____ days after its model weights were last changed
     url: >-
       https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure
+    row: states-ca-keeping-human-control-of-ai-act-becker
   - bill: AB 1
     status: none
     section: §22757.12.7(d)(4)
     quote: ''
     url: >-
       https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
+    row: states-ca-ab-1-assure-act-bauer-kahan
   - bill: SAFE AI
     status: notice
     section: §301(f)(3)
     quote: >-
       may not deploy the model, or begin the activity, before the applicable notice period
     url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+    row: congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy
+  plain_name: Wait before using new AI to build the next AI
 - key: loss_floor
   name: Loss floor
   rule: You can't train anything this good at the general task of compressing data.
@@ -117,17 +129,21 @@
     quote: ''
     url: >-
       https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure
+    row: states-ca-keeping-human-control-of-ai-act-becker
   - bill: AB 1
     status: none
     section: ''
     quote: ''
     url: >-
       https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
+    row: states-ca-ab-1-assure-act-bauer-kahan
   - bill: SAFE AI
     status: none
     section: §205(b)(1)
     quote: rather than proxy measures
     url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+    row: congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy
+  plain_name: Limit how good a model may get at predicting text
 - key: capability_ceiling
   name: Capabilities ceiling
   rule: You can't train or deploy anything this good at a specific dangerous task.
@@ -148,17 +164,21 @@
     quote: Limit the level or rate of advancement of frontier model capabilities
     url: >-
       https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure
+    row: states-ca-keeping-human-control-of-ai-act-becker
   - bill: AB 1
     status: statute
     section: §22757.12.3(b)(4)
     quote: Promptly suspend the use and release of a frontier model
     url: >-
       https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
+    row: states-ca-ab-1-assure-act-bauer-kahan
   - bill: SAFE AI
     status: statute
     section: §205(b)(5)
     quote: the conditions and methods under which the covered developer will halt
     url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+    row: congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy
+  plain_name: Stop at dangerous abilities
 - key: growth_rate
   name: Growth-rate bound
   rule: Your capabilities can't grow faster than this.
@@ -179,17 +199,21 @@
     quote: Limit the level or rate of advancement
     url: >-
       https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure
+    row: states-ca-keeping-human-control-of-ai-act-becker
   - bill: AB 1
     status: none
     section: ''
     quote: ''
     url: >-
       https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
+    row: states-ca-ab-1-assure-act-bauer-kahan
   - bill: SAFE AI
     status: power_only
     section: §203(b)(1)
     quote: bounds on the rate of growth in capabilities
     url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+    row: congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy
+  plain_name: Limit how fast AI abilities grow
 - key: oversight_floor
   name: Human-oversight floor
   rule: Automated R&D may only run under this much human oversight.
@@ -208,14 +232,18 @@
     quote: without human direction or approval for that specific activity
     url: >-
       https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure
+    row: states-ca-keeping-human-control-of-ai-act-becker
   - bill: AB 1
     status: statute
     section: §22757.12.3(b)(2)
     quote: Maintain active and continuous human oversight of the frontier model
     url: >-
       https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
+    row: states-ca-ab-1-assure-act-bauer-kahan
   - bill: SAFE AI
     status: power_only
     section: §203(b)(2)
     quote: maintain specified levels of meaningful human oversight
     url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+    row: congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy
+  plain_name: Require humans to oversee AI that does AI research

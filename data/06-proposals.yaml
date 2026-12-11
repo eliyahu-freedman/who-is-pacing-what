@@ -1,5 +1,8 @@
 order: 6
 title: Non-governmental proposals
+description: >-
+  Plans from researchers, think tanks and advocacy groups, at home and internationally, and what civil-society
+  groups are asking for.
 group: Non-governmental proposals
 tables:
 - id: proposals-t1
@@ -12,6 +15,10 @@ tables:
   - Then what?
   rows:
   - id: proposals-gould-bostock-a-60-day-waiting-period-would-dela
+    headline: Gould and Bostock estimate a 60-day wait delays superintelligence 126 days
+    summary: >-
+      Using an AI Futures Project model, waiting 60 days before using the newest model for internal AI
+      research delays superintelligence about 126 days; waiting after every release, about 3 years.
     cells:
       Proposal: >-
         Gould & Bostock, “A 60-day waiting period would delay ASI by only 126 days,” LessWrong
@@ -27,6 +34,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-ai-futures-project-larsen-lifland-westover-analy
+    headline: AI Futures Project weighs OpenAI's proposed limits on early model training
+    summary: >-
+      It finds OpenAI's “common limits” approach “would be good, but less good than other pacing proposals,”
+      and models alternatives including a training pause and a 5% research computing cap.
     cells:
       Proposal: >-
         AI Futures Project (Larsen, Lifland, Westover), “Analysis of limiting pre-training perplexity
@@ -44,6 +55,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-dwarkesh-patel-anthropic-openai-should-release-t
+    headline: Dwarkesh Patel urges 90 days of public use before models build successors
+    summary: >-
+      No model could help build its successor until publicly deployed for 90 days; near term, he asks
+      Anthropic to give customers its next model 14 days before internal research use.
     cells:
       Proposal: Dwarkesh Patel, “Anthropic & OpenAI should release their secret internal models”
       Date: Dec 2, 2026
@@ -57,6 +72,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-ai-futures-project-lifland-reacting-to-dario-s-w
+    headline: AI Futures Project's Lifland says Amodei's proposed 60–90-day wait is too short
+    summary: >-
+      He backs testing, evaluators inside companies and blocking power, prefers caps on research computing,
+      and urges pausing AI research now while negotiating an international deal.
     cells:
       Proposal: >-
         AI Futures Project (Lifland), “Reacting to Dario’s ‘We Must Pace the Frontier, Part 2’”
@@ -72,6 +91,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-westover-sheffield-safety-case-based-pacing-is-n
+    headline: Westover and Sheffield argue against pacing based on companies' safety arguments
+    summary: >-
+      They warn of “safetywashing or regulatory capture” and propose stop-gaps such as a 6-month lag before
+      using models for AI research or capping research computing power.
     cells:
       Proposal: >-
         Westover & Sheffield, “Safety-case-based pacing is not the right way to pace right now,” AI Futures
@@ -88,6 +111,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-govai-charnock-verifying-frontier-ai-pause-claim
+    headline: GovAI's Charnock proposes onsite evaluators to verify company-declared AI pauses
+    summary: >-
+      Evaluators with employee-like access would check computing records, training logs and other evidence,
+      interview staff and publish minimally redacted reports; a failed claim carries no consequence.
     cells:
       Proposal: >-
         GovAI (Charnock), “Verifying Frontier AI Pause Claims Through Embedded Assessments”
@@ -102,6 +129,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-iaps-ensure-oversight-of-high-risk-ai-developmen
+    headline: IAPS memo urges prior federal approval for high-risk AI development
+    summary: >-
+      The memo for the 120th Congress seeks approval before large training runs and internal use, government
+      access, possible temporary pauses, and narrow antitrust exemptions for a coordinated slowdown.
     cells:
       Proposal: >-
         IAPS, “Ensure Oversight of High-Risk AI Development” (memo for the 120th Congress)
@@ -120,6 +151,11 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-ai-futures-project-larsen-dean-pacing-ai-via-com
+    headline: >-
+      AI Futures Project proposes capping computing power for capabilities research at 15%
+    summary: >-
+      From Jan 2027, the rest would shift to serving customers and safety, checked by third-party auditors,
+      starting voluntarily with top US AI companies; it buys about a year.
     cells:
       Proposal: AI Futures Project (Larsen & Dean), “Pacing AI via Compute Reallocation”
       Date: Nov 18, 2026
@@ -132,6 +168,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-westover-sheffield-redwood-how-should-we-define
+    headline: Westover and Sheffield define which computing power counts as capabilities work
+    summary: >-
+      All computing counts as capabilities by default except idle time, serving customers, narrow product
+      work and listed safety work; auditors measure it, and no cap size is set.
     cells:
       Proposal: >-
         Westover & Sheffield (Redwood), “How should we define ‘capabilities activities’ for the purpose
@@ -146,6 +186,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-ai-futures-project-lifland-verified-compute-allo
+    headline: AI Futures Project's Lifland proposes audited disclosures of computing power use
+    summary: >-
+      Regular disclosures of computing split across research, safety and serving customers, checked by
+      third-party auditors, would underpin caps, reallocation and delays on internal use.
     cells:
       Proposal: AI Futures Project (Lifland), “Verified Compute Allocation Disclosures”
       Date: Nov 10, 2026
@@ -157,6 +201,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-arbel-goldstein-salib-instead-of-nationalizing-a
+    headline: Arbel, Goldstein and Salib propose a government pause button for AI
+    summary: >-
+      A legal government “halt right” limited to catastrophic risk, with observers inside companies and
+      deferential court review; halts lapse after 30 or 60 days unless renewed.
     cells:
       Proposal: >-
         Arbel, Goldstein & Salib, “Instead of Nationalizing AI, Give the Government a Pause Button,” AI
@@ -170,6 +218,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-orthonormal-minimum-required-pacing-finish-align
+    headline: Orthonormal argues each model must be aligned before training the next
+    summary: >-
+      Independent groups would stress-test in-progress models with full access before restricted deployment;
+      any significant issue means pulling the model, finding the root cause and retraining.
     cells:
       Proposal: >-
         Orthonormal, “Minimum required pacing: finish aligning it before you train the next one,” LessWrong
@@ -181,6 +233,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-secure-ai-project-how-california-can-pace-the-fr
+    headline: Secure AI Project proposes California set a “maximum safe rate” for AI
+    summary: >-
+      California's Office of Emergency Services would set a Fed-like maximum safe rate for computing used
+      in training and AI research, checked by independent verification organizations.
     cells:
       Proposal: Secure AI Project, “How California can ‘pace the frontier’”
       Date: Oct 9, 2026
@@ -190,6 +246,11 @@ tables:
       Then what?: ''
     last_checked: '2026-12-06'
   - id: proposals-rosenbacke-et-al-who-can-say-no-arxiv-2610-13340
+    headline: >-
+      Rosenbacke and colleagues propose public clocks comparing AI building and checking
+    summary: >-
+      Published “time to build” and “time to check” clocks, a named decision-maker and a supervisor with
+      stop authority; one AI company could start alone, with legislation later.
     cells:
       Proposal: Rosenbacke et al., “Who Can Say No?” arXiv 2610.13340
       Date: Oct 9, 2026
@@ -201,6 +262,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-li-gan-three-economics-papers-arxiv-2610-11093-2
+    headline: Li Gan's economics papers model shared limits on research computing power
+    summary: >-
+      A common rule across AI companies on research's share of computing power stretches AI's takeoff
+      from 18 to 69 months in one calibration.
     cells:
       Proposal: Li Gan, three economics papers (arXiv 2610.11093, 2610.14305, 2611.04266)
       Date: Oct 8 – Nov 3, 2026
@@ -212,6 +277,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-hanley-rao-open-markets-washington-monthly
+    headline: Open Markets' Hanley and Rao propose a state-supervised AI pacing standards body
+    summary: >-
+      Writing in Washington Monthly, they propose a representative standard-setting body supervised by
+      state enforcers instead of an antitrust waiver.
     cells:
       Proposal: Hanley & Rao (Open Markets), Washington Monthly
       Date: Oct 7, 2026
@@ -221,6 +290,11 @@ tables:
       Then what?: ''
     last_checked: '2026-12-06'
   - id: proposals-bodkin-sokhansanj-hadfield-comprehension-audits
+    headline: >-
+      Bodkin, Sokhansanj and Hadfield propose “comprehension audits” of AI-generated research
+    summary: >-
+      Responsible humans must explain each AI-generated contribution to auditors embedded in teams; work
+      pauses until problems are fixed, with escalating consequences.
     cells:
       Proposal: Bodkin, Sokhansanj & Hadfield, “Comprehension Audits,” arXiv 2610.10064
       Date: Oct 7, 2026
@@ -230,6 +304,11 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-antitrust-pathways-vinson-elkins-itif-american-a
+    headline: Vinson & Elkins, ITIF and American Action Forum weigh antitrust paths
+    summary: >-
+      Vinson & Elkins lists routes including a statutory exemption needing public notice and a sunset;
+      ITIF calls shared safety standards not inherently anticompetitive; American Action Forum opposes
+      exemption.
     cells:
       Proposal: 'Antitrust pathways: Vinson & Elkins; ITIF; American Action Forum'
       Date: Sept 17 – Oct 7, 2026
@@ -241,6 +320,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-hastings-woodhouse-what-would-it-mean-to-ban-rsi
+    headline: Hastings-Woodhouse examines what banning self-improving AI would mean
+    summary: >-
+      Weighing six definitions, the piece considers a 9-month lag rule, caps on hours worked by autonomous
+      AI agents and caps on computing for autonomous research.
     cells:
       Proposal: Hastings-Woodhouse, “What would it mean to ban RSI?”
       Date: Oct 2, 2026
@@ -251,6 +334,11 @@ tables:
       Then what?: ''
     last_checked: '2026-12-06'
   - id: proposals-cambridge-casp-chan-pachocki-hinton-bengio-clark
+    headline: >-
+      Cambridge researchers including Hinton and Bengio examine an AI intelligence explosion
+    summary: >-
+      They propose auditors inside companies, mandatory reporting of signs of automated AI research, monitoring
+      able to shut experiments down, and possible limits on capability growth.
     cells:
       Proposal: >-
         Cambridge CASP (Chan, Pachocki, Hinton, Bengio, Clark et al.), “What if automating AI R&D triggers
@@ -263,6 +351,10 @@ tables:
       Then what?: Possible limits on capability growth
     last_checked: '2026-12-06'
   - id: proposals-trout-kvist-dattani-bootstrapping-frontier-ai-go
+    headline: Trout, Kvist and Dattani propose an insurer owned by AI companies
+    summary: >-
+      The mutual insurer would set safety standards, testing periods and 24–72-hour incident notice, using
+      an insurance antitrust carve-out; members could lose coverage or be expelled.
     cells:
       Proposal: >-
         Trout, Kvist & Dattani, “Bootstrapping Frontier AI Governance by Mutualizing Risk,” Lawfare
@@ -275,6 +367,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-ezra-klein-nyt
+    headline: Ezra Klein calls for banning AI that improves itself
+    summary: >-
+      In the New York Times on Sept 20, 2026, Klein proposed a ban on recursive self-improvement, in which
+      AI improves itself.
     cells:
       Proposal: Ezra Klein, NYT
       Date: Sept 20, 2026
@@ -283,6 +379,10 @@ tables:
       Then what?: ''
     last_checked: '2026-12-06'
   - id: proposals-pacing-tech-douglas-dillon-leech-avin-kulveit-du
+    headline: Pacing.tech researchers publish a framework and research agenda for pacing AI
+    summary: >-
+      Covering development, deployment and spread, it studies incentives, limited interventions, oversight
+      tools, buyouts, liability and taxes, plus how interventions end, dry runs and wargames.
     cells:
       Proposal: >-
         Pacing.tech (Douglas, Dillon, Leech, Avin, Kulveit, Duvenaud et al.), “Pacing the Frontier: A
@@ -296,6 +396,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-wheeler-brookings-why-ai-safety-requires-more-th
+    headline: Brookings' Wheeler argues AI safety needs more than industry self-regulation
+    summary: >-
+      Government would set standards and rules for choosing, paying and empowering evaluators inside companies
+      to delay or deny release, with US–China coordination on release schedules.
     cells:
       Proposal: Wheeler (Brookings), “Why AI safety requires more than industry self-regulation”
       Date: Sept 16, 2026
@@ -307,6 +411,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-leicht-singer-carnegie-what-would-need-to-happen
+    headline: Carnegie's Leicht and Singer outline what slowing AI development would take
+    summary: >-
+      An industry standard for “paced” development, with evaluators inside companies and federal incident
+      reporting, which government would endorse, enforce against defectors, then take international.
     cells:
       Proposal: Leicht & Singer (Carnegie), “What Would Need to Happen to Slow AI Development?”
       Date: Sept 15, 2026
@@ -318,6 +426,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-dario-amodei-we-must-pace-the-frontier
+    headline: Dario Amodei calls for regulating the pace of AI self-improvement
+    summary: >-
+      He urges regulating all leading US AI companies with “checkpoints” and an international “speed limit”;
+      Part 2 (Nov 30) adds a 60–90-day wait before new models aid AI research.
     cells:
       Proposal: Dario Amodei, “We Must Pace the Frontier”
       Date: Sept 12, 2026
@@ -329,6 +441,10 @@ tables:
         agency
     last_checked: '2026-12-06'
   - id: proposals-iaps-priorities-for-frontier-ai-policy
+    headline: IAPS priorities include an antitrust safe harbor and shutdown drills
+    summary: >-
+      Aimed at full automation of AI research and internal use, it proposes antitrust protection, industry
+      limits, mandatory evaluation before consequential internal use, and rehearsed shutdown drills.
     cells:
       Proposal: IAPS, “Priorities for Frontier AI Policy”
       Date: Sept 11, 2026
@@ -338,6 +454,10 @@ tables:
       Then what?: Rehearsed shutdown drills
     last_checked: '2026-12-06'
   - id: proposals-institute-for-progress-23-recommendations
+    headline: Institute for Progress issues 23 recommendations on automated AI research
+    summary: >-
+      It proposes if-then thresholds with infrastructure built now; if crossed, computing power and researchers
+      move to spreading AI's use and to safety, plus an AI Verification Consortium.
     cells:
       Proposal: Institute for Progress, 23 recommendations
       Date: Aug 6, 2026
@@ -348,6 +468,10 @@ tables:
         an AI Verification Consortium
     last_checked: '2026-12-06'
   - id: proposals-ai-futures-project-how-to-pace-the-us-frontier
+    headline: AI Futures Project lays out four federal options to pace AI
+    summary: >-
+      Options are a temporary pause, set computing shares, a 9-month lag on AI research use, or a roughly
+      1%-per-month risk cap, verified by auditors inside companies.
     cells:
       Proposal: AI Futures Project, “How to Pace the US Frontier”
       Date: Aug 5, 2026
@@ -359,6 +483,10 @@ tables:
         Pace aggressively at “Automated Coder”; move to an international deal as early as possible
     last_checked: '2026-12-06'
   - id: proposals-wildeford-pacing-the-frontier-the-power-law
+    headline: Wildeford proposes computing thresholds and monitoring to pace self-improving AI
+    summary: >-
+      He proposes chip-based thresholds, inspections, satellite and heat monitoring, a chip census, remote
+      checks and federal verification research, starting with “minimum viable slapdash deals.”
     cells:
       Proposal: Wildeford, “Pacing the Frontier,” The Power Law
       Date: Jul 31, 2026
@@ -370,6 +498,11 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-hassabis-finra-style-standards-body
+    headline: >-
+      Hassabis proposes an industry standards body, modeled on FINRA, reviewing releases
+    summary: >-
+      Models would be submitted 30 days before release, and the body could escalate to “coordinating a
+      slowdown.”
     cells:
       Proposal: Hassabis, FINRA-style standards body
       Date: Jul 14, 2026
@@ -378,6 +511,10 @@ tables:
       Then what?: Body can escalate to “coordinating a slowdown”
     last_checked: '2026-12-06'
   - id: proposals-anthropic-clark-favaro-when-ai-builds-itself
+    headline: Anthropic's Clark and Favaro say Anthropic would pause if others did
+    summary: >-
+      “When AI builds itself” keeps the option to slow or pause if others verifiably did, and backs verification
+      research, but offers no concrete pause mechanism.
     cells:
       Proposal: Anthropic / Clark & Favaro, “When AI builds itself”
       Date: Jun 4, 2026
@@ -388,6 +525,10 @@ tables:
       Then what?: No concrete pause mechanism
     last_checked: '2026-12-06'
   - id: proposals-felstead-lawfare-miazad-orbach-patel-cls-blue-sk
+    headline: Felstead and Miazad, Orbach and Patel analyze antitrust law on pause agreements
+    summary: >-
+      Writing in Lawfare and CLS Blue Sky, they analyze pause agreements between AI companies; Miazad
+      and colleagues find a bare slowdown agreement “clearly precluded.”
     cells:
       Proposal: Felstead, Lawfare; Miazad, Orbach & Patel, CLS Blue Sky
       Date: Jun 29 / Oct 5, 2026
@@ -397,6 +538,10 @@ tables:
       Then what?: ''
     last_checked: '2026-12-06'
   - id: proposals-richert-stanford-vienna-ttlf-working-paper-no-16
+    headline: Richert finds AI pacing agreements likely unlawful under EU and US antitrust
+    summary: >-
+      Coordinated research limits are output restrictions likely unlawful under EU and US law; safety
+      goals can be pursued under existing law, so a broad exemption is unnecessary.
     cells:
       Proposal: >-
         Richert (Stanford-Vienna TTLF Working Paper No. 164), “The Antitrust Concerns with AI Pacing Agreements:
@@ -412,6 +557,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-jurkovic-we-urgently-need-to-practice-before-we
+    headline: Jurkovic urges staged practice drills before any AI pause
+    summary: >-
+      Drills from Q1 2027 to Q1 2028 would move from third-party checks to cross-company and then US–China
+      exercises; resuming after a pause is not addressed.
     cells:
       Proposal: Jurkovic, “We urgently need to practice before we can pause”
       Date: Nov 6, 2026
@@ -430,6 +579,10 @@ tables:
   - Then what?
   rows:
   - id: proposals-corvino-carnegie-if-us-ai-slows-down-what-happen
+    headline: Carnegie's Corvino argues the US can slow AI and keep its lead
+    summary: >-
+      Citing an estimate that most of China's 7–9-month gap is “drafting,” he favors computing caps, release
+      delays and research lags, phased in with export controls.
     cells:
       Proposal: Corvino (Carnegie), “If US AI slows down, what happens?” ChinaTalk
       Date: Dec 3, 2026
@@ -445,6 +598,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-pilz-khan-center-for-technology-statecraft-a-us
+    headline: Pilz and Khan assess the US-China gap in AI computing power
+    summary: >-
+      The US has about 8 times China's usable AI computing power, but a lead of “less than a year” in
+      model capabilities; the assessment does not discuss pacing.
     cells:
       Proposal: >-
         Pilz & Khan (Center for Technology & Statecraft), “A US-China Net Assessment in AI Compute”
@@ -460,6 +617,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-sheehan-zhuang-carnegie-what-does-china-think-ab
+    headline: Carnegie's Sheehan and Zhuang assess Chinese views on an AI slowdown
+    summary: >-
+      Official Chinese reaction was harsh and experts skeptical, asking how compliance would be verified;
+      China joining a US pacing arrangement is “far-fetched” for now.
     cells:
       Proposal: Sheehan & Zhuang (Carnegie), “What Does China Think About an AI Slowdown?”
       Date: Nov 19, 2026
@@ -471,6 +632,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-chinese-ai-advisers-at-the-international-ai-coop
+    headline: Chinese AI advisers reportedly favor targeted limits over slowing AI progress
+    summary: >-
+      At a Dec 2 Hong Kong forum, advisers reportedly said “Development is paramount” and backed US–China
+      cooperation on defining AI accidents and reportable incidents.
     cells:
       Proposal: >-
         Chinese AI advisers at the International AI Cooperation and Governance Forum (HKUST), reported
@@ -488,6 +653,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-li-gan-agreements-have-a-clock-arxiv-2611-04272
+    headline: Li Gan models how long AI restraint agreements can hold
+    summary: >-
+      Cooperation holds to month 18.9, rising to 25.5 with verified matched safety research and 31.8 if
+      monitoring costs are halved.
     cells:
       Proposal: Li Gan, “Agreements Have a Clock,” arXiv 2611.04272
       Date: Nov 3, 2026
@@ -499,6 +668,11 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-goldstein-salib-trade-throttling-for-pacing-lawf
+    headline: >-
+      Goldstein and Salib propose easing chip restrictions in exchange for Chinese pacing
+    summary: >-
+      Writing in Lawfare, they propose the US lift chip restrictions if China paces, with a joint ban
+      on AI-automated AI research.
     cells:
       Proposal: Goldstein & Salib, “Trade Throttling for Pacing,” Lawfare
       Date: Oct 6, 2026
@@ -507,6 +681,10 @@ tables:
       Then what?: ''
     last_checked: '2026-12-06'
   - id: proposals-hsu-hudson-why-the-us-should-pace-the-risk-but-n
+    headline: Hudson's Hsu urges the US to pace AI risk, not speed
+    summary: >-
+      He favors unilateral US evaluators inside companies, audits, incident reporting and export controls,
+      and rejects a jointly monitored cap on self-improvement as unverifiable.
     cells:
       Proposal: >-
         Hsu (Hudson), “Why the US Should Pace the Risk but Not the Speed of the AI Race with China”
@@ -519,6 +697,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-fudenberg-koh-cooperating-against-catastrophe-ar
+    headline: Fudenberg and Koh model when rival AI companies can sustain pacing
+    summary: >-
+      Their game-theory model of a two-firm race finds pacing holds at high payoffs or high risk, but
+      hidden internal capabilities make it harder.
     cells:
       Proposal: Fudenberg & Koh, “Cooperating against Catastrophe,” arXiv 2609.28291
       Date: Sept 23, 2026
@@ -528,6 +710,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-pauseai-the-us-china-pause-button
+    headline: PauseAI proposes a US-China pause button on AI training
+    summary: >-
+      A global chip registry and chain of custody, production quotas enforced by supplier countries, and
+      a request that Trump and Xi issue a joint loss-of-control statement.
     cells:
       Proposal: PauseAI, “The US-China Pause Button”
       Date: Sept 2026
@@ -539,6 +725,9 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-cnas-scanlon-egan
+    headline: CNAS's Scanlon and Egan propose layered verification for US-China limits
+    summary: >-
+      They propose layered verification of US–China limits based on computing-power thresholds.
     cells:
       Proposal: CNAS (Scanlon & Egan)
       Date: Sept 22, 2026
@@ -547,6 +736,9 @@ tables:
       Then what?: ''
     last_checked: '2026-12-06'
   - id: proposals-center-for-american-progress-conner-murphy-fritz
+    headline: Center for American Progress urges using US-China dialogue to explore pacing
+    summary: >-
+      Conner, Murphy and Fritz recommend using the US–China dialogue to explore pacing AI.
     cells:
       Proposal: Center for American Progress (Conner, Murphy, Fritz)
       Date: Sept 10, 2026
@@ -555,6 +747,10 @@ tables:
       Then what?: ''
     last_checked: '2026-12-06'
   - id: proposals-choussat-khoja-ai-frontiers
+    headline: Choussat and Khoja propose inspectors inside leading AI companies
+    summary: >-
+      Writing in AI Frontiers, they propose placing inspectors inside leading AI companies to watch their
+      activity.
     cells:
       Proposal: Choussat & Khoja, AI Frontiers
       Date: Aug 5, 2026
@@ -563,6 +759,10 @@ tables:
       Then what?: ''
     last_checked: '2026-12-06'
   - id: proposals-finke-international-agreements-to-limit-frontier
+    headline: Finke sets out objectives and exit for international AI limits
+    summary: >-
+      The paper addresses international agreements to limit the most advanced AI capabilities, setting
+      out their objectives and how they would end.
     cells:
       Proposal: 'Finke, “International Agreements to Limit Frontier AI: Objectives and Exit”'
       Date: Jun 19, 2026
@@ -571,6 +771,10 @@ tables:
       Then what?: Sets out objectives and exit
     last_checked: '2026-12-06'
   - id: proposals-ai-futures-project-ai-2040-plan-a
+    headline: 'AI Futures Project''s “AI 2040: Plan A” envisions US-China research deal'
+    summary: >-
+      A 2029 US–China deal makes AI research verifiable, leading to a pause at top-expert level between
+      2035 and 2040.
     cells:
       Proposal: 'AI Futures Project, “AI 2040: Plan A”'
       Date: Jul 9, 2026
@@ -579,6 +783,11 @@ tables:
       Then what?: Pause at top-expert level, 2035–2040
     last_checked: '2026-12-06'
   - id: proposals-miri-tgt-international-asi-agreement
+    headline: >-
+      MIRI technical governance team drafts international agreement on superintelligence
+    summary: >-
+      It would monitor and cap large training runs, limit unmonitored facilities to 16 advanced-chip equivalents,
+      and rely on international verification.
     cells:
       Proposal: MIRI TGT, international ASI agreement
       Date: Nov 2025; v3 May 2026
@@ -589,6 +798,9 @@ tables:
       Then what?: ''
     last_checked: '2026-12-06'
   - id: proposals-landemore-tang-noema
+    headline: Landemore and Tang propose a global citizens' body for pacing decisions
+    summary: >-
+      Writing in Noema, they propose that a global citizens' body make decisions on pacing AI.
     cells:
       Proposal: Landemore & Tang, Noema
       Date: Sept 23, 2026
@@ -605,6 +817,10 @@ tables:
   - Src
   rows:
   - id: proposals-civai-andrew-yoon-lawai-charlie-bullock-on-amode
+    headline: CivAI and LawAI reportedly respond to Amodei's Part 2 pacing plan
+    summary: >-
+      Yoon reportedly called the 60–90-day and 14-day waits “too fast,” and Bullock reportedly urged writing
+      the strong federal bill Amodei's essay describes.
     cells:
       Group: CivAI (Andrew Yoon); LawAI (Charlie Bullock), on Amodei’s Part 2
       Date: Nov 30 – Dec 1, 2026
@@ -615,6 +831,11 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-protest-outside-anthropic-san-francisco-after-it
+    headline: >-
+      Protesters outside Anthropic in San Francisco reportedly demand self-improving AI ban
+    summary: >-
+      The Nov 19, 2026 protest, after Anthropic's stock-market debut, reportedly called for banning self-improving
+      AI, slower development and strict regulation: “build it at a human pace.”
     cells:
       Group: Protest outside Anthropic, San Francisco (after its IPO)
       Date: Nov 19, 2026
@@ -624,6 +845,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-connor-williams-effective-altruism-is-too-tied-t
+    headline: Connor Williams calls for a permanent international ban on superintelligence
+    summary: >-
+      In AI Frontiers, he argues effective altruism is too tied to the AI industry and urges a legally
+      enforced ban on superintelligence and self-improving AI.
     cells:
       Group: >-
         Connor Williams, “Effective Altruism is Too Tied to the AI Industry to Stop It,” AI Frontiers
@@ -635,6 +860,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-fli-and-signatories-pinker-bregman-babuschkin-wo
+    headline: FLI and signatories condemn Anthropic's race toward self-improving AI
+    summary: >-
+      Signers including Pinker and Tegmark urge curbing Anthropic's political influence; Aguirre says
+      it should stop its drive for self-improving AI and back binding legislation covering competitors.
     cells:
       Group: >-
         FLI and signatories (Pinker, Bregman, Babuschkin, Wolf, Tegmark, Aguirre), statement condemning
@@ -647,6 +876,10 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: proposals-pour-demain-the-future-society-cesia-and-meps-op
+    headline: Civil groups and European Parliament members urge AI Act enforcement capacity
+    summary: >-
+      Their Nov 12, 2026 open letter to the European Council, from Pour Demain, The Future Society and
+      CeSIA, asks for AI Act enforcement and verification capacity.
     cells:
       Group: >-
         Pour Demain, The Future Society, CeSIA and MEPs, open letter to the European Council
@@ -656,6 +889,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-pauseai-brussels-london-washington-dc-rally-apr
+    headline: PauseAI reportedly rallies in three capitals for a global AI pause
+    summary: >-
+      Reportedly, PauseAI protests in Brussels, London and Washington ask for a treaty pausing advanced
+      AI and an international body overseeing it.
     cells:
       Group: >-
         PauseAI (Brussels, London; Washington DC rally Apr 13; London march to Downing Street Nov 21)
@@ -664,6 +901,10 @@ tables:
       Src: '[S]'
     last_checked: '2026-12-06'
   - id: proposals-controlai-70-uk-mps-and-peers
+    headline: ControlAI and 70+ UK lawmakers reportedly call for a superintelligence ban
+    summary: >-
+      Reportedly, ControlAI and more than 70 UK MPs and peers want a legal ban on superintelligence, with
+      Britain leading an international prohibition.
     cells:
       Group: ControlAI; 70+ UK MPs and peers
       Date: Sept 2026
@@ -671,6 +912,10 @@ tables:
       Src: '[S]'
     last_checked: '2026-12-06'
   - id: proposals-fli-brakel-sept-28-2026
+    headline: Future of Life Institute urges limits on AI systems improving themselves
+    summary: >-
+      On Sept 28, 2026, it asked to limit self-improving AI now, fund chip-checking tools for a US–China
+      deal, require independent oversight, and deny companies legal liability shields.
     cells:
       Group: FLI (Brakel)
       Date: Sept 28, 2026
@@ -681,6 +926,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-fli-aguirre-on-guterres-s-responsible-pacing-cal
+    headline: Future of Life Institute answers UN chief's call for responsible pacing
+    summary: >-
+      Responding to Guterres, it asked for licenses before AI is built or released, legal liability, and
+      a halt to the most dangerous abilities, especially self-improving systems.
     cells:
       Group: FLI (Aguirre), on Guterres's “responsible pacing” call
       Date: Sept 24, 2026
@@ -691,6 +940,11 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-miri-sept-23-2026
+    headline: >-
+      Machine Intelligence Research Institute backs Sanders–Casar superintelligence ban
+    summary: >-
+      It endorses the Sanders–Casar ban on superintelligence and adds mandatory tracking of AI chips and
+      computing-power limits updated more than once a year.
     cells:
       Group: MIRI
       Date: Sept 23, 2026
@@ -701,6 +955,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-ari-brad-carson-fortune
+    headline: Brad Carson calls for mandatory AI incident reports and government audits
+    summary: >-
+      Writing in Fortune, Carson of Americans for Responsible Innovation asks that AI companies report
+      incidents, including during internal training, and face independent audits with government examiners.
     cells:
       Group: ARI (Brad Carson), Fortune
       Date: Sept 17, 2026
@@ -710,6 +968,10 @@ tables:
     added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: proposals-stop-the-ai-race-marches-san-francisco-20-cities
+    headline: '"Stop the AI Race" marches reportedly ask AI company heads to pause'
+    summary: >-
+      Reportedly, marches from San Francisco to about 20 cities ask each CEO to pause if rivals verifiably
+      do, and on Nov 14 urged a Trump–Xi treaty with chip tracking.
     cells:
       Group: “Stop the AI Race” marches (San Francisco; ~20 cities on Nov 14)
       Date: Mar 21 – Nov 14, 2026
@@ -719,6 +981,10 @@ tables:
       Src: '[S]'
     last_checked: '2026-12-06'
   - id: proposals-pacing-the-frontier-open-letter
+    headline: 1,386 AI company employees sign letter urging the US to pace AI
+    summary: >-
+      The Jul 28, 2026 letter asks the US to back an international effort to build tools to deliberately
+      pace automated AI development; it does not ask for a pause.
     cells:
       Group: Pacing the Frontier open letter
       Date: Jul 28, 2026
@@ -728,6 +994,9 @@ tables:
       Src: ★
     last_checked: '2026-12-06'
   - id: proposals-pope-leo-xiv-magnifica-humanitas
+    headline: Pope Leo XIV's Magnifica Humanitas calls for fair rules on AI
+    summary: >-
+      The May 15, 2026 document calls for “fair rules and effective safeguards” for AI.
     cells:
       Group: Pope Leo XIV, Magnifica Humanitas
       Date: May 15, 2026
@@ -735,6 +1004,10 @@ tables:
       Src: '[P] partial'
     last_checked: '2026-12-06'
   - id: proposals-pro-human-ai-declaration-fli-coalition-afl-cio-t
+    headline: Labor and advocacy coalition reportedly issues Pro-Human AI Declaration
+    summary: >-
+      Reportedly, the Mar 4, 2026 declaration by a Future of Life Institute coalition with the AFL-CIO
+      Tech Institute calls for “keeping humans in charge” of AI.
     cells:
       Group: Pro-Human AI Declaration (FLI coalition, AFL-CIO Tech Institute)
       Date: Mar 4, 2026

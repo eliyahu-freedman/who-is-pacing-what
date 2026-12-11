@@ -60,6 +60,7 @@ Setup: `pip install -q pyyaml requests` (and `poppler-utils` if you need PDFs).
   abbreviations as used there. Tables that say "newest first" get new rows at the top.
 - **Ids:** new id = section prefix + short slug, e.g. `congress-s5901-frontier-pause-act`.
   Never change an existing id.
+- **Headline and summary** on every new row (`headline`: 6–12 plain words saying who did what, e.g. "California SB 813 / AB 1405 creates a registry of AI auditors"; `summary`: one plain sentence of at most 30 words). These are what most readers see. Write for a non-specialist: spell out states and agencies, no acronyms or jargon ("AI company", not "lab"; "computing power", not "compute"), facts from the row only, keep "reportedly" where the row hedges. Update them when the row changes.
 - Add `added: YYYY-MM-DD` and `last_checked: YYYY-MM-DD` to new rows; update `last_checked` on
   rows you checked.
 - **Levers:** if a measure uses a control surface, add or update its row in that section's
@@ -82,7 +83,7 @@ Setup: `pip install -q pyyaml requests` (and `poppler-utils` if you need PDFs).
   leave `end` out if open), `lane` (labs | federal | states | international), `kind`
   (training_pause | release_withheld | release_limited | government_directive |
   government_request | data_center_pause), `actor`, a one-sentence factual `summary`, and `row`
-  (the tracker row it belongs to, which must already carry its sources). Update `end` when
+  (the tracker row it belongs to, which must already carry its sources), plus `plain_actor` and `plain_summary`: the same facts in everyday words a non-specialist understands (no acronyms or jargon, e.g. "Commerce Department", not "BIS"). Update `end` when
   something ends.
 - **Analyses** (`data/analyses/<row-id>.md`): for each **new** table row you add, write an
   analysis page. Front matter: `row`, `written` (today), `model`, `basis`. Body sections, in

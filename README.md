@@ -6,8 +6,8 @@ New pacing proposals are being published everyday. Here is a guide to keep track
 
 ## New
 
+- **CA: SB 27, Keeping Human Control of AI Act (Becker; co-sponsored by AG Bonta)** (US states). Added the bill number: SB 27 (Legislature bill text; GovInfoSecurity).. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-ca-keeping-human-control-of-ai-act-becker)
 - **CA: AB 1, ASSURE Act (Bauer-Kahan)** (US states). Added CA AB 1 (ASSURE Act, Bauer-Kahan), introduced Dec 7.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-ca-ab-1-assure-act-bauer-kahan)
-- **CA: Keeping Human Control of AI Act (Becker; co-sponsored by AG Bonta)** (US states). Added CA Keeping Human Control of AI Act (Becker, co-sponsored by AG Bonta), introduced Dec 7.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-ca-keeping-human-control-of-ai-act-becker)
 - **ME: LD 307, data-center moratorium** (US states). Maine LD 307 veto override confirmed failed on the Legislature's site (House vote Apr 29).. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-me-ld-307-data-center-moratorium)
 - **Alabama AG Marshall: Subpoena to OpenAI over the Hugging Face incident** (US states). Alabama AG subpoena to OpenAI confirmed by the AG's Aug 24 release; no longer single-source.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-aug-24-2026-alabama-ag-marshall)
 - **Gov. Abbott, TX: ERCOT/PUCT audit of data centers in the interconnection queue; large-load energization…** (US states). ERCOT published the Batch Zero eligibility verification report Dec 10 (234 of 252 large loads qualified).. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-aug-3-nov-13-2026)
