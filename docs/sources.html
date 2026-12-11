@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sources · Who Is Pacing What?</title>
+<meta name="description" content="A daily-updated tracker of who is pacing the AI frontier: US states, frontier labs, the compute supply chain, the executive branch, Congress, outside proposals, international measures and verification. Last checked Dec 6, 2026.">
+<style>
+:root{
+  --bg:#fbfaf7; --panel:#ffffff; --ink:#1d1d1b; --muted:#6a675f; --line:#e4e1d8; --accent:#1f5f6b;
+  --l3:#1f5f6b; --l2:#79a9b1; --l1:#e2eef0; --lx:#d9d6cf; --hl:#fff4c2; --on3:#fff; --on2:#102a2f;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#151614; --panel:#1d1f1c; --ink:#ecebe6; --muted:#a3a097; --line:#33352f; --accent:#7fc3cf;
+  --l3:#7fc3cf; --l2:#2f6f79; --l1:#213b3f; --lx:#3a3b37; --hl:#4a4320; --on3:#0d2226; --on2:#eaf6f8;
+}}
+*{box-sizing:border-box}
+html{scroll-padding-top:130px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--accent)}
+header.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1300px;margin:0 auto;padding:10px 20px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.brand{font:600 17px/1.2 Georgia,"Times New Roman",serif;text-decoration:none;color:var(--ink)}
+.asof{color:var(--muted);font-size:13px}
+nav.sec{display:flex;gap:2px;flex-wrap:wrap;font-size:13px}
+nav.sec a{padding:3px 7px;border-radius:4px;text-decoration:none;color:var(--muted)}
+nav.sec a:hover,nav.sec a.on{background:var(--l1);color:var(--ink)}
+.search{margin-left:auto;position:relative}
+.search input{width:min(300px,70vw);padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink);font:inherit}
+.results{position:absolute;right:0;top:40px;width:min(560px,92vw);max-height:70vh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 30px rgba(0,0,0,.15);display:none}
+.results.show{display:block}
+.results a{display:block;padding:8px 12px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);font-size:14px}
+.results a:hover,.results a.act{background:var(--l1)}
+.results small{color:var(--muted);display:block}
+.results .none{padding:10px 12px;color:var(--muted)}
+main{max-width:1300px;margin:0 auto;padding:24px 20px 80px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600;line-height:1.25}
+h1{font-size:36px;margin:12px 0 8px}
+h2{font-size:24px;margin:48px 0 12px}
+h3{font-size:18px;margin:28px 0 8px}
+.lede{font-size:19px;max-width:760px;margin:0 0 6px}
+.kicker{color:var(--muted);font-size:13px;margin:0 0 28px}
+.prose{max-width:760px}
+.prose p{margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+a.card:hover{border-color:var(--accent)}
+.card .tag{font-size:12px;color:var(--muted);text-transform:none;margin-bottom:4px}
+.card .t{font-weight:600;line-height:1.35}
+.card .d{font-size:13.5px;color:var(--ink);margin-top:6px}
+.card .m{font-size:12.5px;color:var(--muted);margin-top:8px}
+.card.pick{border-left:3px solid var(--accent)}
+.more{margin-top:10px;font-size:14px}
+.note{max-width:900px;background:var(--panel);border-left:3px solid var(--accent);padding:8px 12px;margin:10px 0;font-size:14px}
+.legend{color:var(--muted);font-size:13px;margin:6px 0 0}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+th{background:var(--panel);font-weight:600;font-size:12.5px;color:var(--muted);border-bottom:1px solid var(--ink)}
+td:first-child{font-weight:600;min-width:130px}
+td.wide{min-width:280px}
+tr:last-child td{border-bottom:0}
+tr:target td{background:var(--hl)}
+table.lv{width:auto;min-width:100%}
+table.lv th:not(:first-child){text-align:center;min-width:84px}
+table.lv td.c{text-align:center;font-size:16px;padding:6px}
+td.c3{background:var(--l3);color:var(--on3)} td.c2{background:var(--l2);color:var(--on2)} td.c1{background:var(--l1)} td.cx{background:var(--lx);color:var(--muted)}
+table.lv td:first-child a{color:inherit;text-decoration:none}
+table.lv td:first-child a:hover{text-decoration:underline}
+.fn{white-space:nowrap;font-size:11.5px;margin-left:4px}
+.fn a,.fn span{display:inline-block;min-width:18px;text-align:center;padding:0 3px;border-radius:3px;background:var(--l1);color:var(--ink);text-decoration:none;margin:1px 1px 0 0}
+.fn a:hover{background:var(--accent);color:#fff}
+.fn span{opacity:.55}
+.new{display:inline-block;font-size:11px;font-weight:600;background:var(--hl);border-radius:3px;padding:0 5px;margin-left:6px;vertical-align:1px}
+details.src{margin:8px 0;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
+details.src summary{cursor:pointer;padding:8px 12px;font-weight:600}
+details.src .tw{border:0;border-top:1px solid var(--line);border-radius:0}
+ul.log{list-style:none;padding:0;margin:0;max-width:900px}
+ul.log li{padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+ul.log time{color:var(--muted);display:inline-block;min-width:96px}
+.crumbs{font-size:13px;color:var(--muted)}
+.secnav{display:flex;justify-content:space-between;margin-top:40px;font-size:14px}
+footer{max-width:1300px;margin:0 auto;padding:16px 20px 40px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+@media (max-width:760px){nav.sec{display:none}h1{font-size:28px}}
+@media print{header.top{display:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="brand" href="index.html">Who Is Pacing What?</a>
+  <span class="asof">Last checked Dec 6, 2026</span>
+  <nav class="sec" id="secnav" aria-label="Sections"></nav>
+  <div class="search"><input id="q" type="search" placeholder="Search all measures" aria-label="Search all measures" autocomplete="off"><div class="results" id="res" role="listbox"></div></div>
+</div></header>
+<main id="main"><p class="kicker">Loading…</p></main>
+<footer id="foot"></footer>
+<script>
+const PAGE = "sources";
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function inline(s){
+  let h = esc(s);
+  h = h.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, (m,t,u)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`);
+  return h.replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>").replace(/(^|[^*])\*([^*]+)\*/g,"$1<em>$2</em>");
+}
+const plain = s => String(s ?? "").replace(/\[([^\]]+)\]\([^)]*\)/g,"$1");
+const LV = {"●":"c3","◐":"c2","○":"c1","✕":"cx"};
+const LVT = {"●":"in force or used","◐":"voluntary, partial or single-source","○":"proposed","✕":"removed"};
+function md(text){ // small markdown: headings, paragraphs, line breaks, links
+  let out = "", para = [];
+  const flush = () => { if (para.length){ out += `<p>${para.map(inline).join("<br>")}</p>`; para = []; } };
+  for (const l of text.split("\n")){
+    if (/^# /.test(l)){ flush(); out += `<h1>${inline(l.slice(2))}</h1>`; }
+    else if (/^## /.test(l)){ flush(); out += `<h3>${inline(l.slice(3))}</h3>`; }
+    else if (/^_.*_$/.test(l.trim())){ flush(); out += `<p class="lede">${inline(l.trim().slice(1,-1))}</p>`; }
+    else if (!l.trim()) flush(); else para.push(l);
+  }
+  flush(); return out;
+}
+function fnHtml(fns){
+  if (!fns || !fns.length) return "";
+  return `<span class="fn">` + fns.map((f,i) => {
+    const tip = esc(`[${f.tier||"?"}] ${plain(f.label)}${f.check?" · "+plain(f.check):""}${f.note?" · "+plain(f.note):""}`);
+    return f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener" title="${tip}">${i+1}</a>` : `<span title="${tip} (no link yet)">${i+1}</span>`;
+  }).join("") + `</span>`;
+}
+function leverTable(label, rows, nameKey, D, link){
+  let h = `<div class="tw"><table class="lv"><thead><tr><th>${esc(label)}</th>${D.lever_names.map(n=>`<th>${esc(n)}</th>`).join("")}</tr></thead><tbody>`;
+  for (const r of rows){
+    const name = link ? `<a href="${link(r)}">${esc(r[nameKey])}</a>` : inline(r[nameKey]);
+    h += `<tr><td>${name}</td>` + D.levers.map(k => { const v=(r.levers||{})[k]||""; return `<td class="c ${LV[v]||""}" title="${esc(LVT[v]||"nothing in the tracker")}">${v}</td>`; }).join("") + "</tr>";
+  }
+  return h + "</tbody></table></div>";
+}
+function table(t, recent){
+  const wide = t.columns.map((c,i) => i>0 && t.rows.some(r => (r.cells[c]||"").length > 140));
+  let h = `<div class="tw"><table><thead><tr>${t.columns.map(c=>`<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>`;
+  for (const r of t.rows){
+    const tag = recent.has(r.id) ? `<span class="new">new</span>` : "";
+    h += `<tr id="${esc(r.id)}">` + t.columns.map((c,i) => `<td class="${wide[i]?"wide":""}">${inline(r.cells[c])}${i===0?tag:""}${i===t.columns.length-1?fnHtml(r.fn):""}</td>`).join("") + "</tr>";
+  }
+  return h + "</tbody></table></div>";
+}
+function sectionNotes(s, title){ return (s.notes||[]).filter(n => (n.under||null) === (title||null)).map(n => `<p class="note">${inline(n.text)}</p>`).join(""); }
+
+function rowIndex(D){
+  const idx = {};
+  for (const s of D.sections) for (const t of s.tables) if (t.kind !== "levers") for (const r of t.rows) idx[r.id] = {s, t, r};
+  return idx;
+}
+function card(D, idx, id, extra, cls){
+  const x = idx[id]; if (!x) return "";
+  const detailCol = x.t.columns.find((c,i) => i>0 && !/^date/i.test(c) && plain(x.r.cells[c]).length > 0 && !plain(x.r.title).includes(plain(x.r.cells[c]).slice(0,40)));
+  const detail = detailCol ? plain(x.r.cells[detailCol]) : "";
+  return `<a class="card ${cls||""}" href="${x.s.page}#${esc(id)}"><div class="tag">${esc(x.s.title)}</div><div class="t">${esc(plain(x.r.title))}</div>` +
+    (extra ? `<div class="d">${extra}</div>` : (detail ? `<div class="d">${esc(detail.length>180?detail.slice(0,180).replace(/\s\S*$/,"")+"…":detail)}</div>` : "")) +
+    `<div class="m">${esc(x.r.date || "")}</div></a>`;
+}
+
+function renderHome(D, idx){
+  let h = `<h1>Who Is Pacing What?</h1><div class="lede">${md(D.lede)}</div><p class="kicker">A tracker of measures that pace frontier AI: laws, lab policies, executive actions, proposals and verification work. Updated daily; last checked ${esc(D.as_of)}. <a href="about.html">Why this tracker →</a></p>`;
+  h += `<h2>New</h2><div class="grid">` + D.new.map(n => card(D, idx, n.row, n.change ? esc(n.change) : "", "")).join("") + `</div>`;
+  if (D.new_total > D.new.length) h += `<p class="more"><a href="changes.html">All ${D.new_total} recent changes and additions →</a></p>`;
+  if (D.picks.length){
+    h += `<h2>Our picks</h2><div class="grid">` + D.picks.map(p => card(D, idx, p.row, inline(p.blurb||""), "pick")).join("") + `</div>`;
+  }
+  h += `<h2>Who holds which pacing levers</h2>` + leverTable("Group", D.summary.rows, "group", D) + `<p class="legend">${esc(D.summary.legend)}</p>`;
+  h += `<h2>The full tracker</h2><div class="grid">` + D.sections.map(s => {
+    const n = s.tables.filter(t=>t.kind!=="levers").reduce((a,t)=>a+t.rows.length,0);
+    const subs = s.tables.filter(t=>t.title).map(t=>t.title);
+    return `<a class="card" href="${s.page}"><div class="tag">Section ${s.order}</div><div class="t">${esc(s.title)}</div><div class="d">${n} rows${subs.length?" · "+esc(subs.join(" · ")):""}</div></a>`;
+  }).join("") + `<a class="card" href="sources.html"><div class="tag">Appendix</div><div class="t">Sources</div><div class="d">How each row was checked</div></a></div>`;
+  return h;
+}
+function renderSection(D, s, idx){
+  const recent = new Set(D.new.map(n=>n.row).concat(D.changelog.filter(e => (new Date(D.changelog[0]?.date) - new Date(e.date)) < 15*864e5).map(e=>e.row)));
+  let h = `<p class="crumbs"><a href="index.html">Home</a> / Section ${s.order}</p><h1>${s.order}. ${esc(s.title)}</h1>`;
+  const used = new Set();
+  for (const t of s.tables){
+    if (t.title) h += `<h3>${esc(t.title)}</h3>`;
+    if (t.kind === "levers"){
+      h += leverTable(t.row_label, t.rows, "name", D) + (s.lever_legend?`<p class="legend">${esc(s.lever_legend)}</p>`:"");
+    } else h += table(t, recent);
+    h += sectionNotes(s, t.title || null);
+  }
+  const i = D.sections.indexOf(s), prev = D.sections[i-1], next = D.sections[i+1];
+  h += `<div class="secnav"><span>${prev?`<a href="${prev.page}">← ${prev.order}. ${esc(prev.title)}</a>`:""}</span><span>${next?`<a href="${next.page}">${next.order}. ${esc(next.title)} →</a>`:`<a href="sources.html">Sources →</a>`}</span></div>`;
+  return h;
+}
+function renderSources(D){
+  let h = `<p class="crumbs"><a href="index.html">Home</a> / Sources</p><h1>Sources</h1><p class="prose">How each row was checked, by group. [P] primary source, [S] secondary. The same sources appear as numbered links at the end of each row in the section tables.</p>`;
+  for (const g of D.sources){
+    h += `<details class="src" open><summary>${esc(g.group)} (${g.rows.length})</summary><div class="tw"><table><thead><tr>${g.columns.map(c=>`<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>` +
+      g.rows.map(r=>`<tr><td>${inline(r.measure)}</td><td>${inline(r.source)}</td><td>${inline(r.check)}</td><td class="wide">${inline(r.notes)}</td></tr>`).join("") + `</tbody></table></div></details>`;
+  }
+  return h;
+}
+function renderChanges(D, idx){
+  let h = `<p class="crumbs"><a href="index.html">Home</a> / What changed</p><h1>What changed</h1>`;
+  h += `<ul class="log">` + D.changelog.map(e=>`<li><time>${esc(e.date)}</time> ${inline(e.change)}${idx[e.row]?` <a href="${idx[e.row].s.page}#${esc(e.row)}">→ row</a>`:""}</li>`).join("") + `</ul>`;
+  const byDate = {};
+  for (const id in idx){ const a = idx[id].r.added; if (a) (byDate[a] = byDate[a] || []).push(id); }
+  for (const date of Object.keys(byDate).sort().reverse()){
+    h += `<h3>Added in the ${esc(date)} update (${byDate[date].length})</h3><ul class="log">` + byDate[date].map(id => `<li><a href="${idx[id].s.page}#${esc(id)}">${esc(plain(idx[id].r.title))}</a> <small style="color:var(--muted)">· ${esc(idx[id].s.title)}</small></li>`).join("") + `</ul>`;
+  }
+  return h;
+}
+function setupSearch(D, idx){
+  const items = Object.entries(idx).map(([id,{s,t,r}]) => ({id, page:s.page, sec:s.title, title:plain(r.title), text:(Object.values(r.cells).join(" ")+" "+(r.fn||[]).map(f=>f.label).join(" ")).toLowerCase()}));
+  const q = document.getElementById("q"), res = document.getElementById("res");
+  let act = -1;
+  const draw = () => {
+    const v = q.value.trim().toLowerCase(); act = -1;
+    if (v.length < 2){ res.classList.remove("show"); return; }
+    const words = v.split(/\s+/);
+    const hits = items.filter(x => words.every(w => x.text.includes(w) || x.title.toLowerCase().includes(w))).slice(0, 40);
+    res.innerHTML = hits.length ? hits.map(x => `<a href="${x.page}#${esc(x.id)}">${esc(x.title)}<small>${esc(x.sec)}</small></a>`).join("") : `<div class="none">No rows match.</div>`;
+    res.classList.add("show");
+  };
+  q.addEventListener("input", draw);
+  q.addEventListener("keydown", e => {
+    const links = [...res.querySelectorAll("a")]; if (!links.length) return;
+    if (e.key === "ArrowDown" || e.key === "ArrowUp"){ e.preventDefault(); act = (act + (e.key==="ArrowDown"?1:-1) + links.length) % links.length; links.forEach((a,i)=>a.classList.toggle("act", i===act)); links[act].scrollIntoView({block:"nearest"}); }
+    if (e.key === "Enter"){ (links[act] || links[0]).click(); }
+    if (e.key === "Escape"){ res.classList.remove("show"); }
+  });
+  document.addEventListener("click", e => { if (!e.target.closest(".search")) res.classList.remove("show"); });
+}
+fetch("data.json").then(r => r.json()).then(D => {
+  const idx = rowIndex(D);
+  document.getElementById("secnav").innerHTML = D.sections.map(s => `<a href="${s.page}" class="${PAGE==="section:"+s.page?"on":""}" title="${esc(s.title)}">${s.order}. ${esc(s.title.split(/[,:]/)[0])}</a>`).join("");
+  let h = "";
+  if (PAGE === "home") h = renderHome(D, idx);
+  else if (PAGE === "sources") h = renderSources(D);
+  else if (PAGE === "changes") h = renderChanges(D, idx);
+  else if (PAGE === "about") h = `<p class="crumbs"><a href="index.html">Home</a> / Why this tracker</p><div class="prose">${md(D.intro)}</div>` + leverTable("Group", D.summary.rows, "group", D) + `<p class="legend">${esc(D.summary.legend)}</p>`;
+  else { const s = D.sections.find(s => "section:"+s.page === PAGE); h = renderSection(D, s, idx); }
+  document.getElementById("main").innerHTML = h;
+  document.getElementById("foot").innerHTML = `Updated daily by an AI agent (Claude); a change merges only when each cited quote is found on its source page. The lede, introduction and picks are written by hand. Data and text CC BY 4.0. <a href="${D.repo}">Source, data and history on GitHub</a> · <a href="${D.repo}/issues/new">Report an error</a> · <a href="changes.html">What changed</a> · <a href="data.json">data.json</a>`;
+  if (location.hash){ const el = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (el) el.scrollIntoView(); }
+  setupSearch(D, idx);
+});
+</script>
+</body>
+</html>

@@ -144,6 +144,7 @@ tables:
       Stance on coordinated pacing: >-
         Mensch: the US safety debate “has been a cover for the negligence of some of our competitors”
         (CNBC, Sept 29).
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: labs-chinese-labs-no-training-pause-commitment-found
     cells:
@@ -158,6 +159,7 @@ tables:
       Pauses and withheld releases (2026): None found.
       Stance on coordinated pacing: China's foreign ministry called Amodei's essay “fearmongering” (Sept
         14).
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: labs-deepseek-risk-management-framework-dec-3-the-fir
     cells:
@@ -171,6 +173,7 @@ tables:
       Embedded or third-party evaluators: None named.
       Pauses and withheld releases (2026): None found.
       Stance on coordinated pacing: No statement. “Remains committed to releasing models' open weights.”
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: labs-industry-wide
     cells:
@@ -191,6 +194,7 @@ tables:
         four commitments into common standards (§4). Paris Call (Nov 9): OpenAI, Anthropic, Microsoft,
         Mistral and seven other firms commit to “fail-safe mechanisms to shut down model operations… including
         during training and internal use”; no pause; Google, Meta and xAI did not sign.
+    added: '2026-11-24'
     last_checked: '2026-12-06'
 - id: labs-t2
   title: Control surfaces each lab has used

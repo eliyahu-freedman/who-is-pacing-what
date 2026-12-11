@@ -72,6 +72,13 @@ def schema(d):
                 for r in t["rows"]:
                     if list((r.get("cells") or {}).keys()) != cols:
                         err(f"{r['id']}: cells must have exactly the table's columns, in order: {cols}")
+    table_ids = {r["id"] for s in d["sections"] for t in s["tables"] if t.get("kind") != "levers"
+                 for r in t["rows"]}
+    for key, grp in d["sources"].items():
+        for e in grp["rows"]:
+            for rid in e.get("for") or []:
+                if rid not in table_ids:
+                    err(f"sources/{key}.yaml {e.get('id')}: for: {rid} is not a table row id")
     for e in d["changelog"]:
         if not ISO.match(str(e.get("date", ""))) or not e.get("change"):
             err(f"changelog entry needs date and change: {e}")

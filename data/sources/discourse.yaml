@@ -1,0 +1,236 @@
+group: Online discourse
+columns:
+- Measure
+- Source
+- Check
+- Notes
+rows:
+- id: src-discourse-oct-31-against-sura-scott-alexander-less
+  measure: “Against SURA” (Scott Alexander, LessWrong/ACX) (Oct 31)
+  source: '[P] [LessWrong](https://www.lesswrong.com/posts/xikGZ8fuhdG6DApAo/against-sura)'
+  check: Link found Dec 11
+  notes: ACX original not found in search; only LessWrong version
+  for:
+  - discourse-oct-31-against-sura-scott-alexander-lesswrong-ac
+- id: src-discourse-nov-19-anthropic-is-not-living-up-to-its
+  measure: “Anthropic is not living up to its ideals” (Nate Soares) (Nov 19)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-nov-19-anthropic-is-not-living-up-to-its-ideals
+- id: src-discourse-nov-3-against-strawmanning-unilateral-pa
+  measure: “Against strawmanning unilateral pauses” (Geoffrey Irving) (Nov 3)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/enzpS72uDmomiWN7a/against-strawmanning-unilateral-pauses)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-nov-3-against-strawmanning-unilateral-pauses-geo
+- id: src-discourse-nov-10-live-disagreements-with-people-ar
+  measure: “Live disagreements with people around me” (Katja Grace) (Nov 10)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/dQJ3ArHMLxqu8rptt/live-disagreements-with-people-around-me)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-nov-10-live-disagreements-with-people-around-me
+- id: src-discourse-nov-13-orienting-to-1-year-agi-timelines
+  measure: “Orienting to 1 year AGI timelines” (Nikola Jurkovic) (Nov 13)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/biFHYdJnMSCmW9Xou/orienting-to-1-year-agi-timelines)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-nov-13-orienting-to-1-year-agi-timelines-nikola
+- id: src-discourse-nov-16-the-siren-song-of-the-inside-game
+  measure: “The Siren Song of the Inside Game” (Raymond Douglas) (Nov 16)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/GSseMxyeJmqQgKQi4/the-siren-song-of-the-inside-game)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-nov-16-the-siren-song-of-the-inside-game-raymond
+- id: src-discourse-nov-17-a-lab-employee-s-guide-to-raising
+  measure: “A lab employee’s guide to raising concerns” (Tom Smith) (Nov 17)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/JPwYH3hEfLhEDaNFp/a-lab-employee-s-guide-to-raising-concerns)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-nov-17-a-lab-employee-s-guide-to-raising-concern
+- id: src-discourse-nov-29-comments-on-anthropic-s-strategy-
+  measure: “Comments on Anthropic’s Strategy” (CA23) (Nov 29)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-nov-29-comments-on-anthropic-s-strategy-ca23
+- id: src-discourse-nov-2-scott-alexander-s-against-sura-see
+  measure: “Scott Alexander’s Against SURA Seems Deeply Confused” (Zvi Mowshowitz) (Nov 2)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/ziMP83D2JYWRQ5jtu/scott-alexander-s-against-sura-seems-deeply-confused);
+    [P] [Substack (Don't Worry About the Vase)](https://thezvi.substack.com/p/scott-alexanders-against-sura-seems)
+  check: Link found Dec 11 (some search-only)
+  notes: ''
+  for:
+  - discourse-nov-2-scott-alexander-s-against-sura-seems-deepl
+- id: src-discourse-nov-10-hardwired-pause-should-likely-be-
+  measure: >-
+    “‘Hardwired Pause’ should likely be your favorite (pause) plan” (David Krueger) (Nov 10)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/jT272BNHFzgAR5u2m/hardwired-pause-should-likely-be-your-favorite-pause-plan)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-nov-10-hardwired-pause-should-likely-be-your-fav
+- id: src-discourse-nov-28-contra-scott-on-sura-vitalik-bute
+  measure: “Contra Scott on SURA” (Vitalik Buterin, cross-post) (Nov 28)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/GYgcwJfD3yMY8PZQf/vitalik-buterin-x-post-contra-scott-on-sura)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-nov-28-contra-scott-on-sura-vitalik-buterin-cros
+- id: src-discourse-nov-18-pacing-ai-via-compute-reallocatio
+  measure: “Pacing AI via Compute Reallocation” (Larsen & Dean, AIFP) (Nov 18)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/dBEDh2WeZfhuiDnJ5/pacing-ai-via-compute-reallocation)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-nov-18-pacing-ai-via-compute-reallocation-larsen
+- id: src-discourse-nov-7-illegible-problems-as-the-2027-pol
+  measure: “‘Illegible problems’ as the 2027 political boss fight” (Raemon) (Nov 7)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/fjGgrzAkpSDouLwfx/illegible-problems-as-the-2027-political-boss-fight)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-nov-7-illegible-problems-as-the-2027-political-b
+- id: src-discourse-nov-5-metr-independent-assessment-of-ai-
+  measure: >-
+    METR independent assessment of AI R&D acceleration at Anthropic (linkpost) (Nov 5)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/N5AmYkRks5CqAxvBg/metr-independent-assessment-of-ai-r-and-d-acceleration-at)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-nov-5-metr-independent-assessment-of-ai-r-d-acce
+- id: src-discourse-nov-10-q3-5-timelines-update-thomas-lars
+  measure: “Q3.5 Timelines Update” (Thomas Larsen, AIFP) (Nov 10)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-nov-10-q3-5-timelines-update-thomas-larsen-aifp
+- id: src-discourse-nov-30-amodei-declares-that-pretraining-
+  measure: >-
+    “Amodei Declares That Pretraining Is Paused For Six Weeks” (linkpost of “We Must Pace the Frontier,
+    Part 2”) (Nov 30)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/pzjkw2muNgpWKAfRa/amodei-declares-that-pretraining-is-paused-for-six-weeks)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-nov-30-amodei-declares-that-pretraining-is-pause
+- id: src-discourse-dec-2-distributed-ai-training-is-less-sc
+  measure: “Distributed AI training is less scary than I thought” (dan.parshall) (Dec 2)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/7SxFBD5jrQMsC7bk7/distributed-ai-training-is-less-scary-than-i-thought)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-dec-2-distributed-ai-training-is-less-scary-than
+- id: src-discourse-nov-21-trump-on-superintelligence-it-may
+  measure: >-
+    “Trump on superintelligence: ‘It may be too super.’ What is China saying?” (Jacques Thibodeau) (Nov
+    21)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/yyz2LAptjWgR7PKBD/trump-on-superintelligence-it-may-be-too-super-what-is-china)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-nov-21-trump-on-superintelligence-it-may-be-too
+- id: src-discourse-dec-2-a-60-day-waiting-period-would-dela
+  measure: “A 60-day waiting period would delay ASI by only 126 days” (Dewi Gould) (Dec 2)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-dec-2-a-60-day-waiting-period-would-delay-asi-by
+- id: src-discourse-nov-30-despite-the-risks-this-is-the-bes
+  measure: >-
+    “Despite the risks, this is the best chance to jump we’ll ever have” (wolajacy) (Nov 30)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/PibEpd7op7trG6Tn4/despite-the-risks-this-is-the-best-chance-to-jump-we-ll-ever)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-nov-30-despite-the-risks-this-is-the-best-chance
+- id: src-discourse-nov-11-delaying-internal-deployments-unt
+  measure: >-
+    “Delaying Internal Deployments Until After X Days of Safety Testing” (Anna Wang) (Nov 11)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/XNLhpWgzhF8GYZ4Er/delaying-internal-deployments-until-after-x-days-of-safety)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-nov-11-delaying-internal-deployments-until-after
+- id: src-discourse-nov-30-safety-case-based-pacing-is-not-t
+  measure: >-
+    “Safety-case-based pacing is not the right way to pace right now” (Alek Westover) (Nov 30)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/WdXReKtDwu4dyALwY/safety-case-based-pacing-is-not-the-right-way-to-pace-right)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-nov-30-safety-case-based-pacing-is-not-the-right
+- id: src-discourse-nov-30-mortgage-our-house-to-slow-down-a
+  measure: “Mortgage our House to Slow Down AI?” (Jeff Kaufman) (Nov 30)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/2jZKT4cc7fAyWxAbr/mortgage-our-house-to-slow-down-ai)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-nov-30-mortgage-our-house-to-slow-down-ai-jeff-k
+- id: src-discourse-nov-24-comparing-ai-r-d-compute-caps-and
+  measure: “Comparing AI R&D compute caps and deployment lags” (Eli Lifland) (Nov 24)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/e758PJCpwAwyodvEj/comparing-ai-r-and-d-compute-caps-and-deployment-lags)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-nov-24-comparing-ai-r-d-compute-caps-and-deploym
+- id: src-discourse-dec-2-on-dario-s-second-pacing-the-front
+  measure: “On Dario’s Second Pacing the Frontier Essay” (Zvi Mowshowitz) (Dec 2)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/bvqZHuGPcPM9cqRAs/on-dario-s-second-pacing-the-frontier-essay)
+  check: Link found Dec 11
+  notes: ''
+  for:
+  - discourse-dec-2-on-dario-s-second-pacing-the-frontier-essa
+- id: src-discourse-nov-20-we-need-to-start-slowing-down-ai-
+  measure: “We need to start slowing down AI immediately” (EA Forum) [S] (Nov 20)
+  source: >-
+    [P] [EA Forum](https://forum.effectivealtruism.org/posts/iqd3ugtmQvEeSWoHb/we-need-to-start-slowing-down-ai-immediately);
+    [P] [LessWrong](https://www.lesswrong.com/posts/JDL9gGTAYkm2e3HK4/we-need-to-start-slowing-down-ai-immediately)
+  check: Link found Dec 11 (some search-only)
+  notes: EA Forum returned HTTP 429
+  for:
+  - discourse-nov-20-we-need-to-start-slowing-down-ai-immediat
+- id: src-discourse-nov-30-david-sacks-on-x-s
+  measure: David Sacks on X [S] (Nov 30)
+  source: >-
+    [P] [X](https://x.com/DavidSacks/status/2127475954708557835); [P] [X](https://x.com/DavidSacks/status/2098973625252708460)
+  check: Link found Dec 11
+  notes: >-
+    Opened via fxtwitter API mirror; text has 'stale' and 10^25 but not the 'CEOs may pace themselves
+    / not use government on rivals' point; Source of the 'CEOs may pace themselves but not demand regulation'
+    claim; dated Sep 13, not Nov 30
+  for:
+  - discourse-nov-30-david-sacks-on-x-s

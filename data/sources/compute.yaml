@@ -8,100 +8,155 @@ rows:
 - id: src-compute-nvidia-huang-on-pacing-all-in-sept-14-dreamforce
   measure: >-
     NVIDIA: Huang on pacing (All-In, Sept 14; Dreamforce, Sept 15; Ezra Klein, Sept 23)
-  source: '[P] Tae Kim transcription; Substack (Dreamforce); TNW (Klein)'
+  source: >-
+    [S] [TNW (Klein)](https://thenextweb.com/news/jensen-huang-ezra-klein-ai-labs-dont-ship); [P] Tae
+    Kim transcription; [P] Substack (Dreamforce)
   check: Added Nov 11
   notes: >-
     Quotes from transcriptions, not checked against video or the NYT episode. Dreamforce quotes single-source.
+  for:
+  - compute-nvidia-designs-the-chips-behind-over-60-of-globa
 - id: src-compute-nvidia-wh-accord-signature-sept-29
   measure: 'NVIDIA: WH accord signature (Sept 29)'
-  source: '[P] Fortune; TNW'
+  source: >-
+    [S] [Fortune](https://fortune.com/2026/10/01/trump-ai-regulation-luncheon-huang-amodei-pichai-brockman-zuckerberg-musk-joint-committment-frontier-responsibilities/);
+    [S] [TNW](https://thenextweb.com/news/trump-ai-accord-zuckerberg-microsoft-amazon-didnt-sign)
   check: Added Nov 11
   notes: >-
     Six signatories incl. NVIDIA; Microsoft and Amazon attended, did not sign. Accord text (Washington
     Examiner) paywalled; no chip-specific terms found.
+  for:
+  - compute-nvidia-designs-the-chips-behind-over-60-of-globa
 - id: src-compute-nvidia-no-backdoors-no-kill-switches-no-spyware
   measure: >-
     NVIDIA: “No backdoors, no kill switches, no spyware” (Aug 5, 2025); opt-in fleet software (Dec 10,
     2025)
-  source: '[P] NVIDIA blog'
+  source: >-
+    [P] [NVIDIA blog](https://blogs.nvidia.com/blog/no-backdoors-no-kill-switches-no-spyware); [P] [NVIDIA
+    blog](https://blogs.nvidia.com/blog/optional-data-center-fleet-management-software)
   check: Added Nov 11
   notes: >-
     Fleet post says GPUs have no hardware tracking; “location verification” framing is from Reuters. No
     2026 GA or open-source release found.
+  for:
+  - compute-nvidia-designs-the-chips-behind-over-60-of-globa
 - id: src-compute-nvidia-bis-h200-licensing-jan-13-and-buyer-cuts
   measure: 'NVIDIA: BIS H200 licensing (Jan 13) and buyer cuts (May–Jul)'
-  source: '[P] IAPS; [S] Bloomberg, Tech Times'
+  source: >-
+    [P] [IAPS](https://www.iaps.ai/research/bis-licensing-policy-for-h200s); [S] [Tech Times](https://www.techtimes.com/articles/320527/20260715/nvidia-cuts-over-half-asian-ai-chip-buyers-bis-compliance-net-widens.htm)
   check: Added Nov 11
   notes: >-
     Reports conflict on Chinese customs clearance (blocked Jan, small batches Aug, reportedly halted Nov).
+  for:
+  - compute-nvidia-designs-the-chips-behind-over-60-of-globa
 - id: src-compute-nvidia-q3-lobbying-and-ndaa
   measure: 'NVIDIA: Q3 lobbying and NDAA'
-  source: '[S] FourWeekMBA, Crypto Briefing'
+  source: >-
+    [S] [FourWeekMBA](https://fourweekmba.com/ai-nvidias-q3-lobbying-jumped-72-to-2-15m-filings-show/);
+    [S] [Crypto Briefing](https://cryptobriefing.com/nvidia-google-intel-anthropic-lobby-chip-exports/)
   check: Added Nov 11
   notes: >-
     LD-2 not opened. Report (~Nov 10) that GAIN, OVERWATCH and Chip Security are out of the final FY27
     NDAA is single-source and conflicts with §5's “Senate version in FY27 NDAA.”
+  for:
+  - compute-nvidia-designs-the-chips-behind-over-60-of-globa
 - id: src-compute-nvidia-investments-and-guarantees
   measure: 'NVIDIA: investments and guarantees'
-  source: '[P] 10-Q (Jul 26); [S] Fortune, The Star'
+  source: >-
+    [S] [Fortune](https://fortune.com/2026/02/02/jensen-huang-nvidia-ceo-on-openai-investment-never-a-commitment/);
+    [P] 10-Q (Jul 26); [P] Fortune, The Star
   check: Added Nov 11
   notes: >-
     “Up to $100B” OpenAI plan “never a commitment” (Huang, Feb 2); ~$30B in the Mar 31 round. Anthropic
     $10B closing unconfirmed. xAI amount disputed.
+  for:
+  - compute-nvidia-designs-the-chips-behind-over-60-of-globa
 - id: src-compute-amazon-mythos-jailbreak-report-and-june-revocati
   measure: 'Amazon: Mythos jailbreak report and June revocation'
-  source: '[P] Reuters (via Yahoo); [S] Axios (403), GeekWire (403)'
+  source: >-
+    [S] [Axios](https://axios.com/2026/06/13/anthropic-amazon-white-house); [S] [GeekWire](https://www.geekwire.com/2026/amazon-ceo-reportedly-raised-anthropic-fable-concerns-prior-to-u-s-order-forcing-models-offline/);
+    [P] Reuters (via Yahoo)
   check: Added Nov 11
   notes: >-
     Trigger account rests on Axios. TNW (Jun 24) calls the directive a shutdown order over a jailbreak;
     §4 calls it a foreign-national export bar. Reconcile.
+  for:
+  - compute-amazon-aws-largest-cloud-anthropic-s-main-host
 - id: src-compute-asml-euv-monitoring-statement-jun-18-19
   measure: 'ASML: EUV monitoring statement (~Jun 18–19)'
-  source: '[P] Implicator (Bloomberg)'
+  source: >-
+    [P] [Implicator (Bloomberg)](https://www.implicator.ai/us-presses-asml-over-an-euv-machine-it-says-may-have-reached-china/)
   check: Added Nov 11
   notes: 'ASML document title: “No indication of any ASML EUV System in China.”'
+  for:
+  - compute-asml-sole-maker-of-euv-lithography-tools
 - id: src-compute-microsoft-foundry-outside-the-humanist-ai-code
   measure: 'Microsoft: Foundry outside the Humanist AI code'
-  source: '[P] Computerworld (Sept 29)'
+  source: '[P] [Computerworld](https://www.computerworld.com/article/4227873)'
   check: Added Nov 11
   notes: Code is a draft open for comment; covers MAI models only.
+  for:
+  - compute-microsoft-azure
 - id: src-compute-oregon-data-center-pause
   measure: Oregon data-center pause
-  source: '[P] OPB (Oct 13)'
+  source: >-
+    [P] [OPB](https://www.opb.org/article/2026/10/13/oregon-data-centers-technology-amazon-tina-kotek/);
+    [P] OPB (Oct 13)
   check: Added Nov 11
   notes: >-
     OPB: EO 26-26 is an AI procurement order; the data-center pause is a separate Kotek letter (~Oct 9–10)
     pausing permits to Jul 2027. Conflicts with §1 entry.
+  for:
+  - states-oct-9-2026-gov-kotek-or
 - id: src-compute-nvidia-h200-shipments-to-china-halted-50-resale
   measure: 'NVIDIA: H200 shipments to China halted; 50% resale rule (2026-11-17)'
-  source: '[S] TweakTown (citing CNBC); Kress earnings call'
+  source: >-
+    [S] [TweakTown](https://www.tweaktown.com/news/114771/nvidia-stops-shipping-licensed-hopper-ai-chips-including-h200-to-china/index.html);
+    [S] Kress earnings call
   check: Added Nov 24
   notes: >-
     Settles the customs-clearance conflict above. 50% rule rests on CNBC sources only.
+  for:
+  - compute-nvidia-designs-the-chips-behind-over-60-of-globa
 - id: src-compute-nvidia-huang-resigns-reinstated-nov-23
   measure: 'NVIDIA: Huang resigns, reinstated Nov 23'
-  source: '[P] NVIDIA newsroom; [S] CNBC'
+  source: >-
+    [P] [NVIDIA newsroom](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director);
+    [S] [CNBC](https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html)
   check: Added Nov 24
   notes: Resignation dated Nov 12 or 13 by outlet. Board investigation continues.
+  for:
+  - compute-nvidia-designs-the-chips-behind-over-60-of-globa
 - id: src-compute-bis-remote-access-rule-2026-11-16
   measure: BIS remote-access rule (2026-11-16)
   source: >-
-    [P] BIS release; [S] Squire Patton Boggs; NPR via OPB; [P] CNAS Insights (Duncan, Nov 18)
+    [P] [BIS](https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology);
+    [S] [Squire Patton Boggs](https://www.squirepattonboggs.com/insights/publications/bis-issues-rule-restricting-remote-access/);
+    [S] [NPR via OPB](https://www.opb.org/article/2026/11/16/u-s-closes-loophole-allowing-remote-access-to-ai-chips/);
+    [P] [CNAS Insights](https://www.cnas.org/publications/cnas-insights/insights-unpacking-the-remote-access-rule);
+    [P] BIS release
   check: Added Nov 24
   notes: >-
     12M TPP threshold per law-firm summaries. A reported US-cloud carve-out is single-source. Dec 6: CNAS
     and CTS (Dec 4) both say US-sited data centers are not covered, so this is no longer single-source.
     CNAS: 12M TPP ≈ “about 760 Nvidia H100 chips”; training can be split across providers; no KYC standard.
+  for:
+  - executive-commerce-bis
 - id: src-compute-tsmc-halts-16nm-china-orders-without-licences-20
   measure: 'TSMC: halts ≤16nm China orders without licences (2026-11-19)'
-  source: '[S] Reuters via The Standard'
+  source: >-
+    [S] [The Standard (Reuters)](https://www.thestandard.com.hk/innovation/article/349047/)
   check: Added Nov 24
   notes: Two people familiar; no TSMC statement.
+  for:
+  - compute-tsmc-fabricates-nearly-all-frontier-accelerators
 - id: src-compute-microsoft-oracle-and-nscale-pullback-2026-11-05
   measure: 'Microsoft: Oracle and Nscale pullback (2026-11-05)'
-  source: '[S] Tiger Brokers recap of Bloomberg'
+  source: '[S] [Tiger Brokers (recap of Bloomberg)](https://www.itiger.com/news/1136601831)'
   check: Added Nov 24
   notes: Bloomberg not opened. Commercial reasons given.
+  for:
+  - compute-microsoft-azure
 - id: src-compute-nvidia-fleet-intelligence-required-for-non-us-ne
   measure: >-
     NVIDIA: Fleet Intelligence required for non-US neoclouds; compliance hires (2026-11-30)
@@ -112,6 +167,8 @@ rows:
     NVIDIA newsroom post not found. No start date, no definition of “neocloud,” enforcement unclear; NVIDIA
     declined to say whether existing deployments are covered. Replaces “no 2026 release found” (GA reportedly
     May 2026). Control surface: Chips and data centers ● (was ◐).
+  for:
+  - compute-nvidia-designs-the-chips-behind-over-60-of-globa
 - id: src-compute-nvidia-board-national-security-and-export-contro
   measure: >-
     NVIDIA: board National Security and Export Control Oversight Committee (2026-11-17)
@@ -122,6 +179,8 @@ rows:
   notes: >-
     Missed Nov 24. Chair Suzanne Nora Johnson; meets at least quarterly. Formed while Huang was out (Kress
     interim CEO).
+  for:
+  - compute-nvidia-designs-the-chips-behind-over-60-of-globa
 - id: src-compute-nvidia-halts-server-shipments-to-my-sg-th-id-202
   measure: 'NVIDIA: halts server shipments to MY, SG, TH, ID (2026-11-26)'
   source: >-
@@ -131,6 +190,8 @@ rows:
   notes: >-
     FT, three sources; Reuters could not verify; no NVIDIA comment; unclear if temporary. Brazil also
     in the rule.
+  for:
+  - compute-nvidia-designs-the-chips-behind-over-60-of-globa
 - id: src-compute-nvidia-huang-senate-banking-testimony-2026-12-03
   measure: 'NVIDIA: Huang, Senate Banking testimony (2026-12-03)'
   source: >-
@@ -141,6 +202,8 @@ rows:
     Auto-generated transcript; check quotes against video. Committee PDF returned 403. Also: “I have different
     views on that policy” (export policy); “Remote access is not a loophole of the last policy. It's a
     feature of the last policy.” Senators voted to subpoena Lutnick if he skips a Dec 17 hearing.
+  for:
+  - compute-nvidia-designs-the-chips-behind-over-60-of-globa
 - id: src-compute-megaspeed-on-entity-list-2026-11-23
   measure: Megaspeed on Entity List (2026-11-23)
   source: >-
@@ -148,6 +211,9 @@ rows:
   check: Added Dec 6
   notes: >-
     Mainly §4 (BIS); listed for the NVIDIA row. NVIDIA had it on an internal no-sell list since Jun 2025.
+  for:
+  - executive-commerce-bis-doj
+  - compute-nvidia-designs-the-chips-behind-over-60-of-globa
 - id: src-compute-tsmc-will-comply-where-applicable-in-transit-gra
   measure: >-
     TSMC: “will comply… where applicable”; in-transit grace to Dec 21 (update) (2026-11-19)
@@ -157,6 +223,8 @@ rows:
   notes: >-
     First on-record TSMC line; replaces “no TSMC statement.” China-based customers ~5% of Q3 revenue.
     No December update found.
+  for:
+  - compute-tsmc-fabricates-nearly-all-frontier-accelerators
 - id: src-compute-aws-claude-on-customer-premises-2026-12-01
   measure: 'AWS: Claude on customer premises (2026-12-01)'
   source: >-
@@ -164,3 +232,5 @@ rows:
     ; iTWire
   check: Added Dec 6
   notes: Weight-security terms not found. Bears on weight custody, not pacing directly.
+  for:
+  - compute-amazon-aws-largest-cloud-anthropic-s-main-host

@@ -20,6 +20,8 @@ rows:
     is its heading. Signed by Trump, Pichai, Amodei, Zuckerberg, Brockman, Musk (xAI), Huang. Text says
     “independent external auditor or evaluator”; no pause, halt, penalty or enforcement clause; “may be
     appropriate to codify” over time
+  for:
+  - executive-white-house-sept-29-2026
 - id: src-executive-white-house-us-china-super-intelligence-dialogue
   measure: >-
     White House: US–China Super Intelligence Dialogue and incident channel (2026-09-25)
@@ -28,6 +30,8 @@ rows:
   check: Matches
   notes: >-
     Dated Sep 25; SI Dialogue (next exchange by Nov 2026) + bilateral channel for SI incidents
+  for:
+  - executive-white-house-sept-25-2026
 - id: src-executive-white-house-sacks-sept-13-labs-can-slow-down-vol
   measure: >-
     White House: Sacks (Sept 13): labs can slow down voluntarily. Trump (Sept 14): “Don't kill the Golden
@@ -38,6 +42,8 @@ rows:
   notes: >-
     'Golden Goose' Truth Social post was Sep 14, not Sep 13; Sacks 'slow down, no permission needed' remarks
     reported Sep 13 (NPR/NHPR)
+  for:
+  - executive-white-house-sept-13-14-2026
 - id: src-executive-white-house-openai-limits-gpt-5-6-release-at-the
   measure: >-
     White House: OpenAI limits GPT-5.6 release at the request of ONCD and OSTP; trusted partners get first
@@ -48,6 +54,8 @@ rows:
   notes: >-
     Limited launch was Jun 26, not Jun 30; request via ONCD and OSTP; govt approves access customer-by-customer
     (Nextgov/ISMG describe sharing, not approval)
+  for:
+  - executive-white-house-jun-26-2026
 - id: src-executive-white-house-nspm-11-agencies-use-more-than-one-a
   measure: >-
     White House: NSPM-11: agencies use more than one AI vendor; reportedly lets the NSA keep running Claude
@@ -58,6 +66,8 @@ rows:
   notes: >-
     NSPM-11 issued Fri Jun 5; multi-vendor; waiver allows Claude Mythos at NSA ('reportedly'); source
     says 'Mythos', not 'Mythos Preview'. Bloomberg Law lead paywalled, confirms multi-vendor only
+  for:
+  - executive-white-house-jun-5-2026
 - id: src-executive-white-house-eo-14409-voluntary-government-access
   measure: >-
     White House: EO 14409: voluntary government access to covered models 30 days before release; §3 excludes
@@ -69,6 +79,8 @@ rows:
     EO 14409 signed Jun 2: Sec 3(b)(ii) up-to-30-day voluntary access, Sec 3(c) no licensing/preclearance
     confirmed. But the draft pulled May 21 was a VOLUNTARY 90-day vetting draft that ruled out licensing/pre-approval
     (The Decoder, WaPo/Politico), not mandatory-approval
+  for:
+  - executive-white-house-jun-2-2026
 - id: src-executive-ostp-kratsios-at-the-un-security-council-no-just
   measure: >-
     OSTP: Kratsios at the UN Security Council: no justification “to pause development” (2026-09-23)
@@ -77,6 +89,8 @@ rows:
   notes: >-
     Sep 23 UNSC; exact quote: rapid advance is 'not a reason to pause its further development or to constrain
     it with new global governance structures'
+  for:
+  - executive-ostp-sept-23-2026
 - id: src-executive-oncd-asked-openai-and-anthropic-to-withhold-new
   measure: >-
     ONCD: Asked OpenAI and Anthropic to withhold new models from UK AISI until US testing was done (2026-09-24)
@@ -85,6 +99,8 @@ rows:
   check: Matches
   notes: >-
     ONCD request reported by Politico Thu Sep 24; Anthropic withheld Mythos 5.1; OpenAI compliance unclear
+  for:
+  - executive-oncd-sept-24-25-2026
 - id: src-executive-commerce-bis-export-control-directive-on-claude
   measure: >-
     Commerce / BIS: Export-control directive on Claude Fable 5 and Mythos 5 barred foreign-national access;
@@ -95,6 +111,8 @@ rows:
   notes: >-
     CRS confirms Jun 12, foreign-national bar, all-customer shutdown, lifted Jun 30. 'First use against
     a specific model' not in CRS; CSIS says the ECRA emerging-tech authority had never been used before
+  for:
+  - executive-commerce-bis-2
 - id: src-executive-nist-caisi-pre-and-post-deployment-testing-agree
   measure: >-
     NIST / CAISI: Pre- and post-deployment testing agreements with Google DeepMind, Microsoft and xAI,
@@ -107,6 +125,8 @@ rows:
     May 5 agreements and renegotiated earlier partnerships confirmed; 40+ evaluations per Bloomberg/KRDO;
     'some classified' disputed: ExecutiveGov says classified-environment testing supported, CSA note says
     CAISI evals unclassified. NIST web page (node/1911491) now 404
+  for:
+  - executive-nist-caisi-may-5-2026
 - id: src-executive-nist-caisi-director-resigned-jul-20-nist-directo
   measure: >-
     NIST / CAISI: Director resigned Jul 20; NIST director acting. Reported as sole pre-release reviewer
@@ -117,6 +137,8 @@ rows:
   notes: >-
     Date field 2026-07-15 wrong: Chris Fall resigned Jul 20 (The Hill); NIST director Arvind Raman acting.
     'Sole reviewer' and 'few dozen' staff remain single-source (Tech Times)
+  for:
+  - executive-nist-caisi-jul-20-nov-2026
 - id: src-executive-nsa-under-eo-14409-60-day-deadline-about-aug-1-s
   measure: >-
     NSA: Under EO 14409 (60-day deadline, about Aug 1), sets the “covered frontier model” threshold; a
@@ -129,6 +151,8 @@ rows:
     Sec 3(a): NSA sets covered-model threshold; classified benchmark built jointly by Treasury, DoW/NSA
     and DHS/CISA, consistent with claim. But 60-day deadline means ~Aug 1, so the Aug 15 date has no source.
     Skadden (Jun 9) does not name Treasury in benchmark
+  for:
+  - executive-nsa-aug-2026
 - id: src-executive-nsa-reportedly-told-lawmakers-it-is-spending-bil
   measure: >-
     NSA: Reportedly told lawmakers it is spending “billions” this year testing frontier models (2026-09-24)
@@ -138,6 +162,8 @@ rows:
   notes: >-
     Sep 24; two anonymous sources; NSA told lawmakers 'billions of dollars' this year; remains unverified
     beyond this outlet
+  for:
+  - executive-nsa-sept-24-2026
 - id: src-executive-dod-under-secretary-emil-michael-calls-a-treaty
   measure: >-
     DoD: Under Secretary Emil Michael calls a treaty to slow AI “extreme naivete… particularly Anthropic”
@@ -148,6 +174,8 @@ rows:
   notes: >-
     Michael on Fox 'The Story' Mon Sep 14: 'extreme naivete of some of these companies, particularly Anthropic'
     re nuclear-like AI treaty
+  for:
+  - executive-dod-sept-14-2026
 - id: src-executive-dod-about-90-of-classified-ai-workloads-moved-of
   measure: >-
     DoD: About 90% of classified AI workloads moved off Anthropic (DefenseScoop does not say which firms
@@ -158,6 +186,8 @@ rows:
   notes: >-
     ~90% transitioned (Emil Michael) confirmed; article does not clearly name OpenAI/xAI/Google as receiving
     the classified workloads
+  for:
+  - executive-dod-sept-11-2026
 - id: src-executive-dod-classified-network-deals-with-seven-firms-an
   measure: >-
     DoD: Classified-network deals with seven firms, Anthropic excluded. Google reportedly adjusted safety
@@ -169,6 +199,8 @@ rows:
     May 1; SpaceX, OpenAI, Google, NVIDIA, Reflection, Microsoft, AWS; Anthropic absent. Google safety-settings
     clause from Apr 28 amendment (9to5google citing The Information), not in Al Jazeera. Dec 6: secondary
     reports of the Pentagon release say eight firms (adding Oracle); not checked against the DoD release.
+  for:
+  - executive-dod-may-1-2026
 - id: src-executive-dod-hegseth-threatens-the-defense-production-act
   measure: >-
     DoD: Hegseth threatens the Defense Production Act against Anthropic (not invoked), then designates
@@ -181,6 +213,8 @@ rows:
     stay Apr 8. CRS omits DPA; DPA threat Feb 24 per Lawfare (existing URL). Intercept reports judge overturned
     ban Aug 2026. Dec 6: the Aug 27 N.D. Cal. final judgment vacated the §3252 designation; the §4713
     (FASCSA) designation stands (D.C. Cir.).
+  for:
+  - executive-dod-feb-24-mar-5-2026
 - id: src-executive-dod-ai-acceleration-strategy-any-lawful-use-cont
   measure: >-
     DoD: AI Acceleration Strategy: “any lawful use” contract terms within 180 days; models deployable
@@ -191,6 +225,8 @@ rows:
   notes: >-
     Memos issued Jan 9 (speech Jan 12); 'any lawful use' within 180 days; 30-day deployment is a vendor-cadence/procurement
     criterion, not blanket requirement
+  for:
+  - executive-dod-jan-9-2026
 - id: src-executive-army-navy-air-force-cdao-no-pacing-actions-found
   measure: >-
     Army, Navy, Air Force, CDAO: No pacing actions found. Army leadership pushed faster adoption
@@ -200,6 +236,8 @@ rows:
   notes: >-
     Driscoll urged moving faster (Apr 2026 AI TTX). Negative 'no pacing actions' not provable; Oct 5 Fox:
     post-Driscoll leadership narrowing modernization scope, not slowing AI
+  for:
+  - executive-army-navy-air-force-cdao
 - id: src-executive-darpa-ai-forge-with-nsf-interpretability-control
   measure: >-
     DARPA: AI Forge with NSF: interpretability, control and adversarial-robustness research (2026-06-04)
@@ -209,6 +247,8 @@ rows:
   notes: >-
     NSF page dated Jun 4 (secondary say Jun 1); thrusts are interpretability, control, adversarial robustness;
     phrase 'verify and assure' not found; CAISI also involved
+  for:
+  - executive-darpa-jun-4-2026
 - id: src-executive-cisa-dhs-bod-26-04-three-day-patch-deadline-for
   measure: >-
     CISA / DHS: BOD 26-04: three-day patch deadline for highest-risk vulnerabilities, citing AI-accelerated
@@ -219,6 +259,8 @@ rows:
   notes: >-
     BOD 26-04 Jun 10; 3-day deadline for vulns meeting 3 of 4 criteria; CISA bulletin (primary) confirms
     date and AI rationale but not the 3-day figure
+  for:
+  - executive-cisa-dhs-jun-10-2026
 - id: src-executive-treasury-bessent-rejects-a-liability-shield-for
   measure: >-
     Treasury: Bessent rejects a liability shield for labs: “They can slow down any time they want to”
@@ -230,6 +272,8 @@ rows:
     Sep 22 confirms liability-shield rejection and 'They can slow down any time they want to'; 'then they
     should slow down' and 'alarmism without solutions' are from Oct 3 Axios Show (startupfortune), not
     Sep 22
+  for:
+  - executive-treasury-sept-22-oct-3-2026
 - id: src-executive-treasury-eo-14409-ai-cybersecurity-clearinghouse
   measure: >-
     Treasury: EO 14409 AI cybersecurity clearinghouse (GOLD EAGLE) launched. CFIUS review tied to frontier
@@ -240,6 +284,8 @@ rows:
   notes: >-
     Clearinghouse (GOLD EAGLE) launched Jul 14 under EO 14409 Sec 2(d) (30-day deadline ~Jul 2); Jun 15
     date unsupported; CFIUS negative not verified
+  for:
+  - executive-treasury-jul-14-2026
 - id: src-executive-ftc-chair-skeptical-of-antitrust-exemptions-for
   measure: >-
     FTC: Chair skeptical of antitrust exemptions for lab pacing agreements (Buist v. Anthropic was filed
@@ -250,6 +296,8 @@ rows:
   notes: >-
     Ferguson, Sep 15 Georgetown, personal view: 'all of my alarm bells go off'. Context was Amodei's exemption
     request; Buist v. Anthropic was filed ~Sep 18, after the remarks
+  for:
+  - executive-ftc-sept-2026
 - id: src-executive-ferc-show-cause-orders-to-six-grid-operators-on
   measure: >-
     FERC: Show-cause orders to six grid operators on large-load interconnection, aimed at faster data-center
@@ -258,6 +306,8 @@ rows:
     [S] [Bracewell](https://www.bracewell.com/resources/ferc-show-cause-orders-data-center-interconnection/)
   check: Matches
   notes: Jun 18; PJM, MISO, SPP, CAISO, ISO-NE, NYISO; large-load interconnection
+  for:
+  - executive-ferc-jun-18-2026
 - id: src-executive-doe-genesis-mission-awards-159m-for-ai-driven-sc
   measure: >-
     DOE: Genesis Mission awards, $159M, for AI-driven science. No 2026 classified frontier evaluation
@@ -268,6 +318,8 @@ rows:
   notes: >-
     Oct 8; $159M covers 12 Phase II awards only (6 Phase I awards unpriced). Negative re classified eval
     not verified
+  for:
+  - executive-doe-oct-8-2026
 - id: src-executive-odni-annual-threat-assessment-ai-rapidly-advanci
   measure: >-
     ODNI: Annual Threat Assessment: AI “rapidly advancing”; China aims to lead by 2030 (2026-03-18)
@@ -275,175 +327,293 @@ rows:
   check: Matches
   notes: >-
     Mar 18; 'rapidly advancing'; China 'aims to displace the U.S. as the global AI leader by 2030'
+  for:
+  - executive-odni-mar-18-2026
 - id: src-executive-white-house-super-intelligence-force-2026-10-04
   measure: 'White House: Super Intelligence Force (2026-10-04 to 10-15)'
-  source: '[P] White House on X; [S] TechCrunch; Politico (charter); TNW'
+  source: >-
+    [S] [TechCrunch](https://techcrunch.com/2026/10/04/trump-unveils-his-new-super-intelligence-force/);
+    [S] [TNW](https://thenextweb.com/news/super-intelligence-force-charter-first-meeting-anthropic); [S]
+    [TNW](https://thenextweb.com/news/trump-super-intelligence-force-leaders); [P] White House on X; [P]
+    Politico (charter)
   check: Added Nov 24
   notes: Charter seen in excerpts only.
+  for:
+  - executive-white-house-oct-4-15-2026
 - id: src-executive-white-house-eo-14434-2026-09-29
   measure: 'White House: EO 14434 (2026-09-29)'
-  source: '[P] White House fact sheet; [S] Crowell & Moring'
+  source: >-
+    [P] [White House (fact sheet)](https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-inaugurates-the-era-of-super-intelligence/);
+    [S] [Crowell & Moring](https://www.crowell.com/en/insights/client-alerts/white-house-announces-ai-responsibility-accord-executive-orders-and-super-intelligence-task-force)
   check: Added Nov 24
   notes: EO number from law-firm snippets, not checked against the Federal Register.
+  for:
+  - executive-white-house-sept-29-2026-2
 - id: src-executive-white-house-sif-oct-9-statement-nov-4-rules-inve
   measure: >-
     White House (SIF): Oct 9 statement; Nov 4 rules inventory; Nov 12 liability relief
-  source: '[S] Philadelphia Inquirer; Reuters via The Star; CDO Magazine'
+  source: >-
+    [S] [Philadelphia Inquirer](https://www.inquirer.com/news/philadelphia/anthropic-ai-philadelphia-police-department-state-department-20261010.html);
+    [S] [CDO Magazine](https://www.cdomagazine.tech/us-federal-news-bureau/white-house-ai-task-force-urges-liability-protections-for-cyber-incident-reporting-at-critical-infrastructure-firms);
+    [S] Reuters via The Star
   check: Added Nov 24
   notes: No White House text found for Nov 12. Inventory not published by Nov 24.
+  for:
+  - executive-white-house-sif-4
+  - executive-white-house-sif-3
+  - executive-white-house-sif-2
 - id: src-executive-white-house-clayton-vance-trump-at-apec-trump-da
   measure: 'White House: Clayton; Vance; Trump at APEC; Trump data centers'
-  source: '[S] Korea Times (WSJ); Tribune India (ANI); Anadolu; NBC News'
+  source: >-
+    [S] [Korea Times (WSJ)](https://www.koreatimes.co.kr/world/20261004/trump-confirms-national-intelligence-chief-as-new-ai-czar);
+    [S] [Tribune India (ANI)](https://www.tribuneindia.com/news/usa-news/us-vice-president-jd-vance-questions-ai-firms-push-for-regulation/);
+    [S] [Anadolu](https://www.aa.com.tr/en/americas/us-opposes-globalist-regulation-of-ai-trump-tells-apec-summit-in-china/4129936);
+    [S] [NBC News](https://www.nbcnews.com/business/corporations/trump-data-centers-overseas-penalties-rcna610445)
   check: Added Nov 24
   notes: Statements only. Clayton CNBC anti-pause wording unconfirmed.
+  for:
+  - executive-white-house-oct-2-7-2026
+  - executive-white-house-sept-15-16-2026
+  - executive-white-house-nov-19-2026
+  - executive-white-house-nov-20-2026
 - id: src-executive-white-house-trump-xi-shenzhen-2026-11-18-to-11-1
   measure: 'White House: Trump–Xi, Shenzhen (2026-11-18 to 11-19)'
-  source: '[P] China MFA readout; [S] DIGITIMES; NPR'
+  source: >-
+    [P] [China MFA](https://www.mfa.gov.cn/eng/xw/zyxw/202611/t20261119_12063139.html); [S] [DIGITIMES](https://www.digitimes.com/news/a20261123PD223/military-donald-trump-xi-jinping-chips-shenzhen.html);
+    [S] [NPR](https://www.npr.org/2026/11/20/nx-s1-6047594/trump-asia-trip-xi-putin-press-conference)
   check: Added Nov 24
   notes: No joint text. Military-AI principle rests on Bessent's account.
+  for:
+  - executive-white-house-nov-18-19-2026
 - id: src-executive-commerce-bis-doj-megaspeed-2026-11-16-to-11-23
   measure: 'Commerce / BIS; DOJ: Megaspeed (2026-11-16 to 11-23)'
-  source: '[S] CNBC; Semafor'
+  source: >-
+    [S] [CNBC](https://www.cnbc.com/2026/11/17/megaspeed-investigation-nvidia-jensen-huang.html); [S]
+    [CNBC](https://www.cnbc.com/2026/11/24/us-adds-megaspeed-to-trade-blacklist-over-export-control-concerns-.html);
+    [S] [Semafor](https://www.semafor.com/article/11/23/2026/commerce-to-add-megaspeed-to-trade-blacklist)
   check: Added Nov 24
   notes: Joint statement not opened. Seven entities listed.
+  for:
+  - executive-commerce-bis-doj
 - id: src-executive-nist-caissi-ap-report-glm-5-3-assessment-inciden
   measure: 'NIST / CAISSI: AP report; GLM-5.3 assessment; incident practices'
-  source: '[S] AP via madrobot.blog; [P] nist.gov/caisi'
+  source: >-
+    [P] [NIST CAISSI](https://www.nist.gov/news-events/news/2026/09/caisis-assessment-zais-glm-53-cyber-capabilities);
+    [P] [NIST CAISSI (hub)](https://www.nist.gov/caissi); [S] [AP (via WCAX)](https://www.wcax.com/2026/11/08/staff-us-center-ai-safety-are-reporting-white-house-raising-independence-concerns/);
+    [S] AP via madrobot.blog; [S] nist.gov/caisi
   check: Added Nov 24
   notes: >-
     AP's “stopped publishing” conflicts with items on the center's own page. Dec 6: the Nov 24 SP 2400-801
     draft is a further conflict.
+  for:
+  - executive-nist-caissi-2
+  - executive-nist-caissi-3
 - id: src-executive-ftc-cids-to-openai-and-anthropic-2026-10-14-10-2
   measure: 'FTC: CIDs to OpenAI and Anthropic (2026-10-14, 10-26)'
-  source: '[S] Axios (403); TNW'
+  source: >-
+    [S] [Axios](https://www.axios.com/2026/10/15/ftc-openai-anthropic-ai-safety-investigation); [S] [TNW](https://thenextweb.com/news/ftc-subpoenas-openai-anthropic-ai-safety-incidents)
   check: Added Nov 24
   notes: Spokesperson confirmed. Statute not named.
+  for:
+  - executive-ftc-sept-30-oct-26-2026
 - id: src-executive-doj-super-intelligence-task-force-2026-11-05
   measure: 'DOJ: Super Intelligence Task Force (2026-11-05)'
-  source: '[P] DOJ Office of Public Affairs'
+  source: >-
+    [P] [DOJ Office of Public Affairs](https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force)
   check: Added Nov 24
   notes: Release does not mention preemption or antitrust.
+  for:
+  - executive-doj-nov-5-2026
 - id: src-executive-dod-michael-export-control-remarks-2026-10-19
   measure: 'DoD: Michael export-control remarks (2026-10-19)'
-  source: '[S] TNW (citing The Information)'
+  source: >-
+    [S] [TNW](https://thenextweb.com/news/emil-michael-export-controls-ai-labs-anthropic-the-information);
+    [S] TNW (citing The Information)
   check: Added Nov 24
   notes: >-
     Supports the “shutdown over a jailbreak” framing in the Amazon row; Michael's account only.
+  for:
+  - executive-dod-oct-19-2026
 - id: src-executive-dod-d-c-circuit-upholds-anthropic-designation-20
   measure: 'DoD: D.C. Circuit upholds Anthropic designation (2026-09-25)'
-  source: '[P] D.C. Cir. No. 26-1049; [S] Holland & Knight'
+  source: >-
+    [P] [D.C. Cir. docket (CourtListener)](https://www.courtlistener.com/docket/72380208/anthropic-pbc-v-united-states-department-of-war/);
+    [S] [Holland & Knight](https://www.hklaw.com/en/insights/publications/2026/09/dc-circuit-upholds-exclusion-of-anthropic-from-dow-supply-chain)
   check: Added Nov 24
   notes: >-
     2–1, Henderson dissenting. A California court held the parallel designation unlawful. Dec 6: D.C.
     Cir. ruling covers the §4713 (FASCSA) designation; the California ruling (final judgment Aug 27) covers
     §3252.
+  for:
+  - executive-dod-feb-24-mar-5-2026
 - id: src-executive-oncd-cairncross-out-2026-11-19
   measure: 'ONCD: Cairncross out (2026-11-19)'
-  source: '[S] Cybersecurity Dive; CyberScoop'
+  source: >-
+    [S] [Cybersecurity Dive](https://cybersecuritydive.com/news/national-cyber-director-sean-cairncross-trump-white-house/875294);
+    [S] [CyberScoop](https://cyberscoop.com/sean-cairncross-out-national-cyber-director/)
   check: Added Nov 24
   notes: 'Fired or resigned: reports conflict.'
+  for:
+  - executive-oncd-nov-19-23-2026
 - id: src-executive-state-rubio-at-the-g7-si-session-2026-11-09
   measure: 'State: Rubio at the G7 SI session (2026-11-09)'
   source: '[P] State schedule; [S] Hans India (IANS)'
   check: Added Nov 24
   notes: “Extraction and misuse” from a search summary.
+  for:
+  - executive-state-nov-9-10-2026
 - id: src-executive-white-house-sif-dec-3-meeting-with-accord-signat
   measure: >-
     White House (SIF): Dec 3 meeting with accord signatories; Dec 31 / Jan 31 targets (2026-12-03)
   source: >-
-    [S] Semafor via Bloomberg Law; [S] Inside Defense (paywalled); [S] Newsquawk; [S] readout reposted
-    at sunnysjournal.com (White House X post returned 402)
+    [S] [Semafor via Bloomberg Law/BGov](https://news.bgov.com/daily-tax-report/trump-ai-task-force-asks-labs-to-hire-auditors-by-2027-semafor);
+    [S] [Inside Defense](https://insidedefense.com/ai-news/si-force-details-white-house-accord-implementation-plans-doj-task-force-issues-guidance);
+    [S] [Newsquawk](https://www.newsquawk.com/headlines/white-house-says-officials-met-with-signatories-of-the-white-house-accord-on-super-intelligence-while-they-aim-to-have-an-independent-board-committee-by-31stjanuary-2027);
+    [S] [sunnysjournal (readout repost)](https://sunnysjournal.com/2026/12/05/super-intelligence-force-meeting/)
   check: Added Dec 6
   notes: >-
     White House readout not opened directly. Deadlines from the reposted readout; match Semafor and Newsquawk.
     Semafor: “nonbinding,” “no clear repercussions.” Attendees: Clayton, Michael, Kupor, Ferguson, Kratsios.
     “Critical areas” for audits not defined. Musk signatory now listed as SpaceXSI (accord had xAI).
+  for:
+  - executive-white-house-sif
 - id: src-executive-oncd-nsa-cisa-joint-cryptography-statement-nsa-p
   measure: >-
     ONCD, NSA, CISA: joint cryptography statement; NSA post-quantum advisory (2026-12-02)
-  source: '[P] White House PDF (Encryption-Statement.pdf); [S] CSO Online'
+  source: >-
+    [P] [White House (ONCD/NSA/CISA PDF)](https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf);
+    [S] [CSO Online](https://www.csoonline.com/article/4256210/)
   check: Added Dec 6
   notes: >-
     Statement names no companies or algorithms. NSA advisory PDF dated Dec 1 (media.defense.gov); nsa.gov
     returned 403. Same day, eight firms (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI,
     Oracle) backed NIST PQC. Anthropic published four lattice papers Nov 30.
+  for:
+  - executive-oncd-nsa-cisa
 - id: src-executive-nsa-reported-request-to-pause-cryptography-resea
   measure: 'NSA: reported request to pause cryptography research (2026-12-03)'
-  source: '[S] letsdatascience (citing NYT); [S] AI Weekly; NYT (not opened)'
+  source: >-
+    [S] [letsdatascience](https://letsdatascience.com/news/nsa-reportedly-asks-openai-and-anthropic-to-pause-cryptograp-b09e1fe0);
+    [S] [AI Weekly](https://aiweekly.co/alerts/nyt-nsa-quietly-asked-openai-and-anthropic-to-pause-cryptography-research-route);
+    [S] NYT (not opened)
   check: Added Dec 6
   notes: >-
     Single-source (NYT, anonymous). “Request, not an order.” No company confirmation.
+  for:
+  - executive-nsa-late-nov-dec-3-2026
 - id: src-executive-doj-si-corporate-compliance-memo-2026-12-03
   measure: 'DOJ: SI corporate-compliance memo (2026-12-03)'
-  source: '[S] Clifford Chance; DOJ PDF (scanned image, text not readable)'
+  source: >-
+    [S] [Clifford Chance](https://www.cliffordchance.com/briefings/2026/12/doj-guidance-on-evaluation-of-super-intelligence-in-corporate-compliance-programs.html);
+    [S] DOJ PDF (scanned image, text not readable)
   check: Added Dec 6
   notes: >-
     Title from search summaries (McGuireWoods). Six principles incl. willful blindness, civil enforcement
     where intent is hard to prove, recordkeeping; recurrence of flaws an “aggravating factor.” Nothing
     on halting models or pre-release testing.
+  for:
+  - executive-doj-dec-3-2026
 - id: src-executive-nist-caissi-draft-sp-2400-801-2026-11-24
   measure: 'NIST / CAISSI: draft SP 2400-801 (2026-11-24)'
-  source: '[P] NIST CAISSI page; NIST news release'
+  source: >-
+    [P] [NIST news release](https://www.nist.gov/news-events/news/2026/11/towards-best-practices-evaluating-si-driven-uplift);
+    [P] [NIST (draft PDF)](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-801.ipd.pdf);
+    [P] [NIST CAISSI page](https://www.nist.gov/caissi)
   check: Added Dec 6
   notes: >-
     90-day comment period. Page names no director and lists no new agreements. Conflicts with AP's “stopped
     publishing” (Nov 8 row).
+  for:
+  - executive-nist-caissi
 - id: src-executive-dpa-sunset-dec-11-p-l-119-103-2004-2026-09-02
   measure: DPA sunset Dec 11 (P.L. 119-103 §2004) (2026-09-02)
-  source: '[P] congress.gov (PLAW-119publ103); [S] Fox News; [S] Lexology (NDAA §1735)'
+  source: >-
+    [P] [congress.gov](https://www.congress.gov/119/plaws/publ103/PLAW-119publ103.pdf); [S] [Fox News](https://www.foxnews.com/politics/powerful-cold-war-era-tool-trump-could-use-ai-emergency-set-expire-december);
+    [P] Lexology (NDAA §1735)
   check: Added Dec 6
   notes: >-
     §2004: “striking September 30, 2026 and inserting December 11, 2026.” Continuing appropriations also
     end Dec 11 (§106(3)), so a new CR could extend the DPA again.
+  for:
+  - executive-defense-production-act-statute
 - id: src-executive-courts-legion-v-commerce-d-d-c-2026-06-to-07
   measure: 'Courts: Legion v. Commerce (D.D.C.) (2026-06 to 07)'
-  source: '[S] Startup Fortune; [S] AI Weekly'
+  source: >-
+    [S] [Startup Fortune](https://startupfortune.com/anthropics-ai-ban-is-over-but-the-lawsuit-over-it-is-not/);
+    [S] AI Weekly
   check: Added Dec 6
   notes: >-
     Missed in earlier sweeps. Docket number not found. Mayer Brown: Lutnick-signed “is-informed” letter.
     HLR blog: 50 U.S.C. §4817(b)(1). ABA: §1758 / 15 CFR 744.22.
+  for:
+  - executive-courts-legion-v-commerce-d-d-c
 - id: src-executive-oncd-davies-nominated-clayton-acting-update-2026
   measure: 'ONCD: Davies nominated; Clayton acting (update) (2026-11-20, 11-23)'
-  source: '[P] White House release; [S] Axios (403); [S] Federal News Network'
+  source: >-
+    [P] [White House](https://www.whitehouse.gov/releases/2026/11/president-trump-taps-pentagon-cyber-chief-kirsten-davies-as-national-cyber-director/);
+    [S] [Federal News Network](https://federalnewsnetwork.com/cybersecurity/2026/11/pentagon-cio-to-replace-cairncross-as-top-wh-cyber-official/);
+    [P] Axios (403)
   check: Added Dec 6
   notes: >-
     Nominee cannot serve as acting director. Davies stays Pentagon CIO and senior adviser in ONCD. Clayton
     now chairs the SIF, is DNI and acting cyber director.
+  for:
+  - executive-oncd-nov-19-23-2026
 - id: src-executive-commerce-bis-remote-access-rule-update-2026-11-1
   measure: 'Commerce / BIS: remote-access rule (update) (2026-11-19)'
-  source: '[S] Holland & Knight; [S] Greenberg Traurig'
+  source: >-
+    [S] [Holland & Knight](https://www.hklaw.com/en/insights/publications/2026/11/controls-in-the-cloud-bis-extends-export-controls);
+    [S] [Greenberg Traurig](https://www.gtlaw.com/en/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule)
   check: Added Dec 6
   notes: >-
     FR doc. 2026-23529. Removes ECCN 4E091 and the related §734.9(l) FDP rule, so no US model-weight export
     control remains in force. UAE covered with an approved-entity exception. Comment date differs by source.
     Affiliates Rule due Jan 10, 2027 unless suspension extended.
+  for:
+  - executive-commerce-bis
 - id: src-executive-dod-anthropic-designation-litigation-update
   measure: 'DoD: Anthropic designation litigation (update)'
-  source: '[S] TNW; [S] Clearinghouse; [S] Jones Walker'
+  source: >-
+    [S] [TNW](https://thenextweb.com/news/anthropic-pentagon-rehearing-bid); [S] [Clearinghouse](https://clearinghouse.net/case/47887/);
+    [S] Jones Walker
   check: Added Dec 6
   notes: >-
     D.C. Cir. No. 26-1049: rehearing petition Oct 13; government opposition Nov 18; no order as of Dec
     6.
+  for:
+  - executive-dod-feb-24-mar-5-2026
 - id: src-executive-ftc-openai-anthropic-safety-probe-update-2026-09
   measure: 'FTC: OpenAI/Anthropic safety probe (update) (2026-09-30)'
-  source: '[S] Axios; [S] CBS'
+  source: >-
+    [S] [Axios](https://www.axios.com/2026/09/30/ftc-openai-anthropic-ai-safety-investigation); [S] [CBS](https://www.cbsnews.com/news/ftc-investigation-openai-anthropic-ai-safety/)
   check: Added Dec 6
   notes: >-
     First confirmed publicly Sept 30 (FTC spokesperson; reported as months old). No Nov–Dec update found.
+  for:
+  - executive-ftc-sept-30-oct-26-2026
 - id: src-executive-white-house-sif-rules-inventory-eo-14434-si-defi
   measure: >-
     White House: SIF rules inventory; EO 14434 SI definition; CAISSI director (update)
-  source: searched; [P] EO 14434 text; [P] NIST CAISSI page
+  source: >-
+    [P] [White House (EO 14434 text)](https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/);
+    [P] [NIST CAISSI page](https://www.nist.gov/caissi); [S] searched
   check: Added Dec 6
   notes: >-
     As of Dec 6: inventory not published; no report of the SI definition being delivered (due ~Nov 28);
     no permanent CAISSI director named.
+  for:
+  - executive-white-house-sif-3
+  - executive-white-house-sept-29-2026-2
+  - executive-nist-caisi-jul-20-nov-2026
 - id: src-executive-frontier-model-forum-committee-to-implement-wh-a
   measure: 'Frontier Model Forum: committee to implement WH accord commitments (2026-12-04)'
   source: >-
+    [P] [Frontier Model Forum](https://www.frontiermodelforum.org/updates/frontier-model-forum-establishes-technical-committee-to-advance-white-house-voluntary-commitments/);
     [P] FMF, frontiermodelforum.org/updates/frontier-model-forum-establishes-technical-committee-to-advance-white-house-voluntary-commitments
   check: Added Dec 6
   notes: >-
     The Jan 31, 2027 board-committee date is on the page; the Dec 31 auditor deadline in the SIF row is
     not. Participants: Anthropic, Google, Meta, NVIDIA, OpenAI, SpaceXSI. Does not say who selects or
     oversees auditors. Found via the Grok-filled Research Register.
+  for:
+  - executive-frontier-model-forum-industry-implements-wh-acco

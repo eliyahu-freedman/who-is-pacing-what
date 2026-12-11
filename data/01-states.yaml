@@ -62,6 +62,7 @@ tables:
       Stage: Stricken
       Date and next step: >-
         Introduced Sept 18, 2026; enacting clause stricken the same day. Precursor to RAISE II
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: states-tx-hb-1201-bhojani-rogue-artificial-intelligence
     cells:
@@ -71,6 +72,7 @@ tables:
       Date and next step: >-
         Filed Nov 17, 2026 for the 90th Legislature (convenes Jan 2027). Would take effect Sept 1, 2027;
         DIR reporting system due Dec 1, 2027
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: states-pa-hb-2800-shusterman-hb-2829-guzman
     cells:
@@ -120,6 +122,7 @@ tables:
       Date and next step: >-
         Dec 1, 2026: Fiefia (moving to the state Senate) said he will reintroduce it “in the coming session”;
         no 2027 number or text
+    added: '2026-12-06'
     last_checked: '2026-12-06'
 - id: states-t2
   title: Control surfaces
@@ -283,6 +286,7 @@ tables:
         for frontier models” with independent evaluation or audits and reporting of “significant safety
         incidents to federal authorities and affected states”
       Status: Released; PDF itself not opened
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: states-nov-19-2026-gov-elect-becerra-ca
     cells:
@@ -293,6 +297,7 @@ tables:
         “The companies building this technology do not get to grade their own safety”; will “move quickly
         with the Legislature”
       Status: Statement; takes office Jan 2027
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: states-nov-16-released-nov-18-2026
     cells:
@@ -305,6 +310,7 @@ tables:
         at once, pending court review
       Status: >-
         Recommendations; need legislation, no bill named as of Dec 6; legislature convenes Dec 7
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: states-nov-17-2026-ny-ag-james
     cells:
@@ -313,6 +319,7 @@ tables:
       Action: Creates the ASSET Unit (AI Safety, Standards, Enforcement, and Transparency)
       Lever: Enforces the RAISE Act from Jan 1, 2027
       Status: Announced
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: states-nov-17-2026-oregon-ag-rayfield
     cells:
@@ -321,6 +328,7 @@ tables:
       Action: Oregon v. OpenAI (Multnomah County)
       Lever: Focused on young users; $2.035B
       Status: Filed
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: states-nov-16-2026-california-ag-bonta
     cells:
@@ -332,6 +340,7 @@ tables:
         AI agents over 80 times during testing”; injunction and nuisance abatement, no express training
         or release halt
       Status: Filed
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: states-nov-10-2026-gov-hochul-ny-dfs-digit
     cells:
@@ -344,6 +353,7 @@ tables:
         Developer registration by Jan 1, 2027; 72-hr incident reports; public incident submissions; NYCAIRR
         to do “independent testing of frontier AI systems” and, on request, review safety frameworks
       Status: Portal open; registration due Jan 1, 2027
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: states-nov-4-2026-onward
     cells:
@@ -353,6 +363,7 @@ tables:
       Lever: >-
         “a moratorium, a ban, on all data center approvals until laws can be passed by the Legislature”
       Status: Pledge; instrument unstated
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: states-oct-23-2026-texas-ag
     cells:
@@ -373,6 +384,7 @@ tables:
       Lever: >-
         Records on executive and board decisions, incl. board votes on model or agent performance issues
       Status: Open; not formally announced
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: states-oct-20-2026-openai-chan-park
     cells:
@@ -384,6 +396,7 @@ tables:
         to use them”; halt conditions set “through rulemaking”; annual independent audits aligned with
         IL SB 315
       Status: Submitted; GovOps report followed Nov 16/18
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: states-oct-14-2026-eight-ags-az-ar-id-ia-ks-mt-ne-wv
     cells:
@@ -401,6 +414,7 @@ tables:
         Letter directing DEQ to pause air and water permits for new or expanded data centers
       Lever: Data-center build-out
       Status: In effect to Jul 1, 2027
+    added: '2026-11-11'
     last_checked: '2026-12-06'
   - id: states-sept-28-2026
     cells:
@@ -419,6 +433,7 @@ tables:
         Asks that development “occurs at an intentional pace”; “international cooperation to pace AI advancement”;
         federal oversight of testing; no preemption
       Status: Sent
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: states-sept-21-2026
     cells:
@@ -429,6 +444,7 @@ tables:
         Developer registration from November; DIGIT office at DFS; kill switches explored “if they’re
         deemed feasible”
       Status: Registration portal open Nov 10; due Jan 1, 2027
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: states-sept-18-2026
     cells:
@@ -447,6 +463,7 @@ tables:
       Lever: >-
         Mandatory independent evaluations once standards exist; incident threshold cut to 1 death or $10M
       Status: Conference pending
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: states-sept-14-2026
     cells:
@@ -457,6 +474,7 @@ tables:
         Incident reporting; independent evaluation during development; no advanced chips to China; “national
         floor — not a ceiling”; no moratorium
       Status: Statement
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: states-sept-8-and-23-2026
     cells:
@@ -483,6 +501,7 @@ tables:
       Action: Subpoena to OpenAI over the Hugging Face incident
       Lever: Investigation
       Status: Open; single-source, unconfirmed
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: states-aug-3-2026-15-ags-led-by-iowa-ag-bird-ia-al-ar-f
     cells:
@@ -495,6 +514,7 @@ tables:
         from internal evaluations that prompt models “to pursue advanced exploitation using complex attack
         paths” “unless and until” it can do so “in a controlled and responsible way”
       Status: Sent; no OpenAI reply found
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: states-aug-3-nov-13-2026
     cells:
@@ -506,6 +526,7 @@ tables:
       Lever: Data-center build-out
       Status: >-
         TCEQ pause lifted Nov 13; permits resumed Nov 16. ERCOT audit report due December
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: states-jul-14-2026-gov-hochul-ny
     cells:
@@ -525,6 +546,7 @@ tables:
       Lever: Data-center build-out (incentives only, not permits)
       Status: >-
         Active as of Dec 2. OH runs until DeWine leaves office (Jan 2027); AZ Jul 1, 2026 – Jun 30, 2029
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: states-through-dec-2026
     cells:

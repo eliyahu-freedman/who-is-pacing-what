@@ -43,6 +43,7 @@ tables:
         decisions open to reconsideration and judicial review; up to $1M per violation per day; stronger
         state laws preserved
       Status: Introduced; referred to Senate Commerce
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: congress-senate-banking-hearing-protecting-america-s-ai-a
     cells:
@@ -58,6 +59,7 @@ tables:
         Subpoena for Commerce Secretary Lutnick authorized by voice vote if he skips a Dec 17 session;
         Scott pressed Huang to back the export-control bills headed for the NDAA
       Status: Held; Lutnick due Dec 17
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-compute-cap-bill-reps-elect-wiener-rutinel
     cells:
@@ -68,6 +70,7 @@ tables:
         Cap on compute directed to R&D and training; disclosures and outside audits reported, unconfirmed
       Then what?: Wiener to cosponsor SAFE AI; seeks action in the first 100 days
       Status: Announced; drafting; no text
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: congress-hearing-defend-detect-disclose-responding-to-ai
     cells:
@@ -81,6 +84,7 @@ tables:
         vulnerabilities and escape”
       Then what?: 'Rep. McCormick: “A pause on AI… is basically putting not just America on pause”'
       Status: Held
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: congress-joint-select-committee-on-ai-slotkin
     cells:
@@ -92,6 +96,7 @@ tables:
         rules
       Then what?: Caucus vote reported for week of Dec 7
       Status: Proposed; not a bill
+    added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy
     cells:
@@ -111,6 +116,7 @@ tables:
         lapse after 72 hours unless DOJ petitions the D.D.C., extensions ≤90 days each; $100K–$10M per
         day; states may go further; regulatory titles sunset after 10 years
       Status: Discussion draft; to be introduced in the 120th Congress
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-ai-safety-and-innovation-caucus-whitesides-moran
     cells:
@@ -120,6 +126,7 @@ tables:
       Pace how?: Backs narrow bipartisan bills; rapid-response briefings after major incidents
       Then what?: ''
       Status: Caucus launched; not a bill
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-letters-to-five-labs-pallone-lofgren-raskin
     cells:
@@ -129,6 +136,7 @@ tables:
       Pace how?: Full accounting by Nov 11; future incidents to committees within 48 hours
       Then what?: ''
       Status: Request only
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-aegis-act-leaked-anthropic-draft
     cells:
@@ -157,6 +165,7 @@ tables:
       Pace how?: CFAA liability for operators, and for developers without reasonable safeguards
       Then what?: Federal and state AGs can seek injunctions
       Status: Announced; introduction unconfirmed
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-hearing-rogue-ai-securing-the-homeland-against-a
     cells:
@@ -167,6 +176,7 @@ tables:
       Pace how?: Witnesses from METR, Apollo, AI Futures Project; Altman declined
       Then what?: Apollo urged independent evaluations, not a pause
       Status: Held
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-insider-threat-reporting-and-security-guidance-a
     cells:
@@ -177,6 +187,7 @@ tables:
         Weight theft reported within 72 hours; “unprompted autonomous actions” within 7 days
       Then what?: Congress briefed within 7 days
       Status: Introduced
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-human-control-over-ai-act-khanna
     cells:
@@ -232,6 +243,7 @@ tables:
       Then what?: >-
         Labs and experts set RSI red lines; Congress drafts thresholds, auditors, in-lab observers
       Status: Op-ed; no bill
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-duty-of-care-draft-thune-cruz-klobuchar
     cells:
@@ -254,6 +266,7 @@ tables:
         AI built the system
       Then what?: Monitoring only
       Status: Introduced
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-ai-kill-switch-act-h-r-9917-lieu-moran
     cells:
@@ -290,6 +303,7 @@ tables:
         after notice to DOJ
       Then what?: AG may enjoin coordination that raises risk; no sunset
       Status: Introduced; narrow carve-out in proposed Senate NDAA package
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-secure-a-i-development-act-s-5061-warner
     cells:
@@ -312,6 +326,7 @@ tables:
       Status: >-
         Leaders reportedly agreed to attach OVERWATCH, Chip Security and MATCH Acts (Bloomberg, Dec 3–4);
         no compromise text as of Dec 3; may ride with Dec 11 funding package; lapses Jan 3 if not enacted
+    added: '2026-11-24'
     last_checked: '2026-12-06'
   - id: congress-ai-overwatch-act-h-r-6875-s-4456-mast-banks
     cells:

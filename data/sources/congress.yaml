@@ -13,6 +13,8 @@ rows:
   notes: >-
     Politico reported Oct 16 (Interesting Engineering); DDC suspension on Commerce application; >50 deaths/>$1B;
     45 days bracketed, renewable; name itself bracketed; draft never names Anthropic
+  for:
+  - congress-aegis-act-leaked-anthropic-draft
 - id: src-congress-six-point-framework-cantwell-2026-10-07
   measure: Six-point framework (Cantwell) (2026-10-07)
   source: >-
@@ -22,6 +24,8 @@ rows:
     Oct 7 framework, not a bill confirmed; 'audit before ship' not in pages opened (describes continuous
     independent testing/audits); pre-release audit appears only in secondary snippets. Senate Commerce
     release blocked (403)
+  for:
+  - congress-six-point-framework-cantwell
 - id: src-congress-human-control-over-ai-act-khanna-2026-09-28
   measure: Human Control Over AI Act (Khanna) (2026-09-28)
   source: >-
@@ -30,6 +34,8 @@ rows:
   notes: >-
     Announced Sep 28 as planned bill; formal introduction unconfirmed, no number; licensing agency, embedded
     auditors, kill-switch crime, pre-release insurance confirmed; strict liability not confirmed
+  for:
+  - congress-human-control-over-ai-act-khanna
 - id: src-congress-ai-risk-management-and-security-act-s-5576-warne
   measure: AI Risk Management and Security Act, S.5576 (Warner, Schatz, Kim) (2026-09-29)
   source: >-
@@ -38,6 +44,8 @@ rows:
   notes: >-
     S.5576 formally introduced/referred Sep 29 (announced Sep 24); Cruz UC objection Sep 29 and 45-day
     pre-release access confirmed (Implicator); '$250K a day' and 'weights' only in low-quality sources
+  for:
+  - congress-ai-risk-management-and-security-act-s-5576-warne
 - id: src-congress-ban-artificial-superintelligence-act-h-r-10538-s
   measure: >-
     Ban Artificial Superintelligence Act, H.R.10538 / S.5493 (Sanders, Casar) (2026-09-23)
@@ -46,6 +54,8 @@ rows:
   check: Matches
   notes: >-
     S.5493 introduced Sep 23, H.R.10538 Sep 24; Al Jazeera confirms Sep 23 introduction
+  for:
+  - congress-ban-artificial-superintelligence-act-h-r-10538-s
 - id: src-congress-kill-switch-bill-kennedy-2026-09-16
   measure: Kill switch bill (Kennedy) (2026-09-16)
   source: >-
@@ -53,6 +63,8 @@ rows:
   check: Matches
   notes: >-
     Sep 16 UC request blocked by Paul; Kennedy's office calls it the AI Emergency Button Act
+  for:
+  - congress-ai-emergency-button-act-s-5417-h-r-10567-kennedy
 - id: src-congress-duty-of-care-draft-thune-cruz-klobuchar-2026-09
   measure: Duty-of-care draft (Thune, Cruz, Klobuchar) (2026-09-11)
   source: >-
@@ -61,6 +73,8 @@ rows:
   notes: >-
     Reuters Sep 11/14 on Thune-Cruz-Klobuchar talks; no text; block power attributed to 'the government',
     still under negotiation; court challenge and preemption confirmed
+  for:
+  - congress-duty-of-care-draft-thune-cruz-klobuchar
 - id: src-congress-ai-kill-switch-act-h-r-9917-lieu-moran-2026-07-2
   measure: AI Kill Switch Act, H.R.9917 (Lieu, Moran) (2026-07-23)
   source: >-
@@ -68,6 +82,8 @@ rows:
   check: Matches
   notes: >-
     Introduced Jul 23 (Lieu sponsor, Moran cosponsor); number H.R.9917 and title per PolicyRisk tracker
+  for:
+  - congress-ai-kill-switch-act-h-r-9917-lieu-moran
 - id: src-congress-frontier-act-h-r-9925-obernolte-trahan-2026-07-2
   measure: FRONTIER Act, H.R.9925 (Obernolte, Trahan) (2026-07-23)
   source: '[S] [PolicyRisk (bill tracker)](https://policyrisk.com/legislation/HR9925)'
@@ -75,6 +91,8 @@ rows:
   notes: >-
     H.R.9925, Obernolte sponsor, Trahan cosponsor 7/23; summary confirms Commerce Secretary emergency
     authority to suspend/limit (provisional ~45d, final up to 90d renewable)
+  for:
+  - congress-frontier-act-h-r-9925-obernolte-trahan
 - id: src-congress-secure-a-i-development-act-s-5061-warner-2026-07
   measure: Secure A.I. Development Act, S.5061 (Warner) (2026-07-21)
   source: >-
@@ -82,6 +100,8 @@ rows:
   check: Matches
   notes: >-
     S.5061 introduced Jul 21; Sec 3(c) NSA access >=21 days before commerce; no approval step; fines >=$100K/day
+  for:
+  - congress-secure-a-i-development-act-s-5061-warner
 - id: src-congress-ai-overwatch-act-h-r-6875-s-4456-mast-banks-2025
   measure: AI OVERWATCH Act, H.R.6875 / S.4456 (Mast, Banks) (2025-12-18)
   source: >-
@@ -91,6 +111,8 @@ rows:
     H.R.6875 introduced Dec 18 2025, HFAC markup Jan 21 2026 (not Jan 15); 42-2 vote per Axios (not opened);
     S.4456 (Banks) introduced Apr 30, Senate FY27 NDAA inclusion per Banks release (not opened); Senate
     text has notice-and-wait, no block vote
+  for:
+  - congress-ai-overwatch-act-h-r-6875-s-4456-mast-banks
 - id: src-congress-ai-data-center-moratorium-act-sanders-ocasio-cor
   measure: AI Data Center Moratorium Act (Sanders, Ocasio-Cortez) (2026-03-25)
   source: >-
@@ -99,6 +121,8 @@ rows:
   notes: >-
     Mar 25; pause until federal laws incl. pre-release review; chip export ban to countries without similar
     rules. House/Sanders releases blocked (403); Roll Call calls it a draft bill
+  for:
+  - congress-ai-data-center-moratorium-act-s-4214-h-r-9442-sa
 - id: src-congress-ai-tax-and-work-protection-act-h-r-10044-casar-f
   measure: AI Tax and Work Protection Act, H.R.10044 (Casar, Foushee, Jacobs) (2026-08-06)
   source: >-
@@ -107,6 +131,8 @@ rows:
   notes: >-
     AI Tax and Work Protection Act introduced Aug 6 (release Aug 7), not Sep 15; Casar leads with Foushee,
     Jacobs; H.R.10044 per GovInfo/trackers
+  for:
+  - congress-ai-tax-and-work-protection-act-h-r-10044-casar-f
 - id: src-congress-ai-risk-evaluation-act-hawley-blumenthal-2025-09
   measure: AI Risk Evaluation Act (Hawley, Blumenthal) (2025-09-29)
   source: '[P] [GovInfo](https://www.govinfo.gov/app/details/BILLS-119s2938is)'
@@ -114,53 +140,84 @@ rows:
   notes: >-
     S.2938, Artificial Intelligence Risk Evaluation Act of 2025, introduced Sep 29 2025 (Hawley; Blumenthal
     cosponsor)
+  for:
+  - congress-ai-risk-evaluation-act-s-2938-hawley-blumenthal
 - id: src-congress-safe-ai-act-outline-beyer-jacobs-maloy-2026-11-1
   measure: SAFE AI Act outline (Beyer, Jacobs, Maloy) (2026-11-19)
-  source: '[P] Rep. Beyer release'
+  source: >-
+    [P] [Rep. Beyer](https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9310)
   check: Added Nov 24
   notes: >-
     Outline of forthcoming legislation; no thresholds or penalties stated. Not Warner's unrelated SAFE
     AI Act (CSAM).
+  for:
+  - congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy
 - id: src-congress-ai-safety-and-innovation-caucus-2026-11-19
   measure: AI Safety and Innovation Caucus (2026-11-19)
-  source: '[S] The Record'
+  source: '[S] [The Record](https://therecord.media/lawmakers-launch-new-ai-safety-caucus)'
   check: Added Nov 24
   notes: Founding membership reported as 23, 26 or 29.
+  for:
+  - congress-ai-safety-and-innovation-caucus-whitesides-moran
 - id: src-congress-ranking-democrats-letters-to-five-labs-2026-10-2
   measure: Ranking Democrats' letters to five labs (2026-10-28)
-  source: '[P] House E&C Democrats release'
+  source: >-
+    [P] [House E&C Democrats](https://democrats-energycommerce.house.gov/media/press-releases/house-democratic-committee-leaders-request-frontier-ai-companies-report)
   check: Added Nov 24
   notes: Lab responses by Nov 11 not found. No lab responses public as of Dec 6.
+  for:
+  - congress-letters-to-five-labs-pallone-lofgren-raskin
 - id: src-congress-ai-agent-accountability-act-hawley-murphy-2026-1
   measure: AI Agent Accountability Act (Hawley, Murphy) (2026-10-01)
-  source: '[S] LegiStorm; Axios'
+  source: >-
+    [S] [LegiStorm](https://www.legistorm.com/stormfeed/view_rss/2903032/member/3348/title/senators-hawley-murphy-announce-bipartisan-ai-agent-accountability-act.html);
+    [S] [Axios](https://axios.com/2026/10/01/hawley-murphy-ai-liability-trump)
   check: Added Nov 24
   notes: No number or text at announcement.
+  for:
+  - congress-ai-agent-accountability-act-hawley-murphy
 - id: src-congress-rogue-ai-hearing-2026-09-30
   measure: “Rogue AI” hearing (2026-09-30)
-  source: '[S] Tech Policy Press; [P] METR testimony'
+  source: >-
+    [S] [Tech Policy Press](https://techpolicy.press/senate-hearing-on-rogue-ai-securing-the-homeland-against-ai-agent-attacks);
+    [P] [METR](https://metr.org/blog/2026-09-30-chris-painter-senate-testimony/)
   check: Added Nov 24
   notes: Committee transcript not opened.
+  for:
+  - congress-hearing-rogue-ai-securing-the-homeland-against-a
 - id: src-congress-s-5601-banks-gillibrand-2026-09-29
   measure: S.5601 (Banks, Gillibrand) (2026-09-29)
-  source: '[S] DefenseScoop; Digital Policy Alert'
+  source: >-
+    [S] [DefenseScoop](https://defensescoop.com/2026/10/08/senate-bill-expand-dod-oversight-commercial-frontier-ai-models/);
+    [S] [Digital Policy Alert](https://digitalpolicyalert.org/event/44475-insider-threat-reporting-and-security-guidance-act-of-2026-sb-5601-was-introduced-to-the-senate)
   check: Added Nov 24
   notes: Bill text not read. Possibly mirrors Senate NDAA Sec. 1634.
+  for:
+  - congress-insider-threat-reporting-and-security-guidance-a
 - id: src-congress-whitesides-safety-stand-down-2026-09-15
   measure: Whitesides safety stand-down (2026-09-15)
   source: '[P] Rep. Whitesides (WaPo op-ed)'
   check: Added Nov 24
   notes: No bill or resolution found.
+  for:
+  - congress-one-month-safety-stand-down-whitesides
 - id: src-congress-h-r-10180-whitesides-harrigan-2026-08-27
   measure: H.R.10180 (Whitesides, Harrigan) (2026-08-27)
-  source: '[P] GovInfo bill text'
+  source: '[P] [GovInfo](https://www.govinfo.gov/app/details/BILLS-119hr10180ih)'
   check: Added Nov 24
   notes: No deadlines or thresholds.
+  for:
+  - congress-self-improving-ai-monitoring-act-h-r-10180-white
 - id: src-congress-h-r-9914-s-5105-antitrust-safe-harbor-2026-07-23
   measure: H.R.9914 / S.5105 antitrust safe harbor (2026-07-23)
-  source: '[P] GovInfo (House text); CRS Legal Sidebar LSB11485 (Sept 28)'
+  source: >-
+    [P] [GovInfo](https://www.govinfo.gov/app/details/BILLS-119hr9914ih); [P] [CRS (via EveryCRSReport
+    mirror)](https://www.everycrsreport.com/reports/LSB11485.html); [P] CRS Legal Sidebar LSB11485 (Sept
+    28)
   check: Added Nov 24
   notes: Senate text not compared. CRS sidebar discusses these bills and alternatives.
+  for:
+  - congress-collaboration-on-adversarial-threats-and-securit
 - id: src-congress-fy27-ndaa-ai-provisions
   measure: FY27 NDAA AI provisions
   source: '[S] AI Policy Network letter; NDAA.AI (citing Politico, Nov 19)'
@@ -168,33 +225,54 @@ rows:
   notes: >-
     Section numbers from an advocacy letter. Chip-bill inclusion unresolved: CNBC (single-source) says
     out; Mast and Johnson supportive. CNBC note superseded by Bloomberg, Dec 4 (see update row).
+  for:
+  - congress-fy27-ndaa-ai-provisions-h-r-8800-s-4784
 - id: src-congress-senate-banking-hearing-with-huang-2026-12-03
   measure: Senate Banking hearing with Huang (2026-12-03)
-  source: '[S] Newsmax via Yahoo; Bloomberg'
+  source: >-
+    [S] [Newsmax via Yahoo](https://www.yahoo.com/news/politics/articles/nvidias-huang-face-senate-hearing-203939124.html);
+    [S] [Bloomberg](https://www.bloomberg.com/news/articles/2026-11-23/jensen-huang-will-testify-publicly-before-us-senators-next-week)
   check: Added Nov 24
   notes: Title per snippets. Not yet held. Held Dec 3 (see update row).
+  for:
+  - congress-senate-banking-hearing-protecting-america-s-ai-a
 - id: src-congress-frontier-act-text-and-trahan-revision-update
   measure: FRONTIER Act text and Trahan revision (update)
-  source: '[P] GovInfo H.R.9925; [P] Trahan release (Nov 19)'
+  source: >-
+    [P] [GovInfo](https://www.govinfo.gov/app/details/BILLS-119hr9925ih); [P] [Rep. Trahan](https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3871)
   check: Added Nov 24
   notes: >-
     Text now read. Revision has no text; Obernolte not named. Crowell counts 11 cosponsors. Dec 6: still
     no revision text; Transformer (Dec 4) says Obernolte “is not formally on the new bill”.
+  for:
+  - congress-frontier-act-h-r-9925-obernolte-trahan
 - id: src-congress-s-5576-text-update
   measure: S.5576 text (update)
-  source: '[P] GovInfo'
+  source: '[P] [GovInfo](https://www.govinfo.gov/app/details/BILLS-119s5576is)'
   check: Added Nov 24
   notes: Penalty and weights access now confirmed from text.
+  for:
+  - congress-ai-risk-management-and-security-act-s-5576-warne
 - id: src-congress-kennedy-kill-switch-data-center-moratorium-numbe
   measure: Kennedy kill switch; Data Center Moratorium numbers (update)
-  source: '[S] Digital Policy Alert; congress.gov listings (snippets)'
+  source: >-
+    [S] [Digital Policy Alert](https://digitalpolicyalert.org/event/43780-ai-emergency-button-act-was-introduced-to-senate);
+    [S] [Digital Policy Alert](https://digitalpolicyalert.org/event/44397-ai-emergency-button-act-hb-10567-was-introduced-to-the-house-of-representatives);
+    [P] [GovInfo (in place of congress.gov)](https://www.govinfo.gov/app/details/BILLS-119s4214is); [P]
+    [GovInfo (in place of congress.gov)](https://www.govinfo.gov/app/details/BILLS-119hr9442ih)
   check: Added Nov 24
   notes: S.5417 / H.R.10567; S.4214 / H.R.9442.
+  for:
+  - congress-ai-emergency-button-act-s-5417-h-r-10567-kennedy
+  - congress-ai-data-center-moratorium-act-s-4214-h-r-9442-sa
 - id: src-congress-monitor-act-s-5856-schiff-2026-12-03
   measure: MONITOR Act, S.5856 (Schiff) (2026-12-03)
   source: >-
-    [P] congress.gov record (via API); [S] Benton (Dec 4); CASRAI section summary; CASRAI (Dec 4); Bloomberg
-    Government (Dec 3); Schiff release via search snippet only (403)
+    [S] [Benton](https://www.benton.org/headlines/sen-schiff-introduces-major-ai-safety-package-place-guardrails-frontier-development);
+    [S] [CASRAI](https://casrai.org/news/schiff-monitor-act-frontier-ai-independent-monitors-2026); [S]
+    [Bloomberg Government](https://news.bgov.com/bloomberg-government-news/schiff-unveils-legislation-to-require-ai-safety-monitors-at-labs);
+    [S] [Digital Policy Alert (in place of congress.gov)](https://digitalpolicyalert.org/event/46514-mandatory-oversight-by-neutral-independent-third-party-observers-and-reviewers-act-sb-5856-including-artificial-intelligence-authority-governance-was-introduced-to-the-senate);
+    [P] Schiff release via search snippet only (403)
   check: Added Dec 6
   notes: >-
     Number, Dec 3 date, sole sponsor, Commerce referral and long title confirmed on congress.gov; no text
@@ -205,35 +283,50 @@ rows:
     CAISSI standards, the industry-funded monitor fund (“paid through a federal fund paid for by industry,
     with a required cooling off period”) and court review of deployment decisions. Review of emergency
     halts still not found.
+  for:
+  - congress-monitor-act-s-5856-schiff
 - id: src-congress-wiener-rutinel-compute-cap-bill-2026-12-01-03
   measure: Wiener–Rutinel compute-cap bill (2026-12-01/03)
   source: >-
-    [S] Transformer (Dec 4) citing Politico (Dec 1, not fetchable); Axios (Dec 3, 403; snippets)
+    [S] [Transformer](https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress);
+    [S] [Axios](https://www.axios.com/2026/12/03/scott-wiener-rep-elect-ai); [S] snippets)
   check: Added Dec 6
   notes: >-
     Both members-elect, sworn in Jan 3, 2027. Cap per Transformer and Axios snippets (“cap the amount
     of compute toward research, development and training”). DOE audits and an “RSI moratorium” only on
     aggregator sites. Transformer: METR's Painter says METR is preparing to verify labs' compute allocations.
+  for:
+  - congress-compute-cap-bill-reps-elect-wiener-rutinel
 - id: src-congress-defend-detect-disclose-joint-hearing-2026-12-02
   measure: “Defend, Detect, Disclose” joint hearing (2026-12-02)
   source: >-
-    [P] House Oversight hearing wrap-up (Dec 3); Plummer written testimony (not opened)
+    [P] [House Oversight](https://oversight.house.gov/release/hearing-wrap-up-federal-government-must-adapt-to-evolving-ai-enabled-cyber-incidents/);
+    [P] Plummer written testimony (not opened)
   check: Added Dec 6
   notes: >-
     No control surface. No incident-reporting mandate discussed. Wrap-up mentions the FTC inquiry already
     in §4.
+  for:
+  - congress-hearing-defend-detect-disclose-responding-to-ai
 - id: src-congress-slotkin-joint-select-committee-proposal-2026-12
   measure: Slotkin joint select committee proposal (2026-12-02)
-  source: '[S] Punchbowl News (Dec 2, preview only); Transformer (Dec 4)'
+  source: >-
+    [S] [Transformer](https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress);
+    [S] Punchbowl News (Dec 2, preview only)
   check: Added Dec 6
   notes: >-
     Powers and membership paywalled. Separate from Gallego's Senate-only S.Res.918 (referred to Rules
     Sept 29).
+  for:
+  - congress-joint-select-committee-on-ai-slotkin
 - id: src-congress-safe-ai-act-discussion-draft-update-2026-12-02
   measure: SAFE AI Act discussion draft (update) (2026-12-02)
   source: >-
-    [P] Beyer release; [P] draft text (108 pp., sarajacobs.house.gov); [P] section-by-section; [S] Nextgov
-    (Dec 4); Deseret News (Dec 2)
+    [P] [Rep. Beyer](https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319); [P] [Draft text
+    (sarajacobs.house.gov)](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf); [P] [Section-by-section
+    (sarajacobs.house.gov)](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act_section_by_section.docx);
+    [S] [Nextgov](https://www.nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586/);
+    [S] [Deseret News](https://www.deseret.com/politics/2026/12/02/jacobs-maloy-beyer-address-ai-safety-legislation/)
   check: Added Dec 6
   notes: >-
     Secs. 203, 405, 706, 907 read; rest from section-by-section. Sec. 706: Secretary acts on the CAISI
@@ -246,27 +339,42 @@ rows:
     907: Titles II–VII sunset after 10 years. Sec. 901 preempts only via a narrow equivalence route. Most
     rules at 18 months (Sec. 905). PDF metadata: created Dec 1, 2026 (17:19 EST), released Dec 2. A “2026-11”
     date for this PDF confuses it with the Nov 19 outline.
+  for:
+  - congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy
 - id: src-congress-senate-banking-hearing-with-huang-update-2026-12
   measure: Senate Banking hearing with Huang (update) (2026-12-03)
   source: >-
-    [S] Tech Policy Press transcript (auto-generated; first half read); CNBC live updates; Axios (snippet)
+    [S] [Tech Policy Press](https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee);
+    [S] [CNBC](https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html); [S]
+    [Axios](https://www.axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang); [S] first half read)
   check: Added Dec 6
   notes: >-
     Banks release 403. Tillis moved the Lutnick subpoena. Dec 17 reported as either a public hearing or
     a closed sworn interview. Pausing not discussed; much of the hearing on Megaspeed diversion allegations.
+  for:
+  - congress-senate-banking-hearing-protecting-america-s-ai-a
 - id: src-congress-fy27-ndaa-chip-bill-inclusion-update-2026-12-03
   measure: FY27 NDAA chip-bill inclusion (update) (2026-12-03/04)
-  source: '[S] Bloomberg (Dec 4); Transformer (Dec 4); ndaa.ai status page; The Hill'
+  source: >-
+    [S] [Bloomberg (via Bloomberg Tax)](https://news.bloombergtax.com/tech-and-telecom-law/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs);
+    [S] [Transformer](https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress);
+    [S] [ndaa.ai](https://ndaa.ai/guides/fy2027-ndaa-status); [S] [The Hill](https://thehill.com/newsletters/technology/6264544-what-huangs-tough-week-means-for-chip-export-bills/)
   check: Added Dec 6
   notes: >-
     Bloomberg: Scott was “the last lawmaker whose approval was needed” after leaders agreed to add the
     three bills. OVERWATCH and MATCH details not confirmed from text. Thune filed cloture on a shell vehicle
     Dec 3; Speaker Johnson opposes bundling. Fate of the AGI Preparedness Initiative, DoD incident reporting,
     antitrust carve-out and Sec. 1634 unknown.
+  for:
+  - congress-fy27-ndaa-ai-provisions-h-r-8800-s-4784
 - id: src-congress-sanders-national-emergency-floor-speech-update-2
   measure: Sanders “national emergency” floor speech (update) (2026-12-02)
-  source: '[S] Al Jazeera; American Bazaar'
+  source: >-
+    [S] [Al Jazeera](https://aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action);
+    [S] [American Bazaar](https://americanbazaaronline.com/2026/12/02/bernie-sanders-ai-national-emergency-superintelligence-ban-493618/)
   check: Added Dec 6
   notes: >-
     Senate page and Congressional Record 403. Rhetoric, not a National Emergencies Act declaration. Pause
     scope and exit beyond “until federal safety regulations are established” not specified.
+  for:
+  - congress-ban-artificial-superintelligence-act-h-r-10538-s

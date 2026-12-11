@@ -68,12 +68,15 @@ Setup: `pip install -q pyyaml requests` (and `poppler-utils` if you need PDFs).
   `data/summary.yaml` too (check.py warns about mismatches).
 - **Changelog:** one entry per new or changed row at the top of `data/changelog.yaml`:
   `{date, row: <id>, change: "<one plain sentence>"}`, e.g. "Added NY S11002 (RAISE III), introduced Dec 12."
-- **Sources appendix** (`data/sources/*.yaml`): when you add a row, add a matching source row
-  there too (measure, `[P] [Site](url)`, check = "Added <date>", notes).
+- **Sources appendix** (`data/sources/*.yaml`): when you add or change a row, add a matching
+  entry there too: `measure`, `source` as `[P] [Site](url)` (one link per outlet, separated by
+  `; `), `check` = "Added <date>" or "Updated <date>", `notes`, and `for: [<row id>]` naming the
+  table row(s) it supports. The `for:` links are what put numbered source links on each row of
+  the site; check.py rejects ids that don't exist.
 
 ## Never
 
-- Edit `content/` (the maintainer's own writing), the scripts, the workflows or this file.
+- Edit `content/` (the maintainer's own writing: lede, introduction, picks), the scripts, the workflows or this file.
 - Delete a row. If a row is wrong or obsolete, change its stage/status text (with a source) or
   write a lead to the inbox. (Deletions block auto-merge and wait for the maintainer.)
 - Put unconfirmed leads, private notes, people's contact details or anything from the inbox in

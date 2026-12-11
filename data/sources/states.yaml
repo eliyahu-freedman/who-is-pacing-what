@@ -12,6 +12,8 @@ rows:
   notes: >-
     Signed chap.96 on Mar 27, 2026; substituted for A9449; DFS office; effective Jan 1, 2027. Primary
     replaces Cooley.
+  for:
+  - states-ny-raise-act-chapter-amendment-s8828-a9449-ch-96
 - id: src-states-il-sb-315-ai-safety-measures-act-2026-07-06
   measure: 'IL: SB 315, AI Safety Measures Act (2026-07-06)'
   source: >-
@@ -23,6 +25,8 @@ rows:
     DWT (Jul 15) [S] gives disclosure and whistleblower duties Jan 1, 2027; framework publication, incident
     reporting and third-party audits Jan 1, 2028 (audits: or 90 days after first qualifying, if later).
     Enrolled text not opened; ilga.gov did not respond.
+  for:
+  - states-il-sb-315-ai-safety-measures-act
 - id: src-states-ca-sb-813-ab-1405-verification-organizations-and
   measure: >-
     CA: SB 813 / AB 1405, verification organizations and auditor registry (2026-09-09)
@@ -32,6 +36,8 @@ rows:
   notes: >-
     Signed Sept 9, 2026, not Sept 15. Release does not say voluntary; law firms disagree (registry mandatory
     for covered auditors from 2029, IVO tier voluntary).
+  for:
+  - states-ca-sb-813-ab-1405-verification-organizations-and
 - id: src-states-ny-responsible-data-center-development-act-s1064
   measure: 'NY: Responsible Data Center Development Act, S10642/A11560 (2026-06-04)'
   source: '[P] [NY Senate](https://www.nysenate.gov/legislation/bills/2025/S10642)'
@@ -40,6 +46,8 @@ rows:
     Passed both houses Jun 4, 2026 (not Jun 5); no delivery to governor recorded. 'Vetoed automatically
     by Dec 31' is imprecise: undelivered bills die at session end, they are not vetoed. 20 MW threshold,
     one-year DEC permit moratorium.
+  for:
+  - states-ny-responsible-data-center-development-act-s1064
 - id: src-states-me-ld-307-data-center-moratorium-2026-04-24
   measure: 'ME: LD 307, data-center moratorium (2026-04-24)'
   source: >-
@@ -48,6 +56,8 @@ rows:
   notes: >-
     Vetoed Apr 24, 2026; override failed Apr 29 (House 72-65, Senate 20-11 per BDN); moratorium would
     have run to Nov 2027. BDN page 403'd, so Maine Morning Star used.
+  for:
+  - states-me-ld-307-data-center-moratorium
 - id: src-states-ny-s10731-raise-ii-gounardes-fahy-2026-10-28
   measure: 'NY: S10731, “RAISE II” (Gounardes, Fahy) (2026-10-28)'
   source: '[P] [NY Senate](https://www.nysenate.gov/legislation/bills/2025/S10731)'
@@ -55,6 +65,8 @@ rows:
   notes: >-
     Introduced Oct 28, 2026; Gounardes, co-sponsor Fahy; in Rules. Page says examiners state-licensed
     from 2029 (record 'how' says verify from 2028). $1M/$3M per day confirmed.
+  for:
+  - states-ny-s10731-raise-ii-gounardes-fahy
 - id: src-states-pa-hb-2800-shusterman-hb-2829-guzman-2026-10-19
   measure: 'PA: HB 2800 (Shusterman) / HB 2829 (Guzman) (2026-10-19)'
   source: >-
@@ -63,6 +75,8 @@ rows:
   notes: >-
     House Communications & Technology hearing Oct 19, 2026; both bills require annual independent audits;
     still in committee.
+  for:
+  - states-pa-hb-2800-shusterman-hb-2829-guzman
 - id: src-states-mi-hb-4668-lightner
   measure: 'MI: HB 4668 (Lightner)'
   source: >-
@@ -71,6 +85,8 @@ rows:
   notes: >-
     Introduced Jun 24, 2025 by Rep. Lightner; moved from Judiciary to Communications & Technology on Mar
     19, 2026; requires third-party audits.
+  for:
+  - states-mi-hb-4668-lightner
 - id: src-states-nj-s1802-oit-safety-testing-standards
   measure: 'NJ: S1802, OIT safety-testing standards'
   source: >-
@@ -79,6 +95,8 @@ rows:
   notes: >-
     Introduced Jan 13, 2026 (Singleton, McKnight); referred to Senate Commerce. OIT standards cover bias,
     inaccuracy and cybersecurity, not frontier safety. The njleg PDF did not load.
+  for:
+  - states-nj-s1802-oit-safety-testing-standards
 - id: src-states-ma-mass-wins-act-ai-provisions-s-3178-2026-07-15
   measure: 'MA: “Mass Wins Act” AI provisions, S.3178 (2026-07-15)'
   source: >-
@@ -88,6 +106,8 @@ rows:
     Senate passed in July; evaluations at least every 120 days; incident reporting; in conference. Article
     does not name S.3178 (the bill number shows only on malegislature amendment S3178-471, which did not
     load). No signing found as of Nov 2026.
+  for:
+  - states-ma-mass-wins-act-ai-provisions-s-3228-senate-rep
 - id: src-states-nm-frontier-ai-safety-and-accountability-act-ag
   measure: >-
     NM: Frontier AI Safety and Accountability Act (AG Torrez, Rep. Serrato) (2026-10-01)
@@ -98,6 +118,8 @@ rows:
     Announced Oct 1, 2026 for Jan 2027 session. Mechanism differs from 'how': NMDOJ Office of Online Safety
     Monitor, pre-training risk assessments, 24-hr loss-of-control reports, civil penalties; no formal
     state audit described.
+  for:
+  - states-nm-frontier-ai-safety-and-accountability-act-ag
 - id: src-states-gov-newsom-ca-eo-n-9-26-govops-to-recommend-stat
   measure: >-
     Gov. Newsom, CA: EO N-9-26: GovOps to recommend statutory options (embedded verification orgs, kill
@@ -108,6 +130,8 @@ rows:
   notes: >-
     Sept 18, 2026; kill switch, embedded IVOs, loss-of-control incident definitions. Release says recommendations
     due 'within two months'; the exact Nov 16 date comes only from secondary sources (ppc.land).
+  for:
+  - states-sept-18-2026
 - id: src-states-gov-kotek-or-directive-pausing-state-land-data-c
   measure: >-
     Gov. Kotek, OR: Directive pausing state-land data-center deals to Jul 1, 2027 (Sept 8); EO 26-26 kill-switch
@@ -118,6 +142,8 @@ rows:
   notes: >-
     Two separate actions, neither dated Sept 15: EO 26-26 (kill-switch assessment) on Sept 23, 2026; the
     state-land data-center pause to Jul 1, 2027 was a Sept 8 directive, not an EO (https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-pauses-work-on-requests-for-state-land-to-support-new-data-centers).
+  for:
+  - states-sept-8-and-23-2026
 - id: src-states-five-state-legislators-joint-letter-asking-labs
   measure: >-
     Five state legislators: Joint letter asking labs for a “Mutually Agreed Pacing (MAP) Framework” (2026-09-03)
@@ -126,6 +152,8 @@ rows:
   notes: >-
     Sept 3, 2026; MAP Framework ask and five signatories confirmed. But Edly-Allen is an Illinois state
     senator, not MI. Source is the signatory's own statement, so P, not S.
+  for:
+  - states-sept-3-2026-five-state-legislators-wiener-bores
 - id: src-states-gov-hochul-ny-eo-62-pauses-dec-permits-for-data
   measure: >-
     Gov. Hochul, NY: EO 62: pauses DEC permits for data centers of 50 MW+ pending environmental review
@@ -136,6 +164,8 @@ rows:
   notes: >-
     Jul 14, 2026; 50 MW+; DEC holds discretionary permits in abeyance. The EO's text sets no end date
     (pause lasts until the DPS GEIS); 'up to one year' is from the governor's press materials.
+  for:
+  - states-jul-14-2026-gov-hochul-ny
 - id: src-states-local-governments-local-data-center-moratoria-e
   measure: >-
     Local governments: Local data-center moratoria (e.g. Prince George's County MD, two years from Jul
@@ -147,81 +177,132 @@ rows:
     Hill County TX rescinded in June 2026 after a $100M federal suit (confirmed). Prince George's 2-year
     moratorium Jul 7, 2026 confirmed (NBC Washington). '320+' count not found (trackers range from 115
     to 1,300+). Levy County FL moratorium not found.
+  for:
+  - states-through-dec-2026
 - id: src-states-ny-s10701-terminator-act-fahy-2026-09-18
   measure: 'NY: S10701, “TERMINATOR Act” (Fahy) (2026-09-18)'
-  source: '[P] NY Senate, nysenate.gov/legislation/bills/2025/S10701'
+  source: >-
+    [P] [NY Senate](https://www.nysenate.gov/legislation/bills/2025/S10701); [P] NY Senate, nysenate.gov/legislation/bills/2025/S10701
   check: Added Nov 24
   notes: >-
     Independent evaluator before first NY deployment; 7-day incident reports; penalties up to 1% of revenue.
     Status “Stricken.”
+  for:
+  - states-ny-s10701-terminator-act-fahy
 - id: src-states-ca-govops-ai-safety-in-2026-and-beyond-2026-11-1
   measure: 'CA GovOps: “AI Safety in 2026 and Beyond” (2026-11-16)'
-  source: '[P] CA GovOps report (govops.ca.gov PDF); [P] CA Governor, Nov 18'
+  source: >-
+    [P] [CA GovOps](https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf);
+    [P] [CA Governor](https://www.gov.ca.gov/2026/11/18/governor-newsoms-nation-leading-ai-safety-framework-is-getting-even-stronger/);
+    [P] CA Governor, Nov 18
   check: Added Nov 24
   notes: >-
     RSI cap authority; licensed IVOs; 48-hr incident reports; Risk Containment Protocols, “not a single
     on-off switch”; emergency shutdown orders pending court review. No bill or author named.
+  for:
+  - states-nov-16-released-nov-18-2026
 - id: src-states-nga-ai-principles-2026-11-22
   measure: 'NGA: AI principles (2026-11-22)'
-  source: '[S] PYMNTS; Townhall'
+  source: >-
+    [S] [PYMNTS](https://www.pymnts.com/news/artificial-intelligence/2026/governors-urge-congress-to-preserve-state-authority-in-national-ai-framework/);
+    [S] [Townhall](https://townhall.com/news/jeff-charles/2026/11/23/governors-admit-they-dont-understand-ai-theyre-demanding-a-say-in-regulating-it-anyway-n2686926)
   check: Added Nov 24
   notes: >-
     Frontier evaluation and incident ask appears only in Townhall. NGA release did not load. Unconfirmed.
+  for:
+  - states-nov-22-2026-national-governors-association
 - id: src-states-ny-ag-asset-unit-2026-11-17
   measure: 'NY AG: ASSET Unit (2026-11-17)'
-  source: '[S] WRGB via KOMO'
+  source: >-
+    [S] [WRGB via KOMO](https://komonews.com/news/nation-world/ny-attorney-letitia-general-james-announces-new-unit-to-oversee-ai-safety-and-enforcement-new-york-artificial-intelligence-technologies-chatbots-governor-kathy-hochul-raise-act-asset-unit-shield-safety-legislation-penal-law-cbs6-wrgb)
   check: Added Nov 24
   notes: Led by Cristy Phillips, Economic Justice Division. No ag.ny.gov release found.
+  for:
+  - states-nov-17-2026-ny-ag-james
 - id: src-states-26-ags-letter-to-congressional-leaders-2026-09-2
   measure: '26 AGs: letter to congressional leaders (2026-09-23)'
-  source: '[P] NY AG letter PDF (ag.ny.gov)'
+  source: >-
+    [P] [NY AG](https://ag.ny.gov/sites/default/files/letters/federal-ai-regulation-letter-2026.pdf);
+    [P] NY AG letter PDF (ag.ny.gov)
   check: Added Nov 24
   notes: >-
     26 signatories incl. DC, American Samoa and OK AG Drummond. Some outlets give Sept 24 or a different
     count.
+  for:
+  - states-sept-23-2026
 - id: src-states-gov-hochul-raise-implementation-steps-2026-09-21
   measure: 'Gov. Hochul: RAISE implementation steps (2026-09-21)'
-  source: '[P] NY Governor transcript'
+  source: >-
+    [P] [NY Governor](https://governor.ny.gov/news/video-audio-photos-rush-transcript-ai-safety-governor-hochul-announces-next-steps-regulate)
   check: Added Nov 24
   notes: Registration “beginning in November”; portal opened Nov 10 (see Dec 6 row).
+  for:
+  - states-sept-21-2026
 - id: src-states-gov-healey-letter-to-conference-committee-2026-0
   measure: 'Gov. Healey: letter to conference committee (2026-09-17)'
-  source: '[S] New Bedford Guide (State House News)'
+  source: >-
+    [S] [New Bedford Guide](https://www.newbedfordguide.com/massachusetts-gov-healey-lawmakers-put-ai-guardrails-place-crisis-forces-hand/2026/09/18)
   check: Added Nov 24
   notes: Senate threshold of 50 deaths or $1B “too high.” mass.gov release 403.
+  for:
+  - states-sept-17-2026
 - id: src-states-gov-cox-frontier-framework-statement-2026-09-14
   measure: 'Gov. Cox: frontier framework statement (2026-09-14)'
-  source: '[S] Deseret News'
+  source: >-
+    [S] [Deseret News](https://www.deseret.com/utah/2026/09/14/gov-cox-calls-for-federal-framework-for-ai-regulation/)
   check: Added Nov 24
   notes: “Human-guided and human-controlled.” No-moratorium remark from a search summary.
+  for:
+  - states-sept-14-2026
 - id: src-states-alabama-ag-subpoena-to-openai-2026-08-24
   measure: 'Alabama AG: subpoena to OpenAI (2026-08-24)'
-  source: '[S] CNN (did not load)'
+  source: >-
+    [S] [CNN (via KEYT/CNN Newsource)](https://keyt.com/news/money-and-business/cnn-business-consumer/2026/08/24/openai-subpoenaed-by-alabama-attorney-general-over-hugging-face-hack/);
+    [S] CNN (did not load)
   check: Added Nov 24
   notes: >-
     Facts from search snippets only. Unconfirmed. Dec 6: the preservation letter is the Aug 3 Iowa-led
     15-AG letter (see Dec 6 row); the row now covers the subpoena only.
+  for:
+  - states-aug-24-2026-alabama-ag-marshall
 - id: src-states-ma-bill-number-and-status-update
   measure: 'MA: bill number and status (update)'
-  source: '[S] BGov; MassINC; malegislature S3228 (snippet)'
+  source: >-
+    [P] [malegislature (S.3228)](https://malegislature.gov/Bills/194/S3228); [S] [BGov](https://news.bgov.com/states-of-play/mass-plan-to-assess-ai-risk-divides-industry-states-of-play);
+    [S] MassINC
   check: Added Nov 24
   notes: >-
     S.3228 is the Senate reprint of S.3178. House non-concurred Jul 30. No conference report by Nov 24.
+  for:
+  - states-ma-mass-wins-act-ai-provisions-s-3228-senate-rep
 - id: src-states-nm-bill-overview-update
   measure: 'NM: bill overview (update)'
-  source: '[S] KOB-hosted 3-page overview'
+  source: >-
+    [S] [KOB (hosted NMDOJ overview PDF)](https://www.kob.com/wp-content/uploads/2026/10/Frontier_AI_Safety_Act_Summary.pdf)
   check: Added Nov 24
   notes: >-
     Lists state-approved auditors, so the earlier “no formal state audit” note is superseded. No bill
     text or number.
+  for:
+  - states-nm-frontier-ai-safety-and-accountability-act-ag
 - id: src-states-local-moratoria-november-update
   measure: Local moratoria, November (update)
-  source: '[S] Shaw Local; Albemarle Observer; WKRN; Statesboro Herald'
+  source: >-
+    [S] [Shaw Local (Northwest Herald)](https://www.shawlocal.com/northwest-herald/2026/11/22/mchenry-county-board-approves-year-long-data-center-moratorium/);
+    [S] [WKRN](https://www.wkrn.com/news/local-news/rutherford-county-approves-12-month-data-center-moratorium/);
+    [S] [Statesboro Herald](https://www.statesboroherald.com/local/openai-site-plan-for-20-billion-effingham-county-data-center-passes/);
+    [S] Albemarle Observer
   check: Added Nov 24
   notes: McHenry IL, Chowan NC, Rutherford TN; Effingham GA approved OpenAI's site plan.
+  for:
+  - states-through-dec-2026
 - id: src-states-tx-hb-1201-bhojani-rogue-ai-incident-reporting-2
   measure: 'TX: HB 1201 (Bhojani), rogue AI incident reporting (2026-11-17)'
-  source: '[P] Texas Legislature Online; [S] CBS Austin / News4SA; KXAN'
+  source: >-
+    [P] [Texas Legislature Online](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1201);
+    [S] [CBS Austin](https://cbsaustin.com/news/local/texas-lawmakers-look-to-put-ai-safeguards-in-place);
+    [S] [News4SA](https://news4sanantonio.com/news/local/texas-lawmakers-look-to-put-ai-safeguards-in-place);
+    [S] [KXAN](https://www.kxan.com/news/texas-politics/texas-bill-proposes-rogue-ai-incident-reporting-mandate/)
   check: Added Dec 6
   notes: >-
     Caption: “Relating to required reporting of rogue artificial intelligence incidents; authorizing civil
@@ -229,115 +310,177 @@ rows:
     incl. overriding “a human oversight mechanism”; reports to DIR in 24 hrs (imminent threat) or 72 hrs;
     up to $1M per incident for knowing concealment (KXAN). No pause power. No Senate companion found.
     Bill text not opened.
+  for:
+  - states-tx-hb-1201-bhojani-rogue-artificial-intelligence
 - id: src-states-ut-fiefia-reintroduction-2026-12-01
   measure: 'UT: Fiefia reintroduction (2026-12-01)'
-  source: '[S] Broadband Breakfast; KSL (HB 286 history)'
+  source: >-
+    [S] [Broadband Breakfast](https://broadbandbreakfast.com/white-house-called-his-ai-bill-unfixable-utahs-doug-fiefia-is-headed-to-the-state-senate-anyway/);
+    [S] [KSL (HB 286 history)](https://www.ksl.com/article/51464095/utah-built-a-shield-against-ai-harm-the-white-house-knocked-it-down)
   check: Added Dec 6
   notes: >-
     2026 HB 286 required published safety plans, risk assessments, incident reports to the state AI policy
     office, whistleblower protection; $1M/$3M penalties. Died in the Senate after a Feb 12 White House
     memo called it “unfixable”. Fiefia, Dec 1: “Three years is a lifetime in AI.” Whether the new bill
     is frontier-specific is not stated.
+  for:
+  - states-ut-fiefia-frontier-transparency-bill-successor-t
 - id: src-states-ny-raise-portal-opens-nycairr-launched-2026-11-1
   measure: 'NY: RAISE Portal opens; NYCAIRR launched (2026-11-10)'
-  source: '[P] NY Governor; [P] NY DFS (Frontier Developers; public reporting)'
+  source: >-
+    [P] [NY Governor](https://www.governor.ny.gov/news/governor-hochul-declares-ny-will-lead-nation-ai-science-and-safety-launches-new-research);
+    [P] [NY DFS (Frontier Developers)](https://www.dfs.ny.gov/digit/Frontier-Developers); [P] [NY DFS
+    (public reporting)](https://www.dfs.ny.gov/digit/public-reporting)
   check: Added Dec 6
   notes: >-
     “The stakes are too high to simply take AI companies at their word.” NYCAIRR: 80+ researchers, Empire
     AI compute, $30M philanthropic + $25M SUNY. Governor “will continue exploring ways to build on the
     RAISE Act”; kill switches not mentioned. One blog gives Nov 1 for the portal; the release says Nov
     10.
+  for:
+  - states-nov-10-2026-gov-hochul-ny-dfs-digit
 - id: src-states-gov-elect-becerra-ca-statement-on-the-govops-rep
   measure: 'Gov.-elect Becerra, CA: statement on the GovOps report (2026-11-19)'
-  source: '[P] CA Governor, “What they are saying”'
+  source: >-
+    [P] [CA Governor](https://www.gov.ca.gov/2026/11/19/what-they-are-saying-leaders-from-across-the-country-celebrate-governor-newsoms-nation-leading-ai-framework/);
+    [P] CA Governor, “What they are saying”
   check: Added Dec 6
   notes: >-
     No legislator commits to author a bill on that page. Wiener, SB 53's author and a MAP-letter signatory,
     won Pelosi's House seat (MIT Tech Review, Nov 9) and leaves the state Senate.
+  for:
+  - states-nov-19-2026-gov-elect-becerra-ca
 - id: src-states-tx-gov-elect-hinojosa-pledge-2026-11-04
   measure: 'TX: Gov.-elect Hinojosa pledge (2026-11-04)'
-  source: '[S] DatacenterDynamics; ABC13'
+  source: >-
+    [S] [DatacenterDynamics](https://datacenterdynamics.com/en/news/texas-governor-elect-gina-hinojosa-promises-continued-data-center-moratorium-further-legislation);
+    [S] [ABC13](https://abc13.com/post/governor-elect-gina-hinojosa-vows-ban-future-data-centers-texas/20021143/)
   check: Added Dec 6
   notes: >-
     “we need to stop what we are doing with data centers until we have those protections.” Also local
     votes on projects, ending subsidies. Instrument unstated.
+  for:
+  - states-nov-4-2026-onward
 - id: src-states-delaware-ag-subpoena-to-openai-2026-10-reported
   measure: 'Delaware AG: subpoena to OpenAI (2026-10, reported 2026-11-02)'
-  source: '[S] Spotlight Delaware via News From The States'
+  source: >-
+    [S] [Spotlight Delaware](https://spotlightdelaware.org/2026/11/02/delaware-doj-launches-probe-of-openai-following-hugging-face-hack/);
+    [S] [News From The States (reprint)](https://www.newsfromthestates.com/article/delaware-doj-launches-probe-openai-following-hugging-face-hack)
   check: Added Dec 6
   notes: >-
     Anonymous officials; subpoena “very broad”, on “safety and governance issues”. Authority: AG oversight
     of the nonprofit OpenAI Foundation. On other labs: “everybody's looking into that right now, and that
     includes us.” No pause asked.
+  for:
+  - states-oct-2026-reported-nov-2
 - id: src-states-openai-letter-to-gov-newsom-on-eo-n-9-26-2026-10
   measure: 'OpenAI: letter to Gov. Newsom on EO N-9-26 (2026-10-20)'
-  source: '[P] OpenAI PDF'
+  source: >-
+    [P] [OpenAI](https://cdn.openai.com/pdf/openai-letter-to-governor-newsom-20261020.pdf)
   check: Added Dec 6
   notes: >-
     Signed by Chan Park. Prefers “shutdown controls” to “kill switch”. Duty “should cover affected training,
     evaluation, internal use, and deployment”; “California should establish clear, enforceable conditions
     for when developers must halt affected operations through rulemaking”. Says OpenAI reports quarterly
     to CalOES on internal-use catastrophic risk. Also relevant to §2.
+  for:
+  - states-oct-20-2026-openai-chan-park
 - id: src-states-or-deq-data-center-permit-pause-2026-10-09
   measure: 'OR: DEQ data-center permit pause (2026-10-09)'
-  source: '[S] OPB (Oct 13); Ballard Spahr'
+  source: >-
+    [S] [OPB](https://www.opb.org/article/2026/10/13/oregon-data-centers-technology-amazon-tina-kotek/);
+    [S] [Ballard Spahr](https://www.ballardspahr.com/insights/alerts-and-articles/2026/10/oregon-governor-pauses-deq-permits-for-new-and-expanded-data-centers);
+    [S] OPB (Oct 13)
   check: Added Dec 6
   notes: >-
     NPDES, WPCF, ACDP and Title V permits paused to Jul 1, 2027. Not announced by the governor's office;
     letter PDF (OPB) not opened. Governor's office says Oregon lacks authority for a statewide moratorium.
     Kotek re-elected Nov 3. Resolves the §3 Oregon conflict note.
+  for:
+  - states-oct-9-2026-gov-kotek-or
 - id: src-states-15-ags-letter-to-openai-on-hugging-face-2026-08
   measure: '15 AGs: letter to OpenAI on Hugging Face (2026-08-03)'
-  source: '[P] PA AG-hosted PDF (Iowa letterhead)'
+  source: >-
+    [P] [PA AG (hosted PDF)](https://cdn.attorneygeneral.gov/wp-content/uploads/2026-08-04-MultiState-Letter-to-OpenAI-re-Hugging-Face.pdf);
+    [P] PA AG-hosted PDF (Iowa letterhead)
   check: Added Dec 6
   notes: >-
     Corrects the Aug 24 row: the preservation letter is Iowa-led (AG Bird), not Alabama-led, and adds
     a cease-and-desist ask on advanced-exploitation evals. 11 categories of materials to preserve, incl.
     agents' “notes apparently for future versions of itself”. The Aug 24 Alabama subpoena (CNN) remains
     unconfirmed.
+  for:
+  - states-aug-3-2026-15-ags-led-by-iowa-ag-bird-ia-al-ar-f
 - id: src-states-tx-abbott-data-center-pauses-2026-08-03-2026-09
   measure: 'TX: Abbott data-center pauses (2026-08-03; 2026-09-21; lifted 2026-11-13)'
-  source: '[S] Ballotpedia; Blackridge Research; Route Fifty; Texas Tribune (Aug 14)'
+  source: >-
+    [S] [Ballotpedia](https://news.ballotpedia.org/2026/12/03/five-states-have-active-moratoriums-on-data-center-permitting-or-tax-incentives/);
+    [S] [Route Fifty (Texas Tribune reprint)](https://www.route-fifty.com/infrastructure/2026/11/texas-regulators-are-resuming-environmental-permits-data-centers/417300/);
+    [S] [Texas Tribune (Aug 14)](https://www.texastribune.org/2026/08/14/texas-data-center-approval-pause-ercot-power-grid/);
+    [S] Blackridge Research
   check: Added Dec 6
   notes: >-
     Nov 13: Abbott's office told TCEQ the ERCOT review was complete, without findings; TCEQ resumed Nov
     16. ~465–475 projects. Blackridge gives Dec 10 for ERCOT audit findings; others say “December”. Texas
     Tribune Nov 17 article 403.
+  for:
+  - states-aug-3-nov-13-2026
 - id: src-states-oh-il-ma-az-data-center-incentive-pauses-may-jun
   measure: 'OH, IL, MA, AZ: data-center incentive pauses (May–Jun 2026)'
-  source: '[S] Ballotpedia (Dec 3)'
+  source: >-
+    [S] [Ballotpedia](https://news.ballotpedia.org/2026/12/03/five-states-have-active-moratoriums-on-data-center-permitting-or-tax-incentives/)
   check: Added Dec 6
   notes: >-
     Ballotpedia counts 7 states with partial moratoria in 2026, 6 active on Dec 2 (TX ended). Blackridge:
     “No state has a data center moratorium written into law.”
+  for:
+  - states-may-27-jun-25-2026
 - id: src-states-nga-ai-principles-update
   measure: 'NGA: AI principles (update)'
-  source: '[S] TNW (Nov 23); NGA PDF (search-indexed text only)'
+  source: >-
+    [S] [TNW](https://thenextweb.com/news/governors-ai-principles-federal-state-roles-nga); [P] [NGA (PDF)](https://www.nga.org/wp-content/uploads/2026/11/NGA_AI_Princples_Nov2026.pdf);
+    [P] [NGA (release)](https://www.nga.org/news/press-releases/governors-call-for-ai-action/); [S] TNW
+    (Nov 23); [S] NGA PDF (search-indexed text only)
   check: Added Dec 6
   notes: >-
     First principle asks Congress for “a risk-based framework for frontier models”, independent evaluation
     or audits, and incident reporting to federal authorities and affected states. Preemption judged under
     NGA's “Principles of Federalism”. nga.org did not resolve, so the PDF was not opened.
+  for:
+  - states-nov-22-2026-national-governors-association
 - id: src-states-local-moratoria-december-update
   measure: Local moratoria, December (update)
-  source: '[S] Blackridge (Dec 3); Grice Connect; Yahoo'
+  source: >-
+    [S] [Grice Connect](https://www.griceconnect.com/local-news/bulloch-county-extends-data-center-moratorium-through-july-2027-approves-225000-in-opioid-recovery-grants-13075554);
+    [S] [Yahoo](https://www.yahoo.com/news/articles/temporarily-banning-data-centers-draws-185934834.html);
+    [S] Blackridge (Dec 3)
   check: Added Dec 6
   notes: >-
     Nov 17 database count: 674 enacted moratoria, 162 ordinances, 97 bans (sum 933 vs 1,021 jurisdictions;
     gap unexplained). Top states MI 92, OH 75, PA 74, NC 68. FracTracker: 251 local moratoria expire Nov
     2026 – May 2027. Replaces the “115 to 1,300+” range.
+  for:
+  - states-through-dec-2026
 - id: src-states-mi-hb-4668-and-wiener-update
   measure: 'MI: HB 4668 and Wiener (update)'
-  source: '[S] Michigan Advance; MIT Tech Review (Nov 9)'
+  source: >-
+    [S] [MIT Technology Review](https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/);
+    [S] Michigan Advance
   check: Added Dec 6
   notes: >-
     MI Democrats won a trifecta Nov 3; no 2027 frontier bill announced. Wiener remains a state senator
     until sworn in to Congress.
+  for:
+  - states-mi-hb-4668-lightner
 - id: src-states-state-ag-suits-v-openai-preemption-update
   measure: State AG suits v. OpenAI; preemption (update)
-  source: '[S] Greek Reporter (Nov 19); Broadband Breakfast (Dec 2); Consilium'
+  source: >-
+    [S] [Greek Reporter](https://greekreporter.com/2026/11/19/openai-lost-control-ai-agents/); [S] Broadband
+    Breakfast (Dec 2); [S] Consilium
   check: Added Dec 6
   notes: >-
     No rulings, hearings or removals found for CA, TX, OR; no hearing on FL's Sept 28 motion. No court
     ruling against a state frontier law; no DOJ AI Litigation Task Force suit against SB 53, RAISE or
     SB 315 found. NY S10642 still shows only Jun 4 actions.
+  for:
+  - states-oct-14-2026-eight-ags-az-ar-id-ia-ks-mt-ne-wv

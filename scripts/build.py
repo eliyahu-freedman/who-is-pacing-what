@@ -1,14 +1,18 @@
 """Generate everything public from data/ and content/:
-README.md, tables/*.md (readable on GitHub), docs/index.html + docs/data.json (the site).
+README.md, tables/*.md (readable on GitHub), and the site in docs/:
+index.html (landing), one page per section, sources.html, changes.html, about.html, data.json.
 
 usage: python scripts/build.py
 Never edit the generated files by hand: CI rebuilds and fails if they differ.
 """
+import datetime as dt
 import html
 import json
-
+import re
 import sys
 from pathlib import Path
+
+import yaml
 
 sys.path.insert(0, str(Path(__file__).parent))
 from lib import LEVER_NAMES, LEVERS, ROOT, format_data, load_all  # noqa: E402
@@ -16,22 +20,153 @@ from lib import LEVER_NAMES, LEVERS, ROOT, format_data, load_all  # noqa: E402
 SITE = "https://eliyahu-freedman.github.io/who-is-pacing-what/"
 REPO = "https://github.com/eliyahu-freedman/who-is-pacing-what"
 SOURCE_GROUPS = ["states", "labs", "compute", "executive", "congress", "proposals",
-                 "international", "courts", "verification"]
+                 "international", "courts", "verification", "discourse"]
+NEW_WINDOW_DAYS = 14
+NEW_MAX = 8
+NEW_PRIORITY = ["06-", "05-", "02-", "01-", "07-", "04-", "03-", "08-", "09-"]
+LINK = re.compile(r"(\[(P|S)\]\s*)?\[([^\]]+)\]\((https?://[^)\s]+)\)")
 
 
 def fmt_date(iso):
-    import datetime as dt
     d = dt.date.fromisoformat(str(iso))
     return f"{d.strftime('%b')} {d.day}, {d.year}"
 
+
+def page_of(section):
+    return section["file"][3:].replace(".yaml", ".html")
+
+
+ACTOR_COLS = {"state", "lab", "firm", "agency", "actor", "jurisdiction or forum", "group"}
+
+
+def clip(text, n=110):
+    plain = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", text or "")
+    if len(plain) <= n:
+        return plain
+    cut = plain[:n].rsplit(" ", 1)[0].rstrip(",;:")
+    return cut + "…"
+
+
+def row_title(t, r):
+    """Short label for a row: actor + what (for actor-first tables), else the first non-date column."""
+    cols = [c for c in t["columns"] if c.lower() != "date"]
+    first = r["cells"][cols[0]]
+    if (cols[0].lower() in ACTOR_COLS or len(first) < 12) and len(cols) > 1:
+        return clip(f"{first}: {clip(r['cells'][cols[1]], 90)}", 130)
+    return clip(first, 130)
+
+
+def row_date(t, r):
+    for c in t["columns"]:
+        if c.lower().startswith("date"):
+            return r["cells"][c]
+    return ""
+
+
+def footnotes(d):
+    """row id -> list of {url|None, tier, label, check, note} from the row's own sources and
+    the appendix entries that point at it."""
+    out = {}
+    for s in d["sections"]:
+        for t in s["tables"]:
+            for r in t["rows"]:
+                for src in r.get("sources") or []:
+                    out.setdefault(r["id"], []).append({
+                        "url": src["url"], "tier": src["tier"],
+                        "label": re.sub(r"^www\.", "", src["url"].split("/")[2]),
+                        "check": f"Quote checked {src.get('accessed', '')}", "note": src.get("quote", "")})
+    for key in SOURCE_GROUPS:
+        for e in (d["sources"].get(key) or {}).get("rows", []):
+            links = LINK.findall(e["source"] or "")
+            tier0 = (re.match(r"\s*\\?\[(P|S)\\?\]", e["source"] or "") or [None, ""])[1]
+            for rid in e.get("for") or []:
+                if links:
+                    for _, tier, label, url in links:
+                        out.setdefault(rid, []).append({"url": url, "tier": tier or tier0, "label": label,
+                                                        "check": e["check"], "note": e["notes"]})
+                else:
+                    out.setdefault(rid, []).append({"url": None, "tier": tier0,
+                                                    "label": re.sub(r"^\s*\[(P|S)\]\s*", "", e["source"] or ""),
+                                                    "check": e["check"], "note": e["notes"]})
+    # drop exact duplicate urls per row, keep order
+    for rid, fns in out.items():
+        seen, keep = set(), []
+        for f in fns:
+            k = f["url"] or f["label"]
+            if k not in seen:
+                seen.add(k)
+                keep.append(f)
+        out[rid] = keep
+    return out
+
+
+def all_table_rows(d):
+    for s in d["sections"]:
+        for t in s["tables"]:
+            if t.get("kind") != "levers":
+                for r in t["rows"]:
+                    yield s, t, r
+
+
+def whats_new(d):
+    """Changelog entries and newly added rows near the latest sweep, best first."""
+    last = dt.date.fromisoformat(str(d["meta"]["last_sweep"]))
+    rows = {r["id"]: (s, t, r) for s, t, r in all_table_rows(d)}
+    items, seen = [], set()
+    for e in d["changelog"]:
+        rid = e.get("row")
+        if rid in rows and (last - dt.date.fromisoformat(str(e["date"]))).days <= NEW_WINDOW_DAYS:
+            if rid not in seen:
+                seen.add(rid)
+                items.append({"row": rid, "date": str(e["date"]), "change": e["change"]})
+    added = [(str(r.get("added")), s, t, r) for s, t, r in rows.values() if r.get("added")]
+    if added:
+        newest = max(a[0] for a in added)
+        cutoff = dt.date.fromisoformat(newest) - dt.timedelta(days=NEW_WINDOW_DAYS)
+        recent = [a for a in added if dt.date.fromisoformat(a[0]) >= cutoff and a[3]["id"] not in seen]
+        recent.sort(key=lambda a: (-dt.date.fromisoformat(a[0]).toordinal(),
+                                   next(i for i, p in enumerate(NEW_PRIORITY) if a[1]["file"].startswith(p)),
+                                   a[1]["tables"].index(a[2]), a[2]["rows"].index(a[3])))
+        # newest first, then mix sections (round-robin in NEW_PRIORITY order)
+        buckets = {}
+        for a in recent:
+            buckets.setdefault((a[0], a[1]["file"]), []).append(a)
+        order = sorted(buckets, key=lambda k: (-dt.date.fromisoformat(k[0]).toordinal(),
+                                               next(i for i, p in enumerate(NEW_PRIORITY) if k[1].startswith(p))))
+        for date in sorted({k[0] for k in order}, reverse=True):
+            queues = [buckets[k] for k in order if k[0] == date]
+            while any(queues):
+                for q in queues:
+                    if q:
+                        iso, s, t, r = q.pop(0)
+                        items.append({"row": r["id"], "date": iso, "change": None})
+    total = len(items)
+    return items[:NEW_MAX], total
+
+
+def picks(d):
+    p = ROOT / "content" / "picks.yaml"
+    data = yaml.safe_load(p.read_text()) if p.exists() else None
+    return [x for x in (data or []) if x.get("row")]
+
+
+def lede_text(d):
+    p = ROOT / "content" / "lede.md"
+    return p.read_text().replace("{{as_of}}", fmt_date(d["meta"]["last_sweep"])) if p.exists() else ""
+
+
+def intro_text(d):
+    return (ROOT / "content" / "intro.md").read_text().replace("{{as_of}}", fmt_date(d["meta"]["last_sweep"]))
+
+
+# ---------------------------------------------------------------- markdown output
 
 def md_cell(s):
     return (s or "").replace("|", "\\|").replace("\n", " ")
 
 
 def md_table(header, rows):
-    out = ["| " + " | ".join(md_cell(h) for h in header) + " |",
-           "|" + "---|" * len(header)]
+    out = ["| " + " | ".join(md_cell(h) for h in header) + " |", "|" + "---|" * len(header)]
     out += ["| " + " | ".join(md_cell(c) for c in r) + " |" for r in rows]
     return "\n".join(out)
 
@@ -40,73 +175,86 @@ def lever_rows(t):
     return [[r["name"]] + [(r.get("levers") or {}).get(k, "") for k in LEVERS] for r in t["rows"]]
 
 
-def section_md(s):
+def fn_md(fns):
+    parts = [f"[{i}]({f['url']})" if f["url"] else f"[{i}] {f['label']}" for i, f in enumerate(fns, 1)]
+    return (" Sources: " + " ".join(parts)) if parts else ""
+
+
+def section_md(s, fns):
     out = [f"# {s['order']}. {s['title']}", ""]
-    notes_done = set()
+    notes = list(enumerate(s.get("notes") or []))
+    done = set()
     for t in s["tables"]:
         if t.get("title"):
             out += [f"## {t['title']}", ""]
-        for i, n in enumerate(s.get("notes") or []):
-            if n.get("under") == t.get("title") and i not in notes_done and t.get("kind") != "levers":
-                out += [n["text"], ""]
-                notes_done.add(i)
         if t.get("kind") == "levers":
             out += [md_table([t["row_label"]] + LEVER_NAMES, lever_rows(t)), ""]
             if s.get("lever_legend"):
                 out += [s["lever_legend"], ""]
         else:
-            out += [md_table(t["columns"], [list(r["cells"].values()) for r in t["rows"]]), ""]
-        for i, n in enumerate(s.get("notes") or []):
-            if n.get("under") == t.get("title") and i not in notes_done:
+            rows = []
+            for r in t["rows"]:
+                vals = list(r["cells"].values())
+                vals[-1] = (vals[-1] or "") + fn_md(fns.get(r["id"], []))
+                rows.append(vals)
+            out += [md_table(t["columns"], rows), ""]
+        for i, n in notes:
+            if i not in done and n.get("under") == t.get("title"):
                 out += [n["text"], ""]
-                notes_done.add(i)
-    for i, n in enumerate(s.get("notes") or []):
-        if i not in notes_done:
-            out += [n["text"], ""]
+                done.add(i)
+    out += [n["text"] + "\n" for i, n in notes if i not in done]
     return "\n".join(out)
 
 
 def sources_md(d):
     out = ["# Sources", "",
-           "Source checks for each row, by group. **[P]** primary source, **[S]** secondary. "
-           "Rows added or changed by the daily update also carry their own sources and quotes "
-           "in `data/`.", ""]
+           "How each row was checked, by group. **[P]** primary source, **[S]** secondary. The same "
+           "sources appear as numbered links at the end of each row in the section tables.", ""]
     for key in SOURCE_GROUPS:
         s = d["sources"].get(key)
-        if not s:
-            continue
-        out += [f"## {s['group']}", "",
-                md_table(s["columns"], [[r["measure"], r["source"], r["check"], r["notes"]]
-                                        for r in s["rows"]]), ""]
+        if s:
+            out += [f"## {s['group']}", "",
+                    md_table(s["columns"], [[r["measure"], r["source"], r["check"], r["notes"]]
+                                            for r in s["rows"]]), ""]
     return "\n".join(out)
 
 
-def intro_text(d):
-    return (ROOT / "content" / "intro.md").read_text().replace("{{as_of}}", fmt_date(d["meta"]["last_sweep"]))
-
-
-def readme(d, files):
-    intro = intro_text(d)
+def readme(d, fns, new, total_new):
+    rows = {r["id"]: (s, t, r) for s, t, r in all_table_rows(d)}
     summ = d["summary"]
-    rows = [[r["group"]] + [(r.get("levers") or {}).get(k, "") for k in LEVERS] for r in summ["rows"]]
-    nrows = sum(len(t["rows"]) for s in d["sections"] for t in s["tables"] if t.get("kind") != "levers")
-    out = [intro.rstrip(), "", md_table(summ["columns"], rows), "", summ["legend"], "",
-           f"**Browse it as a site: {SITE}**", "",
-           "## Sections", ""]
-    for s, f in files:
+    out = [f"# Who Is Pacing What?", "", lede_text(d).strip(), "",
+           f"**Browse the tracker: {SITE}**", "", "## New", ""]
+    for it in new:
+        s, t, r = rows[it["row"]]
+        what = it["change"] or f"Added in the {fmt_date(it['date'])} update"
+        out.append(f"- **{row_title(t, r)}** ({s['title']}). {what}. "
+                   f"[More]({SITE}{page_of(s)}#{r['id']})")
+    if total_new > len(new):
+        out.append(f"- …and {total_new - len(new)} more: [what changed]({SITE}changes.html)")
+    pk = picks(d)
+    if pk:
+        out += ["", "## Our picks", ""]
+        for p in pk:
+            if p["row"] in rows:
+                s, t, r = rows[p["row"]]
+                out.append(f"- **{row_title(t, r)}**. {p.get('blurb', '').strip()} "
+                           f"[More]({SITE}{page_of(s)}#{r['id']})")
+    out += ["", "## Who holds which pacing levers", "",
+            md_table(summ["columns"], [[r["group"]] + [(r.get("levers") or {}).get(k, "") for k in LEVERS]
+                                       for r in summ["rows"]]), "", summ["legend"], "",
+            "## The full tracker", ""]
+    for s in d["sections"]:
         n = sum(len(t["rows"]) for t in s["tables"] if t.get("kind") != "levers")
-        out.append(f"- [{s['order']}. {s['title']}](tables/{f}) ({n} rows)")
-    out += ["- [Sources](tables/sources.md)", "", "## Latest changes", ""]
-    for e in d["changelog"][:15]:
-        out.append(f"- {fmt_date(e['date'])}: {e['change']}")
-    out += ["", "All changes: [data/changelog.yaml](data/changelog.yaml) and the commit history.", "",
+        out.append(f"- [{s['order']}. {s['title']}](tables/{s['file'].replace('.yaml', '.md')}) ({n} rows)")
+    nrows = sum(1 for _ in all_table_rows(d))
+    out += ["- [Sources](tables/sources.md)", "- [Why this tracker (introduction)](content/intro.md)", "",
             "## How this is kept up to date", "",
             f"Last checked: **{fmt_date(d['meta']['last_sweep'])}** · {nrows} rows.", "",
             "An AI agent (Claude) checks for new pacing measures every day and opens a pull request. "
             "A change is merged automatically only if every new or changed row cites a primary "
             "source (or two independent secondary ones) and each cited quote is found on the "
             "source page by `scripts/check.py`. Deletions and leads it cannot confirm wait for a "
-            "human. The introduction is written by hand and is never edited by the agent.", "",
+            "human. The lede, introduction and picks are written by hand and never edited by the agent.", "",
             "Spotted an error or a missing measure? Open an issue with a link to the source.", "",
             "## Reuse", "",
             "Data and text: [CC BY 4.0](LICENSE). Scripts: MIT ([LICENSE-CODE](LICENSE-CODE)). "
@@ -114,44 +262,72 @@ def readme(d, files):
     return "\n".join(out)
 
 
-def site_payload(d):
+# ---------------------------------------------------------------- site
+
+def site_payload(d, fns, new, total_new):
+    sections = []
+    for s in d["sections"]:
+        s2 = {k: v for k, v in s.items() if k != "file"}
+        s2["page"] = page_of(s)
+        s2["tables"] = []
+        for t in s["tables"]:
+            t2 = dict(t)
+            if t.get("kind") != "levers":
+                t2["rows"] = [dict(r, fn=fns.get(r["id"], []), title=row_title(t, r), date=row_date(t, r))
+                              for r in t["rows"]]
+            s2["tables"].append(t2)
+        sections.append(s2)
     return {
         "as_of": fmt_date(d["meta"]["last_sweep"]),
+        "lede": lede_text(d),
         "intro": intro_text(d),
         "summary": d["summary"],
         "levers": LEVERS,
         "lever_names": LEVER_NAMES,
-        "sections": [{k: v for k, v in s.items() if k != "file"} for s in d["sections"]],
+        "sections": sections,
+        "new": new, "new_total": total_new,
+        "picks": picks(d),
         "sources": [d["sources"][k] for k in SOURCE_GROUPS if k in d["sources"]],
         "changelog": d["changelog"],
         "repo": REPO,
     }
 
 
+def write_pages(payload):
+    docs = ROOT / "docs"
+    docs.mkdir(exist_ok=True)
+    for old in docs.glob("*.html"):
+        old.unlink()
+    (docs / "data.json").write_text(json.dumps(payload, ensure_ascii=False, indent=1))
+    tpl = (ROOT / "scripts" / "site_template.html").read_text()
+    pages = [("index.html", "home", "Who Is Pacing What? A tracker of AI pacing measures"),
+             ("sources.html", "sources", "Sources · Who Is Pacing What?"),
+             ("changes.html", "changes", "What changed · Who Is Pacing What?"),
+             ("about.html", "about", "Why this tracker · Who Is Pacing What?")]
+    pages += [(s["page"], "section:" + s["page"], f"{s['order']}. {s['title']} · Who Is Pacing What?")
+              for s in payload["sections"]]
+    for fname, page, title in pages:
+        html_ = (tpl.replace("{{page}}", page).replace("{{title}}", html.escape(title))
+                 .replace("{{as_of}}", html.escape(payload["as_of"])))
+        (docs / fname).write_text(html_)
+    return len(pages)
+
+
 def main():
     format_data()
     d = load_all()
+    fns = footnotes(d)
+    new, total_new = whats_new(d)
     tdir = ROOT / "tables"
     tdir.mkdir(exist_ok=True)
     for old in tdir.glob("*.md"):
         old.unlink()
-    files = []
     for s in d["sections"]:
-        f = s["file"].replace(".yaml", ".md")
-        (tdir / f).write_text(section_md(s))
-        files.append((s, f))
+        (tdir / s["file"].replace(".yaml", ".md")).write_text(section_md(s, fns))
     (tdir / "sources.md").write_text(sources_md(d))
-    (ROOT / "README.md").write_text(readme(d, files))
-
-    payload = site_payload(d)
-    docs = ROOT / "docs"
-    docs.mkdir(exist_ok=True)
-    (docs / "data.json").write_text(json.dumps(payload, ensure_ascii=False, indent=1))
-    tpl = (ROOT / "scripts" / "site_template.html").read_text()
-    blob = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
-    page = tpl.replace("/*DATA*/null", blob).replace("{{as_of}}", html.escape(payload["as_of"]))
-    (docs / "index.html").write_text(page)
-    print(f"built README.md, {len(files) + 1} tables, docs/index.html")
+    (ROOT / "README.md").write_text(readme(d, fns, new, total_new))
+    n = write_pages(site_payload(d, fns, new, total_new))
+    print(f"built README.md, {len(d['sections']) + 1} tables, {n} pages")
 
 
 if __name__ == "__main__":
