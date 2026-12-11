@@ -15,7 +15,7 @@ tables:
       Measure: RAISE Act chapter amendment, S8828/A9449 (Ch. 96 of 2026)
       Stage: Enacted
       Date and next step: Signed Mar 27, 2026; effective Jan 1, 2027
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-11'
   - id: states-il-sb-315-ai-safety-measures-act
     cells:
       State: IL
@@ -24,14 +24,73 @@ tables:
       Date and next step: >-
         Signed Jul 6, 2026; most provisions effective Jan 1, 2027, framework and audit duties Jan 1, 2028
         (confirm against enrolled text)
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-11'
   - id: states-ca-sb-813-ab-1405-verification-organizations-and
     cells:
       State: CA
       Measure: SB 813 / AB 1405, verification organizations and auditor registry
       Stage: Enacted
       Date and next step: Signed Sept 9, 2026
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-11'
+  - id: states-ca-ab-1-assure-act-bauer-kahan
+    cells:
+      State: CA
+      Measure: AB 1, ASSURE Act (Bauer-Kahan)
+      Stage: Introduced
+      Date and next step: >-
+        Dec 7, 2026, first day of the 2027–28 session. Amends SB 53: state-assigned embedded evaluators
+        at large frontier developers; no internal use or release until the evaluator's report is filed
+        with OES; 24-hr incident reports; OES emergency orders, incl. to stop work on, use or release
+        of a model
+    added: '2026-12-11'
+    last_checked: '2026-12-11'
+    sources:
+    - url: >-
+        https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
+      tier: P
+      quote: >-
+        December 7, 2026 Today, Assemblymember Rebecca Bauer-Kahan introduced the ASSURE Act (AB 1 ),
+        co-sponsored by Secure AI Project and Encode AI.
+      accessed: '2026-12-11'
+    - url: >-
+        https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
+      tier: P
+      quote: >-
+        The developer cannot internally use or release the model until the evaluator's report is filed
+        with OES
+      accessed: '2026-12-11'
+    - url: >-
+        https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
+      tier: P
+      quote: >-
+        such as requiring a frontier developer to: stop working on, using, or releasing a frontier model
+      accessed: '2026-12-11'
+  - id: states-ca-keeping-human-control-of-ai-act-becker
+    cells:
+      State: CA
+      Measure: Keeping Human Control of AI Act (Becker; co-sponsored by AG Bonta)
+      Stage: Introduced
+      Date and next step: >-
+        Dec 7, 2026, first day of the 2027–28 session; bill number not on the author's release. Monthly,
+        independently verified compute-allocation reports; CalOES could limit compute for frontier R&D,
+        delay internal deployment of new models to automate AI R&D, and set a minimum share for risk mitigation
+    added: '2026-12-11'
+    last_checked: '2026-12-11'
+    sources:
+    - url: >-
+        https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure
+      tier: P
+      quote: >-
+        December 7, 2026 On day one of the 2027-28 Legislative Session, State Senator Josh Becker (D-Menlo
+        Park) today announced the introduction of the Keeping Human Control of AI Act
+      accessed: '2026-12-11'
+    - url: >-
+        https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure
+      tier: P
+      quote: >-
+        Establish limits on computing resources dedicated to frontier AI research and development. Delay
+        or limit the internal deployment of new frontier AI models to automate AI research and development.
+      accessed: '2026-12-11'
   - id: states-ny-responsible-data-center-development-act-s1064
     cells:
       State: NY
@@ -39,14 +98,25 @@ tables:
       Stage: Passed both houses
       Date and next step: >-
         Passed Jun 4, 2026; not yet delivered to the governor, so it dies at session end unless delivered
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-11'
   - id: states-me-ld-307-data-center-moratorium
     cells:
       State: ME
       Measure: LD 307, data-center moratorium
       Stage: Vetoed
-      Date and next step: Vetoed Apr 24, 2026; override reportedly failed
-    last_checked: '2026-12-06'
+      Date and next step: >-
+        Vetoed Apr 24, 2026; House sustained the veto Apr 29 (72–65, short of two-thirds)
+    last_checked: '2026-12-11'
+    sources:
+    - url: https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280096138
+      tier: P
+      quote: >-
+        accordingly it was the vote of the House that the Bill not become a law and the veto was sustained
+      accessed: '2026-12-11'
+    - url: https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280096138
+      tier: P
+      quote: Last House Action 4/29/2026
+      accessed: '2026-12-11'
   - id: states-ny-s10731-raise-ii-gounardes-fahy
     cells:
       State: NY
@@ -54,7 +124,7 @@ tables:
         [S10731, “RAISE II”](https://www.nysenate.gov/legislation/bills/2025/S10731) (Gounardes, Fahy)
       Stage: Pre-filed
       Date and next step: Oct 28, 2026; Senate Rules; carries into 2027
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-11'
   - id: states-ny-s10701-terminator-act-fahy
     cells:
       State: NY
@@ -63,7 +133,7 @@ tables:
       Date and next step: >-
         Introduced Sept 18, 2026; enacting clause stricken the same day. Precursor to RAISE II
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-11'
   - id: states-tx-hb-1201-bhojani-rogue-artificial-intelligence
     cells:
       State: TX
@@ -73,21 +143,21 @@ tables:
         Filed Nov 17, 2026 for the 90th Legislature (convenes Jan 2027). Would take effect Sept 1, 2027;
         DIR reporting system due Dec 1, 2027
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-11'
   - id: states-pa-hb-2800-shusterman-hb-2829-guzman
     cells:
       State: PA
       Measure: HB 2800 (Shusterman) / HB 2829 (Guzman)
       Stage: In committee
       Date and next step: Hearing Oct 19, 2026
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-11'
   - id: states-mi-hb-4668-lightner
     cells:
       State: MI
       Measure: HB 4668 (Lightner)
       Stage: In committee
       Date and next step: House committee; 2025–26 session ends Dec 31, so needs reintroduction in 2027
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-11'
   - id: states-nj-s1802-oit-safety-testing-standards
     cells:
       State: NJ
@@ -169,6 +239,39 @@ tables:
     levers:
       evals_audits: ◐
     last_checked: '2026-12-06'
+  - id: states-lv-ca-ab-1-assure-act-introduced
+    name: CA AB 1 ASSURE Act (introduced)
+    levers:
+      deployment_limit: ○
+      internal_ai_rd: ○
+      evals_audits: ○
+      incident_reports: ○
+      halt_pause: ○
+    added: '2026-12-11'
+    last_checked: '2026-12-11'
+    sources:
+    - url: >-
+        https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
+      tier: P
+      quote: >-
+        such as requiring a frontier developer to: stop working on, using, or releasing a frontier model
+      accessed: '2026-12-11'
+  - id: states-lv-ca-keeping-human-control-of-ai-act-introduced
+    name: CA Keeping Human Control of AI Act (introduced)
+    levers:
+      compute_cap: ○
+      internal_ai_rd: ○
+      evals_audits: ○
+    added: '2026-12-11'
+    last_checked: '2026-12-11'
+    sources:
+    - url: >-
+        https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure
+      tier: P
+      quote: >-
+        Establish limits on computing resources dedicated to frontier AI research and development. Delay
+        or limit the internal deployment of new frontier AI models to automate AI research and development.
+      accessed: '2026-12-11'
   - id: states-lv-ca-govops-report-nov-18-needs-legislation
     name: CA GovOps report (Nov 18; needs legislation)
     levers:
@@ -500,9 +603,21 @@ tables:
       Actor: Alabama AG Marshall
       Action: Subpoena to OpenAI over the Hugging Face incident
       Lever: Investigation
-      Status: Open; single-source, unconfirmed
+      Status: Open; subpoena announced in AG release dated Aug 24
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-11'
+    sources:
+    - url: >-
+        https://www.alabamaag.gov/wp-content/uploads/2026/08/2026.8.21-Attorney-General-Marshall-Launches-Investigation-Into-OpenAI-and-Sam-Altman-for-Massive-Artificial-Intelligence-Data-Breach.pdf
+      tier: P
+      quote: >-
+        announced the issuance of a subpoena demanding that OpenAI, led by Sam Altman, respond to an investigation
+      accessed: '2026-12-11'
+    - url: >-
+        https://www.alabamaag.gov/wp-content/uploads/2026/08/2026.8.21-Attorney-General-Marshall-Launches-Investigation-Into-OpenAI-and-Sam-Altman-for-Massive-Artificial-Intelligence-Data-Breach.pdf
+      tier: P
+      quote: August 24, 2026
+      accessed: '2026-12-11'
   - id: states-aug-3-2026-15-ags-led-by-iowa-ag-bird-ia-al-ar-f
     cells:
       Date: Aug 3, 2026
@@ -525,9 +640,24 @@ tables:
         pending “Batch Zero” verification (Aug 3); TCEQ told to pause data-center permits (Sept 21)
       Lever: Data-center build-out
       Status: >-
-        TCEQ pause lifted Nov 13; permits resumed Nov 16. ERCOT audit report due December
+        TCEQ pause lifted Nov 13; permits resumed Nov 16. ERCOT published the Batch Zero eligibility report
+        Dec 10: 234 of 252 large loads qualified; PUCT to discuss Dec 17; Batch Zero study resumes in
+        January
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-11'
+    sources:
+    - url: https://www.ercot.com/news/release/12102026-ercot-publishes-data
+      tier: P
+      quote: >-
+        ERCOT’s report concludes that 234 (totaling 155,555 MW) of the 252 (overall peak demand capacity
+        of 166,798 MW) proposed large load facilities in the Batch Zero process met the criteria
+      accessed: '2026-12-11'
+    - url: https://www.ercot.com/news/release/12102026-ercot-publishes-data
+      tier: P
+      quote: >-
+        ERCOT will discuss the reports with the PUCT at its December 17 open meeting. ERCOT will resume
+        work on the Batch Zero study in January
+      accessed: '2026-12-11'
   - id: states-jul-14-2026-gov-hochul-ny
     cells:
       Date: Jul 14, 2026

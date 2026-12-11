@@ -1,0 +1,25 @@
+url: >-
+  https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act
+quotes:
+  ? >-
+    December 7, 2026 Today, Assemblymember Rebecca Bauer-Kahan introduced the ASSURE Act (AB 1 ), co-sponsored
+    by Secure AI Project and Encode AI.
+  : >-
+    form (drop) assure act ai safety standards, uniform review, and enforcement act the ai safety standards,
+    uniform review, and enforcement (assure) act december 7, 2026 today, assemblymember rebecca bauer-kahan
+    introduced the assure act (ab 1 ), co-sponsored by secure ai project and encode ai. ab 1 strengthens
+    sb 53, the transparency in frontier artificial intelligence act. enacted in 2025, sb 53 primarily
+    required frontier ai developers to
+  "The developer cannot internally use or release the model until the evaluator's report is filed with OES": >-
+    sks, and the effectiveness of mitigations before it is internally used and released in a way that
+    could affect others, and again after major changes. the developer cannot internally use or release
+    the model until the evaluator's report is filed with oes (due within 15 days of finishing the evaluation).
+    the evaluator's findings cannot block release on their own. models that are already in use or relea
+  "such as requiring a frontier developer to: stop working on, using, or releasing a frontier model": >-
+    d or severity of a critical safety incident, it can issue an emergency order. the order can require
+    any person to take any reasonably necessary step, such as requiring a frontier developer to: stop
+    working on, using, or releasing a frontier model; contain or disclose information about the incident;
+    or give an embedded evaluator chosen by oes access to its models and systems. flexible updates t
+fetched: '2026-12-11'
+fetched_by: script
+page_sha256: 74c53b3f60969d0fe5593153489b746a4c2db1a2e34fdc152d675f7168a049d8
