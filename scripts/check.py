@@ -110,6 +110,28 @@ def schema(d):
                 err(f"scores.yaml {rid}: {c} needs score 0, 1, 2 or '?'")
             elif x["score"] != "?" and not (x.get("quote") and x.get("url")):
                 err(f"scores.yaml {rid}: {c} scored {x['score']} needs a quote and url")
+    dkeys = {x.get("key") for x in d["designs"]}
+    bstat = {"statute", "notice", "power_only", "disclosure_only", "none"}
+    for x in d["designs"]:
+        for b in x.get("bills") or []:
+            if b.get("status") not in bstat:
+                err(f"designs.yaml {x.get('key')}: bill status must be one of {sorted(bstat)}")
+    stances = {"proposes", "models", "power_only", "disclosure_only", "against"}
+    etypes = {"lab", "congress", "state_bill", "gov_report", "research", "writer", "advocacy"}
+    for i, x in enumerate(d["endorsements"]):
+        tag = f"endorsements.yaml #{i + 1} ({x.get('who')})"
+        if x.get("design") not in dkeys:
+            err(f"{tag}: unknown design {x.get('design')}")
+        if x.get("stance") not in stances:
+            err(f"{tag}: stance must be one of {sorted(stances)}")
+        if x.get("type") not in etypes:
+            err(f"{tag}: type must be one of {sorted(etypes)}")
+        if not str(x.get("url", "")).startswith("http"):
+            err(f"{tag}: needs a source url")
+        if not when.match(str(x.get("date", ""))):
+            err(f"{tag}: date must be YYYY-MM-DD or YYYY-MM")
+        if x.get("row") and x["row"] not in table_ids:
+            err(f"{tag}: row {x['row']} is not a table row id")
     for aid, a in d["analyses"].items():
         if aid not in table_ids:
             err(f"data/analyses/{aid}.md: file name must be a table row id")

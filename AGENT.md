@@ -110,6 +110,27 @@ Setup: `pip install -q pyyaml requests` (and `poppler-utils` if you need PDFs).
   - **R1–R3 (readiness):** binding status, political vehicle, time to start.
   - Use the 0/1/2 anchors in `RUBRIC.md`.
 
+- **Designs and endorsements** (`data/designs.yaml`, `data/endorsements.yaml`, the "Pacing designs" page): the 7 designs are
+  1. compute cap
+  2. compute allocation floor / R&D share cap
+  3. internal deployment gap
+  4. loss floor
+  5. capabilities ceiling
+  6. growth-rate bound
+  7. human-oversight floor
+
+  When a new proposal, bill, lab policy or statement clearly backs (or argues against) one of them, add an endorsement with:
+  - `who` (reuse the exact name if the endorser is already listed)
+  - `type` (lab | congress | state_bill | gov_report | research | writer | advocacy)
+  - `design`
+  - `stance` (proposes | models | power_only | disclosure_only | against)
+  - one factual line of `specifics`
+  - `date`
+  - the source `url`
+  - and `row` if it is in the tracker
+
+  Change a design's `bills` entries only when bill text changes, quoting the text.
+
 ## Never
 
 - Edit `content/` (the maintainer's own writing: lede, introduction, verdict, lever definitions, picks), the scripts, the workflows or this file.

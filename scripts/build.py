@@ -307,6 +307,9 @@ def site_payload(d, fns, new, total_new):
         "scores": scores_payload(d),
         "stats": stats(d),
         "analysed": sorted(d["analyses"]),
+        "designs": d["designs"],
+        "endorsements": d["endorsements"],
+        "bill_coverage": d["bill_coverage"],
     }
 
 
@@ -363,7 +366,8 @@ def write_pages(payload):
              ("sources.html", "sources", "Sources · Who Is Pacing What?"),
              ("changes.html", "changes", "What changed · Who Is Pacing What?"),
              ("about.html", "about", "Why this tracker · Who Is Pacing What?")]
-    pages += [("top-proposals.html", "top", "Top proposals · Who Is Pacing What?")]
+    pages += [("top-proposals.html", "top", "Top proposals · Who Is Pacing What?"),
+              ("designs.html", "designs", "Pacing designs: who endorses what · Who Is Pacing What?")]
     pages += [(s["page"], "section:" + s["page"], f"{s['order']}. {s['title']} · Who Is Pacing What?")
               for s in payload["sections"]]
     titles = {r["id"]: r["title"] for s in payload["sections"] for t in s["tables"] if t.get("kind") != "levers"
