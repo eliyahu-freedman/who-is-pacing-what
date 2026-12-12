@@ -1,7 +1,7 @@
 {
- "as_of": "Dec 11, 2026",
+ "as_of": "Dec 12, 2026",
  "lede": "New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what.\n",
- "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 11, 2026) and the pacing levers each group holds:\n",
+ "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 12, 2026) and the pacing levers each group holds:\n",
  "summary": {
   "legend": "● in force or used · ◐ voluntary or partial · ○ proposed only · blank = nothing in the tracker",
   "columns": [
@@ -593,7 +593,7 @@
         "Stage": "In committee",
         "Date and next step": "Senate Commerce"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-12",
        "fn": [
         {
          "url": "https://fastdemocracy.com/bill/nj/2026-2027/bills/NJB00065847/",
@@ -618,7 +618,7 @@
         "Stage": "In conference",
         "Date and next step": "Senate passed Jul 24, 2026; House non-concurred Jul 30; conference appointed. No conference report found; may run to early January"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-12",
        "fn": [
         {
          "url": "https://www.insurancejournal.com/news/east/2026/08/20/882315.htm",
@@ -658,7 +658,7 @@
         "Stage": "In drafting",
         "Date and next step": "Announced Oct 1, 2026, for Jan 2027 session. A 3-page overview is public (30-day notice before frontier training runs; state-approved auditors; 24/72-hr incident reports; proven shutdown before autonomous re-run); no bill text or number"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-12",
        "fn": [
         {
          "url": "https://www.route-fifty.com/artificial-intelligence/2026/10/new-mexico-attorney-general-and-state-lawmaker-announce-push-rein-rogue-ai-models/416386/",
@@ -689,7 +689,7 @@
         "Date and next step": "Dec 1, 2026: Fiefia (moving to the state Senate) said he will reintroduce it “in the coming session”; no 2027 number or text"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-12",
        "fn": [
         {
          "url": "https://broadbandbreakfast.com/white-house-called-his-ai-bill-unfixable-utahs-doug-fiefia-is-headed-to-the-state-senate-anyway/",
@@ -725,7 +725,7 @@
         "evals_audits": "○",
         "halt_pause": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-12"
       },
       {
        "id": "states-lv-ny-raise-amendment-enacted",
@@ -733,7 +733,7 @@
        "levers": {
         "deployment_limit": "✕"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-12"
       },
       {
        "id": "states-lv-ny-raise-portal-and-nycairr-incident-reports-fro",
@@ -742,7 +742,7 @@
         "evals_audits": "◐",
         "incident_reports": "●"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-12"
       },
       {
        "id": "states-lv-ny-s10701-terminator-act-stricken",
@@ -753,7 +753,7 @@
         "incident_reports": "○",
         "halt_pause": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-12"
       },
       {
        "id": "states-lv-il-sb-315-enacted-effective-2027",
@@ -2232,20 +2232,67 @@
       },
       {
        "id": "labs-microsoft-humanist-ai-code-sept-14-human-control",
-       "headline": "Microsoft's “Humanist AI” code makes human control a red line",
-       "summary": "The Sept 14 code covers only Microsoft's own MAI models; Microsoft signed the Paris Call and published a training score under OpenAI's perplexity initiative.",
-       "actions": [],
+       "headline": "Microsoft asks Congress for government power to halt and delay AI releases",
+       "summary": "On Dec 8 Microsoft's president asked Congress for government testing of the most advanced models before release and legal power to halt or delay a release.",
+       "actions": [
+        "deployment_limit",
+        "evals_audits",
+        "internal_ai_rd"
+       ],
        "status": "Voluntary commitment",
-       "date_iso": "2026-09-14",
+       "date_iso": "2026-12-08",
        "cells": {
         "Lab": "Microsoft",
         "Framework and pause commitment": "“Humanist AI” code (Sept 14): human control as a red line. Covers MAI models only; Azure Foundry is not bound (see §3).",
         "Embedded or third-party evaluators": "None recorded.",
         "Pauses and withheld releases (2026)": "None recorded.",
-        "Stance on coordinated pacing": "Signed the Paris Call (Nov 9). Suleyman (X, ~Nov 22–23) backed OpenAI's perplexity initiative and published MAI-2 Base log-perplexity 0.819 on OpenAI's evaluation set; will share pretraining progress on it."
+        "Stance on coordinated pacing": "Signed the Paris Call (Nov 9). Suleyman (X, ~Nov 22–23) backed OpenAI's perplexity initiative and published MAI-2 Base log-perplexity 0.819 on OpenAI's evaluation set; will share pretraining progress on it. Brad Smith, “AI safety can't wait” (Dec 8): asks Congress for AI safety legislation in the first half of 2027, with “government evaluations as well as self-regulatory controls prior to release” and “explicit legal authority for the government to halt and delay the release of a model”; autonomous recursive self-improvement with unlimited compute “needs to be put off limits”; cloud providers should know their customers. Asks, without answering, whether there should be “private sector limits on the amount of compute used.”"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-12",
+       "sources": [
+        {
+         "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+         "tier": "P",
+         "quote": "there should be government evaluations as well as self-regulatory controls prior to release",
+         "accessed": "2026-12-12"
+        },
+        {
+         "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+         "tier": "P",
+         "quote": "explicit legal authority for the government to halt and delay the release of a model",
+         "accessed": "2026-12-12"
+        },
+        {
+         "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+         "tier": "P",
+         "quote": "needs to be put off limits",
+         "accessed": "2026-12-12"
+        },
+        {
+         "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+         "tier": "P",
+         "quote": "requiring that cloud service providers know the customers who are accessing AI models",
+         "accessed": "2026-12-12"
+        },
+        {
+         "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+         "tier": "P",
+         "quote": "should there be private sector limits on the amount of compute used",
+         "accessed": "2026-12-12"
+        },
+        {
+         "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+         "tier": "P",
+         "quote": "pass comprehensive and ambitious AI safety legislation on a bipartisan basis",
+         "accessed": "2026-12-12"
+        }
+       ],
        "fn": [
+        {
+         "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+         "tier": "P",
+         "label": "blogs.microsoft.com"
+        },
         {
          "url": "https://microsoft.ai/news/mai-code-of-conduct/",
          "tier": "P",
@@ -2471,9 +2518,25 @@
        "name": "Microsoft",
        "levers": {
         "compute_cap": "○",
+        "deployment_limit": "○",
+        "internal_ai_rd": "○",
         "evals_audits": "◐"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-12",
+       "sources": [
+        {
+         "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+         "tier": "P",
+         "quote": "explicit legal authority for the government to halt and delay the release of a model",
+         "accessed": "2026-12-12"
+        },
+        {
+         "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+         "tier": "P",
+         "quote": "needs to be put off limits",
+         "accessed": "2026-12-12"
+        }
+       ]
       },
       {
        "id": "labs-lv-deepseek",
@@ -12068,6 +12131,12 @@
  ],
  "new": [
   {
+   "row": "labs-microsoft-humanist-ai-code-sept-14-human-control",
+   "date": "2026-12-12",
+   "change": "On Dec 8 Microsoft asked Congress to pass AI safety legislation in the first half of 2027, including government testing of the most advanced models and legal power to halt or delay their release.",
+   "status": "updated"
+  },
+  {
    "row": "congress-hr11157-rsi-safety-act",
    "date": "2026-12-11",
    "change": "The RSI Safety Act, H.R.11157, introduced Nov 24, would require large AI companies to report every quarter on how much of their AI research is done by AI.",
@@ -12108,15 +12177,9 @@
    "date": "2026-12-11",
    "change": "California AB 1, the ASSURE Act, was introduced on Dec 7.",
    "status": "new"
-  },
-  {
-   "row": "states-ca-keeping-human-control-of-ai-act-becker",
-   "date": "2026-12-11",
-   "change": "California SB 27, the Keeping Human Control of AI Act, was introduced on Dec 7.",
-   "status": "new"
   }
  ],
- "new_total": 63,
+ "new_total": 64,
  "picks": [],
  "sources": [
   {
@@ -12785,6 +12848,16 @@
      "source": "[P] [Microsoft AI](https://microsoft.ai/news/mai-code-of-conduct/)",
      "check": "Matches",
      "notes": "Sep 14, 2026 draft 'Humanist AI Code of Conduct', now in public consultation: models 'never resist human interruption, correction, or shutdown'. 'Red line' is Suleyman's framing in press coverage, not the page's own wording.",
+     "for": [
+      "labs-microsoft-humanist-ai-code-sept-14-human-control"
+     ]
+    },
+    {
+     "id": "src-labs-microsoft-ai-safety-can-t-wait-2026-12-08",
+     "measure": "Microsoft: Brad Smith, “AI safety can't wait” (2026-12-08)",
+     "source": "[P] [Microsoft On the Issues](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/)",
+     "check": "Updated Dec 12",
+     "notes": "Five steps for Congress (first half of 2027): legal limits on the most dangerous AI capabilities (e.g. AI designed to break encryption; autonomous recursive self-improvement with unlimited compute); government evaluations before release with power to halt and delay; cloud know-your-customer; incident response; international collaboration. Raises private-sector compute limits as an open question; no number. “Independently enforceable safety brakes” for high-consequence systems.",
      "for": [
       "labs-microsoft-humanist-ai-code-sept-14-human-control"
      ]
@@ -15967,6 +16040,16 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-12",
+   "row": "labs-lv-microsoft",
+   "change": "Microsoft's Dec 8 proposals (government power to halt or delay releases; putting fully autonomous AI self-improvement off limits) are now marked as proposed controls for Microsoft."
+  },
+  {
+   "date": "2026-12-12",
+   "row": "labs-microsoft-humanist-ai-code-sept-14-human-control",
+   "change": "On Dec 8 Microsoft asked Congress to pass AI safety legislation in the first half of 2027, including government testing of the most advanced models and legal power to halt or delay their release."
+  },
   {
    "date": "2026-12-11",
    "row": "congress-hr11157-rsi-safety-act",
@@ -21063,6 +21146,17 @@
    "url": "https://microsoft.ai/news/mai-code-of-conduct/",
    "row": "labs-microsoft-humanist-ai-code-sept-14-human-control",
    "work": "“Humanist AI” code of conduct"
+  },
+  {
+   "who": "Microsoft",
+   "type": "lab",
+   "design": "oversight_floor",
+   "stance": "proposes",
+   "specifics": "Brad Smith asks that autonomous recursive self-improvement with unlimited compute, \"without meaningful human primacy or oversight\", be \"put off limits\"",
+   "date": "2026-12-08",
+   "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+   "row": "labs-microsoft-humanist-ai-code-sept-14-human-control",
+   "work": "“AI safety can't wait”"
   },
   {
    "who": "AI Futures Project",

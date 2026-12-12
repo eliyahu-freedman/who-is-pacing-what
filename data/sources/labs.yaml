@@ -185,6 +185,19 @@ rows:
     not the page's own wording.
   for:
   - labs-microsoft-humanist-ai-code-sept-14-human-control
+- id: src-labs-microsoft-ai-safety-can-t-wait-2026-12-08
+  measure: 'Microsoft: Brad Smith, “AI safety can''t wait” (2026-12-08)'
+  source: >-
+    [P] [Microsoft On the Issues](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/)
+  check: Updated Dec 12
+  notes: >-
+    Five steps for Congress (first half of 2027): legal limits on the most dangerous AI capabilities (e.g.
+    AI designed to break encryption; autonomous recursive self-improvement with unlimited compute); government
+    evaluations before release with power to halt and delay; cloud know-your-customer; incident response;
+    international collaboration. Raises private-sector compute limits as an open question; no number.
+    “Independently enforceable safety brakes” for high-consequence systems.
+  for:
+  - labs-microsoft-humanist-ai-code-sept-14-human-control
 - id: src-labs-openai-first-embedded-assessments-apollo-metr-tr
   measure: >-
     OpenAI: first embedded assessments: Apollo, METR, Transluce, Goodfire (2026-11-16)

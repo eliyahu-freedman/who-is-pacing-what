@@ -6,6 +6,7 @@ New pacing proposals are being published everyday. Here is a guide to keep track
 
 ## New
 
+- **Microsoft: “Humanist AI” code (Sept 14): human control as a red line. Covers MAI models only; Azure…** (Frontier AI companies). On Dec 8 Microsoft asked Congress to pass AI safety legislation in the first half of 2027, including government testing of the most advanced models and legal power to halt or delay their release.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/labs.html#labs-microsoft-humanist-ai-code-sept-14-human-control)
 - **RSI Safety Act of 2026, H.R.11157 (Gottheimer, Moran)** (Congress). The RSI Safety Act, H.R.11157, introduced Nov 24, would require large AI companies to report every quarter on how much of their AI research is done by AI.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-hr11157-rsi-safety-act)
 - **American AI Security Act, H.R.10981 (Gottheimer, Lawler)** (Congress). The American AI Security Act, H.R.10981, introduced Nov 10, would bar release of covered AI models until the National Security Agency has tested them.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-hr10981-american-ai-security-act)
 - **AI Threat Output and Monitoring Incident Containment Act, H.R.9965 (Maloy, Jacobs)** (Congress). H.R.9965, introduced Jul 27, would require the largest AI companies to take part in Energy Department testing for nuclear and loss-of-control risks.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-hr9965-ai-threat-output-monitoring-incident-containment-act)
@@ -13,8 +14,7 @@ New pacing proposals are being published everyday. Here is a guide to keep track
 - **AI Security and Innovation Act, H.R.9363 (Obernolte, Foushee, Babin, Mann, Franklin)** (Congress). The AI Security and Innovation Act, H.R.9363, introduced Jun 18, would set up a federal AI testing center that works through voluntary agreements.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-hr9363-ai-security-and-innovation-act)
 - **Future of Artificial Intelligence Innovation Act of 2026, S.3952 (Young, Cantwell, Blackburn, Hickenlooper)** (Congress). The Future of Artificial Intelligence Innovation Act, S.3952, introduced Feb 26, would write the federal AI testing center into law with voluntary standards.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-s3952-future-of-ai-innovation-act)
 - **CA: AB 1, ASSURE Act (Bauer-Kahan)** (US states). California AB 1, the ASSURE Act, was introduced on Dec 7.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-ca-ab-1-assure-act-bauer-kahan)
-- **CA: SB 27, Keeping Human Control of AI Act (Becker; co-sponsored by AG Bonta)** (US states). California SB 27, the Keeping Human Control of AI Act, was introduced on Dec 7.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-ca-keeping-human-control-of-ai-act-becker)
-- …and 55 more: [what changed](https://eliyahu-freedman.github.io/who-is-pacing-what/changes.html)
+- …and 56 more: [what changed](https://eliyahu-freedman.github.io/who-is-pacing-what/changes.html)
 
 ## Who holds which pacing levers
 
@@ -47,7 +47,7 @@ New pacing proposals are being published everyday. Here is a guide to keep track
 
 ## How this is kept up to date
 
-Last checked: **Dec 11, 2026** · 304 rows.
+Last checked: **Dec 12, 2026** · 304 rows.
 
 An AI agent (Claude) checks for new pacing measures every day and opens a pull request. A change is merged automatically only if every new or changed row cites a primary source (or two independent secondary ones) and each cited quote is found on the source page by `scripts/check.py`. Deletions and leads it cannot confirm wait for a human. The lede, introduction and picks are written by hand and never edited by the agent.
 
