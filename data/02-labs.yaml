@@ -174,13 +174,16 @@ tables:
       Stance on coordinated pacing: Musk responded to Amodei (Sept 12–13). Signed the WH accord.
     last_checked: '2026-12-06'
   - id: labs-microsoft-humanist-ai-code-sept-14-human-control
-    headline: Microsoft's “Humanist AI” code makes human control a red line
+    headline: Microsoft asks Congress for government power to halt and delay AI releases
     summary: >-
-      The Sept 14 code covers only Microsoft's own MAI models; Microsoft signed the Paris Call and published
-      a training score under OpenAI's perplexity initiative.
-    actions: []
+      On Dec 8 Microsoft's president asked Congress for government testing of the most advanced models
+      before release and legal power to halt or delay a release.
+    actions:
+    - deployment_limit
+    - evals_audits
+    - internal_ai_rd
     status: Voluntary commitment
-    date_iso: '2026-09-14'
+    date_iso: '2026-12-08'
     cells:
       Lab: Microsoft
       Framework and pause commitment: >-
@@ -191,8 +194,41 @@ tables:
       Stance on coordinated pacing: >-
         Signed the Paris Call (Nov 9). Suleyman (X, ~Nov 22–23) backed OpenAI's perplexity initiative
         and published MAI-2 Base log-perplexity 0.819 on OpenAI's evaluation set; will share pretraining
-        progress on it.
-    last_checked: '2026-12-06'
+        progress on it. Brad Smith, “AI safety can't wait” (Dec 8): asks Congress for AI safety legislation
+        in the first half of 2027, with “government evaluations as well as self-regulatory controls prior
+        to release” and “explicit legal authority for the government to halt and delay the release of
+        a model”; autonomous recursive self-improvement with unlimited compute “needs to be put off limits”;
+        cloud providers should know their customers. Asks, without answering, whether there should be
+        “private sector limits on the amount of compute used.”
+    last_checked: '2026-12-12'
+    sources:
+    - url: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+      tier: P
+      quote: >-
+        there should be government evaluations as well as self-regulatory controls prior to release
+      accessed: '2026-12-12'
+    - url: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+      tier: P
+      quote: >-
+        explicit legal authority for the government to halt and delay the release of a model
+      accessed: '2026-12-12'
+    - url: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+      tier: P
+      quote: needs to be put off limits
+      accessed: '2026-12-12'
+    - url: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+      tier: P
+      quote: >-
+        requiring that cloud service providers know the customers who are accessing AI models
+      accessed: '2026-12-12'
+    - url: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+      tier: P
+      quote: should there be private sector limits on the amount of compute used
+      accessed: '2026-12-12'
+    - url: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+      tier: P
+      quote: pass comprehensive and ambitious AI safety legislation on a bipartisan basis
+      accessed: '2026-12-12'
   - id: labs-mistral-no-frontier-safety-framework-found-signe
     headline: Mistral signs the Paris Call but has no frontier safety framework
     summary: >-
@@ -334,8 +370,20 @@ tables:
     name: Microsoft
     levers:
       compute_cap: ○
+      deployment_limit: ○
+      internal_ai_rd: ○
       evals_audits: ◐
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-12'
+    sources:
+    - url: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+      tier: P
+      quote: >-
+        explicit legal authority for the government to halt and delay the release of a model
+      accessed: '2026-12-12'
+    - url: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+      tier: P
+      quote: needs to be put off limits
+      accessed: '2026-12-12'
   - id: labs-lv-deepseek
     name: DeepSeek
     levers:

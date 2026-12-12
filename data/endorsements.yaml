@@ -315,6 +315,17 @@
   url: https://microsoft.ai/news/mai-code-of-conduct/
   row: labs-microsoft-humanist-ai-code-sept-14-human-control
   work: “Humanist AI” code of conduct
+- who: Microsoft
+  type: lab
+  design: oversight_floor
+  stance: proposes
+  specifics: >-
+    Brad Smith asks that autonomous recursive self-improvement with unlimited compute, "without meaningful
+    human primacy or oversight", be "put off limits"
+  date: '2026-12-08'
+  url: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+  row: labs-microsoft-humanist-ai-code-sept-14-human-control
+  work: “AI safety can't wait”
 - who: AI Futures Project
   type: research
   design: capability_ceiling

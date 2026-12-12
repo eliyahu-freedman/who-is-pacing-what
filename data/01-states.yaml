@@ -286,7 +286,7 @@ tables:
       Measure: S1802, OIT safety-testing standards
       Stage: In committee
       Date and next step: Senate Commerce
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-12'
   - id: states-ma-mass-wins-act-ai-provisions-s-3228-senate-rep
     headline: Massachusetts “Mass Wins Act” AI provisions go to a conference committee
     summary: >-
@@ -302,7 +302,7 @@ tables:
       Date and next step: >-
         Senate passed Jul 24, 2026; House non-concurred Jul 30; conference appointed. No conference report
         found; may run to early January
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-12'
   - id: states-nm-frontier-ai-safety-and-accountability-act-ag
     headline: >-
       New Mexico's Attorney General announces Frontier AI Safety and Accountability Act
@@ -324,7 +324,7 @@ tables:
         Announced Oct 1, 2026, for Jan 2027 session. A 3-page overview is public (30-day notice before
         frontier training runs; state-approved auditors; 24/72-hr incident reports; proven shutdown before
         autonomous re-run); no bill text or number
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-12'
   - id: states-ut-fiefia-frontier-transparency-bill-successor-t
     headline: Utah's Fiefia plans to reintroduce a frontier AI transparency bill
     summary: >-
@@ -341,7 +341,7 @@ tables:
         Dec 1, 2026: Fiefia (moving to the state Senate) said he will reintroduce it “in the coming session”;
         no 2027 number or text
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-12'
 - id: states-t2
   title: Control surfaces
   kind: levers
@@ -356,18 +356,18 @@ tables:
       internal_ai_rd: ○
       evals_audits: ○
       halt_pause: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-12'
   - id: states-lv-ny-raise-amendment-enacted
     name: NY RAISE amendment (enacted)
     levers:
       deployment_limit: ✕
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-12'
   - id: states-lv-ny-raise-portal-and-nycairr-incident-reports-fro
     name: NY RAISE Portal and NYCAIRR (incident reports from Jan 1, 2027)
     levers:
       evals_audits: ◐
       incident_reports: ●
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-12'
   - id: states-lv-ny-s10701-terminator-act-stricken
     name: NY S10701 TERMINATOR Act (stricken)
     levers:
@@ -375,7 +375,7 @@ tables:
       evals_audits: ○
       incident_reports: ○
       halt_pause: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-12'
   - id: states-lv-il-sb-315-enacted-effective-2027
     name: IL SB 315 (enacted; effective 2027)
     levers:

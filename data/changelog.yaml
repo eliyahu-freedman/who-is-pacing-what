@@ -1,6 +1,16 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
+- date: '2026-12-12'
+  row: labs-lv-microsoft
+  change: >-
+    Microsoft's Dec 8 proposals (government power to halt or delay releases; putting fully autonomous
+    AI self-improvement off limits) are now marked as proposed controls for Microsoft.
+- date: '2026-12-12'
+  row: labs-microsoft-humanist-ai-code-sept-14-human-control
+  change: >-
+    On Dec 8 Microsoft asked Congress to pass AI safety legislation in the first half of 2027, including
+    government testing of the most advanced models and legal power to halt or delay their release.
 - date: '2026-12-11'
   row: congress-hr11157-rsi-safety-act
   change: >-
