@@ -433,7 +433,8 @@ def write_feed(payload):
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
            "<title>Who Is Pacing What? Latest</title>"
            f"<link>{SITE}</link><description>Verified updates on efforts to slow down or limit frontier AI.</description>"
-           f"<lastBuildDate>{format_datetime(dt.datetime.now(dt.timezone.utc))}</lastBuildDate>"
+           # deterministic: the newest item's date, so rebuilding gives identical output
+           f"<lastBuildDate>{format_datetime(dt.datetime.fromisoformat((payload['ticker']['news'][0]['date'] if payload['ticker']['news'] else '2026-12-06') + 'T12:00:00+00:00'))}</lastBuildDate>"
            + "".join(items) + "</channel></rss>\n")
     (ROOT / "docs" / "feed.xml").write_text(xml)
 
