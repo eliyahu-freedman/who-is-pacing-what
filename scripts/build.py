@@ -336,6 +336,7 @@ def site_payload(d, fns, new, total_new):
         "builder": d["builder"],
         "scope": (ROOT / "content" / "scope.md").read_text() if (ROOT / "content" / "scope.md").exists() else "",
         "estimates": d["estimates"],
+        "ticker": ticker(d),
     }
 
 
@@ -387,6 +388,56 @@ def stats(d):
             "rows": sum(1 for _ in all_table_rows(d))}
 
 
+def ticker(d, limit=40):
+    """Latest verified news for the ticker, the Latest page and the RSS feed (newest first),
+    plus dated figures from other trackers (data/context.yaml)."""
+    rows = {r["id"]: (s, t, r) for s, t, r in all_table_rows(d)}
+    items, seen = [], set()
+    for e in d["changelog"]:
+        if e.get("kind") == "correction" or e.get("row") not in rows:
+            continue
+        s, t, r = rows[e["row"]]
+        key = (e["row"], str(e["date"]))
+        if key in seen:
+            continue
+        seen.add(key)
+        items.append({"date": str(e["date"]), "text": e["change"], "row": e["row"], "page": page_of(s),
+                      "headline": r.get("headline") or row_title(t, r), "section": s["title"], "type": "tracker"})
+    for ev in d["events"]:
+        if ev.get("row") in rows and len(str(ev.get("start", ""))) == 10:
+            s, t, r = rows[ev["row"]]
+            items.append({"date": str(ev["start"]), "text": f"{ev.get('plain_actor', ev['actor'])}: {ev.get('plain_summary', ev['summary'])}",
+                          "row": ev["row"], "page": page_of(s), "headline": ev.get("plain_actor", ev["actor"]),
+                          "section": s["title"], "type": "event"})
+    # one item per row per date; newest first
+    uniq = {}
+    for it in sorted(items, key=lambda x: (x["date"], x["type"] == "tracker"), reverse=True):
+        uniq.setdefault((it["row"], it["date"]), it)
+    news = sorted(uniq.values(), key=lambda x: x["date"], reverse=True)[:limit]
+    ctx = [c for c in d.get("context", []) if c.get("label") and str(c.get("url", "")).startswith("http")]
+    return {"news": news, "context": ctx}
+
+
+def write_feed(payload):
+    """RSS 2.0 feed of the latest tracker news."""
+    from email.utils import format_datetime
+    items = []
+    for it in payload["ticker"]["news"]:
+        when = dt.datetime.fromisoformat(it["date"] + "T12:00:00+00:00")
+        link = f"{SITE}{it['page']}#{it['row']}"
+        items.append(
+            "<item><title>{t}</title><link>{l}</link><guid isPermaLink=\"false\">{g}</guid>"
+            "<pubDate>{p}</pubDate><description>{d}</description><category>{c}</category></item>".format(
+                t=html.escape(it["headline"]), l=html.escape(link), g=html.escape(it["row"] + "@" + it["date"]),
+                p=format_datetime(when), d=html.escape(it["text"]), c=html.escape(it["section"])))
+    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
+           "<title>Who Is Pacing What? Latest</title>"
+           f"<link>{SITE}</link><description>Verified updates on efforts to slow down or limit frontier AI.</description>"
+           f"<lastBuildDate>{format_datetime(dt.datetime.now(dt.timezone.utc))}</lastBuildDate>"
+           + "".join(items) + "</channel></rss>\n")
+    (ROOT / "docs" / "feed.xml").write_text(xml)
+
+
 def write_pages(payload):
     docs = ROOT / "docs"
     docs.mkdir(exist_ok=True)
@@ -402,7 +453,8 @@ def write_pages(payload):
               ("designs.html", "designs", "Who supports what · Who Is Pacing What?"),
               ("happened.html", "happened", "What has happened · Who Is Pacing What?"),
               ("tracker.html", "tracker", "The full tracker · Who Is Pacing What?"),
-              ("builder.html", "builder", "Design a pacing proposal · Who Is Pacing What?")]
+              ("builder.html", "builder", "Design a pacing proposal · Who Is Pacing What?"),
+              ("latest.html", "latest", "Latest · Who Is Pacing What?")]
     pages += [(s["page"], "section:" + s["page"], f"{s['order']}. {s['title']} · Who Is Pacing What?")
               for s in payload["sections"]]
     titles = {r["id"]: r["title"] for s in payload["sections"] for t in s["tables"] if t.get("kind") != "levers"
@@ -435,7 +487,9 @@ def main():
         (tdir / s["file"].replace(".yaml", ".md")).write_text(section_md(s, fns))
     (tdir / "sources.md").write_text(sources_md(d))
     (ROOT / "README.md").write_text(readme(d, fns, new, total_new))
-    n = write_pages(site_payload(d, fns, new, total_new))
+    payload = site_payload(d, fns, new, total_new)
+    n = write_pages(payload)
+    write_feed(payload)
     (ROOT / "docs" / "analyses.json").write_text(json.dumps(d["analyses"], ensure_ascii=False, indent=1))
     print(f"built README.md, {len(d['sections']) + 1} tables, {n} pages")
 

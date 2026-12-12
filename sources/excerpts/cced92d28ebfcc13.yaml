@@ -1,0 +1,28 @@
+url: https://trackingthefrontier.com/data.js
+quotes:
+  'updated: "2026-10-26"': >-
+    marked (plain) or (expert) below only show in that mode. * [bracketed text] marks a result to fill
+    in from the real source. */ window.ttf = { meta: { updated: "2026-10-26", announcement: { text: "just
+    launched - trackingthefrontier.com", href: "blog/introducing-tracking-the-frontier.html" }, }, //
+    blog posts (newest fir
+  '"date": "2026-09-30", "lab": "Google DeepMind", "model": "Gemini 4 Argon"': >-
+    openai", "model": "gpt-6 sol", "cite": ["epoch_models"]}, {"date": "2026-09-29", "lab": "openai",
+    "model": "gpt-6.1 sol", "cite": ["epoch_models"]}, {"date": "2026-09-30", "lab": "google deepmind",
+    "model": "gemini 4 argon", "cite": [{"publisher": "google", "title": "gemini 4 argon: our next era
+    of frontier intelligence", "url": "https://blog.google/innovation-and-ai/mod
+  'label: "Documented AI incidents",': >-
+    ge. excludes other operators (e.g. in china) that publish fewer figures.", cite: ["waymo_sust", "waymo_feb26",
+    "waymo_impact"], }, { id: "incidents", label: "documented ai incidents", value: "362", unit: "in 2025",
+    delta: "+55% y/y", good: "down", quality: "measured", spark: [233, 362], plain: "real-world harms
+    or near-misses invol
+  'value: "362", unit: "in 2025",': ' in china) that publish fewer figures.", cite: ["waymo_sust", "waymo_feb26",
+    "waymo_impact"], }, { id: "incidents", label: "documented ai incidents", value: "362", unit: "in 2025",
+    delta: "+55% y/y", good: "down", quality: "measured", spark: [233, 362], plain: "real-world harms
+    or near-misses involving ai that were publicly docu'
+  'delta: "+55% y/y"': "igures.\", cite: [\"waymo_sust\", \"waymo_feb26\", \"waymo_impact\"], }, { id:\
+    \ \"incidents\", label: \"documented ai incidents\", value: \"362\", unit: \"in 2025\", delta: \"\
+    +55% y/y\", good: \"down\", quality: \"measured\", spark: [233, 362], plain: \"real-world harms or\
+    \ near-misses involving ai that were publicly documented in 2025.\", "
+fetched: '2026-12-12'
+fetched_by: script
+page_sha256: 17f44f50cc7e21fc01950495000497274e7b39709c43cd38af9366f7b3939875

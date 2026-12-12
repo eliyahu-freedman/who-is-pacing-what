@@ -1,0 +1,172 @@
+# Dated figures from other trackers, shown in the news ticker and on the Latest page. Every figure quotes its source.
+# as_of: YYYY-MM-DD, or YYYY-MM when the source gives only a month.
+- id: metr-fsp-companies
+  source: METR
+  url: https://metr.org/fsp
+  label: 'METR: 12 AI companies have published frontier safety policies'
+  value: 12
+  as_of: '2026-10-02'
+  quote: >-
+    Many AI developers publish safety frameworks intended to evaluate and manage severe AI risks.
+  kind: policy_count
+  note: >-
+    Count of company entries (logos: Amazon, Anthropic, Cohere, G42, Google DeepMind, Magic, Meta, Microsoft,
+    NAVER, Nvidia, OpenAI, xAI); the page states no total. as_of = most recent policy date listed.
+  accessed: '2026-12-12'
+- id: metr-fsp-latest-meta
+  source: METR
+  url: https://metr.org/fsp
+  label: >-
+    Latest safety-policy update: Meta's Superintelligence Scaling Framework v2.1 (Oct 2)
+  value: '2026-10-02'
+  as_of: '2026-10-02'
+  quote: Superintelligence Scaling Framework, v2.1 October 2, 2026
+  kind: policy_count
+  note: >-
+    Company attribution from the Meta logo beside this entry (logo alt text), not page prose.
+  accessed: '2026-12-12'
+- id: fli-winter26-top
+  source: FLI
+  url: https://futureoflife.org/ai-safety-index-winter-2026/
+  label: 'FLI Safety Index (Winter 2026): the top grade is a C, for Anthropic (2.20)'
+  value: C
+  as_of: 2026-12
+  quote: >-
+    Anthropic still has the highest overall grade but fell from C+ in the Summer 2026 edition to C.
+  kind: safety_score
+  note: >-
+    Page gives only 'December 2026'; day not shown (report PDF created 2026-12-03). Score 2.20.
+  accessed: '2026-12-12'
+- id: fli-winter26-scope
+  source: FLI
+  url: https://futureoflife.org/ai-safety-index-winter-2026/
+  label: 'FLI Safety Index (Winter 2026): 11 companies graded on 38 indicators'
+  value: 11 companies / 38 indicators
+  as_of: 2026-12
+  quote: >-
+    The Winter 2026 Index evaluates eleven leading AI companies on 38 indicators spanning six critical
+    domains.
+  kind: safety_score
+  note: Month-only date (December 2026).
+  accessed: '2026-12-12'
+- id: fli-winter26-xsafety
+  source: FLI
+  url: https://futureoflife.org/ai-safety-index-winter-2026/
+  label: 'FLI: no company scores above D- on existential safety; 7 of 11 get an F'
+  value: D-
+  as_of: 2026-12
+  quote: >-
+    No company scored above a D-, and seven of eleven received an F. No company has a quantitative plan
+    for preventing loss of control
+  kind: safety_score
+  note: Month-only date (December 2026).
+  accessed: '2026-12-12'
+- id: fli-winter26-pause
+  source: FLI
+  url: https://futureoflife.org/ai-safety-index-winter-2026/
+  label: >-
+    FLI Safety Index: the top three companies retreated from pledges to pause unilaterally
+  value: 3 companies
+  as_of: 2026-12
+  quote: >-
+    All three have also retreated from earlier commitments to pause unilaterally if certain risk thresholds
+    were crossed
+  kind: safety_score
+  note: >-
+    'All three' = Anthropic, Google DeepMind, OpenAI (same paragraph). Month-only date.
+  accessed: '2026-12-12'
+- id: saferai-top
+  source: SaferAI
+  url: https://tracker.safer-ai.org/
+  label: 'SaferAI: no company scores above 35% on risk management (Anthropic)'
+  value: 35%
+  as_of: 2026-07
+  quote: 35% is currently the highest overall assessment score, given to Anthropic.
+  kind: safety_score
+  note: Page says 'Up to date as of July 2026'; day not shown.
+  accessed: '2026-12-12'
+- id: saferai-bestpractice
+  source: SaferAI
+  url: https://tracker.safer-ai.org/
+  label: 'SaferAI: adopting every existing best practice would score 59%, vs a best of 35%'
+  value: 59%
+  as_of: 2026-07
+  quote: >-
+    59% is currently the best overall assessment score if a company adopted all the industry best practices
+    found across companies.
+  kind: safety_score
+  note: Month-only date.
+  accessed: '2026-12-12'
+- id: metr-doubling
+  source: METR
+  url: https://metr.org/blog/2026-11-20-q4-2026-capability-update/
+  label: 'METR: AI agents'' task time horizons double roughly every 3.6 months'
+  value: 3.6 months
+  as_of: '2026-11-20'
+  quote: >-
+    On the combined suite of TH1.1 and TH2, time horizons are doubling roughly every 3.6 months
+  kind: capability_trend
+  note: 95% CI 2.08-4.94 months (110 days).
+  accessed: '2026-12-12'
+- id: metr-27h
+  source: METR
+  url: https://metr.org/blog/2026-11-20-q4-2026-capability-update/
+  label: 'METR: frontier models now handle tasks up to ~27 hours long (verifiable tasks)'
+  value: 27 hours
+  as_of: '2026-11-20'
+  quote: >-
+    Current public frontier models have an estimated time horizon of up to 27 hours on the verifiable
+    subset of our TH2 tasks.
+  kind: capability_trend
+  note: Verifiable subset only; on the combined suite horizons are lower.
+  accessed: '2026-12-12'
+- id: epoch-compute-growth
+  source: Epoch AI
+  url: https://epoch.ai/trends
+  label: 'Epoch AI: training compute for frontier AI models grows ~5x a year'
+  value: 5x/year
+  as_of: '2026-12-12'
+  quote: >-
+    Training compute for frontier language models has been growing at 5× per year since 2020.
+  kind: capability_trend
+  note: >-
+    Page shows no date; as_of = access date. 90% CI 4x-6x; doubling every 5.2 months.
+  accessed: '2026-12-12'
+- id: epoch-eci
+  source: Epoch AI
+  url: https://epoch.ai/trends
+  label: >-
+    Epoch AI: frontier capability index rising ~14 points a year since reasoning models
+  value: 14 ECI/year
+  as_of: '2026-12-12'
+  quote: >-
+    The ECI frontier has advanced by 14 points per year since the introduction of reasoning models.
+  kind: capability_trend
+  note: Undated page; as_of = access date.
+  accessed: '2026-12-12'
+- id: epoch-largest-dc
+  source: Epoch AI
+  url: https://epoch.ai/trends
+  label: 'Epoch AI: largest AI data center ~1.5M H100-equivalents (Colossus 2)'
+  value: 1,500,000 H100e
+  as_of: '2026-12-12'
+  quote: >-
+    Colossus 2 in Memphis, Tennessee has an estimated computing capacity of 1.5 million H100-equivalents,
+    making it the largest known AI data center.
+  kind: capability_trend
+  note: Undated page; as_of = access date.
+  accessed: '2026-12-12'
+- id: epoch-largest-run
+  source: Epoch AI
+  url: https://epoch.ai/data/ai-models
+  label: 'Epoch AI: largest known training run ~9x10^26 FLOP (GPT-6 Astra)'
+  value: 9.4e26 FLOP
+  as_of: '2026-10-15'
+  quote: >-
+    from data file https://epoch.ai/data/all_ai_models.csv, field 'Training compute (FLOP)' = 9.4e+26
+    for GPT-6 Astra (Confidence: Likely; row Last modified 2026-10-15)
+  kind: capability_trend
+  note: >-
+    Largest value in the file (file last modified 2026-12-11). Many 2026 frontier models lack estimates,
+    so true record may be higher.
+  accessed: '2026-12-12'

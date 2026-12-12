@@ -6,6 +6,7 @@
 <meta name="color-scheme" content="light only">
 <base href="">
 <title>4. US executive branch, by agency · Who Is Pacing What?</title>
+<link rel="alternate" type="application/rss+xml" title="Who Is Pacing What? Latest" href="feed.xml">
 <meta name="description" content="A daily-updated record of efforts to slow down or put limits on the most advanced AI systems: what has happened, what is proposed, and who supports what.">
 <script>
 var PAGE = "section:executive.html";
@@ -531,6 +532,74 @@ h3.sub{font-size:22px;margin:30px 0 4px}
 }
 @media (prefers-reduced-motion:reduce){.b-sw input,.b-sw input::after,.search input{transition:none}}
 
+/* ---- ticker band: one update at a time under the header rule; never a scrolling marquee ---- */
+.tick{border-bottom:1px solid var(--accent)}
+.is-home .tick{border-bottom:0}
+.is-home .band{margin-top:0}
+.is-home.no-tick .band{margin-top:5px}
+.tick-row{display:flex;align-items:center;gap:0 16px;min-height:52px}
+.tick-lab{flex:none;font:600 15px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--link)}
+.tick-item{flex:1;min-width:0;margin:0;display:flex;align-items:center;gap:0 12px;font:400 17px/1.4 var(--sans)}
+.tick-main{flex:0 1 auto;min-width:0;display:flex;align-items:center;gap:0 12px}
+.tick-meta{flex:none;display:inline-flex;align-items:center}
+.tick-date,.tick-kind{display:inline-block;padding:1px 11px 2px;border:1px solid var(--accent);border-radius:14px;font:400 15px/1.45 var(--ui);white-space:nowrap}
+.tick-date{background:var(--accent);color:var(--on)}
+.tick-kind{background:transparent;color:var(--link)}
+.tick-t{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ink);text-decoration-color:var(--soft);padding:10px 0}
+.tick-t:hover{color:var(--link);text-decoration-color:var(--link)}
+.tick-t:focus-visible{outline-offset:-3px}
+.tick-src{flex:none;font:400 15px/1.45 var(--ui);color:var(--link);white-space:nowrap}
+.tick-load{color:var(--ink2);font-size:16px}
+.tick-ctl{flex:none;display:flex}
+.tick-ctl button{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;background:none;border:0;border-radius:0;color:var(--link);cursor:pointer}
+.tick-ctl button:hover:not(:disabled){background:var(--tint)}
+.tick-ctl button:disabled{opacity:.45;cursor:default}
+.tick-ctl button:focus-visible{outline-offset:-3px}
+.tick-ctl svg{width:18px;height:18px;flex:none;pointer-events:none}
+#tick-play .i-pause,#tick-play.on .i-play{display:none}
+#tick-play.on .i-pause{display:block}
+.tick-all{flex:none;display:inline-block;padding:12px 0;font:600 16px/20px var(--ui);white-space:nowrap}
+.tick-all[aria-current]{text-decoration-thickness:2px}
+@media (prefers-reduced-motion:no-preference){
+  .tick-item.in>*{animation:tick-in .28s ease-out}
+  @keyframes tick-in{from{opacity:0}to{opacity:1}}
+}
+@media (max-width:700px){
+  .tick-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"lab all ctl" "item item item";gap:0 14px;padding-bottom:12px}
+  .tick-lab{grid-area:lab}.tick-all{grid-area:all}.tick-ctl{grid-area:ctl}
+  .tick-item{grid-area:item;display:block;line-height:26px}
+  .tick-main{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;min-height:52px}
+  .tick-meta{display:inline;margin-right:8px}
+  .tick-date,.tick-kind{line-height:20px;padding:0 10px 1px}
+  .tick-t{display:inline;white-space:normal;overflow:visible;padding:0}
+  .tick-src{display:block;white-space:normal;margin-top:6px}
+}
+@media (max-width:359px){.tick-all span{display:none}}
+
+/* ---- Latest page ---- */
+.lt{display:grid;grid-template-columns:minmax(0,1fr);gap:48px 64px;margin-top:36px;align-items:start}
+.lt.has-side{grid-template-columns:minmax(0,1fr) minmax(300px,360px)}
+.lt-main{max-width:44em}
+.lt-date{font:600 17px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--link);margin:0;padding:12px 0 10px;border-top:3px solid var(--accent);border-bottom:1px solid var(--accent)}
+.lt-list{list-style:none;margin:0 0 38px;padding:0}
+.lt-list li{padding:20px 0 14px;border-top:1px solid var(--soft)}
+.lt-list li:first-child{border-top:0}
+.lt-list .pill{font-size:16px;padding:2px 13px 3px;margin:0 0 10px}
+.lt-list p{margin:0}
+.lt-list a{display:inline-block;padding:9px 0;font:600 17px var(--ui)}
+.lt-side{border:1px solid var(--accent);padding:24px 24px 10px}
+.lt-side h2{font-size:22px;line-height:1.25;margin:0 0 10px}
+.lt-side h3{font:600 15px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--link);margin:22px 0 0;padding-top:16px;border-top:1px solid var(--accent)}
+.lt-ctx{list-style:none;margin:0;padding:0}
+.lt-ctx li{padding:14px 0 16px;border-top:1px solid var(--soft)}
+.lt-ctx li:first-child{border-top:0}
+.lt-ctx p{margin:0}
+.lt-ctx .lab{font-weight:600}
+.lt-ctx .val{font:400 30px/1.15 var(--mono);color:var(--accent);margin:8px 0 4px;overflow-wrap:anywhere}
+.lt-ctx .meta{font:16px/1.5 var(--ui);color:var(--ink2);margin-top:4px}
+.lt-ctx blockquote{margin:10px 0 0;padding:0 0 0 12px;border-left:3px solid var(--soft);font:15px/1.5 var(--ui);color:var(--ink2)}
+@media (max-width:999px){.lt.has-side{grid-template-columns:minmax(0,1fr)}.lt-side{padding:20px 18px 6px}}
+
 /* ---- footer ---- */
 .foot{margin-top:80px;padding:0 0 56px;font:17px/1.6 var(--ui);color:var(--ink2)}
 .foot::before{margin-bottom:26px}
@@ -554,7 +623,7 @@ h3.sub{font-size:22px;margin:30px 0 4px}
 @media print{
   @page{margin:18mm}
   html,body{background:#fff!important;color:#000!important;font-size:12pt}
-  .px,.hdr-rule,.hdr-tools,.search,.mbtns,.skip,.d-nav,.linkbtn,.chart-sub .tap,.toolbar .btn,.fb-toggle,.fb-row,.fb-find,.chip:not([aria-pressed=true]),.pn,.scrollhint,.noprint,.subnav,.b-pbtns,.b-h,.b-controls,.b-acts,.b-status,.b-bar,.b-how>summary{display:none!important}
+  .px,.hdr-rule,.tick,.hdr-tools,.search,.mbtns,.skip,.d-nav,.linkbtn,.chart-sub .tap,.toolbar .btn,.fb-toggle,.fb-row,.fb-find,.chip:not([aria-pressed=true]),.pn,.scrollhint,.noprint,.subnav,.b-pbtns,.b-h,.b-controls,.b-acts,.b-status,.b-bar,.b-how>summary{display:none!important}
   .hdr-row,.is-home .hdr-row{padding:0 0 6pt;border-bottom:2pt solid #000}
   .brand,.is-home .brand{font-size:16pt;min-height:0;max-width:none}
   .band{border-image:none!important;background:#fff!important;padding:12pt 0 0;margin:0}
@@ -590,6 +659,10 @@ h3.sub{font-size:22px;margin:30px 0 4px}
   #chart-list[hidden],.prop[hidden]{display:block!important}
   .fb-panel{display:block!important}
   .tag,.chip{border-color:#000!important;color:#000!important;background:#fff!important}
+  .lt,.lt.has-side{display:block}
+  .lt-side,.lt-date,.lt-side h3{border-color:#000!important}
+  .lt-side{margin-top:18pt}
+  .lt-list li,.lt-ctx li{break-inside:avoid}
   .chart,.fact,.cells>*,.evlist li,.entry,.crit .c,tr{break-inside:avoid}
   h2,h3,h4{break-after:avoid}
   .wrap{max-width:none;padding:0}
@@ -619,12 +692,22 @@ h3.sub{font-size:22px;margin:30px 0 4px}
 <div class="results" id="res" hidden></div>
 </div></div></div>
 <div class="hdr-rule"></div>
+<div class="tick" id="tick" role="region" aria-label="Latest updates"><div class="wrap tick-row">
+<span class="tick-lab" aria-hidden="true">Latest</span>
+<p class="tick-item" id="tick-item" aria-live="off"><span class="tick-load">Loading the latest updates…</span></p>
+<div class="tick-ctl">
+<button type="button" id="tick-prev" aria-label="Previous update" title="Previous update" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+<button type="button" id="tick-next" aria-label="Next update" title="Next update" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+<button type="button" id="tick-play" aria-label="Play automatic updates" title="Play automatic updates" disabled><svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button>
+</div>
+<a class="tick-all" id="tick-all" href="latest.html">All<span> updates</span> →</a>
+</div></div>
 <div class="wrap"><nav class="subnav" id="subnav" aria-label="Proposals" hidden><a href="top-proposals.html" data-s="top">Ranked proposals</a><a href="builder.html" data-s="builder">Design a proposal</a></nav></div>
 </header>
 <main id="main" class="wrap" tabindex="-1"><p class="small" style="padding:48px 0">Loading the tracker…</p></main>
 <footer class="foot"><div class="wrap">
 <p>Updated every day by an AI agent (Claude). Every change cites a published source.<span class="upd"> Last updated Dec 12, 2026.</span></p>
-<ul class="foot-links"><li><a href="sources.html">Sources</a></li><li><a href="changes.html">What changed</a></li><li><a href="about.html">About</a></li><li><a href="about.html#scope">What we track</a></li><li><a href="about.html#glossary">Glossary</a></li><li><a href="data.json" id="repo">Data and code</a></li><li><a href="about.html" id="report">Report an error</a></li></ul>
+<ul class="foot-links"><li><a href="latest.html">Latest</a></li><li><a href="sources.html">Sources</a></li><li><a href="changes.html">What changed</a></li><li><a href="about.html">About</a></li><li><a href="about.html#scope">What we track</a></li><li><a href="about.html#glossary">Glossary</a></li><li><a href="data.json" id="repo">Data and code</a></li><li><a href="about.html" id="report">Report an error</a></li></ul>
 </div></footer>
 <script>
 (function(){
@@ -780,7 +863,7 @@ function toggler(btn,panel,focusSel){
 }
 toggler(byId("b-menu"), byId("nav")); toggler(byId("b-search"), byId("search"), "input");
 function setNav(p){ $$("#nav a").forEach(a => { if (a.dataset.p === p) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); }); }
-setNav(["home","happened","top","designs"].includes(PAGE) ? PAGE : PAGE === "builder" ? "top" : "tracker");
+setNav(["home","happened","top","designs"].includes(PAGE) ? PAGE : PAGE === "builder" ? "top" : PAGE === "latest" ? "" : "tracker");
 /* The Proposals area has two pages; a second row of links shows on both, and on the analysis of a scored proposal. */
 function setSub(p){ const n = byId("subnav"); if (!n) return; n.hidden = false; $$("a", n).forEach(a => { if (a.dataset.s === p) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); }); }
 if (PAGE === "top" || PAGE === "builder") setSub(PAGE);
@@ -1999,6 +2082,91 @@ function pixelGrid(E){
   draw(); if (mq.addEventListener) mq.addEventListener("change", draw);
 }
 
+/* ---------- ticker band and Latest page ---------- */
+const bare = s => plain(s).replace(/\*\*|`/g,"").replace(/\s+/g," ").trim();
+const CTX_KINDS = [["safety_score","Safety scores"],["capability_trend","How fast AI is moving"],["policy_count","Policy counts"],["releases","Model releases"],["incidents","AI incidents"]];
+const ctxKind = k => { const f = CTX_KINDS.find(x => x[0] === k); return f ? f[1] : "Context"; };
+function tickerData(D){
+  const T = D.ticker || {};
+  return {news:(T.news || []).filter(n => n && n.text && n.page && n.row), ctx:(T.context || []).filter(c => c && c.label && /^https?:/.test(String(c.url||"")))};
+}
+/* Events carry only the actor as their headline ("Anthropic"), which says nothing alone: those show their full sentence. */
+function tickText(n){ const t = bare(n.text), hl = bare(n.headline || ""); return n.type === "event" && hl && t.indexOf(hl + ":") !== 0 ? hl : t; }
+function mountTicker(D){
+  const band = byId("tick"); if (!band) return;
+  const T = tickerData(D), item = byId("tick-item"), bPrev = byId("tick-prev"), bNext = byId("tick-next"), bPlay = byId("tick-play");
+  if (PAGE === "latest") byId("tick-all").setAttribute("aria-current","page");
+  if (!T.news.length){ band.hidden = true; document.documentElement.classList.add("no-tick"); return; }
+  /* context figures take turns by kind, so one tracker's numbers never run back to back */
+  const byKind = {}, order = [], mix = [];
+  T.ctx.forEach(c => { if (!byKind[c.kind]){ byKind[c.kind] = []; order.push(c.kind); } byKind[c.kind].push(c); });
+  for (let r = 0; mix.length < T.ctx.length; r++) order.forEach(k => { if (byKind[k][r]) mix.push(byKind[k][r]); });
+  const seq = []; let ci = 0;
+  T.news.forEach((n,k) => { seq.push({n:n}); if ((k + 1) % 3 === 0 && mix.length) seq.push({c:mix[ci++ % mix.length]}); });
+  const rm = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : {matches:false};
+  let i = 0, playing = !rm.matches, hover = false, focus = false, timer = 0, minH = 0;
+  function html(x){
+    if (x.n){ const t = tickText(x.n); return '<span class="tick-main"><span class="tick-meta"><span class="tick-date">' + esc(shortDate(x.n.date)) + '</span></span><a class="tick-t" href="' + esc(x.n.page) + "#" + esc(x.n.row) + '" title="' + esc(t) + '">' + esc(t) + "</a></span>"; }
+    const c = x.c, l = bare(c.label);
+    return '<span class="tick-main"><span class="tick-meta"><span class="tick-kind">' + esc(ctxKind(c.kind)) + '</span></span><a class="tick-t" href="' + esc(c.url) + '" target="_blank" rel="noopener" title="' + esc(l) + '">' + esc(l) + '</a></span><span class="tick-src">Source: ' + esc(c.source || "") + (c.as_of ? " · " + esc(fd(c.as_of)) : "") + ' <span aria-hidden="true">↗</span></span>';
+  }
+  function show(k, manual){
+    i = (k + seq.length) % seq.length;
+    item.setAttribute("aria-live", manual ? "polite" : "off");
+    item.classList.remove("in"); item.innerHTML = html(seq[i]); void item.offsetWidth; item.classList.add("in");
+    /* keep the tallest height seen, so a longer item never pushes the page down while someone is reading */
+    const hgt = item.offsetHeight; if (hgt > minH){ minH = hgt; item.style.minHeight = minH + "px"; }
+  }
+  function arm(){
+    clearTimeout(timer); timer = 0;
+    if (playing && !hover && !focus && !document.hidden && seq.length > 1) timer = setTimeout(() => { show(i + 1, false); arm(); }, 7000);
+  }
+  function setPlay(on){
+    playing = on;
+    const lab = on ? "Pause automatic updates" : "Play automatic updates";
+    bPlay.setAttribute("aria-label", lab); bPlay.title = lab;
+    bPlay.classList.toggle("on", on);
+    arm();
+  }
+  /* stepping by hand takes control: the rotation stops until Play is pressed */
+  bPrev.addEventListener("click", () => { show(i - 1, true); setPlay(false); });
+  bNext.addEventListener("click", () => { show(i + 1, true); setPlay(false); });
+  bPlay.addEventListener("click", () => setPlay(!playing));
+  band.addEventListener("pointerenter", e => { if (e.pointerType === "mouse"){ hover = true; arm(); } });
+  band.addEventListener("pointerleave", () => { hover = false; arm(); });
+  band.addEventListener("focusin", () => { focus = true; arm(); });
+  band.addEventListener("focusout", e => { if (!band.contains(e.relatedTarget)){ focus = false; arm(); } });
+  document.addEventListener("visibilitychange", arm);
+  window.addEventListener("resize", () => { minH = 0; item.style.minHeight = ""; });
+  const onRm = () => { if (rm.matches) setPlay(false); };
+  if (rm.addEventListener) rm.addEventListener("change", onRm);
+  const one = seq.length < 2;
+  bPrev.disabled = bNext.disabled = bPlay.disabled = one;
+  show(0, false); setPlay(playing && !one);
+}
+function renderLatest(D){
+  const T = tickerData(D), secName = {};
+  (D.sections || []).forEach(s => { secName[s.page] = secShort(s); });
+  let h = '<section class="lead"><h1>Latest</h1><p class="rest">Every verified update to the tracker, newest first. <a href="feed.xml">Subscribe with RSS</a>.</p></section>';
+  h += '<div class="lt' + (T.ctx.length ? " has-side" : "") + '"><section class="lt-main" aria-labelledby="h-upd"><h2 class="vh" id="h-upd">Updates by date</h2>';
+  if (!T.news.length) h += '<p class="note">No updates are listed yet.</p>';
+  const dates = []; T.news.forEach(n => { if (dates.indexOf(n.date) < 0) dates.push(n.date); });
+  dates.forEach(d => {
+    h += '<h3 class="lt-date"><time datetime="' + esc(d) + '">' + esc(fd(d)) + '</time></h3><ul class="lt-list">' + T.news.filter(n => n.date === d).map(n =>
+      '<li><p><span class="pill">' + esc(secName[n.page] || n.section || "Tracker") + "</span></p><p>" + esc(bare(n.text)) + '</p><a href="' + esc(n.page) + "#" + esc(n.row) + '" aria-label="Read the entry: ' + esc(bare(n.headline || n.text)) + '">Read the entry →</a></li>').join("") + "</ul>";
+  });
+  h += '<p class="more"><a href="changes.html">What changed</a></p><p class="note">The full log of changes, including corrections.</p></section>';
+  if (T.ctx.length){
+    const kinds = CTX_KINDS.map(k => k[0]); T.ctx.forEach(c => { if (kinds.indexOf(c.kind) < 0) kinds.push(c.kind); });
+    h += '<aside class="lt-side" aria-labelledby="h-ctx" data-nogl><h2 id="h-ctx">Context from other trackers</h2><p class="note" style="margin:0">Figures published by other groups, each with its source and date. They are not part of this tracker’s record.</p>' +
+      kinds.map(k => { const L = T.ctx.filter(c => c.kind === k); return !L.length ? "" : "<h3>" + esc(ctxKind(k)) + '</h3><ul class="lt-ctx">' + L.map(c =>
+        '<li><p class="lab">' + esc(bare(c.label)) + "</p>" + (c.value != null && c.value !== "" ? '<p class="val">' + esc(/^\d{4}-\d{2}(-\d{2})?$/.test(String(c.value)) ? fd(c.value) : c.value) + "</p>" : "") +
+        '<p class="meta">' + (c.as_of ? "As of " + esc(fd(c.as_of)) + " · " : "") + 'Source: <a href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc(c.source || "source") + ' <span aria-hidden="true">↗</span></a></p>' +
+        (c.quote ? "<blockquote>“" + esc(String(c.quote).replace(/^[“"]|[”"]$/g,"")) + "”</blockquote>" : "") + "</li>").join("") + "</ul>"; }).join("") + "</aside>";
+  }
+  return h + "</div>";
+}
+
 /* ---------- anchors ---------- */
 function goHash(){
   if (!location.hash) return;
@@ -2035,11 +2203,13 @@ Promise.all(need).then(res => {
   else if (PAGE === "sources") h = renderSources(D);
   else if (PAGE === "changes") h = renderChanges(D, idx, A);
   else if (PAGE === "about") h = renderAbout(D);
+  else if (PAGE === "latest") h = renderLatest(D);
   else if (PAGE.startsWith("analysis:")){ const id = PAGE.slice(9); h = renderAnalysis(D, idx, A, id, AN[id]); if (SCORES[id]){ setNav("top"); setSub(""); } }
   else { sec = D.sections.find(s => "section:" + s.page === PAGE); h = sec ? renderSection(D, sec, idx, A) : '<section class="lead"><h1>Page not found</h1><p class="rest"><a href="tracker.html">Go to the full tracker</a></p></section>'; }
   main.innerHTML = h;
   if (D.repo){ byId("repo").href = D.repo; byId("report").href = D.repo + "/issues/new"; }
   pixelGrid(D.events);
+  mountTicker(D);
   if (PAGE === "home") mountTimeline(D.events, idx, false, true);
   if (PAGE === "happened") mountTimeline(D.events, idx, true);
   if (PAGE === "top") mountTop(D, idx, A);

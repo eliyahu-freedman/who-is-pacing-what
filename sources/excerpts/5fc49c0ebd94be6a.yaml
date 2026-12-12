@@ -1,0 +1,16 @@
+url: https://metr.org/blog/2026-11-20-q4-2026-capability-update/
+quotes:
+  "On the combined suite of TH1.1 and TH2, time horizons are doubling roughly every 3.6 months": >-
+    und that compared to an expert scorer, model judges overestimate an output's quality when the output
+    is made by a similarly strong or stronger model. on the combined suite of th1.1 and th2, time horizons
+    are doubling roughly every 3.6 months ( section 3.c.1 ). since th2 is more difficult, any given model
+    has a lower 50% time horizon on this combined suite compared to on th1.1 alone.⁠ 1 we
+  "Current public frontier models have an estimated time horizon of up to 27 hours on the verifiable subset of our TH2 tasks.": ' we
+    see strong performance from models on th1.1, our old (primarily verifiable) sets of tasks, as well
+    as on the verifiable portion of our th2 tasks. current public frontier models have an estimated time
+    horizon of up to 27 hours on the verifiable subset of our th2 tasks. we also found that current public
+    frontier models were able to beat the human baseliners that we recruited on the 3 tasks we attempted
+    to acquire hum'
+fetched: '2026-12-12'
+fetched_by: script
+page_sha256: 94b6b074b057bed26d7e0fd2a76c50ee546a322093aa5463b48f28660b98ae0b

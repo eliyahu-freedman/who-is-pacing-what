@@ -144,6 +144,28 @@ Setup: `pip install -q pyyaml requests` (and `poppler-utils` if you need PDFs).
 - Use a quote that `fetch_source.py` did not find.
 - Edit generated files (`README.md`, `tables/`, `docs/`) by hand: run `scripts/build.py`.
 
+## Required checks every run (log each one)
+
+Search queries miss official actions, so these sources must be checked **every run**, for items
+dated since `last_sweep` (look back two extra days). In the inbox log, list each source under
+"Checked" with what you found or "nothing new", or why you couldn't reach it.
+
+1. **White House:** https://www.whitehouse.gov/presidential-actions/ (orders, memoranda,
+   proclamations), https://www.whitehouse.gov/fact-sheets/, https://www.whitehouse.gov/briefings-statements/,
+   https://www.whitehouse.gov/articles/. Any item mentioning AI, "super intelligence",
+   frontier models, chips, data centers or the accord.
+2. **Federal Register API** (no key needed):
+   `https://www.federalregister.gov/api/v1/documents.json?conditions[term]=%22artificial+intelligence%22&conditions[publication_date][gte]=<last_sweep>`
+   and the same with `%22super+intelligence%22` — presidential documents, rules, proposed rules
+   and notices from Commerce/BIS, NIST/CAISI, OSTP, ONCD, DOJ, FTC, DoD, Energy, Treasury.
+3. **Agencies:** commerce.gov and bis.gov news, nist.gov news (CAISI), justice.gov press,
+   ftc.gov news, defense.gov releases, cisa.gov news.
+4. **Congress:** new bills and actions on tracked bills (GovInfo bill status; the Brennan sheet below).
+5. **The leading AI companies' news pages:** Anthropic, OpenAI, Google DeepMind, Meta, xAI, Microsoft.
+6. **States:** California, New York and Texas legislatures and governors, plus any state with a tracked bill.
+
+A run that can't reach a required source says so in the log; it never silently skips it.
+
 ## Where to look
 
 - **US states:** nysenate.gov and nyassembly.gov, leginfo.legislature.ca.gov, ilga.gov,

@@ -2,6 +2,59 @@
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
 - date: '2026-12-12'
+  row: executive-white-house-nspm-19
+  kind: news
+  change: >-
+    On Dec 11 President Trump signed NSPM-19, ordering civilian agencies to use advanced AI to find and
+    fix weaknesses in their computer systems on set deadlines.
+- date: '2026-12-12'
+  row: executive-white-house-dec-7-2026
+  kind: news
+  change: >-
+    A White House memo dated Dec 7 reportedly gives agencies 12 months to encourage companies to share
+    cyber threats voluntarily, with less legal risk for good-faith reports.
+- date: '2026-12-12'
+  row: executive-nist-dec-9-2026
+  kind: news
+  change: >-
+    On Dec 9 the National Institute of Standards and Technology released a draft update of its voluntary
+    AI risk management framework; comments are due Feb 8, 2027.
+- date: '2026-12-12'
+  row: executive-state-dec-9-2026
+  kind: news
+  change: >-
+    On Dec 9 Secretary of State Rubio said talks with China on superintelligence were only preliminary
+    and no agreement on specifics was near.
+- date: '2026-12-12'
+  row: executive-defense-production-act-statute
+  kind: news
+  change: >-
+    A stopgap funding law signed Dec 12 extends most Defense Production Act powers to Sept 30, 2027 instead
+    of letting them lapse.
+- date: '2026-12-12'
+  row: executive-commerce-bis-doj
+  kind: news
+  change: >-
+    On Dec 8 the Justice Department unsealed new charges against three people accused of sending servers
+    with Nvidia chips to China for Megaspeed and its customers.
+- date: '2026-12-12'
+  row: executive-nsa-late-nov-dec-3-2026
+  kind: news
+  change: >-
+    Reuters reports Google, OpenAI and Anthropic paused AI code-breaking research at the NSA's request
+    and the agency is weighing formal limits; the NSA says it is not slowing technology.
+- date: '2026-12-12'
+  row: executive-oncd-nov-19-23-2026
+  kind: news
+  change: >-
+    The White House said on Nov 25 that the national cyber director's office will be folded into a reorganized
+    White House security staff.
+- date: '2026-12-12'
+  row: executive-white-house-nov-20-2026
+  kind: correction
+  change: >-
+    Added the White House's own account of Trump's Nov 20 remarks on data centers abroad as a source.
+- date: '2026-12-12'
   row: labs-lv-microsoft
   change: >-
     Microsoft's Dec 8 proposals (government power to halt or delay releases; putting fully autonomous

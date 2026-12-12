@@ -6,15 +6,15 @@ New pacing proposals are being published everyday. Here is a guide to keep track
 
 ## New
 
-- **Microsoft: “Humanist AI” code (Sept 14): human control as a red line. Covers MAI models only; Azure…** (Frontier AI companies). On Dec 8 Microsoft asked Congress to pass AI safety legislation in the first half of 2027, including government testing of the most advanced models and legal power to halt or delay their release.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/labs.html#labs-microsoft-humanist-ai-code-sept-14-human-control)
-- **RSI Safety Act of 2026, H.R.11157 (Gottheimer, Moran)** (Congress). The RSI Safety Act, H.R.11157, introduced Nov 24, would require large AI companies to report every quarter on how much of their AI research is done by AI.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-hr11157-rsi-safety-act)
-- **American AI Security Act, H.R.10981 (Gottheimer, Lawler)** (Congress). The American AI Security Act, H.R.10981, introduced Nov 10, would bar release of covered AI models until the National Security Agency has tested them.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-hr10981-american-ai-security-act)
-- **AI Threat Output and Monitoring Incident Containment Act, H.R.9965 (Maloy, Jacobs)** (Congress). H.R.9965, introduced Jul 27, would require the largest AI companies to take part in Energy Department testing for nuclear and loss-of-control risks.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-hr9965-ai-threat-output-monitoring-incident-containment-act)
-- **AI Incident Reporting Act, H.R.9477 (Moran)** (Congress). The AI Incident Reporting Act, H.R.9477, introduced Jun 25, would require AI companies to report serious AI incidents to the Commerce Department within seven days.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-hr9477-ai-incident-reporting-act)
-- **AI Security and Innovation Act, H.R.9363 (Obernolte, Foushee, Babin, Mann, Franklin)** (Congress). The AI Security and Innovation Act, H.R.9363, introduced Jun 18, would set up a federal AI testing center that works through voluntary agreements.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-hr9363-ai-security-and-innovation-act)
-- **Future of Artificial Intelligence Innovation Act of 2026, S.3952 (Young, Cantwell, Blackburn, Hickenlooper)** (Congress). The Future of Artificial Intelligence Innovation Act, S.3952, introduced Feb 26, would write the federal AI testing center into law with voluntary standards.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-s3952-future-of-ai-innovation-act)
-- **CA: AB 1, ASSURE Act (Bauer-Kahan)** (US states). California AB 1, the ASSURE Act, was introduced on Dec 7.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-ca-ab-1-assure-act-bauer-kahan)
-- …and 56 more: [what changed](https://eliyahu-freedman.github.io/who-is-pacing-what/changes.html)
+- **White House (ONCD): NSPM-19, “Strengthening American Cybersecurity in the Era of Super Intelligence”…** (US executive branch, by agency). On Dec 11 President Trump signed NSPM-19, ordering civilian agencies to use advanced AI to find and fix weaknesses in their computer systems on set deadlines.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/executive.html#executive-white-house-nspm-19)
+- **White House: Reported “safe-harbour” memo (Bloomberg; Yahoo News): agencies spend 12 months…** (US executive branch, by agency). A White House memo dated Dec 7 reportedly gives agencies 12 months to encourage companies to share cyber threats voluntarily, with less legal risk for good-faith reports.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/executive.html#executive-white-house-dec-7-2026)
+- **NIST: Draft SI Risk Management Framework 2.0, successor to AI RMF 1.0: “voluntary guidelines”…** (US executive branch, by agency). On Dec 9 the National Institute of Standards and Technology released a draft update of its voluntary AI risk management framework; comments are due Feb 8, 2027.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/executive.html#executive-nist-dec-9-2026)
+- **State: Rubio year-end press conference: “preliminary discussion with China about AI”; not “on…** (US executive branch, by agency). On Dec 9 Secretary of State Rubio said talks with China on superintelligence were only preliminary and no agreement on specifics was near.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/executive.html#executive-state-dec-9-2026)
+- **Defense Production Act (statute): P.L. 119-103 §2004 had moved the DPA §717(a) sunset to Dec 11, 2026. H.R. 1520 (stopgap…** (US executive branch, by agency). A stopgap funding law signed Dec 12 extends most Defense Production Act powers to Sept 30, 2027 instead of letting them lapse.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/executive.html#executive-defense-production-act-statute)
+- **Commerce / BIS; DOJ: Criminal probe of Megaspeed (Singapore) confirmed; Megaspeed and six affiliates on the…** (US executive branch, by agency). On Dec 8 the Justice Department unsealed new charges against three people accused of sending servers with Nvidia chips to China for Megaspeed and its customers.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/executive.html#executive-commerce-bis-doj)
+- **NSA: NYT (Dec 3): asked OpenAI and Anthropic to pause “open AI cryptography research” and…** (US executive branch, by agency). Reuters reports Google, OpenAI and Anthropic paused AI code-breaking research at the NSA's request and the agency is weighing formal limits; the NSA says it is not slowing technology.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/executive.html#executive-nsa-late-nov-dec-3-2026)
+- **ONCD: Cairncross out (fired or resigned; reports conflict); Davies nominated (Nov 20); DNI…** (US executive branch, by agency). The White House said on Nov 25 that the national cyber director's office will be folded into a reorganized White House security staff.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/executive.html#executive-oncd-nov-19-23-2026)
+- …and 62 more: [what changed](https://eliyahu-freedman.github.io/who-is-pacing-what/changes.html)
 
 ## Who holds which pacing levers
 
@@ -36,7 +36,7 @@ New pacing proposals are being published everyday. Here is a guide to keep track
 - [1. US states](tables/01-states.md) (43 rows)
 - [2. Frontier AI companies](tables/02-labs.md) (10 rows)
 - [3. Compute supply chain](tables/03-compute.md) (8 rows)
-- [4. US executive branch, by agency](tables/04-executive.md) (54 rows)
+- [4. US executive branch, by agency](tables/04-executive.md) (58 rows)
 - [5. Congress](tables/05-congress.md) (35 rows)
 - [6. Non-governmental proposals](tables/06-proposals.md) (66 rows)
 - [7. International](tables/07-international.md) (26 rows)
@@ -47,7 +47,7 @@ New pacing proposals are being published everyday. Here is a guide to keep track
 
 ## How this is kept up to date
 
-Last checked: **Dec 12, 2026** · 304 rows.
+Last checked: **Dec 12, 2026** · 308 rows.
 
 An AI agent (Claude) checks for new pacing measures every day and opens a pull request. A change is merged automatically only if every new or changed row cites a primary source (or two independent secondary ones) and each cited quote is found on the source page by `scripts/check.py`. Deletions and leads it cannot confirm wait for a human. The lede, introduction and picks are written by hand and never edited by the agent.
 
