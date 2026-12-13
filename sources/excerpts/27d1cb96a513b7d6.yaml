@@ -1,0 +1,56 @@
+url: https://www.anthropic.com/news/risk-report-updates
+quotes:
+  ? >-
+    we’ve delayed pretraining for our next frontier model until January while we improve the security
+    guarding its model weights and the quality of its alignment
+  : >-
+    e deploy internally), and investing more resources in safety and security. pacing ai development.
+    as our ceo, dario amodei, wrote in a recent essay , we've delayed pretraining for our next frontier
+    model until january while we improve the security guarding its model weights and the quality of its
+    alignment, and we'll delay it further if we aren't satisfied with our progress. we have not paused
+    smaller-scale r&d, experimental pretraining runs, and post-t
+  ? >-
+    The Responsible Scaling Officer’s approval of these assessments is currently required to proceed with
+    each substantially more powerful training run or deployment
+  : " the internal deployment of model 7. for future frontier models, these will expand to include assessments\
+    \ before pretraining and external deployment. the responsible scaling officer's approval of these\
+    \ assessments is currently required to proceed with each substantially more powerful training run\
+    \ or deployment. model-weight security: we've developed highly restricted computing clusters that\
+    \ are designed to make model weights much harder to steal, and we've "
+  ? >-
+    started to see some cases where models develop an improvement on their own from start to finish that’s
+    good enough to be used directly in production
+  : >-
+    fully automated ai r&d-that is, we have not reached a stage where models successfully build their
+    successors entirely from scratch. we have, however, started to see some cases where models develop
+    an improvement on their own from start to finish that's good enough to be used directly in production.
+    without deliberate efforts to pace capability improvements, ai development could accelerate much further,
+    which could increase a broad range of risk
+  catastrophic risk from misalignment is “low” but has increased since August: >-
+    assessment of catastrophic risk from both misalignment and automated ai research and development (ai
+    r&d). 1 alignment. our latest assessment is that catastrophic risk from misalignment is "low" but
+    has increased since august. in august, we thought the evidence suggested "very low" risk, although
+    we rated it "low" as a precaution while we analyzed several cybersecurity eva
+  "We’re also experimenting with a 14-day waiting period before we use new frontier models for capabilities research": >-
+    isting base models. we expect that smaller-scale r&d in particular will help us make up some-but not
+    all-of the time we lost by delaying pretraining. we're also experimenting with a 14-day waiting period
+    before we use new frontier models for capabilities research. this measure was not in effect for the
+    models described in our risk updates and may be revised. improving safety and security. we're currently
+    inves
+  ? >-
+    we assessed the catastrophic risk from automating AI R&D—using AI models to train their successors—to
+    be “low.” We now assess the risk to be “uncertain,”
+  : >-
+    itigations to address this. we also describe some of that work below. read the alignment risk update
+    here . automated r&d. in our august risk report, we assessed the catastrophic risk from automating
+    ai r&d-using ai models to train their successors-to be "low." we now assess the risk to be "uncertain,"
+    by which we mean that we can no longer confidently say that the risk is low, although we think calling
+    it "medium" or "high" would be an overstatemen
+  "We have not paused smaller-scale R&D, experimental pretraining runs, and post-training of existing base models": >-
+    mprove the security guarding its model weights and the quality of its alignment, and we'll delay it
+    further if we aren't satisfied with our progress. we have not paused smaller-scale r&d, experimental
+    pretraining runs, and post-training of existing base models. we expect that smaller-scale r&d in particular
+    will help us make up some-but not all-of the time we lost by delaying pretraining. we're also experim
+fetched: '2026-12-13'
+fetched_by: script
+page_sha256: c27b2dcba48d66af78b0699cceb1378725d05046454b29f38d21a7e06b8c63eb

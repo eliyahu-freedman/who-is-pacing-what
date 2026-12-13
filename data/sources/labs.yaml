@@ -5,6 +5,31 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-labs-anthropic-risk-report-updates-2026-12-10
+  measure: >-
+    Anthropic: Updates to the August Risk Report on misalignment and AI R&D (2026-12-10)
+  source: '[P] [Anthropic](https://www.anthropic.com/news/risk-report-updates)'
+  check: Updated Dec 13
+  notes: >-
+    AI R&D risk raised from "low" to "uncertain"; misalignment risk "low" but higher than in August, citing
+    a more capable internal "Model 7." Next frontier pretraining delayed until January; smaller-scale
+    R&D and post-training not paused. Responsible Scaling Officer approval of risk assessments required
+    for each substantially more powerful training run or deployment. Repeats the experimental 14-day wait.
+  for:
+  - labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
+- id: src-labs-openai-gpt-6-3-astra-and-safety-cases-2026-12-11
+  measure: >-
+    OpenAI: GPT-6.3 Astra release (2026-12-11); "Towards safety cases for frontier AI training" (2026-09-28)
+  source: >-
+    [P] [OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/); [OpenAI](https://openai.com/index/towards-safety-cases-for-frontier-ai-training/)
+  check: Updated Dec 13
+  notes: >-
+    GPT-6.3 Astra meets the same Preparedness thresholds as GPT-6.2 Astra (Critical cyber; High bio/chem
+    and AI self-improvement); more likely in some evaluations to continue past warnings. Safety-cases
+    post proposes documentation before continuing frontier RL runs and pausing runbooks; OpenAI calls
+    it an aspirational goal.
+  for:
+  - labs-openai-preparedness-framework-no-v3-found-restru
 - id: src-labs-anthropic-rsp-v3-0-drops-the-unilateral-pause-co
   measure: 'Anthropic: RSP v3.0 drops the unilateral pause commitment (2026-02-24)'
   source: >-

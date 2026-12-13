@@ -381,7 +381,7 @@ tables:
     levers:
       evals_audits: ◐
       incident_reports: ◐
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-13'
   - id: states-lv-ca-sb-813-ab-1405-enacted
     name: CA SB 813 / AB 1405 (enacted)
     levers:
@@ -428,7 +428,7 @@ tables:
       evals_audits: ○
       incident_reports: ○
       halt_pause: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-13'
   - id: states-lv-nm-draft-act
     name: NM draft act
     levers:
@@ -437,39 +437,39 @@ tables:
       incident_reports: ○
       halt_pause: ○
       chips_data_centers: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-13'
   - id: states-lv-tx-hb-1201-pre-filed
     name: TX HB 1201 (pre-filed)
     levers:
       incident_reports: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-13'
   - id: states-lv-ut-fiefia-bill-announced
     name: UT Fiefia bill (announced)
     levers:
       incident_reports: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-13'
   - id: states-lv-pa-mi-bills
     name: PA, MI bills
     levers:
       evals_audits: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-13'
   - id: states-lv-nj-s1802
     name: NJ S1802
     levers:
       evals_audits: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-13'
   - id: states-lv-26-ag-letter-to-congress
     name: 26-AG letter to Congress
     levers:
       evals_audits: ○
       incident_reports: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-13'
   - id: states-lv-15-ag-letter-to-openai-aug-3-cease-exploit-evals
     name: 15-AG letter to OpenAI (Aug 3; cease exploit evals)
     levers:
       internal_ai_rd: ○
       halt_pause: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-13'
   - id: states-lv-delaware-ag-subpoena-to-openai
     name: Delaware AG subpoena to OpenAI
     levers:
