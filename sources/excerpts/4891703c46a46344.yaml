@@ -1,0 +1,10 @@
+url: https://metr.org/assets/benchmark_results_1_1.yaml
+quotes:
+  claude_mythos_preview_early_inspect: >-
+    gent - re_bench_common/init_solver,use_tools,triframe_inspect/triframe_agent - metr_tasks_swaa/init_solver,generate
+    - triframe_inspect/triframe_agent claude_mythos_preview_early_inspect: benchmark_name: metr-horizon-v1.1
+    metrics: average_score: estimate: 0.85205 is_sota: true p50_horizon_length: ci_high: 3304.261235 ci_low:
+    508.87678
+fetched: '2026-12-12'
+fetched_by: script
+page_sha256: 61e50732509c5210b6c6813f91aa15f81362d961b2acf71f5f456142f06b992f

@@ -176,10 +176,10 @@
   kind: government_request
   actor: NSA
   summary: >-
-    Reported to have asked OpenAI and Anthropic to pause open AI cryptography research (NYT; companies
-    did not confirm).
+    Reported (NYT, Reuters) to have asked OpenAI, Anthropic and Google to pause AI cryptography research;
+    NSA says it is not slowing technology.
   row: executive-nsa-late-nov-dec-3-2026
   plain_actor: National Security Agency
   plain_summary: >-
-    Reportedly asked OpenAI and Anthropic to pause one line of research on breaking encryption (the companies
-    did not confirm).
+    Reportedly asked OpenAI, Anthropic and Google to pause AI cryptography research (reported by the New
+    York Times and Reuters); the agency says it is not slowing technology.

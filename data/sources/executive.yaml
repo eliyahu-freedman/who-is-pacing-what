@@ -617,3 +617,104 @@ rows:
     oversees auditors. Found via the Grok-filled Research Register.
   for:
   - executive-frontier-model-forum-industry-implements-wh-acco
+- id: src-executive-white-house-nspm-19-2026-12-11
+  measure: >-
+    White House: NSPM-19, “Strengthening American Cybersecurity in the Era of Super Intelligence” (2026-12-11)
+  source: >-
+    [P] [White House](https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/)
+  check: Added Dec 12
+  notes: >-
+    Agency deadlines 15/30/60/90/180 days and 12 months; builds on EO 14409 clearinghouse; national security
+    systems handled under NSPM-12. Directs agencies to use SI tools; no limits on companies.
+  for:
+  - executive-white-house-nspm-19
+- id: src-executive-white-house-cyber-safe-harbor-memo-2026-12-07
+  measure: 'White House: cyber information-sharing “safe harbor” memo (2026-12-07)'
+  source: >-
+    [S] [The Next Web (Bloomberg report)](https://thenextweb.com/news/trump-safe-harbor-cyber-memo); [S]
+    [Yahoo News](https://www.yahoo.com/news/politics/articles/white-house-urges-private-sector-100131471.html);
+    [S] Bloomberg (paywalled, not opened)
+  check: Added Dec 12
+  notes: >-
+    Memo text not found on whitehouse.gov. Two secondary reports agree on date, 12-month window and liability
+    easing. Overlaps NSPM-19 §5 (Dec 11). Yahoo piece quotes a statement by Clayton.
+  for:
+  - executive-white-house-dec-7-2026
+- id: src-executive-nist-draft-si-rmf-2-0-2026-12-09
+  measure: 'NIST: draft SI Risk Management Framework 2.0 (2026-12-09)'
+  source: >-
+    [P] [NIST news release](https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks)
+  check: Added Dec 12
+  notes: >-
+    Comment deadline Feb 8, 2027. Release says it responds to the 2025 AI Action Plan; backward-compatible
+    with RMF 1.0. Draft itself not opened.
+  for:
+  - executive-nist-dec-9-2026
+- id: src-executive-state-rubio-year-end-press-conference-2026-12-09
+  measure: 'State: Rubio year-end press conference on SI talks with China (2026-12-09)'
+  source: >-
+    [P] [State Department transcript](https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-26/)
+  check: Added Dec 12
+  notes: >-
+    Page blocks scripts; quotes checked with --from-file. Same press conference: Commerce and DOJ looking
+    into Nvidia chips reaching China.
+  for:
+  - executive-state-dec-9-2026
+- id: src-executive-dpa-extended-hr1520-2026-12-12
+  measure: DPA extended to Sept 30, 2027 (H.R. 1520 §110) (2026-12-12)
+  source: >-
+    [P] [White House](https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/);
+    [P] [House Appropriations section-by-section](https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf)
+  check: Updated Dec 12
+  notes: >-
+    Signed Saturday Dec 12; funding through Mar 19, 2027 but DPA through Sept 30, 2027. Section number
+    from the committee summary; enacted text not opened. Whether authorities lapsed between Dec 11 and
+    signing not established.
+  for:
+  - executive-defense-production-act-statute
+- id: src-executive-doj-megaspeed-superseding-indictment-2026-12-08
+  measure: >-
+    DOJ / Commerce BIS: Megaspeed superseding indictment (2026-12-08); Entity List rule (FR 2026-11-25)
+  source: >-
+    [P] [Justice Department](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china);
+    [P] [Federal Register](https://www.federalregister.gov/documents/full_text/html/2026/11/25/2026-23999.html)
+  check: Updated Dec 12
+  notes: >-
+    Shao (fugitive) charged with Liaw and Chang (charged March 2026), SDNY. Lutnick: BIS investigation
+    “led to these charges.” FR rule adds 7 entities (Malaysia, Singapore, Thailand), effective Nov 23.
+  for:
+  - executive-commerce-bis-doj
+- id: src-executive-nsa-cryptography-pause-reuters-nsa-statement-2026-12-08
+  measure: >-
+    NSA: cryptography research pause, Reuters report and NSA statement (2026-12-06 to 12-08)
+  source: >-
+    [S] [CNBC (Reuters)](https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html); [S] [Scripps
+    News](https://www.scrippsnews.com/science-and-tech/artificial-intelligence/nsa-says-it-isnt-slowing-ai-after-reports-it-asked-labs-to-pause-code-breaking-research);
+    [S] [Al Jazeera](https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors)
+  check: Updated Dec 12
+  notes: >-
+    Now two outlets (NYT Dec 3, Reuters Dec 6), both anonymous sources. Reuters adds Google and possible
+    formal rules (clearances, NSA first look). NSA statement (reported Dec 7–8) denies slowing technology,
+    does not address pauses. Labs say they restricted their models.
+  for:
+  - executive-nsa-late-nov-dec-3-2026
+- id: src-executive-white-house-nov-25-cyber-release
+  measure: >-
+    White House: critical-infrastructure release; ONCD to be reorganized (2026-11-25)
+  source: >-
+    [P] [White House](https://www.whitehouse.gov/releases/2026/11/president-trump-unleashes-whole-of-government-effort-to-protect-americas-critical-infrastructure/)
+  check: Updated Dec 12
+  notes: >-
+    ONCD “will be integrated into a reorganized White House operational and policy structure”; cyber teams
+    under NSC and HSC. NSPM-19 (Dec 11) gives the NCD oversight.
+  for:
+  - executive-oncd-nov-19-23-2026
+- id: src-executive-white-house-nov-20-press-briefing
+  measure: 'White House: Trump press-briefing remarks on data centers abroad (2026-11-20)'
+  source: >-
+    [P] [White House](https://www.whitehouse.gov/releases/2026/11/at-press-briefing-president-trump-touts-historic-wins-for-americans-signals-deal-making-on-healthcare/)
+  check: Updated Dec 12
+  notes: >-
+    White House readout of Trump's remarks; no order issued. Supplements NBC source in the combined entry.
+  for:
+  - executive-white-house-nov-20-2026

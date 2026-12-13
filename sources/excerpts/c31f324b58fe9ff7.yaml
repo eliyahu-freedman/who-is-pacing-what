@@ -1,0 +1,30 @@
+url: https://futureoflife.org/ai-safety-index-winter-2026/
+quotes:
+  "Anthropic still has the highest overall grade but fell from C+ in the Summer 2026 edition to C.": ' anthropic,
+    google deepmind, and openai remain the top three, but all three lost ground, and openai dropped down
+    to third place below google deepmind anthropic still has the highest overall grade but fell from c+
+    in the summer 2026 edition to c. google deepmind and openai both dropped from c to d+. openai recorded
+    the steepest decline of any company reviewers cited its push toward the frontie'
+  "The Winter 2026 Index evaluates eleven leading AI companies on 38 indicators spanning six critical domains.": ' there
+    is broad scientific consensus that risks are quantified and acceptable. methodology process by which
+    these scores were decided index structure the winter 2026 index evaluates eleven leading ai companies
+    on 38 indicators spanning six critical domains. the eleven companies include anthropic, openai, google
+    deepmind, spacexsi, z.ai, meta, deepseek, alibaba, tencent, moonshot ai, mistral. data collect'
+  ? >-
+    No company scored above a D-, and seven of eleven received an F. No company has a quantitative plan
+    for preventing loss of control
+  : >-
+    ill and openai's link to an anti-regulation super pac previously backed by its president. existential
+    safety remains the weakest domain industry-wide no company scored above a d-, and seven of eleven
+    received an f. no company has a quantitative plan for preventing loss of control of the systems they
+    are trying to build. risk assessments measure capabilities but rarely link them to risk, and evaluator
+    independence remains a key
+  "All three have also retreated from earlier commitments to pause unilaterally if certain risk thresholds were crossed": >-
+    eepmind, and openai scored only d- in existential safety, as reviewers weighed their frontier ambitions
+    against their lack of credible control plans. all three have also retreated from earlier commitments
+    to pause unilaterally if certain risk thresholds were crossed, and one reviewer judged anthropic to
+    be "accepting an unacceptable level of risk by not slowing down or devoting serious effort to coordinating
+    a sl
+fetched: '2026-12-12'
+fetched_by: script
+page_sha256: a6785d8d43c171a3ccfba55dd2ee46a1a9ca8b2748b38b2916d103109e0e503c

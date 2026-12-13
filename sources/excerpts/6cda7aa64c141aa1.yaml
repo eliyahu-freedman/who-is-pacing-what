@@ -1,0 +1,10 @@
+url: https://epoch.ai/data/all_ai_models.csv
+quotes:
+  This suggests around 9e26: >-
+    (e.g. nvidia), 6 astra was trained on at least 100,000 gb200s in abilene, texas (so 100,000 in ""hardware
+    quantity"" is a lower bound/underestimate). this suggests around 9e26 flop (corresponding to ~100k
+    gb200s over 90 days at 25% fp8 mfu). see more detailed estimate in this notebook, yielding a ci of
+    ~[5e26, 2e27] flop. h
+fetched: '2026-12-12'
+fetched_by: file
+page_sha256: 2e0483903a6713aec63839228b99f1fa221b1bef52d2f2775da2f3efc0ee5c8b

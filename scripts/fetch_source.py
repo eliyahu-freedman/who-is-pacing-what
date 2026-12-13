@@ -54,9 +54,14 @@ def get_text(url=None, path=None):
         return (html_to_text(txt) if p.suffix.lower() in (".html", ".htm") else txt), "file"
     r = requests.get(url, headers={"User-Agent": UA}, timeout=40)
     r.raise_for_status()
-    if "pdf" in r.headers.get("content-type", "") or url.lower().endswith(".pdf"):
+    ctype = r.headers.get("content-type", "").lower()
+    if "pdf" in ctype or url.lower().endswith(".pdf"):
         return pdf_text(r.content), "script"
-    return html_to_text(r.text), "script"
+    # requests falls back to ISO-8859-1 when no charset is declared; prefer UTF-8
+    text = r.content.decode("utf-8", "replace") if "charset" not in ctype else r.text
+    if any(k in ctype for k in ("csv", "json", "yaml", "plain")) or url.lower().split("?")[0].endswith((".csv", ".json", ".yaml", ".txt")):
+        return text, "script"  # not HTML: don't strip <...>
+    return html_to_text(text), "script"
 
 
 def find(text_norm, quote):

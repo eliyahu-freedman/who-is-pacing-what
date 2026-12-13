@@ -2975,48 +2975,272 @@
      ],
      "rows": [
       {
-       "id": "executive-white-house-sif",
-       "headline": "White House Super Intelligence Force sets deadlines for accord signers",
-       "summary": "By Dec 31 each of the six signatories forms an internal team, hires an outside auditor and announces a timeline for controls; voluntary, with no penalties.",
+       "id": "executive-defense-production-act-statute",
+       "headline": "Defense Production Act powers extended to Sept 30, 2027",
+       "summary": "A stopgap funding law signed Dec 12, 2026 extends most Defense Production Act powers, including those Hegseth threatened in February, to Sept 30, 2027.",
+       "actions": [],
+       "status": "In force",
+       "date_iso": "2026-12-12",
+       "cells": {
+        "Agency": "Defense Production Act (statute)",
+        "Date": "Sept 2, 2026 → Sept 30, 2027",
+        "Action": "P.L. 119-103 §2004 had moved the DPA §717(a) sunset to Dec 11, 2026. H.R. 1520 (stopgap funding and extensions act), signed Dec 12, extends DPA authorities through Sept 30, 2027 (§110 per House Appropriations summary), including the powers Hegseth threatened in February. Any gap between Dec 11 and signing not established",
+        "Lever": "Defense Production Act (standing authority)",
+        "Binding?": "Extended to Sept 30, 2027"
+       },
+       "added": "2026-12-06",
+       "last_checked": "2026-12-12",
+       "sources": [
+        {
+         "url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf",
+         "tier": "P",
+         "quote": "This section extends through authorities under the Defense Production Act of 1950 through September 30, 2027.",
+         "accessed": "2026-12-12"
+        },
+        {
+         "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+         "tier": "P",
+         "quote": "On Saturday, December 12, 2026, the President signed into law: H.R. 1520",
+         "accessed": "2026-12-12"
+        },
+        {
+         "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+         "tier": "P",
+         "quote": "extends various expiring programs and authorities",
+         "accessed": "2026-12-12"
+        }
+       ],
+       "fn": [
+        {
+         "url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf",
+         "tier": "P",
+         "label": "appropriations.house.gov"
+        },
+        {
+         "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+         "tier": "P",
+         "label": "whitehouse.gov"
+        },
+        {
+         "url": "https://www.congress.gov/119/plaws/publ103/PLAW-119publ103.pdf",
+         "tier": "P",
+         "label": "congress.gov"
+        },
+        {
+         "url": "https://www.foxnews.com/politics/powerful-cold-war-era-tool-trump-could-use-ai-emergency-set-expire-december",
+         "tier": "S",
+         "label": "Fox News"
+        }
+       ],
+       "title": "Defense Production Act (statute): P.L. 119-103 §2004 had moved the DPA §717(a) sunset to Dec 11, 2026. H.R. 1520 (stopgap…",
+       "date": "Sept 2, 2026 → Sept 30, 2027",
+       "blurb": "Defense Production Act (standing authority)"
+      },
+      {
+       "id": "executive-white-house-nspm-19",
+       "headline": "Trump memo orders agencies to use superintelligence to find cyber weaknesses",
+       "summary": "NSPM-19, signed Dec 11, 2026, orders civilian agencies to use advanced AI to find and fix system weaknesses on set deadlines; the national cyber director oversees it.",
+       "actions": [
+        "incident_reports"
+       ],
+       "status": "In force",
+       "date_iso": "2026-12-11",
+       "cells": {
+        "Agency": "White House (ONCD)",
+        "Date": "Dec 11, 2026",
+        "Action": "NSPM-19, “Strengthening American Cybersecurity in the Era of Super Intelligence”: civilian agencies inventory internet-facing systems (30 days) and find and fix weaknesses “using SI models and SI-enabled tools” (90–180 days); NCD reports in 60 days on “voluntary technical collaboration” with SI companies; 30-day proposals “to improve Federal cyber incident reporting”; agencies limit penalties for good-faith voluntary reports. NCD oversees",
+        "Lever": "Defensive cyber; incident reporting",
+        "Binding?": "Binding on civilian agencies; voluntary for companies"
+       },
+       "sources": [
+        {
+         "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+         "tier": "P",
+         "quote": "each Federal civilian agency, as defined in section 7(a) of this memorandum, shall take the following actions, using SI models and SI-enabled tools as authorized, appropriate, and effective",
+         "accessed": "2026-12-12"
+        },
+        {
+         "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+         "tier": "P",
+         "quote": "develop proposals for Presidential actions to improve Federal cyber incident reporting",
+         "accessed": "2026-12-12"
+        },
+        {
+         "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+         "tier": "P",
+         "quote": "use enforcement discretion, consistent with applicable law, to limit regulatory consequences for good-faith voluntary reporting of cybersecurity vulnerabilities and incidents",
+         "accessed": "2026-12-12"
+        },
+        {
+         "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+         "tier": "P",
+         "quote": "The NCD, in coordination with the APNSA and APHSA, shall oversee implementation of this memorandum.",
+         "accessed": "2026-12-12"
+        }
+       ],
+       "added": "2026-12-12",
+       "last_checked": "2026-12-12",
+       "fn": [
+        {
+         "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+         "tier": "P",
+         "label": "whitehouse.gov"
+        }
+       ],
+       "title": "White House (ONCD): NSPM-19, “Strengthening American Cybersecurity in the Era of Super Intelligence”…",
+       "date": "Dec 11, 2026",
+       "blurb": "Defensive cyber; incident reporting"
+      },
+      {
+       "id": "executive-nist-dec-9-2026",
+       "headline": "National Institute of Standards and Technology drafts updated AI risk framework",
+       "summary": "The Dec 9, 2026 draft updates the 2023 voluntary AI Risk Management Framework without changing its structure; public comments are due Feb 8, 2027.",
        "actions": [
         "evals_audits"
        ],
-       "status": "Voluntary commitment",
-       "date_iso": "2026-12-03",
+       "status": "Report or hearing",
+       "date_iso": "2026-12-09",
        "cells": {
-        "Agency": "White House (SIF)",
-        "Date": "Dec 3, 2026",
-        "Action": "SIF meets the six accord signatories (SpaceXSI, Google, Meta, NVIDIA, OpenAI, Anthropic). By Dec 31 each forms an internal team, hires an external auditor and announces a “roadmap and timeline” for internal controls that “monitor model alignment” (cyber, bio). By Jan 31, 2027, minimum internal-control standards in place and each independent board committee aims to review compliance. Coordinated through the Frontier Model Forum",
-        "Lever": "Evaluation (accord implementation)",
-        "Binding?": "Voluntary; dated targets, no penalties"
+        "Agency": "NIST",
+        "Date": "Dec 9, 2026",
+        "Action": "Draft SI Risk Management Framework 2.0, successor to AI RMF 1.0: “voluntary guidelines” for organizations working with SI; overall structure unchanged; comments due Feb 8, 2027",
+        "Lever": "Risk management (guidance)",
+        "Binding?": "Voluntary draft"
        },
-       "added": "2026-12-06",
-       "last_checked": "2026-12-06",
-       "fn": [
+       "sources": [
         {
-         "url": "https://news.bgov.com/daily-tax-report/trump-ai-task-force-asks-labs-to-hire-auditors-by-2027-semafor",
-         "tier": "S",
-         "label": "Semafor via Bloomberg Law/BGov"
+         "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+         "tier": "P",
+         "quote": "NIST has released a draft of its Super Intelligence Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0.",
+         "accessed": "2026-12-12"
         },
         {
-         "url": "https://insidedefense.com/ai-news/si-force-details-white-house-accord-implementation-plans-doj-task-force-issues-guidance",
-         "tier": "S",
-         "label": "Inside Defense"
+         "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+         "tier": "P",
+         "quote": "NIST is requesting public comment on the draft update by Feb. 8, 2027.",
+         "accessed": "2026-12-12"
         },
         {
-         "url": "https://www.newsquawk.com/headlines/white-house-says-officials-met-with-signatories-of-the-white-house-accord-on-super-intelligence-while-they-aim-to-have-an-independent-board-committee-by-31stjanuary-2027",
-         "tier": "S",
-         "label": "Newsquawk"
-        },
-        {
-         "url": "https://sunnysjournal.com/2026/12/05/super-intelligence-force-meeting/",
-         "tier": "S",
-         "label": "sunnysjournal (readout repost)"
+         "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+         "tier": "P",
+         "quote": "No changes have been made to the overall structure of the framework.",
+         "accessed": "2026-12-12"
         }
        ],
-       "title": "White House (SIF): SIF meets the six accord signatories (SpaceXSI, Google, Meta, NVIDIA, OpenAI, Anthropic).…",
-       "date": "Dec 3, 2026",
-       "blurb": "Evaluation (accord implementation)"
+       "added": "2026-12-12",
+       "last_checked": "2026-12-12",
+       "fn": [
+        {
+         "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+         "tier": "P",
+         "label": "nist.gov"
+        }
+       ],
+       "title": "NIST: Draft SI Risk Management Framework 2.0, successor to AI RMF 1.0: “voluntary guidelines”…",
+       "date": "Dec 9, 2026",
+       "blurb": "Risk management (guidance)"
+      },
+      {
+       "id": "executive-state-dec-9-2026",
+       "headline": "Rubio says superintelligence talks with China are preliminary, no deal near",
+       "summary": "At his Dec 9, 2026 press conference, Rubio said there had been “preliminary discussion with China” on AI but no agreement on specifics was near.",
+       "actions": [],
+       "status": "Statement or commentary",
+       "date_iso": "2026-12-09",
+       "cells": {
+        "Agency": "State",
+        "Date": "Dec 9, 2026",
+        "Action": "Rubio year-end press conference: “preliminary discussion with China about AI”; not “on the verge of something meaningful”; unresolved whether to “constrain what SI can do,” “who can have it” or how it is produced; expects G20 leaders to raise SI, “not necessarily concrete solutions yet”",
+        "Lever": "Diplomacy",
+        "Binding?": "—"
+       },
+       "sources": [
+        {
+         "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-26/",
+         "tier": "P",
+         "quote": "there’s been preliminary discussion with China about AI",
+         "accessed": "2026-12-12",
+         "note": "page blocks the script; checked with --from-file"
+        },
+        {
+         "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-26/",
+         "tier": "P",
+         "quote": "I can’t say to you that we’re on the verge of something meaningful with regards to China and agreement on specifics with SI.",
+         "accessed": "2026-12-12"
+        },
+        {
+         "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-26/",
+         "tier": "P",
+         "quote": "I do think you will have various leaders at G20 raise the issue SI, but not necessarily concrete solutions yet",
+         "accessed": "2026-12-12"
+        }
+       ],
+       "added": "2026-12-12",
+       "last_checked": "2026-12-12",
+       "fn": [
+        {
+         "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-26/",
+         "tier": "P",
+         "label": "state.gov"
+        }
+       ],
+       "title": "State: Rubio year-end press conference: “preliminary discussion with China about AI”; not “on…",
+       "date": "Dec 9, 2026",
+       "blurb": ""
+      },
+      {
+       "id": "executive-white-house-dec-7-2026",
+       "headline": "White House memo reportedly offers companies safe harbor for cyber reports",
+       "summary": "A memo dated Dec 7, 2026 reportedly gives agencies 12 months to encourage voluntary cyber-threat sharing by companies and to ease liability for good-faith reports.",
+       "actions": [
+        "incident_reports"
+       ],
+       "status": "Government request or guidance",
+       "date_iso": "2026-12-07",
+       "cells": {
+        "Agency": "White House",
+        "Date": "Dec 7, 2026",
+        "Action": "Reported “safe-harbour” memo (Bloomberg; Yahoo News): agencies spend 12 months encouraging voluntary industry sharing of cyber threats, including incidents firms need not disclose, and propose ways to ease liability for good-faith reports. Text not published",
+        "Lever": "Incident reporting",
+        "Binding?": "Reportedly directs agencies; voluntary for companies"
+       },
+       "sources": [
+        {
+         "url": "https://thenextweb.com/news/trump-safe-harbor-cyber-memo",
+         "tier": "S",
+         "quote": "The safe-harbour memo, dated 7 December, calls on executive agencies to spend the next 12 months encouraging proactive, voluntary sharing by industry.",
+         "accessed": "2026-12-12"
+        },
+        {
+         "url": "https://thenextweb.com/news/trump-safe-harbor-cyber-memo",
+         "tier": "S",
+         "quote": "Agencies are expected to examine their rules and propose ways to ease the liability that reporting can bring.",
+         "accessed": "2026-12-12"
+        },
+        {
+         "url": "https://www.yahoo.com/news/politics/articles/white-house-urges-private-sector-100131471.html",
+         "tier": "S",
+         "quote": "The White House issued a memo dated Monday that covers the next 12 months.",
+         "accessed": "2026-12-12"
+        }
+       ],
+       "added": "2026-12-12",
+       "last_checked": "2026-12-12",
+       "fn": [
+        {
+         "url": "https://thenextweb.com/news/trump-safe-harbor-cyber-memo",
+         "tier": "S",
+         "label": "thenextweb.com"
+        },
+        {
+         "url": "https://www.yahoo.com/news/politics/articles/white-house-urges-private-sector-100131471.html",
+         "tier": "S",
+         "label": "yahoo.com"
+        }
+       ],
+       "title": "White House: Reported “safe-harbour” memo (Bloomberg; Yahoo News): agencies spend 12 months…",
+       "date": "Dec 7, 2026",
+       "blurb": "Reportedly directs agencies; voluntary for companies"
       },
       {
        "id": "executive-frontier-model-forum-industry-implements-wh-acco",
@@ -3048,6 +3272,150 @@
        "blurb": "Evaluation (accord implementation)"
       },
       {
+       "id": "executive-white-house-sif",
+       "headline": "White House Super Intelligence Force sets deadlines for accord signers",
+       "summary": "By Dec 31 each of the six signatories forms an internal team, hires an outside auditor and announces a timeline for controls; voluntary, with no penalties.",
+       "actions": [
+        "evals_audits"
+       ],
+       "status": "Voluntary commitment",
+       "date_iso": "2026-12-03",
+       "cells": {
+        "Agency": "White House (SIF)",
+        "Date": "Dec 3, 2026",
+        "Action": "SIF meets the six accord signatories (SpaceXSI, Google, Meta, NVIDIA, OpenAI, Anthropic). By Dec 31 each forms an internal team, hires an external auditor and announces a “roadmap and timeline” for internal controls that “monitor model alignment” (cyber, bio). By Jan 31, 2027, minimum internal-control standards in place and each independent board committee aims to review compliance. Coordinated through the Frontier Model Forum",
+        "Lever": "Evaluation (accord implementation)",
+        "Binding?": "Voluntary; dated targets, no penalties"
+       },
+       "added": "2026-12-06",
+       "last_checked": "2026-12-12",
+       "fn": [
+        {
+         "url": "https://news.bgov.com/daily-tax-report/trump-ai-task-force-asks-labs-to-hire-auditors-by-2027-semafor",
+         "tier": "S",
+         "label": "Semafor via Bloomberg Law/BGov"
+        },
+        {
+         "url": "https://insidedefense.com/ai-news/si-force-details-white-house-accord-implementation-plans-doj-task-force-issues-guidance",
+         "tier": "S",
+         "label": "Inside Defense"
+        },
+        {
+         "url": "https://www.newsquawk.com/headlines/white-house-says-officials-met-with-signatories-of-the-white-house-accord-on-super-intelligence-while-they-aim-to-have-an-independent-board-committee-by-31stjanuary-2027",
+         "tier": "S",
+         "label": "Newsquawk"
+        },
+        {
+         "url": "https://sunnysjournal.com/2026/12/05/super-intelligence-force-meeting/",
+         "tier": "S",
+         "label": "sunnysjournal (readout repost)"
+        }
+       ],
+       "title": "White House (SIF): SIF meets the six accord signatories (SpaceXSI, Google, Meta, NVIDIA, OpenAI, Anthropic).…",
+       "date": "Dec 3, 2026",
+       "blurb": "Evaluation (accord implementation)"
+      },
+      {
+       "id": "executive-doj-dec-3-2026",
+       "headline": "Justice Department memo credits companies that keep human control over superintelligence",
+       "summary": "The Attorney General's Dec 3, 2026 memo, binding on prosecutors, expects “timely human intervention” and an independent “layer of human control,” while disclaiming a role as general regulator.",
+       "actions": [],
+       "status": "In force",
+       "date_iso": "2026-12-03",
+       "cells": {
+        "Agency": "DOJ",
+        "Date": "Dec 3, 2026",
+        "Action": "AG memo with the SI Task Force, “Prosecutorial Considerations and Evaluation of Corporate Compliance Programs Involving Super Intelligence.” Builds on the Accord; expects “mechanisms that enable timely human intervention in SI-led tasks” and an independent “layer of human control”; credits programs that allow “timely remediation.” DOJ “disclaims a role as an SI general regulator”",
+        "Lever": "Enforcement (prosecutorial credit)",
+        "Binding?": "Binding on prosecutors; guidance for companies"
+       },
+       "added": "2026-12-06",
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://www.cliffordchance.com/briefings/2026/12/doj-guidance-on-evaluation-of-super-intelligence-in-corporate-compliance-programs.html",
+         "tier": "S",
+         "label": "Clifford Chance"
+        }
+       ],
+       "title": "DOJ: AG memo with the SI Task Force, “Prosecutorial Considerations and Evaluation of Corporate…",
+       "date": "Dec 3, 2026",
+       "blurb": "Enforcement (prosecutorial credit)"
+      },
+      {
+       "id": "executive-oncd-nsa-cisa",
+       "headline": "Federal cyber agencies say AI companies found flaws in some encryption",
+       "summary": "The Dec 2 statement said this is not “an immediate and widespread threat”; an NSA advisory tells national-security system owners to “immediately accelerate” moving to quantum-resistant encryption.",
+       "actions": [
+        "incident_reports"
+       ],
+       "status": "Statement or commentary",
+       "date_iso": "2026-12-02",
+       "cells": {
+        "Agency": "ONCD, NSA, CISA",
+        "Date": "Dec 2, 2026",
+        "Action": "Joint statement: “American SI companies have disclosed discoveries that impact the security of some cryptography currently in use”; judged not “an immediate and widespread threat.” NSA advisory (dated Dec 1) tells national-security-system owners to “immediately accelerate” the move to post-quantum cryptography. No model restriction",
+        "Lever": "Incident disclosure; defensive cyber",
+        "Binding?": "Statement; advisory binding on national security systems"
+       },
+       "added": "2026-12-06",
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+         "tier": "P",
+         "label": "White House (ONCD/NSA/CISA PDF)"
+        },
+        {
+         "url": "https://www.csoonline.com/article/4256210/",
+         "tier": "S",
+         "label": "CSO Online"
+        }
+       ],
+       "title": "ONCD, NSA, CISA: Joint statement: “American SI companies have disclosed discoveries that impact the…",
+       "date": "Dec 2, 2026",
+       "blurb": "Incident disclosure; defensive cyber"
+      },
+      {
+       "id": "executive-nist-caissi",
+       "headline": "Federal standards agency drafts guidance for testing how much AI boosts capabilities",
+       "summary": "The Nov 24 draft covers study design and reporting for such evaluations, for example in cyber; it sets no thresholds or release criteria; comments due Feb 22, 2027.",
+       "actions": [
+        "evals_audits"
+       ],
+       "status": "Report or hearing",
+       "date_iso": "2026-11-24",
+       "cells": {
+        "Agency": "NIST / CAISSI",
+        "Date": "Nov 24, 2026",
+        "Action": "Draft NIST SP 2400-801, “Practices for Evaluating SI-Driven Uplift”: study design and reporting for uplift evaluations (e.g. cyber). Comments due Feb 22, 2027. No thresholds or release criteria",
+        "Lever": "Evaluation methods",
+        "Binding?": "Voluntary draft"
+       },
+       "added": "2026-12-06",
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://www.nist.gov/news-events/news/2026/11/towards-best-practices-evaluating-si-driven-uplift",
+         "tier": "P",
+         "label": "NIST news release"
+        },
+        {
+         "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-801.ipd.pdf",
+         "tier": "P",
+         "label": "NIST (draft PDF)"
+        },
+        {
+         "url": "https://www.nist.gov/caissi",
+         "tier": "P",
+         "label": "NIST CAISSI page"
+        }
+       ],
+       "title": "NIST / CAISSI: Draft NIST SP 2400-801, “Practices for Evaluating SI-Driven Uplift”: study design and…",
+       "date": "Nov 24, 2026",
+       "blurb": ""
+      },
+      {
        "id": "executive-white-house-nov-20-2026",
        "headline": "Trump threatens “tremendous penalties” for US company data centers abroad",
        "summary": "On Nov 20, 2026, Trump said US companies should have no data centers abroad; no order was issued.",
@@ -3064,8 +3432,21 @@
         "Binding?": "Statement only"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-12",
+       "sources": [
+        {
+         "url": "https://www.whitehouse.gov/releases/2026/11/at-press-briefing-president-trump-touts-historic-wins-for-americans-signals-deal-making-on-healthcare/",
+         "tier": "P",
+         "quote": "We’re not going to allow our companies to build data centers outside of our country.",
+         "accessed": "2026-12-12"
+        }
+       ],
        "fn": [
+        {
+         "url": "https://www.whitehouse.gov/releases/2026/11/at-press-briefing-president-trump-touts-historic-wins-for-americans-signals-deal-making-on-healthcare/",
+         "tier": "P",
+         "label": "whitehouse.gov"
+        },
         {
          "url": "https://www.koreatimes.co.kr/world/20261004/trump-confirms-national-intelligence-chief-as-new-ai-czar",
          "tier": "S",
@@ -3134,6 +3515,63 @@
        "blurb": ""
       },
       {
+       "id": "executive-oncd-nov-19-23-2026",
+       "headline": "National cyber director Cairncross leaves; office reportedly froze model testing work",
+       "summary": "Reports conflict on whether Cairncross was fired or resigned; Davies was nominated Nov 20, Clayton is acting, and the office reportedly froze some government model-evaluation work.",
+       "actions": [
+        "evals_audits"
+       ],
+       "status": "Statement or commentary",
+       "date_iso": "2026-11-19",
+       "cells": {
+        "Agency": "ONCD",
+        "Date": "Nov 19–23, 2026",
+        "Action": "Cairncross out (fired or resigned; reports conflict); Davies nominated (Nov 20); DNI Clayton acting (Nov 23). Reportedly froze some government model-evaluation work. Nov 25: White House says ONCD “will be integrated into a reorganized White House operational and policy structure” under the NSC and HSC; NSPM-19 (Dec 11) gives the NCD implementation oversight",
+        "Lever": "Personnel",
+        "Binding?": "—"
+       },
+       "added": "2026-11-24",
+       "last_checked": "2026-12-12",
+       "sources": [
+        {
+         "url": "https://www.whitehouse.gov/releases/2026/11/president-trump-unleashes-whole-of-government-effort-to-protect-americas-critical-infrastructure/",
+         "tier": "P",
+         "quote": "which will be integrated into a reorganized White House operational and policy structure",
+         "accessed": "2026-12-12"
+        }
+       ],
+       "fn": [
+        {
+         "url": "https://www.whitehouse.gov/releases/2026/11/president-trump-unleashes-whole-of-government-effort-to-protect-americas-critical-infrastructure/",
+         "tier": "P",
+         "label": "whitehouse.gov"
+        },
+        {
+         "url": "https://cybersecuritydive.com/news/national-cyber-director-sean-cairncross-trump-white-house/875294",
+         "tier": "S",
+         "label": "Cybersecurity Dive"
+        },
+        {
+         "url": "https://cyberscoop.com/sean-cairncross-out-national-cyber-director/",
+         "tier": "S",
+         "label": "CyberScoop"
+        },
+        {
+         "url": "https://www.whitehouse.gov/releases/2026/11/president-trump-taps-pentagon-cyber-chief-kirsten-davies-as-national-cyber-director/",
+         "tier": "P",
+         "label": "White House"
+        },
+        {
+         "url": "https://federalnewsnetwork.com/cybersecurity/2026/11/pentagon-cio-to-replace-cairncross-as-top-wh-cyber-official/",
+         "tier": "S",
+         "label": "Federal News Network"
+        }
+       ],
+       "title": "ONCD: Cairncross out (fired or resigned; reports conflict); Davies nominated (Nov 20); DNI…",
+       "date": "Nov 19–23, 2026",
+       "blurb": ""
+      },
+      {
        "id": "executive-white-house-nov-18-19-2026",
        "headline": "Trump and Xi discuss AI guardrails in Shenzhen but issue no text",
        "summary": "Trump spoke of “some joint guardrails… at least on a minimal basis”; Xi's readout said AI “always remains under human control”; no limits were set.",
@@ -3176,6 +3614,134 @@
        "blurb": ""
       },
       {
+       "id": "executive-commerce-bis",
+       "headline": "Commerce Department requires licences for remote chip access by Chinese firms",
+       "summary": "The rule, effective Nov 19, covers data centers giving large computing power to China-headquartered firms and rescinds the AI Diffusion Rule; it excludes US-sited data centers.",
+       "actions": [
+        "chips_data_centers"
+       ],
+       "status": "In force",
+       "date_iso": "2026-11-16",
+       "cells": {
+        "Agency": "Commerce / BIS",
+        "Date": "Nov 16–19, 2026",
+        "Action": "Rule on remote access to advanced chips: licence needed for data centers giving over 12M TPP to China-headquartered firms; new licences for Brazil, Indonesia, Malaysia, Singapore, Thailand; rescinds the AI Diffusion Rule. Treasury and the NSC co-wrote it. Published and effective Nov 19. Data centers already serving covered firms need a licence within 90 days (~Feb 17, 2027). Removes ECCN 4E091 (SI model-weight control); UAE also covered. Comments due Jan 18–19, 2027. Does not cover remote access from US-sited data centers (CNAS, Nov 18; CTS, Dec 4)",
+        "Lever": "Export control (chips)",
+        "Binding?": "Binding"
+       },
+       "added": "2026-11-24",
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+         "tier": "P",
+         "label": "BIS"
+        },
+        {
+         "url": "https://www.squirepattonboggs.com/insights/publications/bis-issues-rule-restricting-remote-access/",
+         "tier": "S",
+         "label": "Squire Patton Boggs"
+        },
+        {
+         "url": "https://www.opb.org/article/2026/11/16/u-s-closes-loophole-allowing-remote-access-to-ai-chips/",
+         "tier": "S",
+         "label": "NPR via OPB"
+        },
+        {
+         "url": "https://www.cnas.org/publications/cnas-insights/insights-unpacking-the-remote-access-rule",
+         "tier": "P",
+         "label": "CNAS Insights"
+        },
+        {
+         "url": "https://www.hklaw.com/en/insights/publications/2026/11/controls-in-the-cloud-bis-extends-export-controls",
+         "tier": "S",
+         "label": "Holland & Knight"
+        },
+        {
+         "url": "https://www.gtlaw.com/en/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule",
+         "tier": "S",
+         "label": "Greenberg Traurig"
+        }
+       ],
+       "title": "Commerce / BIS: Rule on remote access to advanced chips: licence needed for data centers giving over 12M…",
+       "date": "Nov 16–19, 2026",
+       "blurb": ""
+      },
+      {
+       "id": "executive-commerce-bis-doj",
+       "headline": "Commerce and Justice departments target Singapore chip firm Megaspeed",
+       "summary": "A criminal probe of Megaspeed was confirmed; on Nov 23 it and six affiliates were added to a list of restricted firms, and on Dec 8 three people were charged over chip diversion.",
+       "actions": [
+        "chips_data_centers"
+       ],
+       "status": "Investigation or lawsuit",
+       "date_iso": "2026-11-16",
+       "cells": {
+        "Agency": "Commerce / BIS; DOJ",
+        "Date": "Nov 16 – Dec 8, 2026",
+        "Action": "Criminal probe of Megaspeed (Singapore) confirmed; Megaspeed and six affiliates on the Entity List (Nov 23; FR Nov 25). Dec 8: superseding indictment (SDNY) charges Shuwei Shao with Liaw and Chang over diverting Nvidia-equipped servers to China for Megaspeed and its customers; Lutnick: BIS investigation “led to these charges”",
+        "Lever": "Export enforcement",
+        "Binding?": "Binding"
+       },
+       "added": "2026-11-24",
+       "last_checked": "2026-12-12",
+       "sources": [
+        {
+         "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+         "tier": "P",
+         "quote": "A superseding indictment was unsealed today charging Shuwei “Sam” Shao for conspiring with Yih-Shyan “Wally” Liaw, Ruei-Tsang “Steven” Chang, and others to divert high-performance computer servers integrating sophisticated Nvidia technology to China",
+         "accessed": "2026-12-12"
+        },
+        {
+         "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+         "tier": "P",
+         "quote": "The Bureau of Industry and Security’s investigation of Megaspeed and others led to these charges.",
+         "accessed": "2026-12-12"
+        },
+        {
+         "url": "https://www.federalregister.gov/documents/full_text/html/2026/11/25/2026-23999.html",
+         "tier": "P",
+         "quote": "adding 7 entities to the Entity List",
+         "accessed": "2026-12-12"
+        }
+       ],
+       "fn": [
+        {
+         "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+         "tier": "P",
+         "label": "justice.gov"
+        },
+        {
+         "url": "https://www.federalregister.gov/documents/full_text/html/2026/11/25/2026-23999.html",
+         "tier": "P",
+         "label": "federalregister.gov"
+        },
+        {
+         "url": "https://thenextweb.com/news/us-blacklists-megaspeed-nvidia-scandal",
+         "tier": "S",
+         "label": "The Next Web"
+        },
+        {
+         "url": "https://www.cnbc.com/2026/11/17/megaspeed-investigation-nvidia-jensen-huang.html",
+         "tier": "S",
+         "label": "CNBC"
+        },
+        {
+         "url": "https://www.cnbc.com/2026/11/24/us-adds-megaspeed-to-trade-blacklist-over-export-control-concerns-.html",
+         "tier": "S",
+         "label": "CNBC"
+        },
+        {
+         "url": "https://www.semafor.com/article/11/23/2026/commerce-to-add-megaspeed-to-trade-blacklist",
+         "tier": "S",
+         "label": "Semafor"
+        }
+       ],
+       "title": "Commerce / BIS; DOJ: Criminal probe of Megaspeed (Singapore) confirmed; Megaspeed and six affiliates on the…",
+       "date": "Nov 16 – Dec 8, 2026",
+       "blurb": ""
+      },
+      {
        "id": "executive-white-house-sif-2",
        "headline": "White House Super Intelligence Force recommends liability relief for cyber-incident reports",
        "summary": "The Nov 12, 2026 recommendation offers at least 12 months of liability relief for good-faith voluntary reports of cyber incidents.",
@@ -3210,6 +3776,98 @@
        "blurb": ""
       },
       {
+       "id": "executive-state-nov-9-10-2026",
+       "headline": "Rubio backs industry-led protection of advanced AI models at G7",
+       "summary": "At the G7 superintelligence session, Rubio backed industry-led protection of models from “extraction and misuse” and called US–China technical talks “still a work in progress.”",
+       "actions": [],
+       "status": "Statement or commentary",
+       "date_iso": "2026-11-09",
+       "cells": {
+        "Agency": "State",
+        "Date": "Nov 9–10, 2026",
+        "Action": "Rubio at the G7 SI session: industry-led protection of frontier models from “extraction and misuse”; US–China technical talks “still a work in progress”",
+        "Lever": "Diplomacy",
+        "Binding?": "—"
+       },
+       "added": "2026-11-24",
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": null,
+         "tier": "P",
+         "label": "State schedule; [S] Hans India (IANS)"
+        }
+       ],
+       "title": "State: Rubio at the G7 SI session: industry-led protection of frontier models from “extraction…",
+       "date": "Nov 9–10, 2026",
+       "blurb": ""
+      },
+      {
+       "id": "executive-nist-caissi-2",
+       "headline": "Federal AI testing center reportedly told to report informally to White House",
+       "summary": "The Associated Press reported around Nov 8 that staff were told to report informally to the White House; the center stopped publishing performance reports and lacks a permanent director.",
+       "actions": [
+        "evals_audits"
+       ],
+       "status": "Statement or commentary",
+       "date_iso": "2026-11-08",
+       "cells": {
+        "Agency": "NIST / CAISSI",
+        "Date": "~Nov 8, 2026",
+        "Action": "AP: staff told to report informally to the White House; center stopped publishing performance reports; no permanent director",
+        "Lever": "Capacity",
+        "Binding?": "Informal"
+       },
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://www.nist.gov/news-events/news/2026/09/caisis-assessment-zais-glm-53-cyber-capabilities",
+         "tier": "P",
+         "label": "NIST CAISSI"
+        },
+        {
+         "url": "https://www.nist.gov/caissi",
+         "tier": "P",
+         "label": "NIST CAISSI (hub)"
+        },
+        {
+         "url": "https://www.wcax.com/2026/11/08/staff-us-center-ai-safety-are-reporting-white-house-raising-independence-concerns/",
+         "tier": "S",
+         "label": "AP (via WCAX)"
+        }
+       ],
+       "title": "NIST / CAISSI: AP: staff told to report informally to the White House; center stopped publishing…",
+       "date": "~Nov 8, 2026",
+       "blurb": ""
+      },
+      {
+       "id": "executive-doj-nov-5-2026",
+       "headline": "Justice Department creates Super Intelligence Task Force for criminal and civil enforcement",
+       "summary": "Formed Nov 5, 2026, the task force handles superintelligence enforcement and reports regularly on its risks; its first public product is the Dec 3 compliance memo.",
+       "actions": [],
+       "status": "In force",
+       "date_iso": "2026-11-05",
+       "cells": {
+        "Agency": "DOJ",
+        "Date": "Nov 5, 2026",
+        "Action": "Super Intelligence Task Force: criminal and civil SI enforcement; regular reporting on SI risk; first public product is the Dec 3 compliance memo",
+        "Lever": "Enforcement",
+        "Binding?": "Binding inside DOJ"
+       },
+       "added": "2026-11-24",
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force",
+         "tier": "P",
+         "label": "DOJ Office of Public Affairs"
+        }
+       ],
+       "title": "DOJ: Super Intelligence Task Force: criminal and civil SI enforcement; regular reporting on SI…",
+       "date": "Nov 5, 2026",
+       "blurb": ""
+      },
+      {
        "id": "executive-white-house-sif-3",
        "headline": "White House promised an inventory of laws covering AI companies, still unpublished",
        "summary": "On Nov 4, 2026, Michael promised the inventory “in the next week or two”; it was not found by Dec 6.",
@@ -3224,7 +3882,7 @@
         "Binding?": "Unpublished"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-12",
        "fn": [
         {
          "url": "https://www.inquirer.com/news/philadelphia/anthropic-ai-philadelphia-police-department-state-department-20261010.html",
@@ -3249,6 +3907,111 @@
        ],
        "title": "White House (SIF): Michael promises a published inventory of existing laws that apply to AI labs “in the…",
        "date": "Nov 4, 2026",
+       "blurb": ""
+      },
+      {
+       "id": "executive-nsa-late-nov-dec-3-2026",
+       "headline": "NSA reportedly asked OpenAI, Anthropic and Google to pause cryptography research",
+       "summary": "The New York Times and Reuters report the NSA asked OpenAI, Anthropic and Google to pause cryptography research; the NSA says it is not slowing technology.",
+       "actions": [
+        "internal_ai_rd",
+        "halt_pause"
+       ],
+       "status": "Government request or guidance",
+       "date_iso": "2026-11",
+       "cells": {
+        "Agency": "NSA",
+        "Date": "~late Nov – Dec 8, 2026",
+        "Action": "NYT (Dec 3): asked OpenAI and Anthropic to pause “open AI cryptography research” and “limit further work to a small team that coordinates closely with the agency.” Reuters (Dec 6): Google, OpenAI and Anthropic paused such research “at the request of the NSA” (Google since Nov, Anthropic since Oct, per sources); NSA “weighing sweeping restrictions” (clearances, first look at findings), formal status unclear. NSA statement (Dec 7–8): “not slowing down advances in technology”; silent on pauses",
+        "Lever": "Internal AI R&D (research-line restriction)",
+        "Binding?": "Informal request (reported by two outlets); formal rules under consideration"
+       },
+       "added": "2026-12-06",
+       "last_checked": "2026-12-12",
+       "sources": [
+        {
+         "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+         "tier": "S",
+         "quote": "OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA",
+         "accessed": "2026-12-12"
+        },
+        {
+         "url": "https://www.scrippsnews.com/science-and-tech/artificial-intelligence/nsa-says-it-isnt-slowing-ai-after-reports-it-asked-labs-to-pause-code-breaking-research",
+         "tier": "S",
+         "quote": "The NSA is not slowing down advances in technology, contrary to reports",
+         "accessed": "2026-12-12"
+        },
+        {
+         "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+         "tier": "S",
+         "quote": "The U.S. National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies",
+         "accessed": "2026-12-12"
+        },
+        {
+         "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+         "tier": "S",
+         "quote": "Google effectively brought its cryptography research to a standstill in November",
+         "accessed": "2026-12-12"
+        }
+       ],
+       "fn": [
+        {
+         "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+         "tier": "S",
+         "label": "cnbc.com"
+        },
+        {
+         "url": "https://www.scrippsnews.com/science-and-tech/artificial-intelligence/nsa-says-it-isnt-slowing-ai-after-reports-it-asked-labs-to-pause-code-breaking-research",
+         "tier": "S",
+         "label": "scrippsnews.com"
+        },
+        {
+         "url": "https://letsdatascience.com/news/nsa-reportedly-asks-openai-and-anthropic-to-pause-cryptograp-b09e1fe0",
+         "tier": "S",
+         "label": "letsdatascience"
+        },
+        {
+         "url": "https://aiweekly.co/alerts/nyt-nsa-quietly-asked-openai-and-anthropic-to-pause-cryptography-research-route",
+         "tier": "S",
+         "label": "AI Weekly"
+        },
+        {
+         "url": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors",
+         "tier": "S",
+         "label": "Al Jazeera"
+        }
+       ],
+       "title": "NSA: NYT (Dec 3): asked OpenAI and Anthropic to pause “open AI cryptography research” and…",
+       "date": "~late Nov – Dec 8, 2026",
+       "blurb": "Internal AI R&D (research-line restriction)"
+      },
+      {
+       "id": "executive-dod-oct-19-2026",
+       "headline": "Pentagon's Michael calls export controls a tool against uncooperative AI companies",
+       "summary": "On Oct 19, 2026, Michael said Anthropic was put “under export controls” within two hours of refusing to pull a jailbroken model.",
+       "actions": [
+        "deployment_limit"
+       ],
+       "status": "Statement or commentary",
+       "date_iso": "2026-10-19",
+       "cells": {
+        "Agency": "DoD",
+        "Date": "Oct 19, 2026",
+        "Action": "Michael: export controls are a tool against labs that don't cooperate; says Anthropic was put “under export controls” within two hours of refusing to pull a jailbroken model",
+        "Lever": "Threat (export control)",
+        "Binding?": "—"
+       },
+       "added": "2026-11-24",
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://thenextweb.com/news/emil-michael-export-controls-ai-labs-anthropic-the-information",
+         "tier": "S",
+         "label": "TNW"
+        }
+       ],
+       "title": "DoD: Michael: export controls are a tool against labs that don't cooperate; says Anthropic was…",
+       "date": "Oct 19, 2026",
        "blurb": ""
       },
       {
@@ -3284,6 +4047,32 @@
        "title": "White House (SIF): After Anthropic agent incidents (a false tip to Philadelphia police; visa applications on…",
        "date": "Oct 9, 2026",
        "blurb": "Stated as mandatory; no mechanism"
+      },
+      {
+       "id": "executive-doe-oct-8-2026",
+       "headline": "Energy Department awards $159M for AI-driven science through Genesis Mission",
+       "summary": "The Oct 8, 2026 awards support AI-driven science, a push to speed AI rather than slow it; no 2026 classified testing of the most advanced models was announced.",
+       "actions": [],
+       "status": "In force",
+       "date_iso": "2026-10-08",
+       "cells": {
+        "Agency": "DOE",
+        "Date": "Oct 8, 2026",
+        "Action": "Genesis Mission awards, $159M, for AI-driven science. No 2026 classified frontier evaluation announced",
+        "Lever": "R&D (acceleration)",
+        "Binding?": "—"
+       },
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://www.energy.gov/articles/energy-department-announces-new-genesis-mission-awards-advance-super-intelligence-science",
+         "tier": "P",
+         "label": "DOE"
+        }
+       ],
+       "title": "DOE: Genesis Mission awards, $159M, for AI-driven science. No 2026 classified frontier…",
+       "date": "Oct 8, 2026",
+       "blurb": ""
       },
       {
        "id": "executive-white-house-oct-4-15-2026",
@@ -3367,6 +4156,48 @@
        "blurb": ""
       },
       {
+       "id": "executive-ftc-sept-30-oct-26-2026",
+       "headline": "Federal Trade Commission investigates OpenAI and Anthropic over safety incidents",
+       "summary": "The commission sent compulsory demands for information on safety incidents and safeguards (Oct 14) and demanded testimony from Anthropic executives (Oct 26); the probe was confirmed Sept 30.",
+       "actions": [],
+       "status": "Investigation or lawsuit",
+       "date_iso": "2026-09-30",
+       "cells": {
+        "Agency": "FTC",
+        "Date": "Sept 30 – Oct 26, 2026",
+        "Action": "Civil investigative demands to OpenAI and Anthropic on safety incidents and safeguards (Oct 14); testimony demanded from Anthropic executives (Oct 26). Probe first confirmed Sept 30 (FTC spokesperson)",
+        "Lever": "Investigation",
+        "Binding?": "Compulsory process"
+       },
+       "added": "2026-11-24",
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://www.axios.com/2026/10/15/ftc-openai-anthropic-ai-safety-investigation",
+         "tier": "S",
+         "label": "Axios"
+        },
+        {
+         "url": "https://thenextweb.com/news/ftc-subpoenas-openai-anthropic-ai-safety-incidents",
+         "tier": "S",
+         "label": "TNW"
+        },
+        {
+         "url": "https://www.axios.com/2026/09/30/ftc-openai-anthropic-ai-safety-investigation",
+         "tier": "S",
+         "label": "Axios"
+        },
+        {
+         "url": "https://www.cbsnews.com/news/ftc-investigation-openai-anthropic-ai-safety/",
+         "tier": "S",
+         "label": "CBS"
+        }
+       ],
+       "title": "FTC: Civil investigative demands to OpenAI and Anthropic on safety incidents and safeguards…",
+       "date": "Sept 30 – Oct 26, 2026",
+       "blurb": ""
+      },
+      {
        "id": "executive-white-house-sept-29-2026",
        "headline": "White House accord commits six AI and chip companies to outside auditors",
        "summary": "The voluntary Sept 29 accord sets internal controls, an internal verification team, an independent outside auditor and a board committee; no pause or penalties; dated targets set Dec 3.",
@@ -3409,7 +4240,7 @@
         "Binding?": "Binding on agencies"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-12",
        "fn": [
         {
          "url": "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-inaugurates-the-era-of-super-intelligence/",
@@ -3452,7 +4283,7 @@
         "Lever": "Diplomacy",
         "Binding?": "No limits"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-12",
        "fn": [
         {
          "url": "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-advances-a-fair-and-reciprocal-relationship-with-china-while-hosting-historic-state-visit/",
@@ -3462,6 +4293,156 @@
        ],
        "title": "White House: US–China Super Intelligence Dialogue and incident channel; leaders discussed AI in…",
        "date": "Sept 25, 2026",
+       "blurb": ""
+      },
+      {
+       "id": "executive-oncd-sept-24-25-2026",
+       "headline": "Cyber director's office asks OpenAI, Anthropic to withhold models from UK testers",
+       "summary": "The informal Sept 24–25, 2026 request asked them to hold new models back from the UK's AI Security Institute until US testing was done.",
+       "actions": [
+        "deployment_limit"
+       ],
+       "status": "Government request or guidance",
+       "date_iso": "2026-09-24",
+       "cells": {
+        "Agency": "ONCD",
+        "Date": "Sept 24–25, 2026",
+        "Action": "Asked OpenAI and Anthropic to withhold new models from UK AISI until US testing was done",
+        "Lever": "Deployment sequencing",
+        "Binding?": "Informal request"
+       },
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://thenextweb.com/news/white-house-openai-anthropic-uk-ai-security-institute-models",
+         "tier": "S",
+         "label": "The Next Web (citing Politico)"
+        }
+       ],
+       "title": "ONCD: Asked OpenAI and Anthropic to withhold new models from UK AISI until US testing was done",
+       "date": "Sept 24–25, 2026",
+       "blurb": ""
+      },
+      {
+       "id": "executive-nsa-sept-24-2026",
+       "headline": "NSA reportedly tells lawmakers it spends “billions” testing frontier models",
+       "summary": "The NSA reportedly told lawmakers on Sept 24, 2026 that it is spending “billions” this year testing frontier AI models.",
+       "actions": [
+        "evals_audits"
+       ],
+       "status": "Statement or commentary",
+       "date_iso": "2026-09-24",
+       "cells": {
+        "Agency": "NSA",
+        "Date": "Sept 24, 2026",
+        "Action": "Reportedly told lawmakers it is spending “billions” this year testing frontier models",
+        "Lever": "Testing",
+        "Binding?": "—"
+       },
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://www.washingtonsun.com/technology/classified-estimates-nsa-paying-billions-to-test-ai-models",
+         "tier": "S",
+         "label": "Washington Sun"
+        }
+       ],
+       "title": "NSA: Reportedly told lawmakers it is spending “billions” this year testing frontier models",
+       "date": "Sept 24, 2026",
+       "blurb": ""
+      },
+      {
+       "id": "executive-ostp-sept-23-2026",
+       "headline": "Kratsios tells UN Security Council there is no justification to pause AI",
+       "summary": "On Sept 23, 2026, Kratsios of the White House science policy office said there is no justification “to pause development.”",
+       "actions": [
+        "halt_pause"
+       ],
+       "status": "Statement or commentary",
+       "date_iso": "2026-09-23",
+       "cells": {
+        "Agency": "OSTP",
+        "Date": "Sept 23, 2026",
+        "Action": "Kratsios at the UN Security Council: no justification “to pause development”",
+        "Lever": "Statement",
+        "Binding?": "—"
+       },
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://thenextweb.com/news/us-rejects-global-ai-governance",
+         "tier": "S",
+         "label": "The Next Web"
+        }
+       ],
+       "title": "OSTP: Kratsios at the UN Security Council: no justification “to pause development”",
+       "date": "Sept 23, 2026",
+       "blurb": ""
+      },
+      {
+       "id": "executive-treasury-sept-22-oct-3-2026",
+       "headline": "Treasury Secretary Bessent rejects a legal liability shield for AI companies",
+       "summary": "Bessent said AI companies “can slow down any time they want to” (Sept 22), later adding “then they should slow down” and speaking of “alarmism without solutions” (Oct 3).",
+       "actions": [],
+       "status": "Statement or commentary",
+       "date_iso": "2026-09-22",
+       "cells": {
+        "Agency": "Treasury",
+        "Date": "Sept 22 – Oct 3, 2026",
+        "Action": "Bessent rejects a liability shield for labs: “They can slow down any time they want to” (Sept 22); later, “then they should slow down” and “alarmism without solutions” (Oct 3)",
+        "Lever": "Statement against",
+        "Binding?": "—"
+       },
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://fortune.com/2026/09/22/bessent-ai-labs-responsibility-government-liability-shield/",
+         "tier": "S",
+         "label": "Fortune"
+        }
+       ],
+       "title": "Treasury: Bessent rejects a liability shield for labs: “They can slow down any time they want to”…",
+       "date": "Sept 22 – Oct 3, 2026",
+       "blurb": ""
+      },
+      {
+       "id": "executive-nist-caissi-3",
+       "headline": "Federal AI testing center assesses Z.ai's GLM-5.3 and issues incident guidance",
+       "summary": "Between Sept 17 and Oct 16, 2026, the center ran a cyber assessment of GLM-5.3 and issued voluntary incident-readiness practices for AI training and evaluation.",
+       "actions": [
+        "evals_audits",
+        "incident_reports"
+       ],
+       "status": "Report or hearing",
+       "date_iso": "2026-09-17",
+       "cells": {
+        "Agency": "NIST / CAISSI",
+        "Date": "Sept 17 – Oct 16, 2026",
+        "Action": "GLM-5.3 (Z.ai) cyber assessment; incident-readiness practices for SI training and evaluation",
+        "Lever": "Testing; guidance",
+        "Binding?": "Voluntary"
+       },
+       "added": "2026-11-24",
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://www.nist.gov/news-events/news/2026/09/caisis-assessment-zais-glm-53-cyber-capabilities",
+         "tier": "P",
+         "label": "NIST CAISSI"
+        },
+        {
+         "url": "https://www.nist.gov/caissi",
+         "tier": "P",
+         "label": "NIST CAISSI (hub)"
+        },
+        {
+         "url": "https://www.wcax.com/2026/11/08/staff-us-center-ai-safety-are-reporting-white-house-raising-independence-concerns/",
+         "tier": "S",
+         "label": "AP (via WCAX)"
+        }
+       ],
+       "title": "NIST / CAISSI: GLM-5.3 (Z.ai) cyber assessment; incident-readiness practices for SI training and…",
+       "date": "Sept 17 – Oct 16, 2026",
        "blurb": ""
       },
       {
@@ -3509,6 +4490,32 @@
        "blurb": ""
       },
       {
+       "id": "executive-dod-sept-14-2026",
+       "headline": "Pentagon's Emil Michael calls a treaty to slow AI “extreme naivete”",
+       "summary": "Under Secretary Emil Michael said Sept 14, 2026 that a treaty to slow AI is “extreme naivete… particularly Anthropic.”",
+       "actions": [],
+       "status": "Statement or commentary",
+       "date_iso": "2026-09-14",
+       "cells": {
+        "Agency": "DoD",
+        "Date": "Sept 14, 2026",
+        "Action": "Under Secretary Emil Michael calls a treaty to slow AI “extreme naivete… particularly Anthropic”",
+        "Lever": "Statement against",
+        "Binding?": "—"
+       },
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://www.breitbart.com/clips/2026/09/15/pentagon-its-silly-to-make-deal-with-china-to-slow-down-on-ai-we-wont-have-a-big-deal/",
+         "tier": "S",
+         "label": "Breitbart (Fox clip)"
+        }
+       ],
+       "title": "DoD: Under Secretary Emil Michael calls a treaty to slow AI “extreme naivete… particularly…",
+       "date": "Sept 14, 2026",
+       "blurb": ""
+      },
+      {
        "id": "executive-white-house-sept-13-14-2026",
        "headline": "Sacks says companies can slow voluntarily; Trump: “Don't kill the Golden Goose!”",
        "summary": "Sacks, now co-chair of the president's science advisory council, said Sept 13 that AI companies can slow down voluntarily; Trump said the next day, “Don't kill the Golden Goose!”",
@@ -3535,72 +4542,80 @@
        "blurb": ""
       },
       {
-       "id": "executive-white-house-jun-26-2026",
-       "headline": "OpenAI limits GPT-5.6 release at White House offices' request",
-       "summary": "After an informal request from the national cyber director's and science policy offices, trusted partners get first access; reports differ on whether the government approves each.",
-       "actions": [
-        "deployment_limit"
-       ],
-       "status": "Government request or guidance",
-       "date_iso": "2026-06-26",
-       "cells": {
-        "Agency": "White House",
-        "Date": "Jun 26, 2026",
-        "Action": "OpenAI limits GPT-5.6 release at the request of ONCD and OSTP; trusted partners get first access (reports differ on whether the government approves each one)",
-        "Lever": "Deployment",
-        "Binding?": "Informal request"
-       },
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://the-decoder.com/openais-gpt-5-6-rollout-now-requires-us-government-approval-on-a-customer-by-customer-basis/",
-         "tier": "S",
-         "label": "The Decoder"
-        }
-       ],
-       "title": "White House: OpenAI limits GPT-5.6 release at the request of ONCD and OSTP; trusted partners get first…",
-       "date": "Jun 26, 2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-white-house-jun-5-2026",
-       "headline": "Presidential memo requires agencies to use more than one AI vendor",
-       "summary": "The Jun 5, 2026 national security memo, NSPM-11, reportedly lets the NSA keep running Anthropic's Claude Mythos Preview.",
+       "id": "executive-dod-sept-11-2026",
+       "headline": "Pentagon moves about 90% of classified AI work off Anthropic",
+       "summary": "As of Sept 11, 2026, about 90% of classified AI workloads had moved off Anthropic; DefenseScoop does not say which firms took them.",
        "actions": [],
        "status": "In force",
-       "date_iso": "2026-06-05",
+       "date_iso": "2026-09-11",
        "cells": {
-        "Agency": "White House",
-        "Date": "Jun 5, 2026",
-        "Action": "NSPM-11: agencies use more than one AI vendor; reportedly lets the NSA keep running Claude Mythos Preview",
+        "Agency": "DoD",
+        "Date": "Sept 11, 2026",
+        "Action": "About 90% of classified AI workloads moved off Anthropic (DefenseScoop does not say which firms took them)",
         "Lever": "Procurement",
-        "Binding?": "Binding on agencies"
+        "Binding?": "—"
        },
        "last_checked": "2026-12-06",
        "fn": [
         {
-         "url": "https://breakingdefense.com/2026/06/trump-memo-on-ai-aims-to-avoid-repeat-of-anthropic-debacle/",
+         "url": "https://defensescoop.com/2026/09/11/dod-poised-to-move-all-classified-ai-workloads-off-anthropic-by-october/",
          "tier": "S",
-         "label": "Breaking Defense"
+         "label": "DefenseScoop"
         }
        ],
-       "title": "White House: NSPM-11: agencies use more than one AI vendor; reportedly lets the NSA keep running…",
-       "date": "Jun 5, 2026",
+       "title": "DoD: About 90% of classified AI workloads moved off Anthropic (DefenseScoop does not say which…",
+       "date": "Sept 11, 2026",
        "blurb": ""
       },
       {
-       "id": "executive-white-house-jun-2-2026",
-       "headline": "Executive order gives government voluntary early access to AI models",
-       "summary": "Executive Order 14409 (Jun 2, 2026) offers access 30 days before release but excludes licensing or preclearance; a broader voluntary 90-day vetting draft was pulled May 21.",
+       "id": "executive-ftc-sept-2026",
+       "headline": "Federal Trade Commission chair skeptical of antitrust exemptions for AI slowdown agreements",
+       "summary": "The chair was skeptical of exempting AI companies' agreements to pace development from antitrust law; Buist v. Anthropic was filed days later, Sept 18.",
+       "actions": [],
+       "status": "Statement or commentary",
+       "date_iso": "2026-09",
+       "cells": {
+        "Agency": "FTC",
+        "Date": "Sept 2026",
+        "Action": "Chair skeptical of antitrust exemptions for lab pacing agreements (Buist v. Anthropic was filed days later, Sept 18)",
+        "Lever": "Antitrust",
+        "Binding?": "—"
+       },
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://www.thestar.com.my/tech/tech-news/2026/09/15/ftc-chair-suspicious-of-calls-for-ai-antitrust-exemptions",
+         "tier": "S",
+         "label": "Reuters (via The Star)"
+        },
+        {
+         "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.479357/gov.uscourts.cand.479357.1.0.pdf",
+         "tier": "P",
+         "label": "CourtListener (complaint)"
+        },
+        {
+         "url": "https://www.courtlistener.com/docket/74816200/buist-v-anthropic-pbc/",
+         "tier": "P",
+         "label": "CourtListener (docket)"
+        }
+       ],
+       "title": "FTC: Chair skeptical of antitrust exemptions for lab pacing agreements (Buist v. Anthropic was…",
+       "date": "Sept 2026",
+       "blurb": ""
+      },
+      {
+       "id": "executive-nsa-aug-2026",
+       "headline": "NSA sets a classified threshold for “covered frontier model” testing",
+       "summary": "Acting under Executive Order 14409 in Aug 2026, the NSA set the threshold and built a classified cyber benchmark with other agencies; there are no public designations.",
        "actions": [
         "evals_audits"
        ],
        "status": "In force",
-       "date_iso": "2026-06-02",
+       "date_iso": "2026-08",
        "cells": {
-        "Agency": "White House",
-        "Date": "Jun 2, 2026",
-        "Action": "EO 14409: voluntary government access to covered models 30 days before release; §3 excludes licensing or preclearance. A broader draft, a voluntary 90-day vetting regime, was pulled May 21",
+        "Agency": "NSA",
+        "Date": "Aug 2026",
+        "Action": "Under EO 14409 (60-day deadline, about Aug 1), sets the “covered frontier model” threshold; a classified cyber benchmark is built with CISA and Treasury. Threshold classified; no public designations",
         "Lever": "Testing",
         "Binding?": "Voluntary for labs"
        },
@@ -3612,442 +4627,8 @@
          "label": "Federal Register (govinfo)"
         }
        ],
-       "title": "White House: EO 14409: voluntary government access to covered models 30 days before release; §3…",
-       "date": "Jun 2, 2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-ostp-sept-23-2026",
-       "headline": "Kratsios tells UN Security Council there is no justification to pause AI",
-       "summary": "On Sept 23, 2026, Kratsios of the White House science policy office said there is no justification “to pause development.”",
-       "actions": [
-        "halt_pause"
-       ],
-       "status": "Statement or commentary",
-       "date_iso": "2026-09-23",
-       "cells": {
-        "Agency": "OSTP",
-        "Date": "Sept 23, 2026",
-        "Action": "Kratsios at the UN Security Council: no justification “to pause development”",
-        "Lever": "Statement",
-        "Binding?": "—"
-       },
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://thenextweb.com/news/us-rejects-global-ai-governance",
-         "tier": "S",
-         "label": "The Next Web"
-        }
-       ],
-       "title": "OSTP: Kratsios at the UN Security Council: no justification “to pause development”",
-       "date": "Sept 23, 2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-oncd-nsa-cisa",
-       "headline": "Federal cyber agencies say AI companies found flaws in some encryption",
-       "summary": "The Dec 2 statement said this is not “an immediate and widespread threat”; an NSA advisory tells national-security system owners to “immediately accelerate” moving to quantum-resistant encryption.",
-       "actions": [
-        "incident_reports"
-       ],
-       "status": "Statement or commentary",
-       "date_iso": "2026-12-02",
-       "cells": {
-        "Agency": "ONCD, NSA, CISA",
-        "Date": "Dec 2, 2026",
-        "Action": "Joint statement: “American SI companies have disclosed discoveries that impact the security of some cryptography currently in use”; judged not “an immediate and widespread threat.” NSA advisory (dated Dec 1) tells national-security-system owners to “immediately accelerate” the move to post-quantum cryptography. No model restriction",
-        "Lever": "Incident disclosure; defensive cyber",
-        "Binding?": "Statement; advisory binding on national security systems"
-       },
-       "added": "2026-12-06",
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
-         "tier": "P",
-         "label": "White House (ONCD/NSA/CISA PDF)"
-        },
-        {
-         "url": "https://www.csoonline.com/article/4256210/",
-         "tier": "S",
-         "label": "CSO Online"
-        }
-       ],
-       "title": "ONCD, NSA, CISA: Joint statement: “American SI companies have disclosed discoveries that impact the…",
-       "date": "Dec 2, 2026",
-       "blurb": "Incident disclosure; defensive cyber"
-      },
-      {
-       "id": "executive-oncd-nov-19-23-2026",
-       "headline": "National cyber director Cairncross leaves; office reportedly froze model testing work",
-       "summary": "Reports conflict on whether Cairncross was fired or resigned; Davies was nominated Nov 20, Clayton is acting, and the office reportedly froze some government model-evaluation work.",
-       "actions": [
-        "evals_audits"
-       ],
-       "status": "Statement or commentary",
-       "date_iso": "2026-11-19",
-       "cells": {
-        "Agency": "ONCD",
-        "Date": "Nov 19–23, 2026",
-        "Action": "Cairncross out (fired or resigned; reports conflict); Davies nominated (Nov 20); DNI Clayton acting (Nov 23). Reportedly froze some government model-evaluation work",
-        "Lever": "Personnel",
-        "Binding?": "—"
-       },
-       "added": "2026-11-24",
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://cybersecuritydive.com/news/national-cyber-director-sean-cairncross-trump-white-house/875294",
-         "tier": "S",
-         "label": "Cybersecurity Dive"
-        },
-        {
-         "url": "https://cyberscoop.com/sean-cairncross-out-national-cyber-director/",
-         "tier": "S",
-         "label": "CyberScoop"
-        },
-        {
-         "url": "https://www.whitehouse.gov/releases/2026/11/president-trump-taps-pentagon-cyber-chief-kirsten-davies-as-national-cyber-director/",
-         "tier": "P",
-         "label": "White House"
-        },
-        {
-         "url": "https://federalnewsnetwork.com/cybersecurity/2026/11/pentagon-cio-to-replace-cairncross-as-top-wh-cyber-official/",
-         "tier": "S",
-         "label": "Federal News Network"
-        }
-       ],
-       "title": "ONCD: Cairncross out (fired or resigned; reports conflict); Davies nominated (Nov 20); DNI…",
-       "date": "Nov 19–23, 2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-oncd-sept-24-25-2026",
-       "headline": "Cyber director's office asks OpenAI, Anthropic to withhold models from UK testers",
-       "summary": "The informal Sept 24–25, 2026 request asked them to hold new models back from the UK's AI Security Institute until US testing was done.",
-       "actions": [
-        "deployment_limit"
-       ],
-       "status": "Government request or guidance",
-       "date_iso": "2026-09-24",
-       "cells": {
-        "Agency": "ONCD",
-        "Date": "Sept 24–25, 2026",
-        "Action": "Asked OpenAI and Anthropic to withhold new models from UK AISI until US testing was done",
-        "Lever": "Deployment sequencing",
-        "Binding?": "Informal request"
-       },
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://thenextweb.com/news/white-house-openai-anthropic-uk-ai-security-institute-models",
-         "tier": "S",
-         "label": "The Next Web (citing Politico)"
-        }
-       ],
-       "title": "ONCD: Asked OpenAI and Anthropic to withhold new models from UK AISI until US testing was done",
-       "date": "Sept 24–25, 2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-commerce-bis",
-       "headline": "Commerce Department requires licences for remote chip access by Chinese firms",
-       "summary": "The rule, effective Nov 19, covers data centers giving large computing power to China-headquartered firms and rescinds the AI Diffusion Rule; it excludes US-sited data centers.",
-       "actions": [
-        "chips_data_centers"
-       ],
-       "status": "In force",
-       "date_iso": "2026-11-16",
-       "cells": {
-        "Agency": "Commerce / BIS",
-        "Date": "Nov 16–19, 2026",
-        "Action": "Rule on remote access to advanced chips: licence needed for data centers giving over 12M TPP to China-headquartered firms; new licences for Brazil, Indonesia, Malaysia, Singapore, Thailand; rescinds the AI Diffusion Rule. Treasury and the NSC co-wrote it. Published and effective Nov 19. Data centers already serving covered firms need a licence within 90 days (~Feb 17, 2027). Removes ECCN 4E091 (SI model-weight control); UAE also covered. Comments due Jan 18–19, 2027. Does not cover remote access from US-sited data centers (CNAS, Nov 18; CTS, Dec 4)",
-        "Lever": "Export control (chips)",
-        "Binding?": "Binding"
-       },
-       "added": "2026-11-24",
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
-         "tier": "P",
-         "label": "BIS"
-        },
-        {
-         "url": "https://www.squirepattonboggs.com/insights/publications/bis-issues-rule-restricting-remote-access/",
-         "tier": "S",
-         "label": "Squire Patton Boggs"
-        },
-        {
-         "url": "https://www.opb.org/article/2026/11/16/u-s-closes-loophole-allowing-remote-access-to-ai-chips/",
-         "tier": "S",
-         "label": "NPR via OPB"
-        },
-        {
-         "url": "https://www.cnas.org/publications/cnas-insights/insights-unpacking-the-remote-access-rule",
-         "tier": "P",
-         "label": "CNAS Insights"
-        },
-        {
-         "url": "https://www.hklaw.com/en/insights/publications/2026/11/controls-in-the-cloud-bis-extends-export-controls",
-         "tier": "S",
-         "label": "Holland & Knight"
-        },
-        {
-         "url": "https://www.gtlaw.com/en/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule",
-         "tier": "S",
-         "label": "Greenberg Traurig"
-        }
-       ],
-       "title": "Commerce / BIS: Rule on remote access to advanced chips: licence needed for data centers giving over 12M…",
-       "date": "Nov 16–19, 2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-commerce-bis-doj",
-       "headline": "Commerce and Justice departments target Singapore chip firm Megaspeed",
-       "summary": "A criminal probe of Megaspeed was confirmed, and on Nov 23 it and six affiliates were added to the Commerce Department's Entity List of restricted firms.",
-       "actions": [
-        "chips_data_centers"
-       ],
-       "status": "Investigation or lawsuit",
-       "date_iso": "2026-11-16",
-       "cells": {
-        "Agency": "Commerce / BIS; DOJ",
-        "Date": "Nov 16–23, 2026",
-        "Action": "Criminal probe of Megaspeed (Singapore) confirmed; Megaspeed and six affiliates on the Entity List (Nov 23)",
-        "Lever": "Export enforcement",
-        "Binding?": "Binding"
-       },
-       "added": "2026-11-24",
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://thenextweb.com/news/us-blacklists-megaspeed-nvidia-scandal",
-         "tier": "S",
-         "label": "The Next Web"
-        },
-        {
-         "url": "https://www.cnbc.com/2026/11/17/megaspeed-investigation-nvidia-jensen-huang.html",
-         "tier": "S",
-         "label": "CNBC"
-        },
-        {
-         "url": "https://www.cnbc.com/2026/11/24/us-adds-megaspeed-to-trade-blacklist-over-export-control-concerns-.html",
-         "tier": "S",
-         "label": "CNBC"
-        },
-        {
-         "url": "https://www.semafor.com/article/11/23/2026/commerce-to-add-megaspeed-to-trade-blacklist",
-         "tier": "S",
-         "label": "Semafor"
-        }
-       ],
-       "title": "Commerce / BIS; DOJ: Criminal probe of Megaspeed (Singapore) confirmed; Megaspeed and six affiliates on the…",
-       "date": "Nov 16–23, 2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-commerce-bis-2",
-       "headline": "Commerce export directive leads Anthropic to take two models offline",
-       "summary": "The Jun 12 directive barred foreign nationals from Claude Fable 5 and Mythos 5; Anthropic took both offline for everyone until the directive was lifted Jun 30.",
-       "actions": [
-        "deployment_limit"
-       ],
-       "status": "In force",
-       "date_iso": "2026-06-12",
-       "cells": {
-        "Agency": "Commerce / BIS",
-        "Date": "Jun 12–30, 2026",
-        "Action": "Export-control directive on Claude Fable 5 and Mythos 5 barred foreign-national access; Anthropic took both offline for everyone. CSIS: the authority used had never been invoked before",
-        "Lever": "Export control",
-        "Binding?": "Binding; lifted Jun 30"
-       },
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html",
-         "tier": "P",
-         "label": "CRS IF13217"
-        }
-       ],
-       "title": "Commerce / BIS: Export-control directive on Claude Fable 5 and Mythos 5 barred foreign-national access…",
-       "date": "Jun 12–30, 2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-courts-legion-v-commerce-d-d-c",
-       "headline": "Anthropic customer Legion LegalTech sues to overturn Commerce model directive",
-       "summary": "The firm, with staff in Canada, sued to vacate the Jun 12 directive; the case continued after the Jun 30 lift, and no ruling has been found.",
-       "actions": [
-        "deployment_limit"
-       ],
-       "status": "Investigation or lawsuit",
-       "date_iso": "2026-06",
-       "cells": {
-        "Agency": "Courts: Legion v. Commerce (D.D.C.)",
-        "Date": "~Jun–Jul 2026",
-        "Action": "Legion LegalTech, an Anthropic customer with staff in Canada, sued to vacate the Jun 12 BIS directive and sought a preliminary order; suit continued after the Jun 30 lift (as of Jul 27). No ruling found",
-        "Lever": "Export control on a model (challenge)",
-        "Binding?": "Pending"
-       },
-       "added": "2026-12-06",
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://startupfortune.com/anthropics-ai-ban-is-over-but-the-lawsuit-over-it-is-not/",
-         "tier": "S",
-         "label": "Startup Fortune"
-        }
-       ],
-       "title": "Courts: Legion v. Commerce (D.D.C.): Legion LegalTech, an Anthropic customer with staff in Canada, sued to vacate the Jun 12…",
-       "date": "~Jun–Jul 2026",
-       "blurb": "Export control on a model (challenge)"
-      },
-      {
-       "id": "executive-nist-caissi",
-       "headline": "Federal standards agency drafts guidance for testing how much AI boosts capabilities",
-       "summary": "The Nov 24 draft covers study design and reporting for such evaluations, for example in cyber; it sets no thresholds or release criteria; comments due Feb 22, 2027.",
-       "actions": [
-        "evals_audits"
-       ],
-       "status": "Report or hearing",
-       "date_iso": "2026-11-24",
-       "cells": {
-        "Agency": "NIST / CAISSI",
-        "Date": "Nov 24, 2026",
-        "Action": "Draft NIST SP 2400-801, “Practices for Evaluating SI-Driven Uplift”: study design and reporting for uplift evaluations (e.g. cyber). Comments due Feb 22, 2027. No thresholds or release criteria",
-        "Lever": "Evaluation methods",
-        "Binding?": "Voluntary draft"
-       },
-       "added": "2026-12-06",
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://www.nist.gov/news-events/news/2026/11/towards-best-practices-evaluating-si-driven-uplift",
-         "tier": "P",
-         "label": "NIST news release"
-        },
-        {
-         "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-801.ipd.pdf",
-         "tier": "P",
-         "label": "NIST (draft PDF)"
-        },
-        {
-         "url": "https://www.nist.gov/caissi",
-         "tier": "P",
-         "label": "NIST CAISSI page"
-        }
-       ],
-       "title": "NIST / CAISSI: Draft NIST SP 2400-801, “Practices for Evaluating SI-Driven Uplift”: study design and…",
-       "date": "Nov 24, 2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-nist-caissi-2",
-       "headline": "Federal AI testing center reportedly told to report informally to White House",
-       "summary": "The Associated Press reported around Nov 8 that staff were told to report informally to the White House; the center stopped publishing performance reports and lacks a permanent director.",
-       "actions": [
-        "evals_audits"
-       ],
-       "status": "Statement or commentary",
-       "date_iso": "2026-11-08",
-       "cells": {
-        "Agency": "NIST / CAISSI",
-        "Date": "~Nov 8, 2026",
-        "Action": "AP: staff told to report informally to the White House; center stopped publishing performance reports; no permanent director",
-        "Lever": "Capacity",
-        "Binding?": "Informal"
-       },
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://www.nist.gov/news-events/news/2026/09/caisis-assessment-zais-glm-53-cyber-capabilities",
-         "tier": "P",
-         "label": "NIST CAISSI"
-        },
-        {
-         "url": "https://www.nist.gov/caissi",
-         "tier": "P",
-         "label": "NIST CAISSI (hub)"
-        },
-        {
-         "url": "https://www.wcax.com/2026/11/08/staff-us-center-ai-safety-are-reporting-white-house-raising-independence-concerns/",
-         "tier": "S",
-         "label": "AP (via WCAX)"
-        }
-       ],
-       "title": "NIST / CAISSI: AP: staff told to report informally to the White House; center stopped publishing…",
-       "date": "~Nov 8, 2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-nist-caissi-3",
-       "headline": "Federal AI testing center assesses Z.ai's GLM-5.3 and issues incident guidance",
-       "summary": "Between Sept 17 and Oct 16, 2026, the center ran a cyber assessment of GLM-5.3 and issued voluntary incident-readiness practices for AI training and evaluation.",
-       "actions": [
-        "evals_audits",
-        "incident_reports"
-       ],
-       "status": "Report or hearing",
-       "date_iso": "2026-09-17",
-       "cells": {
-        "Agency": "NIST / CAISSI",
-        "Date": "Sept 17 – Oct 16, 2026",
-        "Action": "GLM-5.3 (Z.ai) cyber assessment; incident-readiness practices for SI training and evaluation",
-        "Lever": "Testing; guidance",
-        "Binding?": "Voluntary"
-       },
-       "added": "2026-11-24",
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://www.nist.gov/news-events/news/2026/09/caisis-assessment-zais-glm-53-cyber-capabilities",
-         "tier": "P",
-         "label": "NIST CAISSI"
-        },
-        {
-         "url": "https://www.nist.gov/caissi",
-         "tier": "P",
-         "label": "NIST CAISSI (hub)"
-        },
-        {
-         "url": "https://www.wcax.com/2026/11/08/staff-us-center-ai-safety-are-reporting-white-house-raising-independence-concerns/",
-         "tier": "S",
-         "label": "AP (via WCAX)"
-        }
-       ],
-       "title": "NIST / CAISSI: GLM-5.3 (Z.ai) cyber assessment; incident-readiness practices for SI training and…",
-       "date": "Sept 17 – Oct 16, 2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-nist-caisi-may-5-2026",
-       "headline": "Federal AI testing center signs testing deals with Google DeepMind, Microsoft, xAI",
-       "summary": "The voluntary May 5, 2026 agreements cover testing before and after deployment, alongside renegotiated OpenAI and Anthropic deals and 40+ evaluations; reports disagree on whether any are classified.",
-       "actions": [
-        "evals_audits"
-       ],
-       "status": "Voluntary commitment",
-       "date_iso": "2026-05-05",
-       "cells": {
-        "Agency": "NIST / CAISI",
-        "Date": "May 5, 2026",
-        "Action": "Pre- and post-deployment testing agreements with Google DeepMind, Microsoft and xAI, beside renegotiated OpenAI and Anthropic agreements; 40+ evaluations; reports disagree on whether any are classified",
-        "Lever": "Testing",
-        "Binding?": "Voluntary"
-       },
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://content.govdelivery.com/accounts/USNIST/bulletins/415cadf",
-         "tier": "P",
-         "label": "NIST (GovDelivery bulletin)"
-        }
-       ],
-       "title": "NIST / CAISI: Pre- and post-deployment testing agreements with Google DeepMind, Microsoft and xAI…",
-       "date": "May 5, 2026",
+       "title": "NSA: Under EO 14409 (60-day deadline, about Aug 1), sets the “covered frontier model”…",
+       "date": "Aug 2026",
        "blurb": ""
       },
       {
@@ -4089,53 +4670,206 @@
        "blurb": ""
       },
       {
-       "id": "executive-nsa-late-nov-dec-3-2026",
-       "headline": "NSA reportedly asked OpenAI and Anthropic to pause cryptography research",
-       "summary": "According to a single New York Times report, the NSA asked them to limit such work to a small team coordinating with the agency; neither confirmed, and compliance is unreported.",
-       "actions": [
-        "internal_ai_rd",
-        "halt_pause"
-       ],
-       "status": "Government request or guidance",
-       "date_iso": "2026-11",
+       "id": "executive-treasury-jul-14-2026",
+       "headline": "Treasury launches GOLD EAGLE, a voluntary AI cybersecurity information clearinghouse",
+       "summary": "Launched Jul 14, 2026 under Executive Order 14409, the clearinghouse is a voluntary channel for sharing information on AI cybersecurity.",
+       "actions": [],
+       "status": "In force",
+       "date_iso": "2026-07-14",
        "cells": {
-        "Agency": "NSA",
-        "Date": "~late Nov – Dec 3, 2026",
-        "Action": "NYT: asked OpenAI and Anthropic to pause “open AI cryptography research” and “limit further work to a small team that coordinates closely with the agency.” Neither company confirmed; compliance and duration not reported",
-        "Lever": "Internal AI R&D (research-line restriction)",
-        "Binding?": "Informal request; single-source"
+        "Agency": "Treasury",
+        "Date": "Jul 14, 2026",
+        "Action": "EO 14409 AI cybersecurity clearinghouse (GOLD EAGLE) launched",
+        "Lever": "Information sharing",
+        "Binding?": "Voluntary"
        },
-       "added": "2026-12-06",
        "last_checked": "2026-12-06",
        "fn": [
         {
-         "url": "https://letsdatascience.com/news/nsa-reportedly-asks-openai-and-anthropic-to-pause-cryptograp-b09e1fe0",
-         "tier": "S",
-         "label": "letsdatascience"
-        },
-        {
-         "url": "https://aiweekly.co/alerts/nyt-nsa-quietly-asked-openai-and-anthropic-to-pause-cryptography-research-route",
-         "tier": "S",
-         "label": "AI Weekly"
+         "url": "https://www.whitehouse.gov/releases/2026/07/white-house-launches-gold-eagle-initiative-for-unprecedented-cybersecurity-vulnerability-coordination/",
+         "tier": "P",
+         "label": "White House"
         }
        ],
-       "title": "NSA: NYT: asked OpenAI and Anthropic to pause “open AI cryptography research” and “limit…",
-       "date": "~late Nov – Dec 3, 2026",
-       "blurb": "Internal AI R&D (research-line restriction)"
+       "title": "Treasury: EO 14409 AI cybersecurity clearinghouse (GOLD EAGLE) launched",
+       "date": "Jul 14, 2026",
+       "blurb": ""
       },
       {
-       "id": "executive-nsa-aug-2026",
-       "headline": "NSA sets a classified threshold for “covered frontier model” testing",
-       "summary": "Acting under Executive Order 14409 in Aug 2026, the NSA set the threshold and built a classified cyber benchmark with other agencies; there are no public designations.",
+       "id": "executive-white-house-jun-26-2026",
+       "headline": "OpenAI limits GPT-5.6 release at White House offices' request",
+       "summary": "After an informal request from the national cyber director's and science policy offices, trusted partners get first access; reports differ on whether the government approves each.",
+       "actions": [
+        "deployment_limit"
+       ],
+       "status": "Government request or guidance",
+       "date_iso": "2026-06-26",
+       "cells": {
+        "Agency": "White House",
+        "Date": "Jun 26, 2026",
+        "Action": "OpenAI limits GPT-5.6 release at the request of ONCD and OSTP; trusted partners get first access (reports differ on whether the government approves each one)",
+        "Lever": "Deployment",
+        "Binding?": "Informal request"
+       },
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://the-decoder.com/openais-gpt-5-6-rollout-now-requires-us-government-approval-on-a-customer-by-customer-basis/",
+         "tier": "S",
+         "label": "The Decoder"
+        }
+       ],
+       "title": "White House: OpenAI limits GPT-5.6 release at the request of ONCD and OSTP; trusted partners get first…",
+       "date": "Jun 26, 2026",
+       "blurb": ""
+      },
+      {
+       "id": "executive-ferc-jun-18-2026",
+       "headline": "Federal energy regulators press six grid operators to connect data centers faster",
+       "summary": "Jun 18, 2026 orders, binding on six grid operators, require them to justify how they connect large power users, aiming at faster data-center hookups, which speeds AI.",
+       "actions": [
+        "chips_data_centers"
+       ],
+       "status": "In force",
+       "date_iso": "2026-06-18",
+       "cells": {
+        "Agency": "FERC",
+        "Date": "Jun 18, 2026",
+        "Action": "Show-cause orders to six grid operators on large-load interconnection, aimed at faster data-center hookups",
+        "Lever": "Energy (acceleration)",
+        "Binding?": "Binding on grid operators"
+       },
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://www.bracewell.com/resources/ferc-show-cause-orders-data-center-interconnection/",
+         "tier": "S",
+         "label": "Bracewell"
+        }
+       ],
+       "title": "FERC: Show-cause orders to six grid operators on large-load interconnection, aimed at faster…",
+       "date": "Jun 18, 2026",
+       "blurb": "Binding on grid operators"
+      },
+      {
+       "id": "executive-commerce-bis-2",
+       "headline": "Commerce export directive leads Anthropic to take two models offline",
+       "summary": "The Jun 12 directive barred foreign nationals from Claude Fable 5 and Mythos 5; Anthropic took both offline for everyone until the directive was lifted Jun 30.",
+       "actions": [
+        "deployment_limit"
+       ],
+       "status": "In force",
+       "date_iso": "2026-06-12",
+       "cells": {
+        "Agency": "Commerce / BIS",
+        "Date": "Jun 12–30, 2026",
+        "Action": "Export-control directive on Claude Fable 5 and Mythos 5 barred foreign-national access; Anthropic took both offline for everyone. CSIS: the authority used had never been invoked before",
+        "Lever": "Export control",
+        "Binding?": "Binding; lifted Jun 30"
+       },
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html",
+         "tier": "P",
+         "label": "CRS IF13217"
+        }
+       ],
+       "title": "Commerce / BIS: Export-control directive on Claude Fable 5 and Mythos 5 barred foreign-national access…",
+       "date": "Jun 12–30, 2026",
+       "blurb": ""
+      },
+      {
+       "id": "executive-cisa-dhs-jun-10-2026",
+       "headline": "Homeland Security cyber agency orders three-day fixes for worst vulnerabilities",
+       "summary": "Directive 26-04, issued Jun 10, 2026 and binding on civilian agencies, sets a three-day patch deadline for highest-risk vulnerabilities, citing AI that speeds up discovery of exploits.",
+       "actions": [],
+       "status": "In force",
+       "date_iso": "2026-06-10",
+       "cells": {
+        "Agency": "CISA / DHS",
+        "Date": "Jun 10, 2026",
+        "Action": "BOD 26-04: three-day patch deadline for highest-risk vulnerabilities, citing AI-accelerated exploit discovery",
+        "Lever": "Defensive cyber",
+        "Binding?": "Binding on civilian agencies"
+       },
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://federalnewsnetwork.com/cybersecurity/2026/06/ai-directive-focuses-patching-efforts-on-highest-risk-vulnerabilities/",
+         "tier": "S",
+         "label": "Federal News Network"
+        }
+       ],
+       "title": "CISA / DHS: BOD 26-04: three-day patch deadline for highest-risk vulnerabilities, citing…",
+       "date": "Jun 10, 2026",
+       "blurb": "Binding on civilian agencies"
+      },
+      {
+       "id": "executive-white-house-jun-5-2026",
+       "headline": "Presidential memo requires agencies to use more than one AI vendor",
+       "summary": "The Jun 5, 2026 national security memo, NSPM-11, reportedly lets the NSA keep running Anthropic's Claude Mythos Preview.",
+       "actions": [],
+       "status": "In force",
+       "date_iso": "2026-06-05",
+       "cells": {
+        "Agency": "White House",
+        "Date": "Jun 5, 2026",
+        "Action": "NSPM-11: agencies use more than one AI vendor; reportedly lets the NSA keep running Claude Mythos Preview",
+        "Lever": "Procurement",
+        "Binding?": "Binding on agencies"
+       },
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://breakingdefense.com/2026/06/trump-memo-on-ai-aims-to-avoid-repeat-of-anthropic-debacle/",
+         "tier": "S",
+         "label": "Breaking Defense"
+        }
+       ],
+       "title": "White House: NSPM-11: agencies use more than one AI vendor; reportedly lets the NSA keep running…",
+       "date": "Jun 5, 2026",
+       "blurb": ""
+      },
+      {
+       "id": "executive-darpa-jun-4-2026",
+       "headline": "Defense research agency DARPA and National Science Foundation launch AI Forge",
+       "summary": "Announced Jun 4, 2026, AI Forge is non-binding research on understanding how AI works inside, keeping it under control and resisting attacks, which could help verify safety.",
+       "actions": [],
+       "status": "In force",
+       "date_iso": "2026-06-04",
+       "cells": {
+        "Agency": "DARPA",
+        "Date": "Jun 4, 2026",
+        "Action": "AI Forge with NSF: interpretability, control and adversarial-robustness research",
+        "Lever": "Verification R&D",
+        "Binding?": "Not binding"
+       },
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://www.nsf.gov/tip/updates/nsf-darpa-release-new-report-rfi-align-government-academia",
+         "tier": "P",
+         "label": "NSF"
+        }
+       ],
+       "title": "DARPA: AI Forge with NSF: interpretability, control and adversarial-robustness research",
+       "date": "Jun 4, 2026",
+       "blurb": ""
+      },
+      {
+       "id": "executive-white-house-jun-2-2026",
+       "headline": "Executive order gives government voluntary early access to AI models",
+       "summary": "Executive Order 14409 (Jun 2, 2026) offers access 30 days before release but excludes licensing or preclearance; a broader voluntary 90-day vetting draft was pulled May 21.",
        "actions": [
         "evals_audits"
        ],
        "status": "In force",
-       "date_iso": "2026-08",
+       "date_iso": "2026-06-02",
        "cells": {
-        "Agency": "NSA",
-        "Date": "Aug 2026",
-        "Action": "Under EO 14409 (60-day deadline, about Aug 1), sets the “covered frontier model” threshold; a classified cyber benchmark is built with CISA and Treasury. Threshold classified; no public designations",
+        "Agency": "White House",
+        "Date": "Jun 2, 2026",
+        "Action": "EO 14409: voluntary government access to covered models 30 days before release; §3 excludes licensing or preclearance. A broader draft, a voluntary 90-day vetting regime, was pulled May 21",
         "Lever": "Testing",
         "Binding?": "Voluntary for labs"
        },
@@ -4147,117 +4881,65 @@
          "label": "Federal Register (govinfo)"
         }
        ],
-       "title": "NSA: Under EO 14409 (60-day deadline, about Aug 1), sets the “covered frontier model”…",
-       "date": "Aug 2026",
+       "title": "White House: EO 14409: voluntary government access to covered models 30 days before release; §3…",
+       "date": "Jun 2, 2026",
        "blurb": ""
       },
       {
-       "id": "executive-nsa-sept-24-2026",
-       "headline": "NSA reportedly tells lawmakers it spends “billions” testing frontier models",
-       "summary": "The NSA reportedly told lawmakers on Sept 24, 2026 that it is spending “billions” this year testing frontier AI models.",
-       "actions": [
-        "evals_audits"
-       ],
-       "status": "Statement or commentary",
-       "date_iso": "2026-09-24",
-       "cells": {
-        "Agency": "NSA",
-        "Date": "Sept 24, 2026",
-        "Action": "Reportedly told lawmakers it is spending “billions” this year testing frontier models",
-        "Lever": "Testing",
-        "Binding?": "—"
-       },
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://www.washingtonsun.com/technology/classified-estimates-nsa-paying-billions-to-test-ai-models",
-         "tier": "S",
-         "label": "Washington Sun"
-        }
-       ],
-       "title": "NSA: Reportedly told lawmakers it is spending “billions” this year testing frontier models",
-       "date": "Sept 24, 2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-dod-oct-19-2026",
-       "headline": "Pentagon's Michael calls export controls a tool against uncooperative AI companies",
-       "summary": "On Oct 19, 2026, Michael said Anthropic was put “under export controls” within two hours of refusing to pull a jailbroken model.",
+       "id": "executive-courts-legion-v-commerce-d-d-c",
+       "headline": "Anthropic customer Legion LegalTech sues to overturn Commerce model directive",
+       "summary": "The firm, with staff in Canada, sued to vacate the Jun 12 directive; the case continued after the Jun 30 lift, and no ruling has been found.",
        "actions": [
         "deployment_limit"
        ],
-       "status": "Statement or commentary",
-       "date_iso": "2026-10-19",
+       "status": "Investigation or lawsuit",
+       "date_iso": "2026-06",
        "cells": {
-        "Agency": "DoD",
-        "Date": "Oct 19, 2026",
-        "Action": "Michael: export controls are a tool against labs that don't cooperate; says Anthropic was put “under export controls” within two hours of refusing to pull a jailbroken model",
-        "Lever": "Threat (export control)",
-        "Binding?": "—"
+        "Agency": "Courts: Legion v. Commerce (D.D.C.)",
+        "Date": "~Jun–Jul 2026",
+        "Action": "Legion LegalTech, an Anthropic customer with staff in Canada, sued to vacate the Jun 12 BIS directive and sought a preliminary order; suit continued after the Jun 30 lift (as of Jul 27). No ruling found",
+        "Lever": "Export control on a model (challenge)",
+        "Binding?": "Pending"
        },
-       "added": "2026-11-24",
+       "added": "2026-12-06",
        "last_checked": "2026-12-06",
        "fn": [
         {
-         "url": "https://thenextweb.com/news/emil-michael-export-controls-ai-labs-anthropic-the-information",
+         "url": "https://startupfortune.com/anthropics-ai-ban-is-over-but-the-lawsuit-over-it-is-not/",
          "tier": "S",
-         "label": "TNW"
+         "label": "Startup Fortune"
         }
        ],
-       "title": "DoD: Michael: export controls are a tool against labs that don't cooperate; says Anthropic was…",
-       "date": "Oct 19, 2026",
-       "blurb": ""
+       "title": "Courts: Legion v. Commerce (D.D.C.): Legion LegalTech, an Anthropic customer with staff in Canada, sued to vacate the Jun 12…",
+       "date": "~Jun–Jul 2026",
+       "blurb": "Export control on a model (challenge)"
       },
       {
-       "id": "executive-dod-sept-14-2026",
-       "headline": "Pentagon's Emil Michael calls a treaty to slow AI “extreme naivete”",
-       "summary": "Under Secretary Emil Michael said Sept 14, 2026 that a treaty to slow AI is “extreme naivete… particularly Anthropic.”",
-       "actions": [],
-       "status": "Statement or commentary",
-       "date_iso": "2026-09-14",
+       "id": "executive-nist-caisi-may-5-2026",
+       "headline": "Federal AI testing center signs testing deals with Google DeepMind, Microsoft, xAI",
+       "summary": "The voluntary May 5, 2026 agreements cover testing before and after deployment, alongside renegotiated OpenAI and Anthropic deals and 40+ evaluations; reports disagree on whether any are classified.",
+       "actions": [
+        "evals_audits"
+       ],
+       "status": "Voluntary commitment",
+       "date_iso": "2026-05-05",
        "cells": {
-        "Agency": "DoD",
-        "Date": "Sept 14, 2026",
-        "Action": "Under Secretary Emil Michael calls a treaty to slow AI “extreme naivete… particularly Anthropic”",
-        "Lever": "Statement against",
-        "Binding?": "—"
+        "Agency": "NIST / CAISI",
+        "Date": "May 5, 2026",
+        "Action": "Pre- and post-deployment testing agreements with Google DeepMind, Microsoft and xAI, beside renegotiated OpenAI and Anthropic agreements; 40+ evaluations; reports disagree on whether any are classified",
+        "Lever": "Testing",
+        "Binding?": "Voluntary"
        },
        "last_checked": "2026-12-06",
        "fn": [
         {
-         "url": "https://www.breitbart.com/clips/2026/09/15/pentagon-its-silly-to-make-deal-with-china-to-slow-down-on-ai-we-wont-have-a-big-deal/",
-         "tier": "S",
-         "label": "Breitbart (Fox clip)"
+         "url": "https://content.govdelivery.com/accounts/USNIST/bulletins/415cadf",
+         "tier": "P",
+         "label": "NIST (GovDelivery bulletin)"
         }
        ],
-       "title": "DoD: Under Secretary Emil Michael calls a treaty to slow AI “extreme naivete… particularly…",
-       "date": "Sept 14, 2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-dod-sept-11-2026",
-       "headline": "Pentagon moves about 90% of classified AI work off Anthropic",
-       "summary": "As of Sept 11, 2026, about 90% of classified AI workloads had moved off Anthropic; DefenseScoop does not say which firms took them.",
-       "actions": [],
-       "status": "In force",
-       "date_iso": "2026-09-11",
-       "cells": {
-        "Agency": "DoD",
-        "Date": "Sept 11, 2026",
-        "Action": "About 90% of classified AI workloads moved off Anthropic (DefenseScoop does not say which firms took them)",
-        "Lever": "Procurement",
-        "Binding?": "—"
-       },
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://defensescoop.com/2026/09/11/dod-poised-to-move-all-classified-ai-workloads-off-anthropic-by-october/",
-         "tier": "S",
-         "label": "DefenseScoop"
-        }
-       ],
-       "title": "DoD: About 90% of classified AI workloads moved off Anthropic (DefenseScoop does not say which…",
-       "date": "Sept 11, 2026",
+       "title": "NIST / CAISI: Pre- and post-deployment testing agreements with Google DeepMind, Microsoft and xAI…",
+       "date": "May 5, 2026",
        "blurb": ""
       },
       {
@@ -4284,6 +4966,32 @@
        ],
        "title": "DoD: Classified-network deals with seven firms, Anthropic excluded. Google reportedly adjusted…",
        "date": "May 1, 2026",
+       "blurb": ""
+      },
+      {
+       "id": "executive-odni-mar-18-2026",
+       "headline": "Intelligence community threat assessment calls AI “rapidly advancing”",
+       "summary": "The Mar 18, 2026 Annual Threat Assessment says China aims to lead in AI by 2030; Jay Clayton was confirmed as Director of National Intelligence on Jul 28.",
+       "actions": [],
+       "status": "Report or hearing",
+       "date_iso": "2026-03-18",
+       "cells": {
+        "Agency": "ODNI",
+        "Date": "Mar 18, 2026",
+        "Action": "Annual Threat Assessment: AI “rapidly advancing”; China aims to lead by 2030. DNI is now Jay Clayton (confirmed Jul 28), who chairs the SIF",
+        "Lever": "Statement",
+        "Binding?": "—"
+       },
+       "last_checked": "2026-12-06",
+       "fn": [
+        {
+         "url": "https://www.odni.gov/12660/pr-03-26/",
+         "tier": "P",
+         "label": "ODNI"
+        }
+       ],
+       "title": "ODNI: Annual Threat Assessment: AI “rapidly advancing”; China aims to lead by 2030. DNI is now…",
+       "date": "Mar 18, 2026",
        "blurb": ""
       },
       {
@@ -4359,38 +5067,6 @@
        "blurb": "Procurement (acceleration)"
       },
       {
-       "id": "executive-defense-production-act-statute",
-       "headline": "Defense Production Act powers lapse Dec 11, 2026 unless Congress extends them",
-       "summary": "A 2026 law moved the sunset to Dec 11, 2026, when most powers lapse, including those Hegseth threatened in February; a House defense bill would extend them to 2031.",
-       "actions": [],
-       "status": "In force",
-       "date_iso": "2026-09-02",
-       "cells": {
-        "Agency": "Defense Production Act (statute)",
-        "Date": "Sept 2 → Dec 11, 2026",
-        "Action": "P.L. 119-103 §2004 moves the DPA §717(a) sunset to Dec 11, 2026. Most Title I, III and VII authorities lapse then unless Congress extends them, including the powers Hegseth threatened in February. House FY27 NDAA §1735 would extend them to 2031; conference outcome not found",
-        "Lever": "Defense Production Act (standing authority)",
-        "Binding?": "Lapses Dec 11 unless extended"
-       },
-       "added": "2026-12-06",
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://www.congress.gov/119/plaws/publ103/PLAW-119publ103.pdf",
-         "tier": "P",
-         "label": "congress.gov"
-        },
-        {
-         "url": "https://www.foxnews.com/politics/powerful-cold-war-era-tool-trump-could-use-ai-emergency-set-expire-december",
-         "tier": "S",
-         "label": "Fox News"
-        }
-       ],
-       "title": "Defense Production Act (statute): P.L. 119-103 §2004 moves the DPA §717(a) sunset to Dec 11, 2026. Most Title I, III and…",
-       "date": "Sept 2 → Dec 11, 2026",
-       "blurb": "Defense Production Act (standing authority)"
-      },
-      {
        "id": "executive-army-navy-air-force-cdao",
        "headline": "No slowing actions found from military branches or Pentagon AI office",
        "summary": "No 2026 actions to slow AI were found from the military branches or the Chief Digital and AI Office; Army leadership pushed for faster adoption.",
@@ -4414,349 +5090,6 @@
        ],
        "title": "Army, Navy, Air Force, CDAO: No pacing actions found. Army leadership pushed faster adoption",
        "date": "2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-darpa-jun-4-2026",
-       "headline": "Defense research agency DARPA and National Science Foundation launch AI Forge",
-       "summary": "Announced Jun 4, 2026, AI Forge is non-binding research on understanding how AI works inside, keeping it under control and resisting attacks, which could help verify safety.",
-       "actions": [],
-       "status": "In force",
-       "date_iso": "2026-06-04",
-       "cells": {
-        "Agency": "DARPA",
-        "Date": "Jun 4, 2026",
-        "Action": "AI Forge with NSF: interpretability, control and adversarial-robustness research",
-        "Lever": "Verification R&D",
-        "Binding?": "Not binding"
-       },
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://www.nsf.gov/tip/updates/nsf-darpa-release-new-report-rfi-align-government-academia",
-         "tier": "P",
-         "label": "NSF"
-        }
-       ],
-       "title": "DARPA: AI Forge with NSF: interpretability, control and adversarial-robustness research",
-       "date": "Jun 4, 2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-cisa-dhs-jun-10-2026",
-       "headline": "Homeland Security cyber agency orders three-day fixes for worst vulnerabilities",
-       "summary": "Directive 26-04, issued Jun 10, 2026 and binding on civilian agencies, sets a three-day patch deadline for highest-risk vulnerabilities, citing AI that speeds up discovery of exploits.",
-       "actions": [],
-       "status": "In force",
-       "date_iso": "2026-06-10",
-       "cells": {
-        "Agency": "CISA / DHS",
-        "Date": "Jun 10, 2026",
-        "Action": "BOD 26-04: three-day patch deadline for highest-risk vulnerabilities, citing AI-accelerated exploit discovery",
-        "Lever": "Defensive cyber",
-        "Binding?": "Binding on civilian agencies"
-       },
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://federalnewsnetwork.com/cybersecurity/2026/06/ai-directive-focuses-patching-efforts-on-highest-risk-vulnerabilities/",
-         "tier": "S",
-         "label": "Federal News Network"
-        }
-       ],
-       "title": "CISA / DHS: BOD 26-04: three-day patch deadline for highest-risk vulnerabilities, citing…",
-       "date": "Jun 10, 2026",
-       "blurb": "Binding on civilian agencies"
-      },
-      {
-       "id": "executive-treasury-sept-22-oct-3-2026",
-       "headline": "Treasury Secretary Bessent rejects a legal liability shield for AI companies",
-       "summary": "Bessent said AI companies “can slow down any time they want to” (Sept 22), later adding “then they should slow down” and speaking of “alarmism without solutions” (Oct 3).",
-       "actions": [],
-       "status": "Statement or commentary",
-       "date_iso": "2026-09-22",
-       "cells": {
-        "Agency": "Treasury",
-        "Date": "Sept 22 – Oct 3, 2026",
-        "Action": "Bessent rejects a liability shield for labs: “They can slow down any time they want to” (Sept 22); later, “then they should slow down” and “alarmism without solutions” (Oct 3)",
-        "Lever": "Statement against",
-        "Binding?": "—"
-       },
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://fortune.com/2026/09/22/bessent-ai-labs-responsibility-government-liability-shield/",
-         "tier": "S",
-         "label": "Fortune"
-        }
-       ],
-       "title": "Treasury: Bessent rejects a liability shield for labs: “They can slow down any time they want to”…",
-       "date": "Sept 22 – Oct 3, 2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-treasury-jul-14-2026",
-       "headline": "Treasury launches GOLD EAGLE, a voluntary AI cybersecurity information clearinghouse",
-       "summary": "Launched Jul 14, 2026 under Executive Order 14409, the clearinghouse is a voluntary channel for sharing information on AI cybersecurity.",
-       "actions": [],
-       "status": "In force",
-       "date_iso": "2026-07-14",
-       "cells": {
-        "Agency": "Treasury",
-        "Date": "Jul 14, 2026",
-        "Action": "EO 14409 AI cybersecurity clearinghouse (GOLD EAGLE) launched",
-        "Lever": "Information sharing",
-        "Binding?": "Voluntary"
-       },
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://www.whitehouse.gov/releases/2026/07/white-house-launches-gold-eagle-initiative-for-unprecedented-cybersecurity-vulnerability-coordination/",
-         "tier": "P",
-         "label": "White House"
-        }
-       ],
-       "title": "Treasury: EO 14409 AI cybersecurity clearinghouse (GOLD EAGLE) launched",
-       "date": "Jul 14, 2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-ftc-sept-30-oct-26-2026",
-       "headline": "Federal Trade Commission investigates OpenAI and Anthropic over safety incidents",
-       "summary": "The commission sent compulsory demands for information on safety incidents and safeguards (Oct 14) and demanded testimony from Anthropic executives (Oct 26); the probe was confirmed Sept 30.",
-       "actions": [],
-       "status": "Investigation or lawsuit",
-       "date_iso": "2026-09-30",
-       "cells": {
-        "Agency": "FTC",
-        "Date": "Sept 30 – Oct 26, 2026",
-        "Action": "Civil investigative demands to OpenAI and Anthropic on safety incidents and safeguards (Oct 14); testimony demanded from Anthropic executives (Oct 26). Probe first confirmed Sept 30 (FTC spokesperson)",
-        "Lever": "Investigation",
-        "Binding?": "Compulsory process"
-       },
-       "added": "2026-11-24",
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://www.axios.com/2026/10/15/ftc-openai-anthropic-ai-safety-investigation",
-         "tier": "S",
-         "label": "Axios"
-        },
-        {
-         "url": "https://thenextweb.com/news/ftc-subpoenas-openai-anthropic-ai-safety-incidents",
-         "tier": "S",
-         "label": "TNW"
-        },
-        {
-         "url": "https://www.axios.com/2026/09/30/ftc-openai-anthropic-ai-safety-investigation",
-         "tier": "S",
-         "label": "Axios"
-        },
-        {
-         "url": "https://www.cbsnews.com/news/ftc-investigation-openai-anthropic-ai-safety/",
-         "tier": "S",
-         "label": "CBS"
-        }
-       ],
-       "title": "FTC: Civil investigative demands to OpenAI and Anthropic on safety incidents and safeguards…",
-       "date": "Sept 30 – Oct 26, 2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-ftc-sept-2026",
-       "headline": "Federal Trade Commission chair skeptical of antitrust exemptions for AI slowdown agreements",
-       "summary": "The chair was skeptical of exempting AI companies' agreements to pace development from antitrust law; Buist v. Anthropic was filed days later, Sept 18.",
-       "actions": [],
-       "status": "Statement or commentary",
-       "date_iso": "2026-09",
-       "cells": {
-        "Agency": "FTC",
-        "Date": "Sept 2026",
-        "Action": "Chair skeptical of antitrust exemptions for lab pacing agreements (Buist v. Anthropic was filed days later, Sept 18)",
-        "Lever": "Antitrust",
-        "Binding?": "—"
-       },
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://www.thestar.com.my/tech/tech-news/2026/09/15/ftc-chair-suspicious-of-calls-for-ai-antitrust-exemptions",
-         "tier": "S",
-         "label": "Reuters (via The Star)"
-        },
-        {
-         "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.479357/gov.uscourts.cand.479357.1.0.pdf",
-         "tier": "P",
-         "label": "CourtListener (complaint)"
-        },
-        {
-         "url": "https://www.courtlistener.com/docket/74816200/buist-v-anthropic-pbc/",
-         "tier": "P",
-         "label": "CourtListener (docket)"
-        }
-       ],
-       "title": "FTC: Chair skeptical of antitrust exemptions for lab pacing agreements (Buist v. Anthropic was…",
-       "date": "Sept 2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-doj-dec-3-2026",
-       "headline": "Justice Department memo credits companies that keep human control over superintelligence",
-       "summary": "The Attorney General's Dec 3, 2026 memo, binding on prosecutors, expects “timely human intervention” and an independent “layer of human control,” while disclaiming a role as general regulator.",
-       "actions": [],
-       "status": "In force",
-       "date_iso": "2026-12-03",
-       "cells": {
-        "Agency": "DOJ",
-        "Date": "Dec 3, 2026",
-        "Action": "AG memo with the SI Task Force, “Prosecutorial Considerations and Evaluation of Corporate Compliance Programs Involving Super Intelligence.” Builds on the Accord; expects “mechanisms that enable timely human intervention in SI-led tasks” and an independent “layer of human control”; credits programs that allow “timely remediation.” DOJ “disclaims a role as an SI general regulator”",
-        "Lever": "Enforcement (prosecutorial credit)",
-        "Binding?": "Binding on prosecutors; guidance for companies"
-       },
-       "added": "2026-12-06",
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://www.cliffordchance.com/briefings/2026/12/doj-guidance-on-evaluation-of-super-intelligence-in-corporate-compliance-programs.html",
-         "tier": "S",
-         "label": "Clifford Chance"
-        }
-       ],
-       "title": "DOJ: AG memo with the SI Task Force, “Prosecutorial Considerations and Evaluation of Corporate…",
-       "date": "Dec 3, 2026",
-       "blurb": "Enforcement (prosecutorial credit)"
-      },
-      {
-       "id": "executive-doj-nov-5-2026",
-       "headline": "Justice Department creates Super Intelligence Task Force for criminal and civil enforcement",
-       "summary": "Formed Nov 5, 2026, the task force handles superintelligence enforcement and reports regularly on its risks; its first public product is the Dec 3 compliance memo.",
-       "actions": [],
-       "status": "In force",
-       "date_iso": "2026-11-05",
-       "cells": {
-        "Agency": "DOJ",
-        "Date": "Nov 5, 2026",
-        "Action": "Super Intelligence Task Force: criminal and civil SI enforcement; regular reporting on SI risk; first public product is the Dec 3 compliance memo",
-        "Lever": "Enforcement",
-        "Binding?": "Binding inside DOJ"
-       },
-       "added": "2026-11-24",
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force",
-         "tier": "P",
-         "label": "DOJ Office of Public Affairs"
-        }
-       ],
-       "title": "DOJ: Super Intelligence Task Force: criminal and civil SI enforcement; regular reporting on SI…",
-       "date": "Nov 5, 2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-ferc-jun-18-2026",
-       "headline": "Federal energy regulators press six grid operators to connect data centers faster",
-       "summary": "Jun 18, 2026 orders, binding on six grid operators, require them to justify how they connect large power users, aiming at faster data-center hookups, which speeds AI.",
-       "actions": [
-        "chips_data_centers"
-       ],
-       "status": "In force",
-       "date_iso": "2026-06-18",
-       "cells": {
-        "Agency": "FERC",
-        "Date": "Jun 18, 2026",
-        "Action": "Show-cause orders to six grid operators on large-load interconnection, aimed at faster data-center hookups",
-        "Lever": "Energy (acceleration)",
-        "Binding?": "Binding on grid operators"
-       },
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://www.bracewell.com/resources/ferc-show-cause-orders-data-center-interconnection/",
-         "tier": "S",
-         "label": "Bracewell"
-        }
-       ],
-       "title": "FERC: Show-cause orders to six grid operators on large-load interconnection, aimed at faster…",
-       "date": "Jun 18, 2026",
-       "blurb": "Binding on grid operators"
-      },
-      {
-       "id": "executive-doe-oct-8-2026",
-       "headline": "Energy Department awards $159M for AI-driven science through Genesis Mission",
-       "summary": "The Oct 8, 2026 awards support AI-driven science, a push to speed AI rather than slow it; no 2026 classified testing of the most advanced models was announced.",
-       "actions": [],
-       "status": "In force",
-       "date_iso": "2026-10-08",
-       "cells": {
-        "Agency": "DOE",
-        "Date": "Oct 8, 2026",
-        "Action": "Genesis Mission awards, $159M, for AI-driven science. No 2026 classified frontier evaluation announced",
-        "Lever": "R&D (acceleration)",
-        "Binding?": "—"
-       },
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://www.energy.gov/articles/energy-department-announces-new-genesis-mission-awards-advance-super-intelligence-science",
-         "tier": "P",
-         "label": "DOE"
-        }
-       ],
-       "title": "DOE: Genesis Mission awards, $159M, for AI-driven science. No 2026 classified frontier…",
-       "date": "Oct 8, 2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-odni-mar-18-2026",
-       "headline": "Intelligence community threat assessment calls AI “rapidly advancing”",
-       "summary": "The Mar 18, 2026 Annual Threat Assessment says China aims to lead in AI by 2030; Jay Clayton was confirmed as Director of National Intelligence on Jul 28.",
-       "actions": [],
-       "status": "Report or hearing",
-       "date_iso": "2026-03-18",
-       "cells": {
-        "Agency": "ODNI",
-        "Date": "Mar 18, 2026",
-        "Action": "Annual Threat Assessment: AI “rapidly advancing”; China aims to lead by 2030. DNI is now Jay Clayton (confirmed Jul 28), who chairs the SIF",
-        "Lever": "Statement",
-        "Binding?": "—"
-       },
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": "https://www.odni.gov/12660/pr-03-26/",
-         "tier": "P",
-         "label": "ODNI"
-        }
-       ],
-       "title": "ODNI: Annual Threat Assessment: AI “rapidly advancing”; China aims to lead by 2030. DNI is now…",
-       "date": "Mar 18, 2026",
-       "blurb": ""
-      },
-      {
-       "id": "executive-state-nov-9-10-2026",
-       "headline": "Rubio backs industry-led protection of advanced AI models at G7",
-       "summary": "At the G7 superintelligence session, Rubio backed industry-led protection of models from “extraction and misuse” and called US–China technical talks “still a work in progress.”",
-       "actions": [],
-       "status": "Statement or commentary",
-       "date_iso": "2026-11-09",
-       "cells": {
-        "Agency": "State",
-        "Date": "Nov 9–10, 2026",
-        "Action": "Rubio at the G7 SI session: industry-led protection of frontier models from “extraction and misuse”; US–China technical talks “still a work in progress”",
-        "Lever": "Diplomacy",
-        "Binding?": "—"
-       },
-       "added": "2026-11-24",
-       "last_checked": "2026-12-06",
-       "fn": [
-        {
-         "url": null,
-         "tier": "P",
-         "label": "State schedule; [S] Hans India (IANS)"
-        }
-       ],
-       "title": "State: Rubio at the G7 SI session: industry-led protection of frontier models from “extraction…",
-       "date": "Nov 9–10, 2026",
        "blurb": ""
       }
      ]
@@ -12131,55 +12464,55 @@
  ],
  "new": [
   {
-   "row": "labs-microsoft-humanist-ai-code-sept-14-human-control",
+   "row": "executive-white-house-nspm-19",
    "date": "2026-12-12",
-   "change": "On Dec 8 Microsoft asked Congress to pass AI safety legislation in the first half of 2027, including government testing of the most advanced models and legal power to halt or delay their release.",
+   "change": "On Dec 11 President Trump signed NSPM-19, ordering civilian agencies to use advanced AI to find and fix weaknesses in their computer systems on set deadlines.",
+   "status": "new"
+  },
+  {
+   "row": "executive-white-house-dec-7-2026",
+   "date": "2026-12-12",
+   "change": "A White House memo dated Dec 7 reportedly gives agencies 12 months to encourage companies to share cyber threats voluntarily, with less legal risk for good-faith reports.",
+   "status": "new"
+  },
+  {
+   "row": "executive-nist-dec-9-2026",
+   "date": "2026-12-12",
+   "change": "On Dec 9 the National Institute of Standards and Technology released a draft update of its voluntary AI risk management framework; comments are due Feb 8, 2027.",
+   "status": "new"
+  },
+  {
+   "row": "executive-state-dec-9-2026",
+   "date": "2026-12-12",
+   "change": "On Dec 9 Secretary of State Rubio said talks with China on superintelligence were only preliminary and no agreement on specifics was near.",
+   "status": "new"
+  },
+  {
+   "row": "executive-defense-production-act-statute",
+   "date": "2026-12-12",
+   "change": "A stopgap funding law signed Dec 12 extends most Defense Production Act powers to Sept 30, 2027 instead of letting them lapse.",
    "status": "updated"
   },
   {
-   "row": "congress-hr11157-rsi-safety-act",
-   "date": "2026-12-11",
-   "change": "The RSI Safety Act, H.R.11157, introduced Nov 24, would require large AI companies to report every quarter on how much of their AI research is done by AI.",
-   "status": "new"
+   "row": "executive-commerce-bis-doj",
+   "date": "2026-12-12",
+   "change": "On Dec 8 the Justice Department unsealed new charges against three people accused of sending servers with Nvidia chips to China for Megaspeed and its customers.",
+   "status": "updated"
   },
   {
-   "row": "congress-hr10981-american-ai-security-act",
-   "date": "2026-12-11",
-   "change": "The American AI Security Act, H.R.10981, introduced Nov 10, would bar release of covered AI models until the National Security Agency has tested them.",
-   "status": "new"
+   "row": "executive-nsa-late-nov-dec-3-2026",
+   "date": "2026-12-12",
+   "change": "Reuters reports Google, OpenAI and Anthropic paused AI code-breaking research at the NSA's request and the agency is weighing formal limits; the NSA says it is not slowing technology.",
+   "status": "updated"
   },
   {
-   "row": "congress-hr9965-ai-threat-output-monitoring-incident-containment-act",
-   "date": "2026-12-11",
-   "change": "H.R.9965, introduced Jul 27, would require the largest AI companies to take part in Energy Department testing for nuclear and loss-of-control risks.",
-   "status": "new"
-  },
-  {
-   "row": "congress-hr9477-ai-incident-reporting-act",
-   "date": "2026-12-11",
-   "change": "The AI Incident Reporting Act, H.R.9477, introduced Jun 25, would require AI companies to report serious AI incidents to the Commerce Department within seven days.",
-   "status": "new"
-  },
-  {
-   "row": "congress-hr9363-ai-security-and-innovation-act",
-   "date": "2026-12-11",
-   "change": "The AI Security and Innovation Act, H.R.9363, introduced Jun 18, would set up a federal AI testing center that works through voluntary agreements.",
-   "status": "new"
-  },
-  {
-   "row": "congress-s3952-future-of-ai-innovation-act",
-   "date": "2026-12-11",
-   "change": "The Future of Artificial Intelligence Innovation Act, S.3952, introduced Feb 26, would write the federal AI testing center into law with voluntary standards.",
-   "status": "new"
-  },
-  {
-   "row": "states-ca-ab-1-assure-act-bauer-kahan",
-   "date": "2026-12-11",
-   "change": "California AB 1, the ASSURE Act, was introduced on Dec 7.",
-   "status": "new"
+   "row": "executive-oncd-nov-19-23-2026",
+   "date": "2026-12-12",
+   "change": "The White House said on Nov 25 that the national cyber director's office will be folded into a reorganized White House security staff.",
+   "status": "updated"
   }
  ],
- "new_total": 64,
+ "new_total": 70,
  "picks": [],
  "sources": [
   {
@@ -13891,6 +14224,96 @@
      "notes": "The Jan 31, 2027 board-committee date is on the page; the Dec 31 auditor deadline in the SIF row is not. Participants: Anthropic, Google, Meta, NVIDIA, OpenAI, SpaceXSI. Does not say who selects or oversees auditors. Found via the Grok-filled Research Register.",
      "for": [
       "executive-frontier-model-forum-industry-implements-wh-acco"
+     ]
+    },
+    {
+     "id": "src-executive-white-house-nspm-19-2026-12-11",
+     "measure": "White House: NSPM-19, “Strengthening American Cybersecurity in the Era of Super Intelligence” (2026-12-11)",
+     "source": "[P] [White House](https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/)",
+     "check": "Added Dec 12",
+     "notes": "Agency deadlines 15/30/60/90/180 days and 12 months; builds on EO 14409 clearinghouse; national security systems handled under NSPM-12. Directs agencies to use SI tools; no limits on companies.",
+     "for": [
+      "executive-white-house-nspm-19"
+     ]
+    },
+    {
+     "id": "src-executive-white-house-cyber-safe-harbor-memo-2026-12-07",
+     "measure": "White House: cyber information-sharing “safe harbor” memo (2026-12-07)",
+     "source": "[S] [The Next Web (Bloomberg report)](https://thenextweb.com/news/trump-safe-harbor-cyber-memo); [S] [Yahoo News](https://www.yahoo.com/news/politics/articles/white-house-urges-private-sector-100131471.html); [S] Bloomberg (paywalled, not opened)",
+     "check": "Added Dec 12",
+     "notes": "Memo text not found on whitehouse.gov. Two secondary reports agree on date, 12-month window and liability easing. Overlaps NSPM-19 §5 (Dec 11). Yahoo piece quotes a statement by Clayton.",
+     "for": [
+      "executive-white-house-dec-7-2026"
+     ]
+    },
+    {
+     "id": "src-executive-nist-draft-si-rmf-2-0-2026-12-09",
+     "measure": "NIST: draft SI Risk Management Framework 2.0 (2026-12-09)",
+     "source": "[P] [NIST news release](https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks)",
+     "check": "Added Dec 12",
+     "notes": "Comment deadline Feb 8, 2027. Release says it responds to the 2025 AI Action Plan; backward-compatible with RMF 1.0. Draft itself not opened.",
+     "for": [
+      "executive-nist-dec-9-2026"
+     ]
+    },
+    {
+     "id": "src-executive-state-rubio-year-end-press-conference-2026-12-09",
+     "measure": "State: Rubio year-end press conference on SI talks with China (2026-12-09)",
+     "source": "[P] [State Department transcript](https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-26/)",
+     "check": "Added Dec 12",
+     "notes": "Page blocks scripts; quotes checked with --from-file. Same press conference: Commerce and DOJ looking into Nvidia chips reaching China.",
+     "for": [
+      "executive-state-dec-9-2026"
+     ]
+    },
+    {
+     "id": "src-executive-dpa-extended-hr1520-2026-12-12",
+     "measure": "DPA extended to Sept 30, 2027 (H.R. 1520 §110) (2026-12-12)",
+     "source": "[P] [White House](https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/); [P] [House Appropriations section-by-section](https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf)",
+     "check": "Updated Dec 12",
+     "notes": "Signed Saturday Dec 12; funding through Mar 19, 2027 but DPA through Sept 30, 2027. Section number from the committee summary; enacted text not opened. Whether authorities lapsed between Dec 11 and signing not established.",
+     "for": [
+      "executive-defense-production-act-statute"
+     ]
+    },
+    {
+     "id": "src-executive-doj-megaspeed-superseding-indictment-2026-12-08",
+     "measure": "DOJ / Commerce BIS: Megaspeed superseding indictment (2026-12-08); Entity List rule (FR 2026-11-25)",
+     "source": "[P] [Justice Department](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china); [P] [Federal Register](https://www.federalregister.gov/documents/full_text/html/2026/11/25/2026-23999.html)",
+     "check": "Updated Dec 12",
+     "notes": "Shao (fugitive) charged with Liaw and Chang (charged March 2026), SDNY. Lutnick: BIS investigation “led to these charges.” FR rule adds 7 entities (Malaysia, Singapore, Thailand), effective Nov 23.",
+     "for": [
+      "executive-commerce-bis-doj"
+     ]
+    },
+    {
+     "id": "src-executive-nsa-cryptography-pause-reuters-nsa-statement-2026-12-08",
+     "measure": "NSA: cryptography research pause, Reuters report and NSA statement (2026-12-06 to 12-08)",
+     "source": "[S] [CNBC (Reuters)](https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html); [S] [Scripps News](https://www.scrippsnews.com/science-and-tech/artificial-intelligence/nsa-says-it-isnt-slowing-ai-after-reports-it-asked-labs-to-pause-code-breaking-research); [S] [Al Jazeera](https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors)",
+     "check": "Updated Dec 12",
+     "notes": "Now two outlets (NYT Dec 3, Reuters Dec 6), both anonymous sources. Reuters adds Google and possible formal rules (clearances, NSA first look). NSA statement (reported Dec 7–8) denies slowing technology, does not address pauses. Labs say they restricted their models.",
+     "for": [
+      "executive-nsa-late-nov-dec-3-2026"
+     ]
+    },
+    {
+     "id": "src-executive-white-house-nov-25-cyber-release",
+     "measure": "White House: critical-infrastructure release; ONCD to be reorganized (2026-11-25)",
+     "source": "[P] [White House](https://www.whitehouse.gov/releases/2026/11/president-trump-unleashes-whole-of-government-effort-to-protect-americas-critical-infrastructure/)",
+     "check": "Updated Dec 12",
+     "notes": "ONCD “will be integrated into a reorganized White House operational and policy structure”; cyber teams under NSC and HSC. NSPM-19 (Dec 11) gives the NCD oversight.",
+     "for": [
+      "executive-oncd-nov-19-23-2026"
+     ]
+    },
+    {
+     "id": "src-executive-white-house-nov-20-press-briefing",
+     "measure": "White House: Trump press-briefing remarks on data centers abroad (2026-11-20)",
+     "source": "[P] [White House](https://www.whitehouse.gov/releases/2026/11/at-press-briefing-president-trump-touts-historic-wins-for-americans-signals-deal-making-on-healthcare/)",
+     "check": "Updated Dec 12",
+     "notes": "White House readout of Trump's remarks; no order issued. Supplements NBC source in the combined entry.",
+     "for": [
+      "executive-white-house-nov-20-2026"
      ]
     }
    ]
@@ -16042,6 +16465,60 @@
  "changelog": [
   {
    "date": "2026-12-12",
+   "row": "executive-white-house-nspm-19",
+   "kind": "news",
+   "change": "On Dec 11 President Trump signed NSPM-19, ordering civilian agencies to use advanced AI to find and fix weaknesses in their computer systems on set deadlines."
+  },
+  {
+   "date": "2026-12-12",
+   "row": "executive-white-house-dec-7-2026",
+   "kind": "news",
+   "change": "A White House memo dated Dec 7 reportedly gives agencies 12 months to encourage companies to share cyber threats voluntarily, with less legal risk for good-faith reports."
+  },
+  {
+   "date": "2026-12-12",
+   "row": "executive-nist-dec-9-2026",
+   "kind": "news",
+   "change": "On Dec 9 the National Institute of Standards and Technology released a draft update of its voluntary AI risk management framework; comments are due Feb 8, 2027."
+  },
+  {
+   "date": "2026-12-12",
+   "row": "executive-state-dec-9-2026",
+   "kind": "news",
+   "change": "On Dec 9 Secretary of State Rubio said talks with China on superintelligence were only preliminary and no agreement on specifics was near."
+  },
+  {
+   "date": "2026-12-12",
+   "row": "executive-defense-production-act-statute",
+   "kind": "news",
+   "change": "A stopgap funding law signed Dec 12 extends most Defense Production Act powers to Sept 30, 2027 instead of letting them lapse."
+  },
+  {
+   "date": "2026-12-12",
+   "row": "executive-commerce-bis-doj",
+   "kind": "news",
+   "change": "On Dec 8 the Justice Department unsealed new charges against three people accused of sending servers with Nvidia chips to China for Megaspeed and its customers."
+  },
+  {
+   "date": "2026-12-12",
+   "row": "executive-nsa-late-nov-dec-3-2026",
+   "kind": "news",
+   "change": "Reuters reports Google, OpenAI and Anthropic paused AI code-breaking research at the NSA's request and the agency is weighing formal limits; the NSA says it is not slowing technology."
+  },
+  {
+   "date": "2026-12-12",
+   "row": "executive-oncd-nov-19-23-2026",
+   "kind": "news",
+   "change": "The White House said on Nov 25 that the national cyber director's office will be folded into a reorganized White House security staff."
+  },
+  {
+   "date": "2026-12-12",
+   "row": "executive-white-house-nov-20-2026",
+   "kind": "correction",
+   "change": "Added the White House's own account of Trump's Nov 20 remarks on data centers abroad as a source."
+  },
+  {
+   "date": "2026-12-12",
    "row": "labs-lv-microsoft",
    "change": "Microsoft's Dec 8 proposals (government power to halt or delay releases; putting fully autonomous AI self-improvement off limits) are now marked as proposed controls for Microsoft."
   },
@@ -16382,10 +16859,10 @@
    "lane": "federal",
    "kind": "government_request",
    "actor": "NSA",
-   "summary": "Reported to have asked OpenAI and Anthropic to pause open AI cryptography research (NYT; companies did not confirm).",
+   "summary": "Reported (NYT, Reuters) to have asked OpenAI, Anthropic and Google to pause AI cryptography research; NSA says it is not slowing technology.",
    "row": "executive-nsa-late-nov-dec-3-2026",
    "plain_actor": "National Security Agency",
-   "plain_summary": "Reportedly asked OpenAI and Anthropic to pause one line of research on breaking encryption (the companies did not confirm)."
+   "plain_summary": "Reportedly asked OpenAI, Anthropic and Google to pause AI cryptography research (reported by the New York Times and Reuters); the agency says it is not slowing technology."
   }
  ],
  "scores": {
@@ -20492,7 +20969,7 @@
   "state_bills_pending": 11,
   "congress_items": 35,
   "proposals": 66,
-  "rows": 304
+  "rows": 308
  },
  "analysed": [
   "congress-monitor-act-s-5856-schiff",
@@ -22801,5 +23278,494 @@
    "date": "2026-12-09",
    "model_note": "Based on algorithmic-progress evidence and Anthropic training-run sizes; illustrative AI Futures Model trajectories"
   }
- ]
+ ],
+ "ticker": {
+  "news": [
+   {
+    "date": "2026-12-12",
+    "text": "On Dec 11 President Trump signed NSPM-19, ordering civilian agencies to use advanced AI to find and fix weaknesses in their computer systems on set deadlines.",
+    "row": "executive-white-house-nspm-19",
+    "page": "executive.html",
+    "headline": "Trump memo orders agencies to use superintelligence to find cyber weaknesses",
+    "section": "US executive branch, by agency",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-12",
+    "text": "A White House memo dated Dec 7 reportedly gives agencies 12 months to encourage companies to share cyber threats voluntarily, with less legal risk for good-faith reports.",
+    "row": "executive-white-house-dec-7-2026",
+    "page": "executive.html",
+    "headline": "White House memo reportedly offers companies safe harbor for cyber reports",
+    "section": "US executive branch, by agency",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-12",
+    "text": "On Dec 9 the National Institute of Standards and Technology released a draft update of its voluntary AI risk management framework; comments are due Feb 8, 2027.",
+    "row": "executive-nist-dec-9-2026",
+    "page": "executive.html",
+    "headline": "National Institute of Standards and Technology drafts updated AI risk framework",
+    "section": "US executive branch, by agency",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-12",
+    "text": "On Dec 9 Secretary of State Rubio said talks with China on superintelligence were only preliminary and no agreement on specifics was near.",
+    "row": "executive-state-dec-9-2026",
+    "page": "executive.html",
+    "headline": "Rubio says superintelligence talks with China are preliminary, no deal near",
+    "section": "US executive branch, by agency",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-12",
+    "text": "A stopgap funding law signed Dec 12 extends most Defense Production Act powers to Sept 30, 2027 instead of letting them lapse.",
+    "row": "executive-defense-production-act-statute",
+    "page": "executive.html",
+    "headline": "Defense Production Act powers extended to Sept 30, 2027",
+    "section": "US executive branch, by agency",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-12",
+    "text": "On Dec 8 the Justice Department unsealed new charges against three people accused of sending servers with Nvidia chips to China for Megaspeed and its customers.",
+    "row": "executive-commerce-bis-doj",
+    "page": "executive.html",
+    "headline": "Commerce and Justice departments target Singapore chip firm Megaspeed",
+    "section": "US executive branch, by agency",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-12",
+    "text": "Reuters reports Google, OpenAI and Anthropic paused AI code-breaking research at the NSA's request and the agency is weighing formal limits; the NSA says it is not slowing technology.",
+    "row": "executive-nsa-late-nov-dec-3-2026",
+    "page": "executive.html",
+    "headline": "NSA reportedly asked OpenAI, Anthropic and Google to pause cryptography research",
+    "section": "US executive branch, by agency",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-12",
+    "text": "The White House said on Nov 25 that the national cyber director's office will be folded into a reorganized White House security staff.",
+    "row": "executive-oncd-nov-19-23-2026",
+    "page": "executive.html",
+    "headline": "National cyber director Cairncross leaves; office reportedly froze model testing work",
+    "section": "US executive branch, by agency",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-12",
+    "text": "On Dec 8 Microsoft asked Congress to pass AI safety legislation in the first half of 2027, including government testing of the most advanced models and legal power to halt or delay their release.",
+    "row": "labs-microsoft-humanist-ai-code-sept-14-human-control",
+    "page": "labs.html",
+    "headline": "Microsoft asks Congress for government power to halt and delay AI releases",
+    "section": "Frontier AI companies",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-11",
+    "text": "The RSI Safety Act, H.R.11157, introduced Nov 24, would require large AI companies to report every quarter on how much of their AI research is done by AI.",
+    "row": "congress-hr11157-rsi-safety-act",
+    "page": "congress.html",
+    "headline": "Gottheimer and Moran's RSI Safety Act requires reports on AI-automated research",
+    "section": "Congress",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-11",
+    "text": "The American AI Security Act, H.R.10981, introduced Nov 10, would bar release of covered AI models until the National Security Agency has tested them.",
+    "row": "congress-hr10981-american-ai-security-act",
+    "page": "congress.html",
+    "headline": "Gottheimer and Lawler's H.R.10981 requires NSA testing before AI releases",
+    "section": "Congress",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-11",
+    "text": "H.R.9965, introduced Jul 27, would require the largest AI companies to take part in Energy Department testing for nuclear and loss-of-control risks.",
+    "row": "congress-hr9965-ai-threat-output-monitoring-incident-containment-act",
+    "page": "congress.html",
+    "headline": "Maloy and Jacobs's H.R.9965 requires AI companies to join nuclear-risk testing",
+    "section": "Congress",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-11",
+    "text": "The AI Incident Reporting Act, H.R.9477, introduced Jun 25, would require AI companies to report serious AI incidents to the Commerce Department within seven days.",
+    "row": "congress-hr9477-ai-incident-reporting-act",
+    "page": "congress.html",
+    "headline": "Moran's AI Incident Reporting Act, H.R.9477, requires seven-day AI incident reports",
+    "section": "Congress",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-11",
+    "text": "The AI Security and Innovation Act, H.R.9363, introduced Jun 18, would set up a federal AI testing center that works through voluntary agreements.",
+    "row": "congress-hr9363-ai-security-and-innovation-act",
+    "page": "congress.html",
+    "headline": "Obernolte's H.R.9363 writes the federal AI testing center into law",
+    "section": "Congress",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-11",
+    "text": "The Future of Artificial Intelligence Innovation Act, S.3952, introduced Feb 26, would write the federal AI testing center into law with voluntary standards.",
+    "row": "congress-s3952-future-of-ai-innovation-act",
+    "page": "congress.html",
+    "headline": "Young and Cantwell's S.3952 writes the federal AI testing center into law",
+    "section": "Congress",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-11",
+    "text": "California AB 1, the ASSURE Act, was introduced on Dec 7.",
+    "row": "states-ca-ab-1-assure-act-bauer-kahan",
+    "page": "states.html",
+    "headline": "California AB 1, ASSURE Act, would embed state evaluators in AI companies",
+    "section": "US states",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-11",
+    "text": "California SB 27, the Keeping Human Control of AI Act, was introduced on Dec 7.",
+    "row": "states-ca-keeping-human-control-of-ai-act-becker",
+    "page": "states.html",
+    "headline": "California SB 27 would let the state limit AI companies’ computing power",
+    "section": "US states",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-11",
+    "text": "Texas's grid operator reported on Dec 10 that 234 of 252 proposed large data centers qualify to connect; regulators discuss it on Dec 17.",
+    "row": "states-aug-3-nov-13-2026",
+    "page": "states.html",
+    "headline": "Texas Governor Abbott orders data-center grid audit and permit pause, since lifted",
+    "section": "US states",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-03",
+    "text": "National Security Agency: Reportedly asked OpenAI, Anthropic and Google to pause AI cryptography research (reported by the New York Times and Reuters); the agency says it is not slowing technology.",
+    "row": "executive-nsa-late-nov-dec-3-2026",
+    "page": "executive.html",
+    "headline": "National Security Agency",
+    "section": "US executive branch, by agency",
+    "type": "event"
+   },
+   {
+    "date": "2026-11-30",
+    "text": "Anthropic: Delayed training its next model by at least six weeks, to January, and paused general release of new top models.",
+    "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
+    "page": "labs.html",
+    "headline": "Anthropic",
+    "section": "Frontier AI companies",
+    "type": "event"
+   },
+   {
+    "date": "2026-11-09",
+    "text": "Anthropic: Gave its Mythos 5.2 model only to vetted organizations, with its ability to do AI research deliberately limited.",
+    "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
+    "page": "labs.html",
+    "headline": "Anthropic",
+    "section": "Frontier AI companies",
+    "type": "event"
+   },
+   {
+    "date": "2026-09-30",
+    "text": "Google DeepMind: Gave its Gemini 4 \"Argon\" model only to vetted cyber-defense partners.",
+    "row": "labs-google-deepmind",
+    "page": "labs.html",
+    "headline": "Google DeepMind",
+    "section": "Frontier AI companies",
+    "type": "event"
+   },
+   {
+    "date": "2026-09-28",
+    "text": "OpenAI: Cancelled the planned release of its GPT-6.1 Astra model.",
+    "row": "labs-openai-preparedness-framework-no-v3-found-restru",
+    "page": "labs.html",
+    "headline": "OpenAI",
+    "section": "Frontier AI companies",
+    "type": "event"
+   },
+   {
+    "date": "2026-09-24",
+    "text": "White House cyber office: Asked OpenAI and Anthropic to hold new models back from the UK's AI testing body until US testing was done.",
+    "row": "executive-oncd-sept-24-25-2026",
+    "page": "executive.html",
+    "headline": "White House cyber office",
+    "section": "US executive branch, by agency",
+    "type": "event"
+   },
+   {
+    "date": "2026-09-20",
+    "text": "OpenAI: Stopped training its models after a problem in a training environment (how long the pause lasted is disputed).",
+    "row": "labs-openai-preparedness-framework-no-v3-found-restru",
+    "page": "labs.html",
+    "headline": "OpenAI",
+    "section": "Frontier AI companies",
+    "type": "event"
+   },
+   {
+    "date": "2026-09-08",
+    "text": "Meta: Released its Muse model after holding it back for several months over safety.",
+    "row": "labs-meta-superintelligence-scaling-framework-updated",
+    "page": "labs.html",
+    "headline": "Meta",
+    "section": "Frontier AI companies",
+    "type": "event"
+   },
+   {
+    "date": "2026-09-08",
+    "text": "Oregon: The governor paused new data-center deals on state land and, from Oct 9, their air and water permits, until July 2027.",
+    "row": "states-sept-8-and-23-2026",
+    "page": "states.html",
+    "headline": "Oregon",
+    "section": "US states",
+    "type": "event"
+   },
+   {
+    "date": "2026-08-31",
+    "text": "Anthropic: Paused some of its riskiest training and testing for several weeks after incidents.",
+    "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
+    "page": "labs.html",
+    "headline": "Anthropic",
+    "section": "Frontier AI companies",
+    "type": "event"
+   },
+   {
+    "date": "2026-08-18",
+    "text": "OpenAI: Said it had paused its largest training runs because tests could not rule out dangerous hacking abilities.",
+    "row": "labs-openai-preparedness-framework-no-v3-found-restru",
+    "page": "labs.html",
+    "headline": "OpenAI",
+    "section": "Frontier AI companies",
+    "type": "event"
+   },
+   {
+    "date": "2026-08-03",
+    "text": "Texas: The state paused connecting new data centers to the power grid while it checked the grid could cope, and paused their environmental permits from Sept 21 to Nov 13.",
+    "row": "states-aug-3-nov-13-2026",
+    "page": "states.html",
+    "headline": "Texas",
+    "section": "US states",
+    "type": "event"
+   },
+   {
+    "date": "2026-07-14",
+    "text": "New York: The governor paused environmental permits for large data centers while they are reviewed.",
+    "row": "states-jul-14-2026-gov-hochul-ny",
+    "page": "states.html",
+    "headline": "New York",
+    "section": "US states",
+    "type": "event"
+   },
+   {
+    "date": "2026-06-26",
+    "text": "White House: At the White House's request, OpenAI gave its GPT-5.6 model to trusted partners first instead of releasing it widely.",
+    "row": "executive-white-house-jun-26-2026",
+    "page": "executive.html",
+    "headline": "White House",
+    "section": "US executive branch, by agency",
+    "type": "event"
+   },
+   {
+    "date": "2026-06-12",
+    "text": "Commerce Department: Ordered limits on two Anthropic models; Anthropic took both offline for everyone until the order was lifted on June 30.",
+    "row": "executive-commerce-bis-2",
+    "page": "executive.html",
+    "headline": "Commerce Department",
+    "section": "US executive branch, by agency",
+    "type": "event"
+   },
+   {
+    "date": "2026-05-27",
+    "text": "Ohio, Illinois, Massachusetts and Arizona: Paused state tax breaks for building new data centers.",
+    "row": "states-may-27-jun-25-2026",
+    "page": "states.html",
+    "headline": "Ohio, Illinois, Massachusetts and Arizona",
+    "section": "US states",
+    "type": "event"
+   },
+   {
+    "date": "2026-04-07",
+    "text": "Anthropic: Held back its Claude Mythos Preview model instead of releasing it to the public.",
+    "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
+    "page": "labs.html",
+    "headline": "Anthropic",
+    "section": "Frontier AI companies",
+    "type": "event"
+   }
+  ],
+  "context": [
+   {
+    "id": "metr-fsp-companies",
+    "source": "METR",
+    "url": "https://metr.org/fsp",
+    "label": "METR: 12 AI companies have published frontier safety policies",
+    "value": 12,
+    "as_of": "2026-10-02",
+    "quote": "Many AI developers publish safety frameworks intended to evaluate and manage severe AI risks.",
+    "kind": "policy_count",
+    "note": "Count of company entries (logos: Amazon, Anthropic, Cohere, G42, Google DeepMind, Magic, Meta, Microsoft, NAVER, Nvidia, OpenAI, xAI); the page states no total. as_of = most recent policy date listed.",
+    "accessed": "2026-12-12"
+   },
+   {
+    "id": "metr-fsp-latest-meta",
+    "source": "METR",
+    "url": "https://metr.org/fsp",
+    "label": "Latest safety-policy update: Meta's Superintelligence Scaling Framework v2.1 (Oct 2)",
+    "value": "2026-10-02",
+    "as_of": "2026-10-02",
+    "quote": "Superintelligence Scaling Framework, v2.1 October 2, 2026",
+    "kind": "policy_count",
+    "note": "Company attribution from the Meta logo beside this entry (logo alt text), not page prose.",
+    "accessed": "2026-12-12"
+   },
+   {
+    "id": "fli-winter26-top",
+    "source": "FLI",
+    "url": "https://futureoflife.org/ai-safety-index-winter-2026/",
+    "label": "FLI Safety Index (Winter 2026): the top grade is a C, for Anthropic (2.20)",
+    "value": "C",
+    "as_of": "2026-12",
+    "quote": "Anthropic still has the highest overall grade but fell from C+ in the Summer 2026 edition to C.",
+    "kind": "safety_score",
+    "note": "Page gives only 'December 2026'; day not shown (report PDF created 2026-12-03). Score 2.20.",
+    "accessed": "2026-12-12"
+   },
+   {
+    "id": "fli-winter26-scope",
+    "source": "FLI",
+    "url": "https://futureoflife.org/ai-safety-index-winter-2026/",
+    "label": "FLI Safety Index (Winter 2026): 11 companies graded on 38 indicators",
+    "value": "11 companies / 38 indicators",
+    "as_of": "2026-12",
+    "quote": "The Winter 2026 Index evaluates eleven leading AI companies on 38 indicators spanning six critical domains.",
+    "kind": "safety_score",
+    "note": "Month-only date (December 2026).",
+    "accessed": "2026-12-12"
+   },
+   {
+    "id": "fli-winter26-xsafety",
+    "source": "FLI",
+    "url": "https://futureoflife.org/ai-safety-index-winter-2026/",
+    "label": "FLI: no company scores above D- on existential safety; 7 of 11 get an F",
+    "value": "D-",
+    "as_of": "2026-12",
+    "quote": "No company scored above a D-, and seven of eleven received an F. No company has a quantitative plan for preventing loss of control",
+    "kind": "safety_score",
+    "note": "Month-only date (December 2026).",
+    "accessed": "2026-12-12"
+   },
+   {
+    "id": "fli-winter26-pause",
+    "source": "FLI",
+    "url": "https://futureoflife.org/ai-safety-index-winter-2026/",
+    "label": "FLI Safety Index: the top three companies retreated from pledges to pause unilaterally",
+    "value": "3 companies",
+    "as_of": "2026-12",
+    "quote": "All three have also retreated from earlier commitments to pause unilaterally if certain risk thresholds were crossed",
+    "kind": "safety_score",
+    "note": "'All three' = Anthropic, Google DeepMind, OpenAI (same paragraph). Month-only date.",
+    "accessed": "2026-12-12"
+   },
+   {
+    "id": "saferai-top",
+    "source": "SaferAI",
+    "url": "https://tracker.safer-ai.org/",
+    "label": "SaferAI: no company scores above 35% on risk management (Anthropic)",
+    "value": "35%",
+    "as_of": "2026-07",
+    "quote": "35% is currently the highest overall assessment score, given to Anthropic.",
+    "kind": "safety_score",
+    "note": "Page says 'Up to date as of July 2026'; day not shown.",
+    "accessed": "2026-12-12"
+   },
+   {
+    "id": "saferai-bestpractice",
+    "source": "SaferAI",
+    "url": "https://tracker.safer-ai.org/",
+    "label": "SaferAI: adopting every existing best practice would score 59%, vs a best of 35%",
+    "value": "59%",
+    "as_of": "2026-07",
+    "quote": "59% is currently the best overall assessment score if a company adopted all the industry best practices found across companies.",
+    "kind": "safety_score",
+    "note": "Month-only date.",
+    "accessed": "2026-12-12"
+   },
+   {
+    "id": "metr-doubling",
+    "source": "METR",
+    "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+    "label": "METR: AI agents' task time horizons double roughly every 3.6 months",
+    "value": "3.6 months",
+    "as_of": "2026-11-20",
+    "quote": "On the combined suite of TH1.1 and TH2, time horizons are doubling roughly every 3.6 months",
+    "kind": "capability_trend",
+    "note": "95% CI 2.08-4.94 months (110 days).",
+    "accessed": "2026-12-12"
+   },
+   {
+    "id": "metr-27h",
+    "source": "METR",
+    "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+    "label": "METR: frontier models now handle tasks up to ~27 hours long (verifiable tasks)",
+    "value": "27 hours",
+    "as_of": "2026-11-20",
+    "quote": "Current public frontier models have an estimated time horizon of up to 27 hours on the verifiable subset of our TH2 tasks.",
+    "kind": "capability_trend",
+    "note": "Verifiable subset only; on the combined suite horizons are lower.",
+    "accessed": "2026-12-12"
+   },
+   {
+    "id": "epoch-compute-growth",
+    "source": "Epoch AI",
+    "url": "https://epoch.ai/trends",
+    "label": "Epoch AI: training compute for frontier AI models grows ~5x a year",
+    "value": "5x/year",
+    "as_of": "2026-12-12",
+    "quote": "Training compute for frontier language models has been growing at 5× per year since 2020.",
+    "kind": "capability_trend",
+    "note": "Page shows no date; as_of = access date. 90% CI 4x-6x; doubling every 5.2 months.",
+    "accessed": "2026-12-12"
+   },
+   {
+    "id": "epoch-eci",
+    "source": "Epoch AI",
+    "url": "https://epoch.ai/trends",
+    "label": "Epoch AI: frontier capability index rising ~14 points a year since reasoning models",
+    "value": "14 ECI/year",
+    "as_of": "2026-12-12",
+    "quote": "The ECI frontier has advanced by 14 points per year since the introduction of reasoning models.",
+    "kind": "capability_trend",
+    "note": "Undated page; as_of = access date.",
+    "accessed": "2026-12-12"
+   },
+   {
+    "id": "epoch-largest-dc",
+    "source": "Epoch AI",
+    "url": "https://epoch.ai/trends",
+    "label": "Epoch AI: largest AI data center ~1.5M H100-equivalents (Colossus 2)",
+    "value": "1,500,000 H100e",
+    "as_of": "2026-12-12",
+    "quote": "Colossus 2 in Memphis, Tennessee has an estimated computing capacity of 1.5 million H100-equivalents, making it the largest known AI data center.",
+    "kind": "capability_trend",
+    "note": "Undated page; as_of = access date.",
+    "accessed": "2026-12-12"
+   },
+   {
+    "id": "epoch-largest-run",
+    "source": "Epoch AI",
+    "url": "https://epoch.ai/data/ai-models",
+    "label": "Epoch AI: largest known training run ~9x10^26 FLOP (GPT-6 Astra)",
+    "value": "9.4e26 FLOP",
+    "as_of": "2026-10-15",
+    "quote": "from data file https://epoch.ai/data/all_ai_models.csv, field 'Training compute (FLOP)' = 9.4e+26 for GPT-6 Astra (Confidence: Likely; row Last modified 2026-10-15)",
+    "kind": "capability_trend",
+    "note": "Largest value in the file (file last modified 2026-12-11). Many 2026 frontier models lack estimates, so true record may be higher.",
+    "accessed": "2026-12-12"
+   }
+  ]
+ }
 }
