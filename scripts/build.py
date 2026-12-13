@@ -492,10 +492,39 @@ def split_citation(cell):
     return m.group(1).strip(), m.group(2).strip(), m.group(3).strip().strip("()")
 
 
+STOP = {"with", "from", "that", "this", "into", "their", "would", "should", "about", "after", "under", "pacing",
+        "frontier", "artificial", "intelligence", "legislature", "project", "proposal", "proposals", "three",
+        "papers", "economics", "draft", "first", "state", "states", "bill", "act", "and", "the", "for", "of"}
+
+
+def best_link(r, title, who, primary=None):
+    """The row's own source when several rows share one footnote list: the scored primary URL if any,
+    else the footnote whose label or URL names the row's authors or bill number; official sites, then primary-tier, first."""
+    if primary:
+        return primary
+    fns = [f for f in r.get("fn") or [] if f.get("url")]
+    if not fns:
+        return ""
+    text = f"{title} {who}"
+    toks = {t.lower() for t in re.findall(r"[A-Za-z][A-Za-z\-]{3,}", text)} - STOP
+    nums = {re.sub(r"[^0-9a-z]", "", n.lower()) for n in re.findall(r"\b(?:[A-Z]{1,3}\.?\s?)+\d{3,5}\b|\b\d{4}\.\d{5}\b", text)}
+    def score(f):
+        lab = (f.get("label", "") + " " + f["url"]).lower()
+        flat = re.sub(r"[^0-9a-z]", "", lab)
+        sc = 3 * sum(1 for t in toks if t in lab) + 4 * sum(1 for n in nums if n and n in flat)
+        sc += 1 if f.get("tier") == "P" else 0
+        host = f["url"].split("/")[2].lower() if f["url"].count("/") >= 2 else ""
+        sc += 4 if re.search(r"\.gov$|\.gov\.|legislature|leginfo|capitol\.|parliament\.uk|europa\.eu|\.go\.jp", host) else 0
+        sc -= 2 if re.search(r"linkpost|republication|archive|tracker|mirror|via |\bapi\b|/api/", lab) else 0
+        return sc
+    return max(fns, key=score)["url"]  # max keeps the first of equal scores
+
+
 def write_proposals_csv(payload):
     """docs/proposals.csv: one row per pacing proposal across the tracker (bills, drafts, designs, asks),
     newest first, stable id first so sheet notes can key on it."""
     tables = {t.get("id"): (sec, t) for sec in payload["sections"] for t in sec["tables"]}
+    primary = {it["row"]: it.get("primary_url") for it in (payload.get("scores") or {}).get("items", []) if it.get("primary_url")}
     out = io.StringIO()
     w = csv.writer(out, lineterminator="\n")
     w.writerow(["id", "Type", "Title", "Authors / source", "Date", "Link", "TL;DR", "Status", "Tracker entry", "Added"])
@@ -511,7 +540,8 @@ def write_proposals_csv(payload):
             title = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", title)  # markdown link -> its text
             head = (r.get("headline") or "").rstrip(".")
             tldr = " ".join(x for x in [head + "." if head else "", r.get("summary") or ""] if x).strip()
-            link = next((f["url"] for f in r.get("fn") or [] if f.get("url")), "")
+            # an international row's "who" starts with the jurisdiction, which every outlet mentions
+            link = best_link(r, title, (who.split(": ", 1)[1] if ": " in who else "") if tid == "international-t1" else who, primary.get(r["id"]))
             rows.append([r["id"], kind, title, who, r.get("date_iso") or r.get("cells", {}).get("Date", ""), link,
                          tldr, status, f"{SITE}{sec['page']}#{r['id']}", r.get("added", "")])
     def norm(t):
