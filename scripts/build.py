@@ -1,12 +1,15 @@
 """Generate everything public from data/ and content/:
 README.md, tables/*.md (readable on GitHub), and the site in docs/:
-index.html (landing), one page per section, sources.html, changes.html, about.html, data.json.
+index.html (landing), one page per section, sources.html, changes.html, about.html, data.json,
+and proposals.csv (one row per non-governmental proposal, read by the team Google Sheet via IMPORTDATA).
 
 usage: python scripts/build.py
 Never edit the generated files by hand: CI rebuilds and fails if they differ.
 """
+import csv
 import datetime as dt
 import html
+import io
 import json
 import re
 import sys
@@ -439,6 +442,42 @@ def write_feed(payload):
     (ROOT / "docs" / "feed.xml").write_text(xml)
 
 
+PROPOSAL_KINDS = {"proposals-t1": "Domestic design", "proposals-t2": "International / treaty design",
+                  "proposals-t3": "Civil-society ask"}
+
+
+def split_citation(cell):
+    """'Authors, “Title,” Venue' -> (authors, title, venue); no quoted title -> (cell, '', '')."""
+    m = re.match(r"^(.+?),\s*“(.+?)[,.]?”\s*,?\s*(.*)$", cell or "")
+    if not m:
+        return (cell or "").strip(), "", ""
+    return m.group(1).strip(), m.group(2).strip(), m.group(3).strip().strip("()")
+
+
+def write_proposals_csv(payload):
+    """docs/proposals.csv: one row per proposal, stable id first so sheet notes can key on it."""
+    out = io.StringIO()
+    w = csv.writer(out, lineterminator="\n")
+    w.writerow(["id", "Type", "Title", "Authors / source", "Date", "Link", "TL;DR", "Status", "Tracker entry", "Added"])
+    sec = next(s for s in payload["sections"] if s["page"].startswith("proposals"))
+    for t in sec["tables"]:
+        kind = PROPOSAL_KINDS.get(t.get("id"))
+        if not kind:
+            continue
+        for r in sorted(t["rows"], key=lambda r: r.get("date_iso") or "", reverse=True):
+            c = r.get("cells", {})
+            who, title, venue = split_citation(c.get("Proposal") or c.get("Group") or "")
+            who = re.sub(r"\s*\[[PS]\]$", "", who)
+            if venue:
+                who = (f"{who}, {venue}" if who.endswith(")") else f"{who} ({venue})") if who else venue
+            head = (r.get("headline") or "").rstrip(".")
+            tldr = " ".join(x for x in [head + "." if head else "", r.get("summary") or ""] if x).strip()
+            link = next((f["url"] for f in r.get("fn") or [] if f.get("url")), "")
+            w.writerow([r["id"], kind, title or r.get("headline", ""), who, r.get("date_iso") or c.get("Date", ""), link,
+                        tldr, r.get("status", ""), f"{SITE}{sec['page']}#{r['id']}", r.get("added", "")])
+    (ROOT / "docs" / "proposals.csv").write_text(out.getvalue())
+
+
 def write_pages(payload):
     docs = ROOT / "docs"
     docs.mkdir(exist_ok=True)
@@ -491,6 +530,7 @@ def main():
     payload = site_payload(d, fns, new, total_new)
     n = write_pages(payload)
     write_feed(payload)
+    write_proposals_csv(payload)
     (ROOT / "docs" / "analyses.json").write_text(json.dumps(d["analyses"], ensure_ascii=False, indent=1))
     print(f"built README.md, {len(d['sections']) + 1} tables, {n} pages")
 
