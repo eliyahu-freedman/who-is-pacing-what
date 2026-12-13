@@ -1,12 +1,15 @@
 """Generate everything public from data/ and content/:
 README.md, tables/*.md (readable on GitHub), and the site in docs/:
-index.html (landing), one page per section, sources.html, changes.html, about.html, data.json.
+index.html (landing), one page per section, sources.html, changes.html, about.html, data.json,
+and proposals.csv (one row per pacing proposal: bills, drafts, designs and asks; read by the team Google Sheet via IMPORTDATA).
 
 usage: python scripts/build.py
 Never edit the generated files by hand: CI rebuilds and fails if they differ.
 """
+import csv
 import datetime as dt
 import html
+import io
 import json
 import re
 import sys
@@ -439,6 +442,88 @@ def write_feed(payload):
     (ROOT / "docs" / "feed.xml").write_text(xml)
 
 
+# Tables that hold proposals, the type label each row gets, and which statuses count as a proposal (None = every row).
+PROPOSAL_TABLES = [
+    ("proposals-t1", "Non-governmental: domestic design", None),
+    ("proposals-t2", "Non-governmental: international / treaty design", None),
+    ("proposals-t3", "Non-governmental: civil-society ask", None),
+    ("congress-t1", "US Congress bill or draft", {"Introduced bill", "Draft or announced bill", "Proposal"}),
+    ("states-t1", "US state bill", None),
+    ("international-t1", "Foreign or international measure", {"Introduced bill", "Draft or announced bill", "Proposal",
+                                                               "Vetoed or failed", "Enacted, not yet in effect"}),
+    ("discourse-t1", "Online post with a proposal", {"Proposal"}),
+]
+
+
+def split_trailing_paren(text):
+    """'MONITOR Act, S.5856 (Schiff)' -> ('MONITOR Act, S.5856', 'Schiff')."""
+    m = re.match(r"^(.*\S)\s*\(([^()]*)\)$", text or "")
+    return (m.group(1), m.group(2)) if m else ((text or "").strip(), "")
+
+
+def proposal_fields(tid, r):
+    """(title, authors / source, status text) for one tracker row."""
+    c = r.get("cells", {})
+    if tid == "congress-t1":
+        title, who = split_trailing_paren(c.get("Bill (sponsors)", ""))
+        return title, who, c.get("Status") or r.get("status", "")
+    if tid == "states-t1":
+        return c.get("Measure", ""), c.get("State", "") + " legislature", "; ".join(
+            x for x in [c.get("Stage", ""), c.get("Date and next step", "")] if x)
+    if tid == "international-t1":
+        title, who = split_trailing_paren(c.get("Measure", ""))
+        where = c.get("Jurisdiction or forum", "")
+        return title, f"{where}: {who}" if who else where, c.get("Status") or r.get("status", "")
+    if tid == "discourse-t1":
+        m = re.match(r"^“(.+?)”\s*\((.*)\)$", c.get("Post (author, venue)", ""))
+        return (m.group(1), m.group(2), r.get("status", "")) if m else (r.get("headline", ""), c.get("Post (author, venue)", ""), r.get("status", ""))
+    who, title, venue = split_citation(c.get("Proposal") or c.get("Group") or "")
+    who = re.sub(r"\s*\[[PS]\]$", "", who)
+    if venue:
+        who = (f"{who}, {venue}" if who.endswith(")") else f"{who} ({venue})") if who else venue
+    return title or r.get("headline", ""), who, r.get("status", "")
+
+
+def split_citation(cell):
+    """'Authors, “Title,” Venue' -> (authors, title, venue); no quoted title -> (cell, '', '')."""
+    m = re.match(r"^(.+?),\s*“(.+?)[,.]?”\s*,?\s*(.*)$", cell or "")
+    if not m:
+        return (cell or "").strip(), "", ""
+    return m.group(1).strip(), m.group(2).strip(), m.group(3).strip().strip("()")
+
+
+def write_proposals_csv(payload):
+    """docs/proposals.csv: one row per pacing proposal across the tracker (bills, drafts, designs, asks),
+    newest first, stable id first so sheet notes can key on it."""
+    tables = {t.get("id"): (sec, t) for sec in payload["sections"] for t in sec["tables"]}
+    out = io.StringIO()
+    w = csv.writer(out, lineterminator="\n")
+    w.writerow(["id", "Type", "Title", "Authors / source", "Date", "Link", "TL;DR", "Status", "Tracker entry", "Added"])
+    rows = []
+    for tid, kind, keep in PROPOSAL_TABLES:
+        if tid not in tables:
+            continue
+        sec, t = tables[tid]
+        for r in t["rows"]:
+            if keep is not None and r.get("status") not in keep:
+                continue
+            title, who, status = proposal_fields(tid, r)
+            title = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", title)  # markdown link -> its text
+            head = (r.get("headline") or "").rstrip(".")
+            tldr = " ".join(x for x in [head + "." if head else "", r.get("summary") or ""] if x).strip()
+            link = next((f["url"] for f in r.get("fn") or [] if f.get("url")), "")
+            rows.append([r["id"], kind, title, who, r.get("date_iso") or r.get("cells", {}).get("Date", ""), link,
+                         tldr, status, f"{SITE}{sec['page']}#{r['id']}", r.get("added", "")])
+    def norm(t):
+        return re.sub(r"[^a-z0-9]", "", t.lower())
+    designs = {norm(x[2]) for x in rows if not x[1].startswith("Online post")}
+    # an online post that is already listed as a design is not listed twice
+    uniq = [x for x in rows if not (x[1].startswith("Online post") and norm(x[2]) in designs)]
+    rows = sorted(uniq, key=lambda x: x[4] or "", reverse=True)
+    w.writerows(rows)
+    (ROOT / "docs" / "proposals.csv").write_text(out.getvalue())
+
+
 def write_pages(payload):
     docs = ROOT / "docs"
     docs.mkdir(exist_ok=True)
@@ -491,6 +576,7 @@ def main():
     payload = site_payload(d, fns, new, total_new)
     n = write_pages(payload)
     write_feed(payload)
+    write_proposals_csv(payload)
     (ROOT / "docs" / "analyses.json").write_text(json.dumps(d["analyses"], ensure_ascii=False, indent=1))
     print(f"built README.md, {len(d['sections']) + 1} tables, {n} pages")
 
