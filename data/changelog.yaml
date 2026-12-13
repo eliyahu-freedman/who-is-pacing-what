@@ -1,6 +1,18 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
+- date: '2026-12-13'
+  row: labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
+  kind: news
+  change: >-
+    On Dec 10 Anthropic said the risk from AI models helping build their successors is now "uncertain"
+    rather than "low," and that training of its next model stays delayed until January.
+- date: '2026-12-13'
+  row: labs-openai-preparedness-framework-no-v3-found-restru
+  kind: news
+  change: >-
+    OpenAI released GPT-6.3 Astra on Dec 11, saying it reaches the same risk levels as its previous model,
+    including its high level for AI that can improve itself.
 - date: '2026-12-12'
   row: executive-white-house-nspm-19
   kind: news

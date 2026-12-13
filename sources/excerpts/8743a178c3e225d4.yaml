@@ -1,0 +1,21 @@
+url: https://openai.com/index/towards-safety-cases-for-frontier-ai-training/
+quotes:
+  "structured safety documentation should be required before continuing any frontier reinforcement learning training run": "incidents\
+    \ 1. technical safeguards 2. operational guidelines 3. investigations of misalignment incidents we\
+    \ believe we are entering a new era in which structured safety documentation should be required before\
+    \ continuing any frontier reinforcement learning training run. ideally, such documentation would rise\
+    \ to the level of \"safety cases\"-comprehensive, structured, evidence-based arguments about risk\
+    \ which are used "
+  We treat safety cases as an aspirational north star we are building towards: >-
+    ise to the level of "safety cases"-comprehensive, structured, evidence-based arguments about risk
+    which are used in other safety-critical industries. we treat safety cases as an aspirational north
+    star we are building towards, while acknowledging the challenges of making them as rigorous for ai
+    models as for aviation or nuclear power, due to the emergent complexity at each
+  "ensure there are runbooks, technical controls, and SLAs for pausing all covered runs": >-
+    e also incentivized to push for safety and alignment. pausing : if issues are found that would invalidate
+    a safety case (e.g., a new security issue), ensure there are runbooks, technical controls, and slas
+    for pausing all covered runs. internal transparency : safety cases should be made available to internal
+    oversight groups (e.g., the safety and security committee). audits: audito
+fetched: '2026-12-13'
+fetched_by: script
+page_sha256: 02edb4f620f74e9dc474165b311449666b2640aca114f55cb33cd7dac699ff9b

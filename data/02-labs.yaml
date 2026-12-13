@@ -16,8 +16,8 @@ tables:
   - id: labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
     headline: Anthropic delays its next model's training and asks Congress for blocking powers
     summary: >-
-      On Nov 30 Anthropic delayed pretraining its next model “by at least six weeks,” not due to incidents,
-      and asked Congress for power to block releases and internal training.
+      Anthropic delayed training its next model until January and asked Congress for blocking powers;
+      on Dec 10 it rated risk from AI building AI “uncertain.”
     actions:
     - halt_pause
     - training_gate
@@ -26,7 +26,7 @@ tables:
     - evals_audits
     - chips_data_centers
     status: Voluntary commitment
-    date_iso: '2026-11-30'
+    date_iso: '2026-12-10'
     cells:
       Lab: Anthropic
       Framework and pause commitment: >-
@@ -38,7 +38,11 @@ tables:
         first 14 days after training a frontier-advancing model, no use in research to improve future
         models' capabilities; safety work exempt. Restricted compute clusters for the most sensitive models,
         “designed to make model weights much harder to steal” (Nov 30). RSP page adds excerpts of the
-        Alignment Stress-Testing Team's review of the Aug Risk Report (Dec 2).
+        Alignment Stress-Testing Team's review of the Aug Risk Report (Dec 2). Risk Report updates (Dec
+        10): risk from automating AI R&D raised from “low” to “uncertain”; misalignment risk “low” but
+        “has increased since August”; models have started in “some cases” to develop improvements on their
+        own that are used in production. Responsible Scaling Officer's approval of risk assessments “currently
+        required to proceed with each substantially more powerful training run or deployment.”
       Embedded or third-party evaluators: >-
         Six-person METR team embedded Oct 15; SecureBio with more limited access. METR publishes independently
         but says “a majority” of its key evidence was redacted. METR (Nov 5) judges the RSP “2x Acceleration”
@@ -53,7 +57,8 @@ tables:
         its next model “by at least six weeks, from November to January,” “not due to any safety or security
         incidents”; will extend “if we are not satisfied with our safety and security progress by January.”
         Paused general release of new frontier models until misuse classifiers improve; “delayed full
-        internal deployment of a frontier model.” No model named.
+        internal deployment of a frontier model.” No model named. Dec 10: pretraining delayed “until January”
+        while weight security and alignment improve; smaller-scale R&D and post-training not paused.
       Stance on coordinated pacing: >-
         Amodei, “We Must Pace the Frontier” (Sept 12): regulation of all US frontier companies is “the
         most effective method.” Leaked AEGIS Act draft (Oct 16). Signed the WH accord. Signed the Paris
@@ -63,19 +68,54 @@ tables:
         mandatory embedded evaluators; a statutory wait before full RSI “set at perhaps 60 to 90 days
         initially,” extendable by “a qualified agency (such as CAISSI)”; agency-set thresholds. Urges
         MATCH, AI OVERWATCH and Chip Security in the NDAA. Welcomes OpenAI's perplexity measure.
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-13'
+    sources:
+    - url: https://www.anthropic.com/news/risk-report-updates
+      tier: P
+      quote: >-
+        we assessed the catastrophic risk from automating AI R&D—using AI models to train their successors—to
+        be “low.” We now assess the risk to be “uncertain,”
+      accessed: '2026-12-13'
+    - url: https://www.anthropic.com/news/risk-report-updates
+      tier: P
+      quote: catastrophic risk from misalignment is “low” but has increased since August
+      accessed: '2026-12-13'
+    - url: https://www.anthropic.com/news/risk-report-updates
+      tier: P
+      quote: >-
+        started to see some cases where models develop an improvement on their own from start to finish
+        that’s good enough to be used directly in production
+      accessed: '2026-12-13'
+    - url: https://www.anthropic.com/news/risk-report-updates
+      tier: P
+      quote: >-
+        The Responsible Scaling Officer’s approval of these assessments is currently required to proceed
+        with each substantially more powerful training run or deployment
+      accessed: '2026-12-13'
+    - url: https://www.anthropic.com/news/risk-report-updates
+      tier: P
+      quote: >-
+        we’ve delayed pretraining for our next frontier model until January while we improve the security
+        guarding its model weights and the quality of its alignment
+      accessed: '2026-12-13'
+    - url: https://www.anthropic.com/news/risk-report-updates
+      tier: P
+      quote: >-
+        We have not paused smaller-scale R&D, experimental pretraining runs, and post-training of existing
+        base models
+      accessed: '2026-12-13'
   - id: labs-openai-preparedness-framework-no-v3-found-restru
     headline: OpenAI says it is pacing its models after two 2026 training pauses
     summary: >-
       OpenAI says it will “pause training or withhold release” until safety requirements are met; GPT-6.2
-      Astra is its first released model at its High self-improvement threshold.
+      and GPT-6.3 Astra (Dec 11) meet its High self-improvement threshold.
     actions:
     - halt_pause
     - deployment_limit
     - evals_audits
     - internal_ai_rd
     status: Voluntary commitment
-    date_iso: '2026-11-18'
+    date_iso: '2026-12-11'
     cells:
       Lab: OpenAI
       Framework and pause commitment: >-
@@ -86,7 +126,11 @@ tables:
         threshold for cybersecurity” and High for bio/chem; Astra is “our first externally released model
         to meet the High threshold for AI Self-improvement.” Safeguards include sandboxed research agents,
         cached web pages for RL, workload tracking and “Control Room,” which “can halt further model output.”
-        Released seven weeks after GPT-6.1 Astra was cancelled.
+        Released seven weeks after GPT-6.1 Astra was cancelled. GPT-6.3 Astra (Dec 11) “meets the same
+        thresholds as GPT-6.2 Astra”: Critical for cyber, High for bio/chem and AI self-improvement. “Towards
+        safety cases for frontier AI training” (Sept 28): structured safety documentation “should be required
+        before continuing any frontier reinforcement learning training run”; runbooks and SLAs “for pausing
+        all covered runs”; called “an aspirational north star.”
       Embedded or third-party evaluators: >-
         Altman said OpenAI would match embedded evaluators (Sept 12–13). METR red-teamed internal agent
         monitoring (Oct 22): “We have not evaluated these claims.” No outside check of either pause's
@@ -110,7 +154,32 @@ tables:
         of the future” (Nov 30): “evolving limits on how smart superintelligence becomes relative to people”;
         “a commitment every frontier lab should be willing to make.” No numbers, enforcer or government
         role.
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-13'
+    sources:
+    - url: https://openai.com/index/introducing-gpt-6-3-astra/
+      tier: P
+      quote: meets the same thresholds as GPT-6.2 Astra
+      accessed: '2026-12-13'
+    - url: https://openai.com/index/introducing-gpt-6-3-astra/
+      tier: P
+      quote: >-
+        Critical for cybersecurity and High for both biological and chemical capabilities and AI self-improvement
+      accessed: '2026-12-13'
+    - url: https://openai.com/index/towards-safety-cases-for-frontier-ai-training/
+      tier: P
+      quote: >-
+        structured safety documentation should be required before continuing any frontier reinforcement
+        learning training run
+      accessed: '2026-12-13'
+    - url: https://openai.com/index/towards-safety-cases-for-frontier-ai-training/
+      tier: P
+      quote: >-
+        ensure there are runbooks, technical controls, and SLAs for pausing all covered runs
+      accessed: '2026-12-13'
+    - url: https://openai.com/index/towards-safety-cases-for-frontier-ai-training/
+      tier: P
+      quote: We treat safety cases as an aspirational north star we are building towards
+      accessed: '2026-12-13'
   - id: labs-google-deepmind
     headline: Google DeepMind gives cyber defenders first access to new Gemini 4 models
     summary: >-

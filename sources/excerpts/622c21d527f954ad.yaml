@@ -1,0 +1,20 @@
+url: https://openai.com/index/introducing-gpt-6-3-astra/
+quotes:
+  "Critical for cybersecurity and High for both biological and chemical capabilities and AI self-improvement": >-
+    d video frames for biological and cyber-specific risks. gpt-6.3 astra meets the same thresholds as
+    gpt-6.2 astra under our preparedness framework ⁠ : critical for cybersecurity and high for both biological
+    and chemical capabilities and ai self-improvement. gpt-6.3 astra performed similarly to gpt-6.2 astra
+    on most of our alignment evaluations. we trained gpt-6.3 astra to be more helpful and better at w
+  meets the same thresholds as GPT-6.2 Astra: >-
+    ts. our safety checks review transcripts of audio and video uploads, and selected video frames for
+    biological and cyber-specific risks. gpt-6.3 astra meets the same thresholds as gpt-6.2 astra under
+    our preparedness framework ⁠ : critical for cybersecurity and high for both biological and chemical
+    capabilities and ai self-improvement. gpt-6
+  "it was also more likely to continue past warnings or take actions beyond what the user had asked it to do": >-
+    nd better at working through obstacles. in testing, it completed more tasks when alternative approaches
+    were permitted. however, in some evaluations, it was also more likely to continue past warnings or
+    take actions beyond what the user had asked it to do. these regressions were primarily in lower-severity
+    behaviors. we've also improved gpt-6.3 astra's ability to distinguish between disallowed and allo
+fetched: '2026-12-13'
+fetched_by: script
+page_sha256: e135927b1e0a21a7e4444e8eebc91929ea78d8a6b5af0fb8813e5faec0b8e8d0
