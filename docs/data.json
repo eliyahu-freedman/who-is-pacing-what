@@ -1,7 +1,7 @@
 {
- "as_of": "Dec 13, 2026",
+ "as_of": "Dec 14, 2026",
  "lede": "New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what.\n",
- "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 13, 2026) and the pacing levers each group holds:\n",
+ "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 14, 2026) and the pacing levers each group holds:\n",
  "summary": {
   "legend": "● in force or used · ◐ voluntary or partial · ○ proposed only · blank = nothing in the tracker",
   "columns": [
@@ -349,20 +349,39 @@
       {
        "id": "states-ny-responsible-data-center-development-act-s1064",
        "headline": "New York's Responsible Data Center Development Act passes both houses",
-       "summary": "Passed Jun 4, 2026, the bill has not been delivered to the governor, so it dies at session end unless delivered.",
+       "summary": "The bill, which would place a one-year moratorium on data-center permits, passed Jun 4, 2026 and was delivered to Governor Hochul on Dec 11.",
        "actions": [
         "chips_data_centers"
        ],
        "status": "Passed, not yet law",
-       "date_iso": "2026-06-04",
+       "date_iso": "2026-12-11",
        "cells": {
         "State": "NY",
         "Measure": "Responsible Data Center Development Act, S10642/A11560",
-        "Stage": "Passed both houses",
-        "Date and next step": "Passed Jun 4, 2026; not yet delivered to the governor, so it dies at session end unless delivered"
+        "Stage": "Passed both houses; delivered to governor",
+        "Date and next step": "Passed Jun 4, 2026; delivered to the governor Dec 11, 2026; awaiting signature or veto"
        },
-       "last_checked": "2026-12-11",
+       "last_checked": "2026-12-14",
+       "sources": [
+        {
+         "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S10642&term=2025&Summary=Y&Actions=Y",
+         "tier": "P",
+         "quote": "06/04/2026 RETURNED TO ASSEMBLY 12/11/2026 delivered to governor",
+         "accessed": "2026-12-14"
+        },
+        {
+         "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S10642&term=2025&Summary=Y&Actions=Y",
+         "tier": "P",
+         "quote": "Places a one year moratorium on the issuance of data center permits",
+         "accessed": "2026-12-14"
+        }
+       ],
        "fn": [
+        {
+         "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S10642&term=2025&Summary=Y&Actions=Y",
+         "tier": "P",
+         "label": "nyassembly.gov"
+        },
         {
          "url": "https://www.nysenate.gov/legislation/bills/2025/S10642",
          "tier": "P",
@@ -371,7 +390,7 @@
        ],
        "title": "NY: Responsible Data Center Development Act, S10642/A11560",
        "date": "",
-       "blurb": "Passed Jun 4, 2026; not yet delivered to the governor, so it dies at session end unless delivered"
+       "blurb": "Passed both houses; delivered to governor"
       },
       {
        "id": "states-me-ld-307-data-center-moratorium",
@@ -770,7 +789,7 @@
        "levers": {
         "evals_audits": "◐"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-14"
       },
       {
        "id": "states-lv-ca-ab-1-assure-act-introduced",
@@ -892,7 +911,7 @@
        "levers": {
         "incident_reports": "◐"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-14"
       },
       {
        "id": "states-lv-openai-letter-to-newsom-shutdown-duty-proposal",
@@ -902,7 +921,7 @@
         "incident_reports": "○",
         "halt_pause": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-14"
       },
       {
        "id": "states-lv-ma-mass-wins-act-in-conference",
@@ -911,7 +930,7 @@
         "evals_audits": "○",
         "incident_reports": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-14"
       },
       {
        "id": "states-lv-ny-s10642-moratorium-passed-not-delivered",
@@ -919,7 +938,7 @@
        "levers": {
         "chips_data_centers": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-14"
       },
       {
        "id": "states-lv-me-ld-307-moratorium-vetoed",
@@ -927,7 +946,7 @@
        "levers": {
         "chips_data_centers": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-14"
       },
       {
        "id": "states-lv-or-deq-data-center-permit-pause-to-jul-1-2027",
@@ -935,7 +954,7 @@
        "levers": {
         "chips_data_centers": "●"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-14"
       },
       {
        "id": "states-lv-tx-abbott-ercot-audit-gate-and-tceq-pause-tceq-e",
@@ -943,7 +962,7 @@
        "levers": {
         "chips_data_centers": "◐"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-14"
       },
       {
        "id": "states-lv-tx-hinojosa-moratorium-pledge",
@@ -951,7 +970,7 @@
        "levers": {
         "chips_data_centers": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-14"
       },
       {
        "id": "states-lv-oh-il-ma-az-incentive-pauses",
@@ -959,7 +978,7 @@
        "levers": {
         "chips_data_centers": "◐"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-14"
       }
      ]
     },
@@ -2060,6 +2079,7 @@
        "summary": "OpenAI says it will “pause training or withhold release” until safety requirements are met; GPT-6.2 and GPT-6.3 Astra (Dec 11) meet its High self-improvement threshold.",
        "actions": [
         "halt_pause",
+        "training_gate",
         "deployment_limit",
         "evals_audits",
         "internal_ai_rd"
@@ -2068,12 +2088,12 @@
        "date_iso": "2026-12-11",
        "cells": {
         "Lab": "OpenAI",
-        "Framework and pause commitment": "Preparedness Framework; no v3 found. Restructuring conditions (Oct 2025): safety committee can block releases. Nov 18: “We are pacing the development and release of our models”; will “pause training or withhold release” until safety-case requirements are met. Preparedness Framework rewrite announced Aug 18; no new version found. GPT-6.2 Astra and Sol (Nov 17): both “meet the Critical threshold for cybersecurity” and High for bio/chem; Astra is “our first externally released model to meet the High threshold for AI Self-improvement.” Safeguards include sandboxed research agents, cached web pages for RL, workload tracking and “Control Room,” which “can halt further model output.” Released seven weeks after GPT-6.1 Astra was cancelled. GPT-6.3 Astra (Dec 11) “meets the same thresholds as GPT-6.2 Astra”: Critical for cyber, High for bio/chem and AI self-improvement. “Towards safety cases for frontier AI training” (Sept 28): structured safety documentation “should be required before continuing any frontier reinforcement learning training run”; runbooks and SLAs “for pausing all covered runs”; called “an aspirational north star.”",
+        "Framework and pause commitment": "Preparedness Framework; no v3 found. Restructuring conditions (Oct 2025): safety committee can block releases. Nov 18: “We are pacing the development and release of our models”; will “pause training or withhold release” until safety-case requirements are met. Preparedness Framework rewrite announced Aug 18; no new version found. GPT-6.2 Astra and Sol (Nov 17): both “meet the Critical threshold for cybersecurity” and High for bio/chem; Astra is “our first externally released model to meet the High threshold for AI Self-improvement.” Safeguards include sandboxed research agents, cached web pages for RL, workload tracking and “Control Room,” which “can halt further model output.” Released seven weeks after GPT-6.1 Astra was cancelled. GPT-6.3 Astra (Dec 11) “meets the same thresholds as GPT-6.2 Astra”: Critical for cyber, High for bio/chem and AI self-improvement. “Towards safety cases for frontier AI training” (Sept 28): structured safety documentation “should be required before continuing any frontier reinforcement learning training run”; runbooks and SLAs “for pausing all covered runs”; called “an aspirational north star.” Internal-use risk report to California OES (covering Jun 4–Sept 4, 2026; publication date not stated): new frontier RL training runs “expected to substantially advance capabilities” need approval from the head of safety, the chief scientist and the Safety Advisory Group.",
         "Embedded or third-party evaluators": "Altman said OpenAI would match embedded evaluators (Sept 12–13). METR red-teamed internal agent monitoring (Oct 22): “We have not evaluated these claims.” No outside check of either pause's fixes. First embedded assessments, Nov 16: Apollo (six researchers, four months), METR (largest RL run to date), Transluce, Goodfire. OpenAI may redact, but not “merely because a finding is unfavorable”; Apollo says the pilot falls short of its access criteria. UK AISI (~Dec 1): GPT-6.2 Astra and GPT-6 Astra beat its hardest cyber range (“Zero Energy”) on every attempt, safeguards off; “no evidence” of a slowdown.",
         "Pauses and withheld releases (2026)": "Pause 1 (disclosed Aug 18): largest frontier RL runs, after evals could not rule out Critical cyber capability. Pause 2: Sept 20 to Oct 1 (end date disputed: CA AG says “only five days”; OpenAI's Nov 30 post gives none), after a training-environment incident. Ended live-internet training, Oct 23. Cancelled GPT-6.1 Astra release, Sept 28. Limited GPT-5.6 release at the administration's request, Jun 26. Nov 30: “in September, we paused training and evaluation of our most capable models,” “at a real competitive cost to OpenAI.”",
         "Stance on coordinated pacing": "Altman: “pace the frontier.” Signed the WH accord. Signed the Paris Call (Nov 9). Pachocki, “Perplexity and Intelligence” (Nov 22): “common limits, based on perplexity and other measurements, that developers are committed to not crossing”; publishes internal pretraining loss (“below 0.8”; expects “further transformative capabilities” at ~0.68–0.7). Altman and Brockman, “People must remain in control of the future” (Nov 30): “evolving limits on how smart superintelligence becomes relative to people”; “a commitment every frontier lab should be willing to make.” No numbers, enforcer or government role."
        },
-       "last_checked": "2026-12-13",
+       "last_checked": "2026-12-14",
        "sources": [
         {
          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
@@ -2104,6 +2124,18 @@
          "tier": "P",
          "quote": "We treat safety cases as an aspirational north star we are building towards",
          "accessed": "2026-12-13"
+        },
+        {
+         "url": "https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf",
+         "tier": "P",
+         "quote": "For new frontier model training runs using reinforcement learning that are expected to substantially advance capabilities, additional approval must be provided by our head of safety, our chief scientist, and our Safety Advisory Group",
+         "accessed": "2026-12-14"
+        },
+        {
+         "url": "https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf",
+         "tier": "P",
+         "quote": "It covers June 4 through September 4, 2026",
+         "accessed": "2026-12-14"
         }
        ],
        "fn": [
@@ -2116,6 +2148,11 @@
          "url": "https://openai.com/index/towards-safety-cases-for-frontier-ai-training/",
          "tier": "P",
          "label": "openai.com"
+        },
+        {
+         "url": "https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf",
+         "tier": "P",
+         "label": "cdn.openai.com"
         },
         {
          "url": "https://decrypt.co/372238/openai-rolls-out-gpt-5-6-limited-access-trump-admin?amp=1",
@@ -5289,6 +5326,88 @@
      ],
      "rows": [
       {
+       "id": "congress-slotkin-ai-plan-frontier-pause",
+       "headline": "Senator Slotkin's AI plan calls for pausing frontier AI development",
+       "summary": "Senator Elissa Slotkin's Dec 7 plan, not a bill, asks for an immediate pause on frontier AI development, on data-center build-out until states set rules, and on top chip sales to China.",
+       "actions": [
+        "halt_pause",
+        "chips_data_centers",
+        "evals_audits",
+        "incident_reports"
+       ],
+       "status": "Proposal",
+       "date_iso": "2026-12-07",
+       "cells": {
+        "Bill (sponsors)": "AI Plan fact sheet (Slotkin)",
+        "Date": "Dec 7, 2026",
+        "Pace what?": "“The development of frontier AI models and recursive self-improvement”; data-center build-out; sales of the highest-capacity chips to China",
+        "Pace how?": "Immediate pause on all three (“until states create their own guardrails” for data centers); during the pause, Congress creates a Joint Select Committee on AI and an independent AI Safety Agency to “perform rigorous, pre-deployment testing,” with “real-time incident reporting and third-party assessments”",
+        "Then what?": "Also an AI Bill of Rights and a federal tax “of up to 10%” on AI company revenues; no end condition for the pause stated; Senate Democratic caucus voted for the joint committee Dec 10",
+        "Status": "Proposed; not a bill"
+       },
+       "added": "2026-12-14",
+       "last_checked": "2026-12-14",
+       "sources": [
+        {
+         "url": "https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/",
+         "tier": "P",
+         "quote": "Slotkin is calling for an immediate pause on three things",
+         "accessed": "2026-12-14"
+        },
+        {
+         "url": "https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/",
+         "tier": "P",
+         "quote": "The build-out of data centers until states create their own guardrails",
+         "accessed": "2026-12-14"
+        },
+        {
+         "url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf",
+         "tier": "P",
+         "quote": "The development of frontier AI models and recursive self-improvement",
+         "accessed": "2026-12-14"
+        },
+        {
+         "url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf",
+         "tier": "P",
+         "quote": "A pause in frontier AI development MUST go hand-in-hand with a complete stop in selling our best chips to China",
+         "accessed": "2026-12-14"
+        },
+        {
+         "url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf",
+         "tier": "P",
+         "quote": "perform rigorous, pre-deployment testing, and investigate, fine, or prosecute violators",
+         "accessed": "2026-12-14"
+        },
+        {
+         "url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf",
+         "tier": "P",
+         "quote": "including real-time incident reporting and third-party assessments",
+         "accessed": "2026-12-14"
+        },
+        {
+         "url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf",
+         "tier": "P",
+         "quote": "an additional federal tax of up to 10% on their revenues",
+         "accessed": "2026-12-14"
+        }
+       ],
+       "fn": [
+        {
+         "url": "https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/",
+         "tier": "P",
+         "label": "slotkin.senate.gov"
+        },
+        {
+         "url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf",
+         "tier": "P",
+         "label": "slotkin.senate.gov"
+        }
+       ],
+       "title": "AI Plan fact sheet (Slotkin)",
+       "date": "Dec 7, 2026",
+       "blurb": "“The development of frontier AI models and recursive self-improvement”; data-center build-out; sales of the highest-capacity chips to China"
+      },
+      {
        "id": "congress-monitor-act-s-5856-schiff",
        "headline": "Schiff's MONITOR Act, S.5856, requires government approval before releasing advanced models",
        "summary": "A new Commerce office would approve releases of the largest models after testing, place licensed monitors in AI companies, and could halt training or recall models, with daily fines.",
@@ -5434,22 +5553,41 @@
       },
       {
        "id": "congress-joint-select-committee-on-ai-slotkin",
-       "headline": "Slotkin proposes a bipartisan joint congressional committee on AI",
-       "summary": "Proposed as an amendment to Senate Democratic caucus rules, the House-Senate committee would oversee AI; a caucus vote was reported for the week of Dec 7.",
+       "headline": "Senate Democrats vote for Slotkin's proposed joint congressional committee on AI",
+       "summary": "The incoming Senate Democratic caucus voted Dec 10 to create the House-Senate committee on AI; Slotkin seeks Senate Republicans and the House by early January.",
        "actions": [],
        "status": "Proposal",
-       "date_iso": "2026-12-02",
+       "date_iso": "2026-12-10",
        "cells": {
         "Bill (sponsors)": "Joint select committee on AI (Slotkin)",
-        "Date": "Dec 2, 2026",
+        "Date": "Dec 2, 2026; caucus vote Dec 10",
         "Pace what?": "Congressional oversight of AI",
-        "Pace how?": "Bipartisan, bicameral joint select committee, proposed as an amendment to Senate Democratic caucus rules",
-        "Then what?": "Caucus vote reported for week of Dec 7",
-        "Status": "Proposed; not a bill"
+        "Pace how?": "Bipartisan, bicameral joint select committee with power to legislate, modeled on the 1946 Joint Committee on Atomic Energy; proposed as an amendment to Senate Democratic caucus rules",
+        "Then what?": "Dec 10: “the incoming Senate Democratic caucus voted to create a Joint Select Committee on AI”; Slotkin seeks “Senate Republicans and the House on board by early January”",
+        "Status": "Approved by Senate Democratic caucus; not yet created"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-14",
+       "sources": [
+        {
+         "url": "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/",
+         "tier": "P",
+         "quote": "Tonight, the incoming Senate Democratic caucus voted to create a Joint Select Committee on AI",
+         "accessed": "2026-12-14"
+        },
+        {
+         "url": "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/",
+         "tier": "P",
+         "quote": "look forward to getting Senate Republicans and the House on board by early January",
+         "accessed": "2026-12-14"
+        }
+       ],
        "fn": [
+        {
+         "url": "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/",
+         "tier": "P",
+         "label": "slotkin.senate.gov"
+        },
         {
          "url": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
          "tier": "S",
@@ -5457,7 +5595,7 @@
         }
        ],
        "title": "Joint select committee on AI (Slotkin)",
-       "date": "Dec 2, 2026",
+       "date": "Dec 2, 2026; caucus vote Dec 10",
        "blurb": "Congressional oversight of AI"
       },
       {
@@ -7020,6 +7158,38 @@
      "kind": "levers",
      "row_label": "Bill",
      "rows": [
+      {
+       "id": "congress-lv-slotkin-ai-plan",
+       "name": "Slotkin AI plan (not a bill)",
+       "levers": {
+        "evals_audits": "○",
+        "incident_reports": "○",
+        "halt_pause": "○",
+        "chips_data_centers": "○"
+       },
+       "last_checked": "2026-12-14",
+       "added": "2026-12-14",
+       "sources": [
+        {
+         "url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf",
+         "tier": "P",
+         "quote": "The development of frontier AI models and recursive self-improvement",
+         "accessed": "2026-12-14"
+        },
+        {
+         "url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf",
+         "tier": "P",
+         "quote": "including real-time incident reporting and third-party assessments",
+         "accessed": "2026-12-14"
+        },
+        {
+         "url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf",
+         "tier": "P",
+         "quote": "A pause in frontier AI development MUST go hand-in-hand with a complete stop in selling our best chips to China",
+         "accessed": "2026-12-14"
+        }
+       ]
+      },
       {
        "id": "congress-lv-monitor-act-s-5856",
        "name": "MONITOR Act S.5856",
@@ -12549,15 +12719,33 @@
  ],
  "new": [
   {
-   "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
-   "date": "2026-12-13",
-   "change": "On Dec 10 Anthropic said the risk from AI models helping build their successors is now \"uncertain\" rather than \"low,\" and that training of its next model stays delayed until January.",
+   "row": "congress-slotkin-ai-plan-frontier-pause",
+   "date": "2026-12-14",
+   "change": "On Dec 7 Senator Elissa Slotkin released an AI plan calling for an immediate pause on frontier AI development, on new data centers until states set rules, and on top chip sales to China.",
+   "status": "new"
+  },
+  {
+   "row": "congress-joint-select-committee-on-ai-slotkin",
+   "date": "2026-12-14",
+   "change": "On Dec 10 the incoming Senate Democratic caucus voted to create Senator Slotkin's proposed joint House-Senate committee on AI; it still needs Senate Republicans and the House.",
+   "status": "updated"
+  },
+  {
+   "row": "states-ny-responsible-data-center-development-act-s1064",
+   "date": "2026-12-14",
+   "change": "New York's bill for a one-year pause on data-center permits, passed in June, was sent to Governor Hochul on Dec 11.",
    "status": "updated"
   },
   {
    "row": "labs-openai-preparedness-framework-no-v3-found-restru",
+   "date": "2026-12-14",
+   "change": "OpenAI's report to California's emergency office says new training runs expected to substantially advance capabilities need sign-off from its head of safety, chief scientist and safety advisory group.",
+   "status": "updated"
+  },
+  {
+   "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
    "date": "2026-12-13",
-   "change": "OpenAI released GPT-6.3 Astra on Dec 11, saying it reaches the same risk levels as its previous model, including its high level for AI that can improve itself.",
+   "change": "On Dec 10 Anthropic said the risk from AI models helping build their successors is now \"uncertain\" rather than \"low,\" and that training of its next model stays delayed until January.",
    "status": "updated"
   },
   {
@@ -12577,27 +12765,9 @@
    "date": "2026-12-12",
    "change": "On Dec 9 the National Institute of Standards and Technology released a draft update of its voluntary AI risk management framework; comments are due Feb 8, 2027.",
    "status": "new"
-  },
-  {
-   "row": "executive-state-dec-9-2026",
-   "date": "2026-12-12",
-   "change": "On Dec 9 Secretary of State Rubio said talks with China on superintelligence were only preliminary and no agreement on specifics was near.",
-   "status": "new"
-  },
-  {
-   "row": "executive-defense-production-act-statute",
-   "date": "2026-12-12",
-   "change": "A stopgap funding law signed Dec 12 extends most Defense Production Act powers to Sept 30, 2027 instead of letting them lapse.",
-   "status": "updated"
-  },
-  {
-   "row": "executive-commerce-bis-doj",
-   "date": "2026-12-12",
-   "change": "On Dec 8 the Justice Department unsealed new charges against three people accused of sending servers with Nvidia chips to China for Megaspeed and its customers.",
-   "status": "updated"
   }
  ],
- "new_total": 72,
+ "new_total": 74,
  "picks": [],
  "sources": [
   {
@@ -12609,6 +12779,16 @@
     "Notes"
    ],
    "rows": [
+    {
+     "id": "src-states-ny-s10642-delivered-to-governor-2026-12-11",
+     "measure": "NY: Responsible Data Center Development Act, S10642/A11560, delivered to governor (2026-12-11)",
+     "source": "[P] [NY Assembly](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S10642&term=2025&Summary=Y&Actions=Y)",
+     "check": "Updated Dec 14",
+     "notes": "Actions list shows \"12/11/2026 delivered to governor\"; no signature or veto yet.",
+     "for": [
+      "states-ny-responsible-data-center-development-act-s1064"
+     ]
+    },
     {
      "id": "src-states-ny-raise-act-chapter-amendment-s8828-a9449-ch-96",
      "measure": "NY: RAISE Act chapter amendment, S8828/A9449 (Ch. 96 of 2026) (2026-03-27)",
@@ -13090,6 +13270,16 @@
     "Notes"
    ],
    "rows": [
+    {
+     "id": "src-labs-openai-internal-use-risk-report-rl-approval",
+     "measure": "OpenAI internal-use catastrophic-risk report to CA OES (Jun 4 – Sept 4, 2026)",
+     "source": "[P] [OpenAI](https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf)",
+     "check": "Updated Dec 14",
+     "notes": "Public version of the quarterly report to California OES. Safety briefs; new frontier RL runs expected to substantially advance capabilities need head of safety, chief scientist and SAG approval. Publication date not stated in the PDF.",
+     "for": [
+      "labs-openai-preparedness-framework-no-v3-found-restru"
+     ]
+    },
     {
      "id": "src-labs-anthropic-risk-report-updates-2026-12-10",
      "measure": "Anthropic: Updates to the August Risk Report on misalignment and AI R&D (2026-12-10)",
@@ -14432,6 +14622,26 @@
     "Notes"
    ],
    "rows": [
+    {
+     "id": "src-congress-slotkin-ai-plan-2026-12-07",
+     "measure": "Slotkin AI plan fact sheet (2026-12-07)",
+     "source": "[P] [Sen. Slotkin](https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/)",
+     "check": "Added Dec 14",
+     "notes": "Press release and 3-page fact sheet (linked from it). Pause on frontier AI and recursive self-improvement, data-center build-out and top chip sales to China; AI Safety Agency with pre-deployment testing and incident reporting. Not a bill; no end condition for the pause.",
+     "for": [
+      "congress-slotkin-ai-plan-frontier-pause"
+     ]
+    },
+    {
+     "id": "src-congress-slotkin-joint-select-committee-caucus-vote-2026-12-10",
+     "measure": "Slotkin joint select committee, caucus vote (2026-12-10)",
+     "source": "[P] [Sen. Slotkin](https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/)",
+     "check": "Updated Dec 14",
+     "notes": "Incoming Senate Democratic caucus voted to create the committee; Slotkin seeks Senate Republicans and the House by early January.",
+     "for": [
+      "congress-joint-select-committee-on-ai-slotkin"
+     ]
+    },
     {
      "id": "src-congress-aegis-act-leaked-anthropic-draft-2026-10-16",
      "measure": "AEGIS Act, leaked Anthropic draft (2026-10-16)",
@@ -16568,6 +16778,36 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-14",
+   "row": "congress-slotkin-ai-plan-frontier-pause",
+   "kind": "news",
+   "change": "On Dec 7 Senator Elissa Slotkin released an AI plan calling for an immediate pause on frontier AI development, on new data centers until states set rules, and on top chip sales to China."
+  },
+  {
+   "date": "2026-12-14",
+   "row": "congress-lv-slotkin-ai-plan",
+   "kind": "news",
+   "change": "Senator Slotkin's AI plan is added to the Congress control-surface table as a proposed pause, testing, incident-reporting and chip-sales measure."
+  },
+  {
+   "date": "2026-12-14",
+   "row": "congress-joint-select-committee-on-ai-slotkin",
+   "kind": "news",
+   "change": "On Dec 10 the incoming Senate Democratic caucus voted to create Senator Slotkin's proposed joint House-Senate committee on AI; it still needs Senate Republicans and the House."
+  },
+  {
+   "date": "2026-12-14",
+   "row": "states-ny-responsible-data-center-development-act-s1064",
+   "kind": "news",
+   "change": "New York's bill for a one-year pause on data-center permits, passed in June, was sent to Governor Hochul on Dec 11."
+  },
+  {
+   "date": "2026-12-14",
+   "row": "labs-openai-preparedness-framework-no-v3-found-restru",
+   "kind": "news",
+   "change": "OpenAI's report to California's emergency office says new training runs expected to substantially advance capabilities need sign-off from its head of safety, chief scientist and safety advisory group."
+  },
   {
    "date": "2026-12-13",
    "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
@@ -21084,12 +21324,13 @@
   "data_center_pauses": 4,
   "state_laws_enacted": 3,
   "state_bills_pending": 11,
-  "congress_items": 35,
+  "congress_items": 36,
   "proposals": 66,
-  "rows": 308
+  "rows": 309
  },
  "analysed": [
   "congress-monitor-act-s-5856-schiff",
+  "congress-slotkin-ai-plan-frontier-pause",
   "labs-deepseek-risk-management-framework-dec-3-the-fir",
   "proposals-gould-bostock-a-60-day-waiting-period-would-dela",
   "states-aug-24-2026-alabama-ag-marshall",
@@ -23399,6 +23640,42 @@
  "ticker": {
   "news": [
    {
+    "date": "2026-12-14",
+    "text": "On Dec 7 Senator Elissa Slotkin released an AI plan calling for an immediate pause on frontier AI development, on new data centers until states set rules, and on top chip sales to China.",
+    "row": "congress-slotkin-ai-plan-frontier-pause",
+    "page": "congress.html",
+    "headline": "Senator Slotkin's AI plan calls for pausing frontier AI development",
+    "section": "Congress",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-14",
+    "text": "On Dec 10 the incoming Senate Democratic caucus voted to create Senator Slotkin's proposed joint House-Senate committee on AI; it still needs Senate Republicans and the House.",
+    "row": "congress-joint-select-committee-on-ai-slotkin",
+    "page": "congress.html",
+    "headline": "Senate Democrats vote for Slotkin's proposed joint congressional committee on AI",
+    "section": "Congress",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-14",
+    "text": "New York's bill for a one-year pause on data-center permits, passed in June, was sent to Governor Hochul on Dec 11.",
+    "row": "states-ny-responsible-data-center-development-act-s1064",
+    "page": "states.html",
+    "headline": "New York's Responsible Data Center Development Act passes both houses",
+    "section": "US states",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-14",
+    "text": "OpenAI's report to California's emergency office says new training runs expected to substantially advance capabilities need sign-off from its head of safety, chief scientist and safety advisory group.",
+    "row": "labs-openai-preparedness-framework-no-v3-found-restru",
+    "page": "labs.html",
+    "headline": "OpenAI says it is pacing its models after two 2026 training pauses",
+    "section": "Frontier AI companies",
+    "type": "tracker"
+   },
+   {
     "date": "2026-12-13",
     "text": "On Dec 10 Anthropic said the risk from AI models helping build their successors is now \"uncertain\" rather than \"low,\" and that training of its next model stays delayed until January.",
     "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
@@ -23720,15 +23997,6 @@
     "page": "states.html",
     "headline": "Ohio, Illinois, Massachusetts and Arizona",
     "section": "US states",
-    "type": "event"
-   },
-   {
-    "date": "2026-04-07",
-    "text": "Anthropic: Held back its Claude Mythos Preview model instead of releasing it to the public.",
-    "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
-    "page": "labs.html",
-    "headline": "Anthropic",
-    "section": "Frontier AI companies",
     "type": "event"
    }
   ],

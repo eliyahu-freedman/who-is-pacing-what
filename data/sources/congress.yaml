@@ -5,6 +5,27 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-congress-slotkin-ai-plan-2026-12-07
+  measure: Slotkin AI plan fact sheet (2026-12-07)
+  source: >-
+    [P] [Sen. Slotkin](https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/)
+  check: Added Dec 14
+  notes: >-
+    Press release and 3-page fact sheet (linked from it). Pause on frontier AI and recursive self-improvement,
+    data-center build-out and top chip sales to China; AI Safety Agency with pre-deployment testing and
+    incident reporting. Not a bill; no end condition for the pause.
+  for:
+  - congress-slotkin-ai-plan-frontier-pause
+- id: src-congress-slotkin-joint-select-committee-caucus-vote-2026-12-10
+  measure: Slotkin joint select committee, caucus vote (2026-12-10)
+  source: >-
+    [P] [Sen. Slotkin](https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/)
+  check: Updated Dec 14
+  notes: >-
+    Incoming Senate Democratic caucus voted to create the committee; Slotkin seeks Senate Republicans
+    and the House by early January.
+  for:
+  - congress-joint-select-committee-on-ai-slotkin
 - id: src-congress-aegis-act-leaked-anthropic-draft-2026-10-16
   measure: AEGIS Act, leaked Anthropic draft (2026-10-16)
   source: >-

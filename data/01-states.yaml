@@ -151,19 +151,30 @@ tables:
   - id: states-ny-responsible-data-center-development-act-s1064
     headline: New York's Responsible Data Center Development Act passes both houses
     summary: >-
-      Passed Jun 4, 2026, the bill has not been delivered to the governor, so it dies at session end unless
-      delivered.
+      The bill, which would place a one-year moratorium on data-center permits, passed Jun 4, 2026 and
+      was delivered to Governor Hochul on Dec 11.
     actions:
     - chips_data_centers
     status: Passed, not yet law
-    date_iso: '2026-06-04'
+    date_iso: '2026-12-11'
     cells:
       State: NY
       Measure: Responsible Data Center Development Act, S10642/A11560
-      Stage: Passed both houses
+      Stage: Passed both houses; delivered to governor
       Date and next step: >-
-        Passed Jun 4, 2026; not yet delivered to the governor, so it dies at session end unless delivered
-    last_checked: '2026-12-11'
+        Passed Jun 4, 2026; delivered to the governor Dec 11, 2026; awaiting signature or veto
+    last_checked: '2026-12-14'
+    sources:
+    - url: >-
+        https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S10642&term=2025&Summary=Y&Actions=Y
+      tier: P
+      quote: 06/04/2026 RETURNED TO ASSEMBLY 12/11/2026 delivered to governor
+      accessed: '2026-12-14'
+    - url: >-
+        https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S10642&term=2025&Summary=Y&Actions=Y
+      tier: P
+      quote: Places a one year moratorium on the issuance of data center permits
+      accessed: '2026-12-14'
   - id: states-me-ld-307-data-center-moratorium
     headline: Maine's LD 307 data-center moratorium is vetoed and the veto stands
     summary: >-
@@ -386,7 +397,7 @@ tables:
     name: CA SB 813 / AB 1405 (enacted)
     levers:
       evals_audits: ◐
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-14'
   - id: states-lv-ca-ab-1-assure-act-introduced
     name: CA AB 1 ASSURE Act (introduced)
     levers:
@@ -474,50 +485,50 @@ tables:
     name: Delaware AG subpoena to OpenAI
     levers:
       incident_reports: ◐
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-14'
   - id: states-lv-openai-letter-to-newsom-shutdown-duty-proposal
     name: OpenAI letter to Newsom (shutdown duty; proposal)
     levers:
       evals_audits: ○
       incident_reports: ○
       halt_pause: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-14'
   - id: states-lv-ma-mass-wins-act-in-conference
     name: MA Mass Wins Act (in conference)
     levers:
       evals_audits: ○
       incident_reports: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-14'
   - id: states-lv-ny-s10642-moratorium-passed-not-delivered
     name: NY S10642 moratorium (passed; not delivered)
     levers:
       chips_data_centers: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-14'
   - id: states-lv-me-ld-307-moratorium-vetoed
     name: ME LD 307 moratorium (vetoed)
     levers:
       chips_data_centers: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-14'
   - id: states-lv-or-deq-data-center-permit-pause-to-jul-1-2027
     name: OR DEQ data-center permit pause (to Jul 1, 2027)
     levers:
       chips_data_centers: ●
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-14'
   - id: states-lv-tx-abbott-ercot-audit-gate-and-tceq-pause-tceq-e
     name: TX Abbott ERCOT audit gate and TCEQ pause (TCEQ ended)
     levers:
       chips_data_centers: ◐
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-14'
   - id: states-lv-tx-hinojosa-moratorium-pledge
     name: TX Hinojosa moratorium pledge
     levers:
       chips_data_centers: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-14'
   - id: states-lv-oh-il-ma-az-incentive-pauses
     name: OH, IL, MA, AZ incentive pauses
     levers:
       chips_data_centers: ◐
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-14'
 - id: states-t3
   title: 'Beyond statutes: governors, AGs and localities'
   columns:

@@ -5,6 +5,15 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-states-ny-s10642-delivered-to-governor-2026-12-11
+  measure: >-
+    NY: Responsible Data Center Development Act, S10642/A11560, delivered to governor (2026-12-11)
+  source: >-
+    [P] [NY Assembly](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S10642&term=2025&Summary=Y&Actions=Y)
+  check: Updated Dec 14
+  notes: Actions list shows "12/11/2026 delivered to governor"; no signature or veto yet.
+  for:
+  - states-ny-responsible-data-center-development-act-s1064
 - id: src-states-ny-raise-act-chapter-amendment-s8828-a9449-ch-96
   measure: 'NY: RAISE Act chapter amendment, S8828/A9449 (Ch. 96 of 2026) (2026-03-27)'
   source: '[P] [NY Senate](https://www.nysenate.gov/legislation/bills/2025/S8828)'

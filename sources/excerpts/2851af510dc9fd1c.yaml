@@ -1,0 +1,21 @@
+url: >-
+  https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf
+quotes:
+  ? >-
+    For new frontier model training runs using reinforcement learning that are expected to substantially
+    advance capabilities, additional approval must be provided by our head of safety, our chief scientist,
+    and our Safety Advisory Group
+  : "an existing brief's approved scope also requires a minor or major addendum or review. safety briefs\
+    \ must be reviewed and approved by our safety team. for new frontier model training runs using reinforcement\
+    \ learning that are expected to substantially advance capabilities, additional approval must be provided\
+    \ by our head of safety, our chief scientist, and our safety advisory group (sag), which is a cross-functional\
+    \ group of senior openai leaders who assess frontier model capabilities and safeguards. a safety brief\
+    \ must explain "
+  It covers June 4 through September 4, 2026: >-
+    evelops and deploys models internally and presents our assessment of catastrophic risk from internal
+    deployments of our most capable frontier models. it covers june 4 through september 4, 2026 (the "reporting
+    period"). the frontier models assessed in this report ("covered models") include gpt-6 astra, related
+    fine-tunes used internally, and
+fetched: '2026-12-14'
+fetched_by: script
+page_sha256: 8ac3b4eb4abbee36e4e2689d7a4361400ea812897c1eccda868645626e90d6d9

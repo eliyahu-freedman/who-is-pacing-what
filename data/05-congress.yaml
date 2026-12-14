@@ -27,6 +27,74 @@ tables:
   - Then what?
   - Status
   rows:
+  - id: congress-slotkin-ai-plan-frontier-pause
+    headline: Senator Slotkin's AI plan calls for pausing frontier AI development
+    summary: >-
+      Senator Elissa Slotkin's Dec 7 plan, not a bill, asks for an immediate pause on frontier AI development,
+      on data-center build-out until states set rules, and on top chip sales to China.
+    actions:
+    - halt_pause
+    - chips_data_centers
+    - evals_audits
+    - incident_reports
+    status: Proposal
+    date_iso: '2026-12-07'
+    cells:
+      Bill (sponsors): AI Plan fact sheet (Slotkin)
+      Date: Dec 7, 2026
+      Pace what?: >-
+        “The development of frontier AI models and recursive self-improvement”; data-center build-out;
+        sales of the highest-capacity chips to China
+      Pace how?: >-
+        Immediate pause on all three (“until states create their own guardrails” for data centers); during
+        the pause, Congress creates a Joint Select Committee on AI and an independent AI Safety Agency
+        to “perform rigorous, pre-deployment testing,” with “real-time incident reporting and third-party
+        assessments”
+      Then what?: >-
+        Also an AI Bill of Rights and a federal tax “of up to 10%” on AI company revenues; no end condition
+        for the pause stated; Senate Democratic caucus voted for the joint committee Dec 10
+      Status: Proposed; not a bill
+    added: '2026-12-14'
+    last_checked: '2026-12-14'
+    sources:
+    - url: >-
+        https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/
+      tier: P
+      quote: Slotkin is calling for an immediate pause on three things
+      accessed: '2026-12-14'
+    - url: >-
+        https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/
+      tier: P
+      quote: The build-out of data centers until states create their own guardrails
+      accessed: '2026-12-14'
+    - url: >-
+        https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf
+      tier: P
+      quote: The development of frontier AI models and recursive self-improvement
+      accessed: '2026-12-14'
+    - url: >-
+        https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf
+      tier: P
+      quote: >-
+        A pause in frontier AI development MUST go hand-in-hand with a complete stop in selling our best
+        chips to China
+      accessed: '2026-12-14'
+    - url: >-
+        https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf
+      tier: P
+      quote: >-
+        perform rigorous, pre-deployment testing, and investigate, fine, or prosecute violators
+      accessed: '2026-12-14'
+    - url: >-
+        https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf
+      tier: P
+      quote: including real-time incident reporting and third-party assessments
+      accessed: '2026-12-14'
+    - url: >-
+        https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf
+      tier: P
+      quote: an additional federal tax of up to 10% on their revenues
+      accessed: '2026-12-14'
   - id: congress-monitor-act-s-5856-schiff
     headline: >-
       Schiff's MONITOR Act, S.5856, requires government approval before releasing advanced models
@@ -120,24 +188,39 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-06'
   - id: congress-joint-select-committee-on-ai-slotkin
-    headline: Slotkin proposes a bipartisan joint congressional committee on AI
+    headline: Senate Democrats vote for Slotkin's proposed joint congressional committee on AI
     summary: >-
-      Proposed as an amendment to Senate Democratic caucus rules, the House-Senate committee would oversee
-      AI; a caucus vote was reported for the week of Dec 7.
+      The incoming Senate Democratic caucus voted Dec 10 to create the House-Senate committee on AI; Slotkin
+      seeks Senate Republicans and the House by early January.
     actions: []
     status: Proposal
-    date_iso: '2026-12-02'
+    date_iso: '2026-12-10'
     cells:
       Bill (sponsors): Joint select committee on AI (Slotkin)
-      Date: Dec 2, 2026
+      Date: Dec 2, 2026; caucus vote Dec 10
       Pace what?: Congressional oversight of AI
       Pace how?: >-
-        Bipartisan, bicameral joint select committee, proposed as an amendment to Senate Democratic caucus
-        rules
-      Then what?: Caucus vote reported for week of Dec 7
-      Status: Proposed; not a bill
+        Bipartisan, bicameral joint select committee with power to legislate, modeled on the 1946 Joint
+        Committee on Atomic Energy; proposed as an amendment to Senate Democratic caucus rules
+      Then what?: >-
+        Dec 10: “the incoming Senate Democratic caucus voted to create a Joint Select Committee on AI”;
+        Slotkin seeks “Senate Republicans and the House on board by early January”
+      Status: Approved by Senate Democratic caucus; not yet created
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-14'
+    sources:
+    - url: >-
+        https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/
+      tier: P
+      quote: >-
+        Tonight, the incoming Senate Democratic caucus voted to create a Joint Select Committee on AI
+      accessed: '2026-12-14'
+    - url: >-
+        https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/
+      tier: P
+      quote: >-
+        look forward to getting Senate Republicans and the House on board by early January
+      accessed: '2026-12-14'
   - id: congress-compute-cap-bill-reps-elect-wiener-rutinel
     headline: >-
       Representatives-elect Wiener and Rutinel announce bill capping computing power for AI
@@ -1226,6 +1309,33 @@ tables:
   kind: levers
   row_label: Bill
   rows:
+  - id: congress-lv-slotkin-ai-plan
+    name: Slotkin AI plan (not a bill)
+    levers:
+      evals_audits: ○
+      incident_reports: ○
+      halt_pause: ○
+      chips_data_centers: ○
+    last_checked: '2026-12-14'
+    added: '2026-12-14'
+    sources:
+    - url: >-
+        https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf
+      tier: P
+      quote: The development of frontier AI models and recursive self-improvement
+      accessed: '2026-12-14'
+    - url: >-
+        https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf
+      tier: P
+      quote: including real-time incident reporting and third-party assessments
+      accessed: '2026-12-14'
+    - url: >-
+        https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf
+      tier: P
+      quote: >-
+        A pause in frontier AI development MUST go hand-in-hand with a complete stop in selling our best
+        chips to China
+      accessed: '2026-12-14'
   - id: congress-lv-monitor-act-s-5856
     name: MONITOR Act S.5856
     levers:
