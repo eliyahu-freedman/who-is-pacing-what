@@ -1,6 +1,36 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
+- date: '2026-12-14'
+  row: congress-slotkin-ai-plan-frontier-pause
+  kind: news
+  change: >-
+    On Dec 7 Senator Elissa Slotkin released an AI plan calling for an immediate pause on frontier AI
+    development, on new data centers until states set rules, and on top chip sales to China.
+- date: '2026-12-14'
+  row: congress-lv-slotkin-ai-plan
+  kind: news
+  change: >-
+    Senator Slotkin's AI plan is added to the Congress control-surface table as a proposed pause, testing,
+    incident-reporting and chip-sales measure.
+- date: '2026-12-14'
+  row: congress-joint-select-committee-on-ai-slotkin
+  kind: news
+  change: >-
+    On Dec 10 the incoming Senate Democratic caucus voted to create Senator Slotkin's proposed joint House-Senate
+    committee on AI; it still needs Senate Republicans and the House.
+- date: '2026-12-14'
+  row: states-ny-responsible-data-center-development-act-s1064
+  kind: news
+  change: >-
+    New York's bill for a one-year pause on data-center permits, passed in June, was sent to Governor
+    Hochul on Dec 11.
+- date: '2026-12-14'
+  row: labs-openai-preparedness-framework-no-v3-found-restru
+  kind: news
+  change: >-
+    OpenAI's report to California's emergency office says new training runs expected to substantially
+    advance capabilities need sign-off from its head of safety, chief scientist and safety advisory group.
 - date: '2026-12-13'
   row: labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
   kind: news

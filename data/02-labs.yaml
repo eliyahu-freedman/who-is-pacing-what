@@ -111,6 +111,7 @@ tables:
       and GPT-6.3 Astra (Dec 11) meet its High self-improvement threshold.
     actions:
     - halt_pause
+    - training_gate
     - deployment_limit
     - evals_audits
     - internal_ai_rd
@@ -130,7 +131,10 @@ tables:
         thresholds as GPT-6.2 Astra”: Critical for cyber, High for bio/chem and AI self-improvement. “Towards
         safety cases for frontier AI training” (Sept 28): structured safety documentation “should be required
         before continuing any frontier reinforcement learning training run”; runbooks and SLAs “for pausing
-        all covered runs”; called “an aspirational north star.”
+        all covered runs”; called “an aspirational north star.” Internal-use risk report to California
+        OES (covering Jun 4–Sept 4, 2026; publication date not stated): new frontier RL training runs
+        “expected to substantially advance capabilities” need approval from the head of safety, the chief
+        scientist and the Safety Advisory Group.
       Embedded or third-party evaluators: >-
         Altman said OpenAI would match embedded evaluators (Sept 12–13). METR red-teamed internal agent
         monitoring (Oct 22): “We have not evaluated these claims.” No outside check of either pause's
@@ -154,7 +158,7 @@ tables:
         of the future” (Nov 30): “evolving limits on how smart superintelligence becomes relative to people”;
         “a commitment every frontier lab should be willing to make.” No numbers, enforcer or government
         role.
-    last_checked: '2026-12-13'
+    last_checked: '2026-12-14'
     sources:
     - url: https://openai.com/index/introducing-gpt-6-3-astra/
       tier: P
@@ -180,6 +184,19 @@ tables:
       tier: P
       quote: We treat safety cases as an aspirational north star we are building towards
       accessed: '2026-12-13'
+    - url: >-
+        https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf
+      tier: P
+      quote: >-
+        For new frontier model training runs using reinforcement learning that are expected to substantially
+        advance capabilities, additional approval must be provided by our head of safety, our chief scientist,
+        and our Safety Advisory Group
+      accessed: '2026-12-14'
+    - url: >-
+        https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf
+      tier: P
+      quote: It covers June 4 through September 4, 2026
+      accessed: '2026-12-14'
   - id: labs-google-deepmind
     headline: Google DeepMind gives cyber defenders first access to new Gemini 4 models
     summary: >-

@@ -5,6 +5,17 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-labs-openai-internal-use-risk-report-rl-approval
+  measure: OpenAI internal-use catastrophic-risk report to CA OES (Jun 4 – Sept 4, 2026)
+  source: >-
+    [P] [OpenAI](https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf)
+  check: Updated Dec 14
+  notes: >-
+    Public version of the quarterly report to California OES. Safety briefs; new frontier RL runs expected
+    to substantially advance capabilities need head of safety, chief scientist and SAG approval. Publication
+    date not stated in the PDF.
+  for:
+  - labs-openai-preparedness-framework-no-v3-found-restru
 - id: src-labs-anthropic-risk-report-updates-2026-12-10
   measure: >-
     Anthropic: Updates to the August Risk Report on misalignment and AI R&D (2026-12-10)
