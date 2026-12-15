@@ -180,6 +180,7 @@ details[open]>summary::before{content:"–"}
 .ev .mark{flex:none;position:relative;height:16px;min-width:16px;background:var(--accent);-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .ev.cont .mark::after{content:"";position:absolute;left:100%;top:-4px;border:12px solid transparent;border-right:0;border-left:12px solid var(--accent)}
 .ev:hover .lbl{text-decoration:underline;text-underline-offset:3px}
+.ev.inc .mark{background:#A8322A}
 .ev[aria-pressed=true] .mark{background:var(--ink);outline:2px solid var(--ink);outline-offset:3px}
 .ev.cont[aria-pressed=true] .mark{outline:0}
 .ev.cont[aria-pressed=true] .mark::after{border-left-color:var(--ink)}
@@ -792,12 +793,13 @@ function md(text, o){
 
 /* ---------- plain-language names ---------- */
 const LANES = [
+  ["incidents","AI incidents", (n) => plural(n,"incident") + " rated 5 out of 10, the highest rating so far"],
   ["labs","AI companies", (n) => plural(n,"action") + ", taken by their own choice"],
   ["federal","US government", (n) => plural(n,"order or request","orders or requests") + " to companies"],
   ["states","States", (n,all) => all ? plural(n,"pause") + " on data-center permits or incentives" : plural(n,"action")],
   ["international","Other countries", (n) => plural(n,"action")]];
 const KIND = {release_withheld:"Held back a model", release_limited:"Limited who could use a model", training_pause:"Paused training",
-  government_directive:"Government order", government_request:"Government request", data_center_pause:"Paused data-center approvals"};
+  government_directive:"Government order", government_request:"Government request", data_center_pause:"Paused data-center approvals", incident:"AI incident"};
 const kindName = k => KIND[k] || (String(k||"").replace(/_/g," ").replace(/^./, c => c.toUpperCase()));
 const LV_ORDER = ["●","◐","○","✕"];
 /* Status words. A state, federal, court or foreign action is never called "voluntary"; a company's own step can be. */
@@ -897,20 +899,23 @@ function setupSearch(idx){
 
 /* ---------- timeline ---------- */
 function shortActor(e){
+  if (e.label) return e.label;
   const a = String(e.plain_actor || e.actor || "");
   const parts = a.split(/,\s*|\s+and\s+/).filter(Boolean);
   if (parts.length > 2) return parts.length + (e.lane === "states" ? " states" : " groups");
   return a.replace(/\s*\(.*\)\s*$/,"");
 }
 const longActor = e => e.plain_actor || e.actor || "";
+const NG_URL = "https://nightingaleai.org/incidents/";
+const asIncidents = list => (list || []).map(x => Object.assign({}, x, {lane:"incidents", kind:"incident"}));
 const evText = e => e.plain_summary || e.summary || "";
 function timelineHTML(n, title, compact){
   return '<figure class="chart" aria-labelledby="chart-title">' +
     '<h3 class="chart-title" id="chart-title">' + esc(title) + "</h3>" +
     (compact ? "" : '<p class="chart-sub">Every time in 2026 that someone paused or held back advanced AI, by who acted. <span class="tap">Select any name for the details.</span></p>') +
     '<div id="chart"></div><div class="detail" id="chart-detail" aria-live="polite"></div>' +
-    (compact ? "" : '<p class="chart-note">A square is an action on a single day. A bar shows how long a pause lasted; an arrow means it continues into 2027.<span id="tl-gap"></span></p>' +
-    '<p class="source">Source: Who Is Pacing What tracker. ' + plural(n,"dated action") + ", each tied to a published source.</p>") +
+    (compact ? "" : '<p class="chart-note">A square is an action on a single day. A bar shows how long a pause lasted; an arrow means it continues into 2027. Red bars are AI incidents, shown for context; they are not pacing actions.<span id="tl-gap"></span></p>' +
+    '<p class="source">Source: Who Is Pacing What tracker. ' + plural(n,"dated action") + ', each tied to a published source. Incidents: <a href="' + NG_URL + '" target="_blank" rel="noopener">Rogue Agent Incident Dashboard</a>, Nightingale (CC BY 4.0), only those rated 5 out of 10 or higher.</p>') +
     '<p style="margin:4px 0 0"><button type="button" class="linkbtn" id="b-list" aria-expanded="false" aria-controls="chart-list">Read the list</button></p>' +
     '<div id="chart-list" hidden></div></figure>';
 }
@@ -918,9 +923,10 @@ function timelineTitle(evs){
   const labs = evs.filter(e => e.lane === "labs").length;
   return labs * 2 > evs.length ? "Most pacing in 2026 was voluntary and came from the companies themselves" : "Who paused or held back advanced AI in 2026";
 }
-function mountTimeline(events, idx, listOpen, compact){
+function mountTimeline(events, idx, listOpen, compact, incidents){
   const host = byId("chart"), detail = byId("chart-detail"), list = byId("chart-list"), lbtn = byId("b-list"); if (!host || !events.length) return;
-  const evs = events.slice().sort((a,b) => ts(a.start) - ts(b.start));
+  const evs = events.concat(asIncidents(incidents)).sort((a,b) => ts(a.start) - ts(b.start));
+  const nInc = evs.filter(e => e.lane === "incidents").length, nAct = evs.length - nInc;
   const first = new Date(ts(evs[0].start)), y = first.getUTCFullYear(), m0 = first.getUTCMonth();
   const D0 = Date.UTC(y,0,1), D1 = Date.UTC(y+1,0,1);
   const gapNote = byId("tl-gap"); if (gapNote && m0 > 0) gapNote.textContent = " No actions are recorded for " + (m0 === 1 ? "January" : "January to " + MONL[m0-1]) + " " + y + ".";
@@ -930,7 +936,7 @@ function mountTimeline(events, idx, listOpen, compact){
     html += '<div class="tl-lane"><p class="tl-lane-h"><strong>' + L[1] + "</strong> " + (compact ? items.length : esc(L[2](items.length, items.every(e => e.kind === "data_center_pause")))) + '</p><div class="tl-track">';
     items.forEach(e => {
       const i = evs.indexOf(e), bar = !!e.end, cont = bar && ts(e.end,true) >= D1;
-      html += '<button type="button" class="ev' + (bar ? " bar" : "") + (cont ? " cont" : "") + '" data-i="' + i + '" aria-pressed="false" aria-label="' +
+      html += '<button type="button" class="ev' + (bar ? " bar" : "") + (cont ? " cont" : "") + (e.lane === "incidents" ? " inc" : "") + '" data-i="' + i + '" aria-pressed="false" aria-label="' +
         esc(longActor(e) + ": " + kindName(e.kind) + ", " + when(e) + ". Show details.") + '"><span class="mark"></span><span class="lbl">' + esc(shortActor(e)) + "</span></button>";
     });
     html += "</div></div>";
@@ -970,13 +976,19 @@ function mountTimeline(events, idx, listOpen, compact){
   layout();
   if (window.ResizeObserver) new ResizeObserver(layout).observe(tl); else window.addEventListener("resize", layout);
   window.addEventListener("beforeprint", layout);
-  const entryLink = e => { const h = rowHref(idx, e.row); return h ? '<a href="' + h + '">Read the full entry and its sources</a>' : ""; };
+  const entryLink = e => {
+    if (e.lane === "incidents") {
+      const rel = (e.related_rows || []).filter(r => idx[r]);
+      return '<a href="' + esc(e.nightingale_url || NG_URL) + '" target="_blank" rel="noopener">Nightingale’s record (rated ' + esc(String(e.level)) + ' out of 10)</a> · <a href="' + esc(e.primary_url) + '" target="_blank" rel="noopener">' + esc(e.company || "The company") + "’s own account</a>" +
+        (rel.length ? '</p><p>In the tracker: ' + rel.map(r => '<a href="' + rowHref(idx, r) + '">' + esc(plainTitle(idx[r].r.headline || r)) + "</a>").join("; ") : "");
+    }
+    const h = rowHref(idx, e.row); return h ? '<a href="' + h + '">Read the full entry and its sources</a>' : ""; };
   let cur = -1;
   function show(i, focus){
     cur = (i + evs.length) % evs.length; const e = evs[cur], lane = (LANES.find(L => L[0] === e.lane) || [0, e.lane])[1];
     $$(".ev",tl).forEach(b => b.setAttribute("aria-pressed", +b.dataset.i === cur));
-    detail.innerHTML = '<p class="d-kicker">' + esc(lane) + " · " + esc(kindName(e.kind)) + '</p><p class="d-head">' + esc(longActor(e)) + " <span>— " + esc(when(e)) + "</span></p><p>" + esc(evText(e)) +
-      "</p>" + (entryLink(e) ? "<p>" + entryLink(e) + "</p>" : "") + '<div class="d-nav"><button type="button" data-step="-1">← Earlier</button><button type="button" data-step="1">Later →</button><span>Action ' + (cur+1) + " of " + evs.length + ", in date order</span></div>";
+    detail.innerHTML = '<p class="d-kicker">' + (e.lane === "incidents" ? "AI incident · rated " + esc(String(e.level)) + " out of 10 by Nightingale" : esc(lane) + " · " + esc(kindName(e.kind))) + '</p><p class="d-head">' + esc(longActor(e)) + " <span>— " + esc(when(e)) + "</span></p><p>" + esc(evText(e)) +
+      "</p>" + (entryLink(e) ? "<p>" + entryLink(e) + "</p>" : "") + '<div class="d-nav"><button type="button" data-step="-1">← Earlier</button><button type="button" data-step="1">Later →</button><span>' + (cur+1) + " of " + evs.length + ", in date order</span></div>";
     if (focus){ const b = $('.d-nav [data-step="' + focus + '"]', detail); if (b) b.focus(); }
   }
   tl.addEventListener("click", ev => { const b = ev.target.closest(".ev"); if (b) show(+b.dataset.i); });
@@ -984,8 +996,8 @@ function mountTimeline(events, idx, listOpen, compact){
   const start = evs.findIndex(e => e.kind === "government_directive");
   if (compact) detail.innerHTML = '<p class="d-hint">Select a name for details.</p>'; else show(start < 0 ? 0 : start);
   if (list){
-    list.innerHTML = '<ol class="evlist">' + evs.map(e => "<li><strong>" + esc(when(e)) + " — " + esc(longActor(e)) + ".</strong> " + esc(kindName(e.kind)) + ". " + esc(evText(e)) + (rowHref(idx,e.row) ? ' <a href="' + rowHref(idx,e.row) + '" aria-label="Read the entry: ' + esc(longActor(e)) + ", " + esc(when(e)) + '">Read the entry</a>' : "") + "</li>").join("") + "</ol>";
-    const label = open => (open ? "Hide the list of all " : "Read the list of all ") + evs.length + " actions";
+    list.innerHTML = '<ol class="evlist">' + evs.map(e => "<li><strong>" + esc(when(e)) + " — " + esc(longActor(e)) + ".</strong> " + esc(kindName(e.kind)) + ". " + esc(evText(e)) + (e.lane === "incidents" ? " " + entryLink(e).replace("</p><p>", " ") : rowHref(idx,e.row) ? ' <a href="' + rowHref(idx,e.row) + '" aria-label="Read the entry: ' + esc(longActor(e)) + ", " + esc(when(e)) + '">Read the entry</a>' : "") + "</li>").join("") + "</ol>";
+    const label = open => (open ? "Hide the list of all " : "Read the list of all ") + plural(nAct,"action") + (nInc ? " and " + plural(nInc,"incident") : "");
     const set = open => { list.hidden = !open; lbtn.setAttribute("aria-expanded", open); lbtn.textContent = label(open); };
     set(!!listOpen);
     lbtn.addEventListener("click", () => set(list.hidden));
@@ -2210,8 +2222,8 @@ Promise.all(need).then(res => {
   if (D.repo){ byId("repo").href = D.repo; byId("report").href = D.repo + "/issues/new"; }
   pixelGrid(D.events);
   mountTicker(D);
-  if (PAGE === "home") mountTimeline(D.events, idx, false, true);
-  if (PAGE === "happened") mountTimeline(D.events, idx, true);
+  if (PAGE === "home") mountTimeline(D.events, idx, false, true, D.incidents);
+  if (PAGE === "happened") mountTimeline(D.events, idx, true, false, D.incidents);
   if (PAGE === "top") mountTop(D, idx, A);
   if (PAGE === "designs") mountDesigns(D, idx);
   if (PAGE === "builder") mountBuilder(D, idx);

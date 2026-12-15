@@ -113,6 +113,19 @@ def schema(d):
             err(f"{tag}: needs a summary")
         if not ev.get("plain_actor") or not ev.get("plain_summary"):
             err(f"{tag}: needs plain_actor and plain_summary (everyday words, for the front page)")
+    for i, inc in enumerate(d["incidents"]):
+        tag = f"incidents.yaml #{i + 1} ({inc.get('label')})"
+        if not when.match(str(inc.get("start", ""))) or (inc.get("end") and not when.match(str(inc["end"]))):
+            err(f"{tag}: start/end must be YYYY-MM-DD or YYYY-MM")
+        for k in ("label", "plain_actor", "plain_summary", "nightingale_url", "primary_url", "quote", "level"):
+            if not inc.get(k):
+                err(f"{tag}: needs {k}")
+        for u in ("nightingale_url", "primary_url"):
+            if inc.get(u) and not str(inc[u]).startswith("https://"):
+                err(f"{tag}: {u} must be an https URL")
+        for r in inc.get("related_rows") or []:
+            if r not in table_ids:
+                err(f"{tag}: related row {r} is not a table row id")
     crit = ["D1", "D2", "D3", "D4", "D5", "D6", "D7", "D8", "D9", "D10", "D11", "R1", "R2", "R3"]
     seen_scores = set()
     for sc in d["scores"]:
