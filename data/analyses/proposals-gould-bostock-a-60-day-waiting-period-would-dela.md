@@ -8,7 +8,7 @@ basis: the tracker row, its linked sources and related rows
 ## What it is
 A Dec 2, 2026 LessWrong post by Gould and Bostock ([post](https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days)) that uses the AI Futures Project's takeoff model to ask how much different pacing rules would slow the arrival of superintelligence (ASI).
 
-Headline results as reported in the tracker:
+Results reported in the tracker:
 - a **60-day wait** before a lab uses its newest model for internal AI research delays ASI by about **126 days**;
 - a 14-day wait, about 37 days;
 - a one-off 60-day halt of all R&D, 3–6 weeks;
