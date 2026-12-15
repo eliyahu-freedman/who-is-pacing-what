@@ -326,6 +326,17 @@
   url: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
   row: labs-microsoft-humanist-ai-code-sept-14-human-control
   work: “AI safety can't wait”
+- who: OpenAI
+  type: lab
+  design: oversight_floor
+  stance: proposes
+  specifics: >-
+    "We are not pursuing full recursive self-improvement"; a human research owner presents evidence before
+    a method enters large-scale training; will "work towards shared rules on pacing development"
+  date: '2026-12-14'
+  url: https://openai.com/index/preserving-human-understanding/
+  row: labs-openai-preparedness-framework-no-v3-found-restru
+  work: “Preserving human understanding in the age of superintelligence”
 - who: AI Futures Project
   type: research
   design: capability_ceiling

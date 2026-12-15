@@ -5,6 +5,17 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-labs-openai-preserving-human-understanding-2026-12-14
+  measure: >-
+    OpenAI, “Preserving human understanding in the age of superintelligence” (2026-12-14)
+  source: '[P] [OpenAI](https://openai.com/index/preserving-human-understanding/)'
+  check: Updated Dec 15
+  notes: >-
+    By Kai Chen (head of alignment) and OpenAI. Says OpenAI is not pursuing full recursive self-improvement;
+    human research owner presents evidence before a method enters large-scale training; "RSI" team renamed
+    Research Intelligence; will work towards shared rules on pacing development.
+  for:
+  - labs-openai-preparedness-framework-no-v3-found-restru
 - id: src-labs-openai-internal-use-risk-report-rl-approval
   measure: OpenAI internal-use catastrophic-risk report to CA OES (Jun 4 – Sept 4, 2026)
   source: >-

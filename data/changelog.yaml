@@ -1,6 +1,18 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
+- date: '2026-12-15'
+  row: labs-openai-preparedness-framework-no-v3-found-restru
+  kind: news
+  change: >-
+    On Dec 14 OpenAI said it is not pursuing full recursive self-improvement, in which AI builds its successors
+    without human review, and will work toward shared industry rules on pacing.
+- date: '2026-12-15'
+  row: proposals-dean-ball-is-insurance-the-answer
+  kind: news
+  change: >-
+    In a Dec 14 essay, Dean Ball proposed that AI companies carry insurance against losing control of
+    AI systems they test internally, so that uninsurable risks would slow development.
 - date: '2026-12-14'
   row: congress-slotkin-ai-plan-frontier-pause
   kind: news

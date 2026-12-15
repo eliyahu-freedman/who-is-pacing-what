@@ -1,7 +1,7 @@
 {
- "as_of": "Dec 14, 2026",
+ "as_of": "Dec 15, 2026",
  "lede": "New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what.\n",
- "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 14, 2026) and the pacing levers each group holds:\n",
+ "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 15, 2026) and the pacing levers each group holds:\n",
  "summary": {
   "legend": "● in force or used · ◐ voluntary or partial · ○ proposed only · blank = nothing in the tracker",
   "columns": [
@@ -1011,7 +1011,7 @@
         "Status": "Released"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-15",
        "fn": [
         {
          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/governors-urge-congress-to-preserve-state-authority-in-national-ai-framework/",
@@ -1060,7 +1060,7 @@
         "Status": "Statement; takes office Jan 2027"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-15",
        "fn": [
         {
          "url": "https://www.gov.ca.gov/2026/11/19/what-they-are-saying-leaders-from-across-the-country-celebrate-governor-newsoms-nation-leading-ai-framework/",
@@ -1092,7 +1092,7 @@
         "Status": "Recommendations; need legislation, no bill named as of Dec 6; legislature convenes Dec 7"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-15",
        "fn": [
         {
          "url": "https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf",
@@ -1124,7 +1124,7 @@
         "Status": "Announced"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-15",
        "fn": [
         {
          "url": "https://komonews.com/news/nation-world/ny-attorney-letitia-general-james-announces-new-unit-to-oversee-ai-safety-and-enforcement-new-york-artificial-intelligence-technologies-chatbots-governor-kathy-hochul-raise-act-asset-unit-shield-safety-legislation-penal-law-cbs6-wrgb",
@@ -1151,7 +1151,7 @@
         "Status": "Filed"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-15",
        "fn": [
         {
          "url": "https://www.opb.org/article/2026/11/17/oregon-ag-sues-openai-claims-company-knowingly-endangers-teens/",
@@ -1178,7 +1178,7 @@
         "Status": "Filed"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-15",
        "fn": [
         {
          "url": "https://oag.ca.gov/node/632941",
@@ -1213,7 +1213,7 @@
         "Status": "Portal open; registration due Jan 1, 2027"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-15",
        "fn": [
         {
          "url": "https://www.governor.ny.gov/news/governor-hochul-declares-ny-will-lead-nation-ai-science-and-safety-launches-new-research",
@@ -1252,7 +1252,7 @@
         "Status": "Pledge; instrument unstated"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-15",
        "fn": [
         {
          "url": "https://datacenterdynamics.com/en/news/texas-governor-elect-gina-hinojosa-promises-continued-data-center-moratorium-further-legislation",
@@ -1286,7 +1286,7 @@
         "Lever": "Injunction barring new models in Texas until a court-approved evaluator clears them",
         "Status": "Pending"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-15",
        "fn": [
         {
          "url": "https://kbtx.com/2026/10/23/texas-attorney-general-ken-paxton-sues-chatgpt-maker-openai/",
@@ -1318,7 +1318,7 @@
         "Status": "Open; not formally announced"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-15",
        "fn": [
         {
          "url": "https://spotlightdelaware.org/2026/11/02/delaware-doj-launches-probe-of-openai-following-hugging-face-hack/",
@@ -2075,8 +2075,8 @@
       },
       {
        "id": "labs-openai-preparedness-framework-no-v3-found-restru",
-       "headline": "OpenAI says it is pacing its models after two 2026 training pauses",
-       "summary": "OpenAI says it will “pause training or withhold release” until safety requirements are met; GPT-6.2 and GPT-6.3 Astra (Dec 11) meet its High self-improvement threshold.",
+       "headline": "OpenAI says it is not pursuing fully self-improving AI",
+       "summary": "On Dec 14 OpenAI said it is “not pursuing full recursive self-improvement” and keeps humans reviewing AI research; it has paused training twice in 2026.",
        "actions": [
         "halt_pause",
         "training_gate",
@@ -2085,15 +2085,15 @@
         "internal_ai_rd"
        ],
        "status": "Voluntary commitment",
-       "date_iso": "2026-12-11",
+       "date_iso": "2026-12-14",
        "cells": {
         "Lab": "OpenAI",
         "Framework and pause commitment": "Preparedness Framework; no v3 found. Restructuring conditions (Oct 2025): safety committee can block releases. Nov 18: “We are pacing the development and release of our models”; will “pause training or withhold release” until safety-case requirements are met. Preparedness Framework rewrite announced Aug 18; no new version found. GPT-6.2 Astra and Sol (Nov 17): both “meet the Critical threshold for cybersecurity” and High for bio/chem; Astra is “our first externally released model to meet the High threshold for AI Self-improvement.” Safeguards include sandboxed research agents, cached web pages for RL, workload tracking and “Control Room,” which “can halt further model output.” Released seven weeks after GPT-6.1 Astra was cancelled. GPT-6.3 Astra (Dec 11) “meets the same thresholds as GPT-6.2 Astra”: Critical for cyber, High for bio/chem and AI self-improvement. “Towards safety cases for frontier AI training” (Sept 28): structured safety documentation “should be required before continuing any frontier reinforcement learning training run”; runbooks and SLAs “for pausing all covered runs”; called “an aspirational north star.” Internal-use risk report to California OES (covering Jun 4–Sept 4, 2026; publication date not stated): new frontier RL training runs “expected to substantially advance capabilities” need approval from the head of safety, the chief scientist and the Safety Advisory Group.",
         "Embedded or third-party evaluators": "Altman said OpenAI would match embedded evaluators (Sept 12–13). METR red-teamed internal agent monitoring (Oct 22): “We have not evaluated these claims.” No outside check of either pause's fixes. First embedded assessments, Nov 16: Apollo (six researchers, four months), METR (largest RL run to date), Transluce, Goodfire. OpenAI may redact, but not “merely because a finding is unfavorable”; Apollo says the pilot falls short of its access criteria. UK AISI (~Dec 1): GPT-6.2 Astra and GPT-6 Astra beat its hardest cyber range (“Zero Energy”) on every attempt, safeguards off; “no evidence” of a slowdown.",
         "Pauses and withheld releases (2026)": "Pause 1 (disclosed Aug 18): largest frontier RL runs, after evals could not rule out Critical cyber capability. Pause 2: Sept 20 to Oct 1 (end date disputed: CA AG says “only five days”; OpenAI's Nov 30 post gives none), after a training-environment incident. Ended live-internet training, Oct 23. Cancelled GPT-6.1 Astra release, Sept 28. Limited GPT-5.6 release at the administration's request, Jun 26. Nov 30: “in September, we paused training and evaluation of our most capable models,” “at a real competitive cost to OpenAI.”",
-        "Stance on coordinated pacing": "Altman: “pace the frontier.” Signed the WH accord. Signed the Paris Call (Nov 9). Pachocki, “Perplexity and Intelligence” (Nov 22): “common limits, based on perplexity and other measurements, that developers are committed to not crossing”; publishes internal pretraining loss (“below 0.8”; expects “further transformative capabilities” at ~0.68–0.7). Altman and Brockman, “People must remain in control of the future” (Nov 30): “evolving limits on how smart superintelligence becomes relative to people”; “a commitment every frontier lab should be willing to make.” No numbers, enforcer or government role."
+        "Stance on coordinated pacing": "Altman: “pace the frontier.” Signed the WH accord. Signed the Paris Call (Nov 9). Pachocki, “Perplexity and Intelligence” (Nov 22): “common limits, based on perplexity and other measurements, that developers are committed to not crossing”; publishes internal pretraining loss (“below 0.8”; expects “further transformative capabilities” at ~0.68–0.7). Altman and Brockman, “People must remain in control of the future” (Nov 30): “evolving limits on how smart superintelligence becomes relative to people”; “a commitment every frontier lab should be willing to make.” Chen (head of alignment), “Preserving human understanding in the age of superintelligence” (Dec 14): “We are not pursuing full recursive self-improvement”; before a method enters large-scale training, “a human research owner should present the experimental evidence”; “RSI” team renamed “Research Intelligence”; will “work towards shared rules on pacing development.” No numbers, enforcer or government role."
        },
-       "last_checked": "2026-12-14",
+       "last_checked": "2026-12-15",
        "sources": [
         {
          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
@@ -2136,6 +2136,30 @@
          "tier": "P",
          "quote": "It covers June 4 through September 4, 2026",
          "accessed": "2026-12-14"
+        },
+        {
+         "url": "https://openai.com/index/preserving-human-understanding/",
+         "tier": "P",
+         "quote": "We are not pursuing full recursive self-improvement",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://openai.com/index/preserving-human-understanding/",
+         "tier": "P",
+         "quote": "before incorporating a method into large-scale training, a human research owner should present the experimental evidence and answer questions from researchers with relevant expertise",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://openai.com/index/preserving-human-understanding/",
+         "tier": "P",
+         "quote": "work towards shared rules on pacing development",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://openai.com/index/preserving-human-understanding/",
+         "tier": "P",
+         "quote": "we are renaming that team Research Intelligence",
+         "accessed": "2026-12-15"
         }
        ],
        "fn": [
@@ -2153,6 +2177,11 @@
          "url": "https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf",
          "tier": "P",
          "label": "cdn.openai.com"
+        },
+        {
+         "url": "https://openai.com/index/preserving-human-understanding/",
+         "tier": "P",
+         "label": "openai.com"
         },
         {
          "url": "https://decrypt.co/372238/openai-rolls-out-gpt-5-6-limited-access-trump-admin?amp=1",
@@ -7576,6 +7605,81 @@
      ],
      "rows": [
       {
+       "id": "proposals-dean-ball-is-insurance-the-answer",
+       "headline": "Dean Ball proposes required insurance for AI tested inside companies",
+       "summary": "In an essay on OpenAI's site, Ball says a law requiring loss-of-control insurance for AI systems used inside AI companies could slow development if insurers refuse to cover them.",
+       "actions": [
+        "internal_ai_rd",
+        "evals_audits",
+        "halt_pause"
+       ],
+       "status": "Proposal",
+       "date_iso": "2026-12-14",
+       "cells": {
+        "Proposal": "Dean Ball, “Is insurance the answer?” (guest essay on OpenAI's site; “the author’s own views”)",
+        "Date": "Dec 14, 2026",
+        "Pace what?": "Internal deployment of frontier agents (testing and internal research)",
+        "Pace how?": "Loss-of-control insurance, by choice or by law, for agents “deployed for testing or internal research”; insurers pick independent assessors; a lab whose risk is “too large to insure” would have to “stop advancing the frontier”; mutual insurance an option",
+        "Then what?": "If no insurer can cover any frontier deployment, the industry is “effectively forced to pause”; uninsurability as “a market-based trigger to impel further government action.” Trigger: insurer refusal or price; exit: changed R&D practices"
+       },
+       "sources": [
+        {
+         "url": "https://openai.com/index/is-insurance-the-answer/",
+         "tier": "P",
+         "quote": "If a law required an insurance policy for frontier agents deployed within AI companies, it could serve as a de facto means of pacing the frontier",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://openai.com/index/is-insurance-the-answer/",
+         "tier": "P",
+         "quote": "loses control over a frontier agent the developer has deployed for testing or internal research",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://openai.com/index/is-insurance-the-answer/",
+         "tier": "P",
+         "quote": "that developer would have to stop advancing the frontier until they changed their research and development practices",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://openai.com/index/is-insurance-the-answer/",
+         "tier": "P",
+         "quote": "If no insurer could economically underwrite any frontier agent deployment, the industry as a whole would be effectively forced to pause",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://openai.com/index/is-insurance-the-answer/",
+         "tier": "P",
+         "quote": "One might almost think of it as a market-based trigger to impel further government action",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://openai.com/index/is-insurance-the-answer/",
+         "tier": "P",
+         "quote": "assessors could be picked for industry by their insurer",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://openai.com/index/is-insurance-the-answer/",
+         "tier": "P",
+         "quote": "This post reflects the author’s own views, and not necessarily the views of OpenAI",
+         "accessed": "2026-12-15"
+        }
+       ],
+       "added": "2026-12-15",
+       "last_checked": "2026-12-15",
+       "fn": [
+        {
+         "url": "https://openai.com/index/is-insurance-the-answer/",
+         "tier": "P",
+         "label": "openai.com"
+        }
+       ],
+       "title": "Dean Ball, “Is insurance the answer?” (guest essay on OpenAI's site; “the author’s own views”)",
+       "date": "Dec 14, 2026",
+       "blurb": "Internal deployment of frontier agents (testing and internal research)"
+      },
+      {
        "id": "proposals-gould-bostock-a-60-day-waiting-period-would-dela",
        "headline": "Gould and Bostock estimate a 60-day wait delays superintelligence 126 days",
        "summary": "Using an AI Futures Project model, waiting 60 days before using the newest model for internal AI research delays superintelligence about 126 days; waiting after every release, about 3 years.",
@@ -12719,6 +12823,18 @@
  ],
  "new": [
   {
+   "row": "labs-openai-preparedness-framework-no-v3-found-restru",
+   "date": "2026-12-15",
+   "change": "On Dec 14 OpenAI said it is not pursuing full recursive self-improvement, in which AI builds its successors without human review, and will work toward shared industry rules on pacing.",
+   "status": "updated"
+  },
+  {
+   "row": "proposals-dean-ball-is-insurance-the-answer",
+   "date": "2026-12-15",
+   "change": "In a Dec 14 essay, Dean Ball proposed that AI companies carry insurance against losing control of AI systems they test internally, so that uninsurable risks would slow development.",
+   "status": "new"
+  },
+  {
    "row": "congress-slotkin-ai-plan-frontier-pause",
    "date": "2026-12-14",
    "change": "On Dec 7 Senator Elissa Slotkin released an AI plan calling for an immediate pause on frontier AI development, on new data centers until states set rules, and on top chip sales to China.",
@@ -12734,12 +12850,6 @@
    "row": "states-ny-responsible-data-center-development-act-s1064",
    "date": "2026-12-14",
    "change": "New York's bill for a one-year pause on data-center permits, passed in June, was sent to Governor Hochul on Dec 11.",
-   "status": "updated"
-  },
-  {
-   "row": "labs-openai-preparedness-framework-no-v3-found-restru",
-   "date": "2026-12-14",
-   "change": "OpenAI's report to California's emergency office says new training runs expected to substantially advance capabilities need sign-off from its head of safety, chief scientist and safety advisory group.",
    "status": "updated"
   },
   {
@@ -12759,15 +12869,9 @@
    "date": "2026-12-12",
    "change": "A White House memo dated Dec 7 reportedly gives agencies 12 months to encourage companies to share cyber threats voluntarily, with less legal risk for good-faith reports.",
    "status": "new"
-  },
-  {
-   "row": "executive-nist-dec-9-2026",
-   "date": "2026-12-12",
-   "change": "On Dec 9 the National Institute of Standards and Technology released a draft update of its voluntary AI risk management framework; comments are due Feb 8, 2027.",
-   "status": "new"
   }
  ],
- "new_total": 74,
+ "new_total": 75,
  "picks": [],
  "sources": [
   {
@@ -13270,6 +13374,16 @@
     "Notes"
    ],
    "rows": [
+    {
+     "id": "src-labs-openai-preserving-human-understanding-2026-12-14",
+     "measure": "OpenAI, “Preserving human understanding in the age of superintelligence” (2026-12-14)",
+     "source": "[P] [OpenAI](https://openai.com/index/preserving-human-understanding/)",
+     "check": "Updated Dec 15",
+     "notes": "By Kai Chen (head of alignment) and OpenAI. Says OpenAI is not pursuing full recursive self-improvement; human research owner presents evidence before a method enters large-scale training; \"RSI\" team renamed Research Intelligence; will work towards shared rules on pacing development.",
+     "for": [
+      "labs-openai-preparedness-framework-no-v3-found-restru"
+     ]
+    },
     {
      "id": "src-labs-openai-internal-use-risk-report-rl-approval",
      "measure": "OpenAI internal-use catastrophic-risk report to CA OES (Jun 4 – Sept 4, 2026)",
@@ -15075,6 +15189,16 @@
    ],
    "rows": [
     {
+     "id": "src-proposals-dean-ball-is-insurance-the-answer-2026-12-14",
+     "measure": "Dean Ball, “Is insurance the answer?” (2026-12-14)",
+     "source": "[P] [OpenAI](https://openai.com/index/is-insurance-the-answer/)",
+     "check": "Added Dec 15",
+     "notes": "Guest essay on OpenAI's site, marked as the author's own views. Proposes loss-of-control insurance (possibly required by law) for internal deployments of frontier agents, with insurer-selected assessors.",
+     "for": [
+      "proposals-dean-ball-is-insurance-the-answer"
+     ]
+    },
+    {
      "id": "src-proposals-secure-ai-project-how-california-can-pace-the-fr",
      "measure": "Secure AI Project, “How California can ‘pace the frontier’” (2026-10-09)",
      "source": "[P] [Secure AI Project](https://secureaiproject.org/california-policy/pacing-the-frontier/)",
@@ -16778,6 +16902,18 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-15",
+   "row": "labs-openai-preparedness-framework-no-v3-found-restru",
+   "kind": "news",
+   "change": "On Dec 14 OpenAI said it is not pursuing full recursive self-improvement, in which AI builds its successors without human review, and will work toward shared industry rules on pacing."
+  },
+  {
+   "date": "2026-12-15",
+   "row": "proposals-dean-ball-is-insurance-the-answer",
+   "kind": "news",
+   "change": "In a Dec 14 essay, Dean Ball proposed that AI companies carry insurance against losing control of AI systems they test internally, so that uninsurable risks would slow development."
+  },
   {
    "date": "2026-12-14",
    "row": "congress-slotkin-ai-plan-frontier-pause",
@@ -21325,13 +21461,14 @@
   "state_laws_enacted": 3,
   "state_bills_pending": 11,
   "congress_items": 36,
-  "proposals": 66,
-  "rows": 309
+  "proposals": 67,
+  "rows": 310
  },
  "analysed": [
   "congress-monitor-act-s-5856-schiff",
   "congress-slotkin-ai-plan-frontier-pause",
   "labs-deepseek-risk-management-framework-dec-3-the-fir",
+  "proposals-dean-ball-is-insurance-the-answer",
   "proposals-gould-bostock-a-60-day-waiting-period-would-dela",
   "states-aug-24-2026-alabama-ag-marshall",
   "states-aug-3-nov-13-2026",
@@ -21992,6 +22129,17 @@
    "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
    "row": "labs-microsoft-humanist-ai-code-sept-14-human-control",
    "work": "“AI safety can't wait”"
+  },
+  {
+   "who": "OpenAI",
+   "type": "lab",
+   "design": "oversight_floor",
+   "stance": "proposes",
+   "specifics": "\"We are not pursuing full recursive self-improvement\"; a human research owner presents evidence before a method enters large-scale training; will \"work towards shared rules on pacing development\"",
+   "date": "2026-12-14",
+   "url": "https://openai.com/index/preserving-human-understanding/",
+   "row": "labs-openai-preparedness-framework-no-v3-found-restru",
+   "work": "“Preserving human understanding in the age of superintelligence”"
   },
   {
    "who": "AI Futures Project",
@@ -23640,6 +23788,24 @@
  "ticker": {
   "news": [
    {
+    "date": "2026-12-15",
+    "text": "On Dec 14 OpenAI said it is not pursuing full recursive self-improvement, in which AI builds its successors without human review, and will work toward shared industry rules on pacing.",
+    "row": "labs-openai-preparedness-framework-no-v3-found-restru",
+    "page": "labs.html",
+    "headline": "OpenAI says it is not pursuing fully self-improving AI",
+    "section": "Frontier AI companies",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-15",
+    "text": "In a Dec 14 essay, Dean Ball proposed that AI companies carry insurance against losing control of AI systems they test internally, so that uninsurable risks would slow development.",
+    "row": "proposals-dean-ball-is-insurance-the-answer",
+    "page": "proposals.html",
+    "headline": "Dean Ball proposes required insurance for AI tested inside companies",
+    "section": "Non-governmental proposals",
+    "type": "tracker"
+   },
+   {
     "date": "2026-12-14",
     "text": "On Dec 7 Senator Elissa Slotkin released an AI plan calling for an immediate pause on frontier AI development, on new data centers until states set rules, and on top chip sales to China.",
     "row": "congress-slotkin-ai-plan-frontier-pause",
@@ -23671,7 +23837,7 @@
     "text": "OpenAI's report to California's emergency office says new training runs expected to substantially advance capabilities need sign-off from its head of safety, chief scientist and safety advisory group.",
     "row": "labs-openai-preparedness-framework-no-v3-found-restru",
     "page": "labs.html",
-    "headline": "OpenAI says it is pacing its models after two 2026 training pauses",
+    "headline": "OpenAI says it is not pursuing fully self-improving AI",
     "section": "Frontier AI companies",
     "type": "tracker"
    },
@@ -23689,7 +23855,7 @@
     "text": "OpenAI released GPT-6.3 Astra on Dec 11, saying it reaches the same risk levels as its previous model, including its high level for AI that can improve itself.",
     "row": "labs-openai-preparedness-framework-no-v3-found-restru",
     "page": "labs.html",
-    "headline": "OpenAI says it is pacing its models after two 2026 training pauses",
+    "headline": "OpenAI says it is not pursuing fully self-improving AI",
     "section": "Frontier AI companies",
     "type": "tracker"
    },
@@ -23979,24 +24145,6 @@
     "page": "executive.html",
     "headline": "White House",
     "section": "US executive branch, by agency",
-    "type": "event"
-   },
-   {
-    "date": "2026-06-12",
-    "text": "Commerce Department: Ordered limits on two Anthropic models; Anthropic took both offline for everyone until the order was lifted on June 30.",
-    "row": "executive-commerce-bis-2",
-    "page": "executive.html",
-    "headline": "Commerce Department",
-    "section": "US executive branch, by agency",
-    "type": "event"
-   },
-   {
-    "date": "2026-05-27",
-    "text": "Ohio, Illinois, Massachusetts and Arizona: Paused state tax breaks for building new data centers.",
-    "row": "states-may-27-jun-25-2026",
-    "page": "states.html",
-    "headline": "Ohio, Illinois, Massachusetts and Arizona",
-    "section": "US states",
     "type": "event"
    }
   ],

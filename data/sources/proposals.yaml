@@ -5,6 +5,15 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-proposals-dean-ball-is-insurance-the-answer-2026-12-14
+  measure: Dean Ball, “Is insurance the answer?” (2026-12-14)
+  source: '[P] [OpenAI](https://openai.com/index/is-insurance-the-answer/)'
+  check: Added Dec 15
+  notes: >-
+    Guest essay on OpenAI's site, marked as the author's own views. Proposes loss-of-control insurance
+    (possibly required by law) for internal deployments of frontier agents, with insurer-selected assessors.
+  for:
+  - proposals-dean-ball-is-insurance-the-answer
 - id: src-proposals-secure-ai-project-how-california-can-pace-the-fr
   measure: Secure AI Project, “How California can ‘pace the frontier’” (2026-10-09)
   source: >-
