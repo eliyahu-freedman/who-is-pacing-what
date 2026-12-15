@@ -1,0 +1,43 @@
+url: >-
+  https://www.iaps.ai/research/a-break-glass-plan-to-halt-and-secure-the-american-ai-frontier
+quotes:
+  "In a crisis, the U.S. government must be prepared to halt frontier development as a temporary emergency measure.": "ights\
+    \ and other sensitive assets to manage the risks posed by rsi. slowing development is one option,\
+    \ but it may not buy sufficient time . plan goals in a crisis, the u.s. government must be prepared\
+    \ to halt frontier development as a temporary emergency measure. assuming the decision to halt the\
+    \ frontier has been made, policymakers will need to achieve four goals: 1. mitigating immediate and\
+    \ growing national "
+  ? >-
+    The executive branch must stop high-risk activity within days of a triggering incident by designating
+    covered models, compute, and developers
+  : >-
+    ability development and freezing dangerous models. putting the halt into effect requires coordination
+    between the executive and legislative branches. the executive branch must stop high-risk activity
+    within days of a triggering incident by designating covered models, compute, and developers, and securing
+    commitments from developers and large compute providers to stop covered activity, including recursive
+    self-improvement and further ai r
+  ? >-
+    Congress must then make the halt binding, funded, and enforceable, and a federal oversight body must
+    verify compliance and address violations.
+  : >-
+    d securing commitments from developers and large compute providers to stop covered activity, including
+    recursive self-improvement and further ai r&d. congress must then make the halt binding, funded, and
+    enforceable, and a federal oversight body must verify compliance and address violations. 2. securing
+    frontier models and research from adversarial theft or sabotage in order to maintain the u.s. capability
+    lead. the halt gives the federal
+  ? >-
+    Development should resume only once AI companies can demonstrably protect their models and research
+    from highly capable state-level threat actors.
+  : >-
+    e the halt is temporary, the federal government should lay out a clear plan for resuming development,
+    specifying the conditions developers must meet. development should resume only once ai companies can
+    demonstrably protect their models and research from highly capable state-level threat actors. it should
+    then proceed gradually through a series of federal approvals, each requiring stronger evidence of
+    safety than the last. this report provide
+  This is an interim report.: "ger export controls, and limits on offshore compute to protect the lead\
+    \ of u.s. companies, though these complementary measures are also out of scope. this is an interim\
+    \ report. some elements of this plan remain uncertain or are sensitive to technical and political\
+    \ developments, and we note these throughout the text. we plan "
+fetched: '2026-12-15'
+fetched_by: script
+page_sha256: 64872e07a259296dfdf25dffef0fea0ae1d68c74d4492f5ad085ea6179479e89

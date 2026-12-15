@@ -18,6 +18,18 @@ rows:
     in the verification section.
   for:
   - proposals-hardwired-pause-working-group-feasibility
+- id: src-proposals-iaps-break-glass-plan-halt-secure-frontier-2026-12-15
+  measure: >-
+    IAPS, “A Break-Glass Plan to Halt and Secure the American AI Frontier” (interim report, 2026-12-15)
+  source: >-
+    [P] [IAPS](https://www.iaps.ai/research/a-break-glass-plan-to-halt-and-secure-the-american-ai-frontier)
+  check: Added Dec 15
+  notes: >-
+    Interim report (PDF linked from the page). Plan for a domestic US halt if the decision is made: executive
+    day-one playbook, legislative blueprint, verification and enforcement, safety R&D during the halt,
+    five approval gates to resume. International measures out of scope.
+  for:
+  - proposals-iaps-break-glass-plan-halt-secure-frontier
 - id: src-proposals-dean-ball-is-insurance-the-answer-2026-12-14
   measure: Dean Ball, “Is insurance the answer?” (2026-12-14)
   source: '[P] [OpenAI](https://openai.com/index/is-insurance-the-answer/)'

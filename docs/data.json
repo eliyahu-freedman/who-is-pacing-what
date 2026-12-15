@@ -994,6 +994,79 @@
      ],
      "rows": [
       {
+       "id": "states-dec-11-2026-gov-newsom-ca-eo-n-16-26",
+       "headline": "Governor Newsom orders California agencies to prepare an AI shutdown and self-improvement cap",
+       "summary": "His Dec 11, 2026 order tells state agencies to draft measures of AI-driven AI research and guidance for emergency shutdowns, ready to use once the Legislature passes pending bills.",
+       "actions": [
+        "internal_ai_rd",
+        "halt_pause"
+       ],
+       "status": "In force",
+       "date_iso": "2026-12-11",
+       "cells": {
+        "Date": "Dec 11, 2026",
+        "Actor": "Gov. Newsom, CA",
+        "Action": "EO N-16-26",
+        "Lever": "GovOps to draft metrics on automated AI R&D “to inform deliberations to cap the development and use of RSI”; Cal OES guidance on risk containment protocols “to facilitate orderly shutdowns”; both to apply with authorizing legislation",
+        "Status": "Signed; preparatory only. Says bills introduced that week match the GovOps report's recommendations"
+       },
+       "sources": [
+        {
+         "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+         "tier": "P",
+         "quote": "GovOps shall prioritize the development of a draft list of metrics on automated AI research and development",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+         "tier": "P",
+         "quote": "These metrics shall be selected to inform deliberations to cap the development and use of RSI.",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+         "tier": "P",
+         "quote": "designed to facilitate orderly shutdowns in case of emergency and be implemented quickly with authorizing legislation",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+         "tier": "P",
+         "quote": "members of the California Legislature this week have introduced significant AI safety and security bills that are consistent with these recommendations, including new measures on independent verification, emergency shutdown authority, and RSI",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+         "tier": "P",
+         "quote": "this 11th day of December 2026",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+         "tier": "P",
+         "quote": "ADVANCE STATE’S ABILITY TO ORDER A SHUTDOWN by establishing guidelines for strong risk containment protocols, including an emergency shut-off procedure for rogue AI",
+         "accessed": "2026-12-15"
+        }
+       ],
+       "added": "2026-12-15",
+       "last_checked": "2026-12-15",
+       "fn": [
+        {
+         "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+         "tier": "P",
+         "label": "gov.ca.gov"
+        },
+        {
+         "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+         "tier": "P",
+         "label": "gov.ca.gov"
+        }
+       ],
+       "title": "Gov. Newsom, CA: EO N-16-26",
+       "date": "Dec 11, 2026",
+       "blurb": "GovOps to draft metrics on automated AI R&D “to inform deliberations to cap the development and use of RSI”; Cal OES guidance on risk containment protocols “to facilitate orderly shutdowns”; both to…"
+      },
+      {
        "id": "states-nov-22-2026-national-governors-association",
        "headline": "Governors' association asks Congress for federal AI rules that keep state laws",
        "summary": "Its Nov 22, 2026 principles seek a risk-based framework for frontier models with independent evaluation or audits and reporting of significant safety incidents to federal and state authorities.",
@@ -1353,7 +1426,7 @@
         "Status": "Submitted; GovOps report followed Nov 16/18"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-15",
        "fn": [
         {
          "url": "https://cdn.openai.com/pdf/openai-letter-to-governor-newsom-20261020.pdf",
@@ -1379,7 +1452,7 @@
         "Lever": "Focused on young users",
         "Status": "Filed"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-15",
        "fn": [
         {
          "url": "https://greekreporter.com/2026/11/19/openai-lost-control-ai-agents/",
@@ -1413,7 +1486,7 @@
         "Status": "In effect to Jul 1, 2027"
        },
        "added": "2026-11-11",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-15",
        "fn": [
         {
          "url": "https://www.opb.org/article/2026/10/13/oregon-data-centers-technology-amazon-tina-kotek/",
@@ -1446,7 +1519,7 @@
         "Lever": "Halt new OpenAI model development “without independent safety guardrails”",
         "Status": "No ruling; no hearing set"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-15",
        "fn": [
         {
          "url": "https://www.wlrn.org/government-politics/2026-09-29/florida-ag-files-to-block-chatgpt-development-and-place-restrictions-on-openai",
@@ -1480,7 +1553,7 @@
         "Status": "Sent"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-15",
        "fn": [
         {
          "url": "https://ag.ny.gov/sites/default/files/letters/federal-ai-regulation-letter-2026.pdf",
@@ -1509,7 +1582,7 @@
         "Status": "Registration portal open Nov 10; due Jan 1, 2027"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-15",
        "fn": [
         {
          "url": "https://governor.ny.gov/news/video-audio-photos-rush-transcript-ai-safety-governor-hochul-announces-next-steps-regulate",
@@ -1539,7 +1612,7 @@
         "Lever": "Statutory options: embedded verification organizations, a kill switch, loss-of-control incidents",
         "Status": "Report released Nov 18 (dated Nov 16); see row above"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-15",
        "fn": [
         {
          "url": "https://www.gov.ca.gov/2026/09/18/governor-newsom-issues-executive-order-to-accelerate-independent-oversight-and-advance-the-creation-of-an-ai-kill-switch/",
@@ -1569,7 +1642,7 @@
         "Status": "Conference pending"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-15",
        "fn": [
         {
          "url": "https://www.newbedfordguide.com/massachusetts-gov-healey-lawmakers-put-ai-guardrails-place-crisis-forces-hand/2026/09/18",
@@ -1600,7 +1673,7 @@
         "Status": "Statement"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-15",
        "fn": [
         {
          "url": "https://www.deseret.com/utah/2026/09/14/gov-cox-calls-for-federal-framework-for-ai-regulation/",
@@ -1629,7 +1702,7 @@
         "Lever": "Pause on state-land data-center deals to Jul 1, 2027; kill-switch assessment. DEQ permit pause followed Oct 9 (see row above)",
         "Status": "In effect"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-15",
        "fn": [
         {
          "url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-issues-executive-order-to-advance-ai-safety-and-oversight",
@@ -7605,6 +7678,95 @@
      ],
      "rows": [
       {
+       "id": "proposals-iaps-break-glass-plan-halt-secure-frontier",
+       "headline": "IAPS lays out a plan for an emergency US halt of frontier AI",
+       "summary": "An interim report from the Institute for AI Policy and Strategy sets out how the US government could stop frontier AI work within days of a crisis, enforce it by law, and later restart it in stages.",
+       "actions": [
+        "halt_pause",
+        "training_gate",
+        "internal_ai_rd",
+        "compute_cap",
+        "deployment_limit",
+        "evals_audits"
+       ],
+       "status": "Proposal",
+       "date_iso": "2026-12-15",
+       "cells": {
+        "Proposal": "IAPS (O'Brien, Rosen, Kraprayoon, Labrador, Mittelsteadt, Covino, Haykel), “A Break-Glass Plan to Halt and Secure the American AI Frontier” (interim report)",
+        "Date": "Dec 15, 2026",
+        "Pace what?": "Training, deployment and derivatives of “covered” models (above a day-one compute ceiling or designated on capability); capabilities research and AI-assisted AI R&D at covered developers; fleets of 10,000+ H100e",
+        "Pace how?": "Executive branch halts “within days of a triggering incident” via designations and company commitments (DPA stopgaps); Congress then makes it binding; covered developers at or near 100% external inference; AI R&D with models above 10²⁵ FLOP banned without approval; fleet monitoring, inspections, IVOs",
+        "Then what?": "Revenue-scaled civil penalties, injunctions, criminal penalties for willful violation; court confirmation of orders within 30 days; broadest powers sunset after 18–24 months unless reauthorized. Exit: five approval gates, the first only after RAND SL-5 security; global loosening needs Congress's joint resolution"
+       },
+       "sources": [
+        {
+         "url": "https://www.iaps.ai/research/a-break-glass-plan-to-halt-and-secure-the-american-ai-frontier",
+         "tier": "P",
+         "quote": "The executive branch must stop high-risk activity within days of a triggering incident by designating covered models, compute, and developers",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://www.iaps.ai/research/a-break-glass-plan-to-halt-and-secure-the-american-ai-frontier",
+         "tier": "P",
+         "quote": "Congress must then make the halt binding, funded, and enforceable, and a federal oversight body must verify compliance and address violations.",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf",
+         "tier": "P",
+         "quote": "Covered developers should be prohibited from using any model above the reportable threshold to perform or assist AI R&D without approval.",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf",
+         "tier": "P",
+         "quote": "for covered developers, as an interim measure until approved development continues",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf",
+         "tier": "P",
+         "quote": "Authorize the Department of Justice to seek injunctions, civil penalties scaled to a developer’s revenue, and criminal penalties for willful violation or concealment",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf",
+         "tier": "P",
+         "quote": "Unless Congress reauthorizes them, the following powers should expire 18–24 months after a halt begins",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf",
+         "tier": "P",
+         "quote": "High-level decisions that loosen the halt for every developer, such as raising a capability or compute threshold, or that end federal restrictions entirely, should take effect only once Congress approves them by joint resolution",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://www.iaps.ai/research/a-break-glass-plan-to-halt-and-secure-the-american-ai-frontier",
+         "tier": "P",
+         "quote": "This is an interim report.",
+         "accessed": "2026-12-15"
+        }
+       ],
+       "added": "2026-12-15",
+       "last_checked": "2026-12-15",
+       "fn": [
+        {
+         "url": "https://www.iaps.ai/research/a-break-glass-plan-to-halt-and-secure-the-american-ai-frontier",
+         "tier": "P",
+         "label": "iaps.ai"
+        },
+        {
+         "url": "https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf",
+         "tier": "P",
+         "label": "iaps.ai"
+        }
+       ],
+       "title": "IAPS (O'Brien, Rosen, Kraprayoon, Labrador, Mittelsteadt, Covino, Haykel), “A Break-Glass Plan to Halt and Secure the American AI…",
+       "date": "Dec 15, 2026",
+       "blurb": "Training, deployment and derivatives of “covered” models (above a day-one compute ceiling or designated on capability); capabilities research and AI-assisted AI R&D at covered developers; fleets of…"
+      },
+      {
        "id": "proposals-dean-ball-is-insurance-the-answer",
        "headline": "Dean Ball proposes required insurance for AI tested inside companies",
        "summary": "In an essay on OpenAI's site, Ball says a law requiring loss-of-control insurance for AI systems used inside AI companies could slow development if insurers refuse to cover them.",
@@ -12927,6 +13089,18 @@
  ],
  "new": [
   {
+   "row": "states-dec-11-2026-gov-newsom-ca-eo-n-16-26",
+   "date": "2026-12-15",
+   "change": "On Dec 11 Governor Newsom ordered California agencies to prepare ways to measure AI-driven AI research and guidance for emergency shutdowns of AI models, ready for bills now before the Legislature.",
+   "status": "new"
+  },
+  {
+   "row": "proposals-iaps-break-glass-plan-halt-secure-frontier",
+   "date": "2026-12-15",
+   "change": "Added a Dec 15 report from the Institute for AI Policy and Strategy on how the US government could halt frontier AI development in an emergency and restart it in stages.",
+   "status": "new"
+  },
+  {
    "row": "proposals-hardwired-pause-working-group-feasibility",
    "date": "2026-12-15",
    "change": "Added the Oct 9 report by a Berkeley-led working group that studies a pause of at least ten years on frontier AI training, enforced by halting production of chips that can train AI.",
@@ -12961,21 +13135,9 @@
    "date": "2026-12-14",
    "change": "New York's bill for a one-year pause on data-center permits, passed in June, was sent to Governor Hochul on Dec 11.",
    "status": "updated"
-  },
-  {
-   "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
-   "date": "2026-12-13",
-   "change": "On Dec 10 Anthropic said the risk from AI models helping build their successors is now \"uncertain\" rather than \"low,\" and that training of its next model stays delayed until January.",
-   "status": "updated"
-  },
-  {
-   "row": "executive-white-house-nspm-19",
-   "date": "2026-12-12",
-   "change": "On Dec 11 President Trump signed NSPM-19, ordering civilian agencies to use advanced AI to find and fix weaknesses in their computer systems on set deadlines.",
-   "status": "new"
   }
  ],
- "new_total": 76,
+ "new_total": 78,
  "picks": [],
  "sources": [
   {
@@ -12987,6 +13149,16 @@
     "Notes"
    ],
    "rows": [
+    {
+     "id": "src-states-gov-newsom-ca-eo-n-16-26-2026-12-11",
+     "measure": "Gov. Newsom, CA: EO N-16-26: agencies to prepare RSI metrics and emergency-shutdown guidance for pending bills (2026-12-11)",
+     "source": "[P] [CA Governor](https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf)",
+     "check": "Added Dec 15",
+     "notes": "Signed Dec 11, 2026; follow-up to EO N-9-26 and the Nov GovOps report. Preparatory: metrics and guidance are to be implemented with authorizing legislation. Also orders encryption upgrades (not tracked). Press release on gov.ca.gov the same day. Missed by Dec 12–15 runs (gov.ca.gov 403).",
+     "for": [
+      "states-dec-11-2026-gov-newsom-ca-eo-n-16-26"
+     ]
+    },
     {
      "id": "src-states-ny-s10642-delivered-to-governor-2026-12-11",
      "measure": "NY: Responsible Data Center Development Act, S10642/A11560, delivered to governor (2026-12-11)",
@@ -15303,6 +15475,16 @@
      ]
     },
     {
+     "id": "src-proposals-iaps-break-glass-plan-halt-secure-frontier-2026-12-15",
+     "measure": "IAPS, “A Break-Glass Plan to Halt and Secure the American AI Frontier” (interim report, 2026-12-15)",
+     "source": "[P] [IAPS](https://www.iaps.ai/research/a-break-glass-plan-to-halt-and-secure-the-american-ai-frontier)",
+     "check": "Added Dec 15",
+     "notes": "Interim report (PDF linked from the page). Plan for a domestic US halt if the decision is made: executive day-one playbook, legislative blueprint, verification and enforcement, safety R&D during the halt, five approval gates to resume. International measures out of scope.",
+     "for": [
+      "proposals-iaps-break-glass-plan-halt-secure-frontier"
+     ]
+    },
+    {
      "id": "src-proposals-dean-ball-is-insurance-the-answer-2026-12-14",
      "measure": "Dean Ball, “Is insurance the answer?” (2026-12-14)",
      "source": "[P] [OpenAI](https://openai.com/index/is-insurance-the-answer/)",
@@ -17018,6 +17200,18 @@
  "changelog": [
   {
    "date": "2026-12-15",
+   "row": "states-dec-11-2026-gov-newsom-ca-eo-n-16-26",
+   "kind": "news",
+   "change": "On Dec 11 Governor Newsom ordered California agencies to prepare ways to measure AI-driven AI research and guidance for emergency shutdowns of AI models, ready for bills now before the Legislature."
+  },
+  {
+   "date": "2026-12-15",
+   "row": "proposals-iaps-break-glass-plan-halt-secure-frontier",
+   "kind": "news",
+   "change": "Added a Dec 15 report from the Institute for AI Policy and Strategy on how the US government could halt frontier AI development in an emergency and restart it in stages."
+  },
+  {
+   "date": "2026-12-15",
    "row": "proposals-hardwired-pause-working-group-feasibility",
    "kind": "news",
    "change": "Added the Oct 9 report by a Berkeley-led working group that studies a pause of at least ten years on frontier AI training, enforced by halting production of chips that can train AI."
@@ -17544,6 +17738,119 @@
    ]
   ],
   "items": [
+   {
+    "row": "proposals-iaps-break-glass-plan-halt-secure-frontier",
+    "primary_url": "https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf",
+    "scores": {
+     "D1": {
+      "score": 2,
+      "quote": "Covered developers should be prohibited from using any model above the reportable threshold to perform or assist AI R&D without approval.",
+      "url": "https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf",
+      "note": "Bans AI-assisted AI R&D at covered developers and, redundantly, requires at or near 100% external inference so compute cannot go to internal research."
+     },
+     "D2": {
+      "score": 2,
+      "quote": "The executive branch must stop high-risk activity within days of a triggering incident by designating covered models, compute, and developers",
+      "url": "https://www.iaps.ai/research/a-break-glass-plan-to-halt-and-secure-the-american-ai-frontier",
+      "note": "The government decides to halt and designates what is covered; companies only sign commitments."
+     },
+     "D3": {
+      "score": 2,
+      "quote": "provide auditors access to usage data, and use available telemetry to report whether workloads are inference or training",
+      "url": "https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf",
+      "note": "Compute thresholds, fleet registration, inspections and licensed independent verification organizations alongside federal auditors; capability designations are made by the government."
+     },
+     "D4": {
+      "score": 2,
+      "quote": "It is derived from a covered model, via measures such as fine-tuning, distillation, merging weights with another model, or agent systems built around it.",
+      "url": "https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf",
+      "note": "Covers derivatives, post-training and RL, internal use, affiliates and leased capacity abroad, fleet splitting and capability-designated small models. The report names a gap: capabilities research by developers outside coverage."
+     },
+     "D5": {
+      "score": 2,
+      "quote": "Require the government to ask a court to confirm any order against a company, such as a capability designation or an order to halt training, within 30 days of its issuance.",
+      "url": "https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf",
+      "note": "Orders expire after 60 days without a ruling; 18–24-month sunset of the broadest powers; published reasons for approvals; GAO access and congressional reports."
+     },
+     "D6": {
+      "score": 2,
+      "quote": "High-level decisions that loosen the halt for every developer, such as raising a capability or compute threshold, or that end federal restrictions entirely, should take effect only once Congress approves them by joint resolution",
+      "url": "https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf",
+      "note": "Five approval gates, each with stated evidence (first: RAND SL-5 security) and a named decider (federal oversight body; President and Congress for gates 4–5)."
+     },
+     "D7": {
+      "score": 0,
+      "quote": "we define five “gates” of AI activity that should be subject to review and approval",
+      "url": "https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf",
+      "note": "Three model tiers, two compute tiers, four federal functions, five gates and secure facilities; models under 10²⁵ FLOP carry no requirements unless designated."
+     },
+     "D8": {
+      "score": 2,
+      "quote": "In a crisis, the U.S. government must be prepared to halt frontier development as a temporary emergency measure.",
+      "url": "https://www.iaps.ai/research/a-break-glass-plan-to-halt-and-secure-the-american-ai-frontier",
+      "note": "A full stop of covered development and AI R&D; no estimate of length, and the broadest powers lapse after 18–24 months unless Congress reauthorizes them."
+     },
+     "D9": {
+      "score": 2,
+      "quote": "Left unmanaged, this research could produce an algorithmic overhang",
+      "url": "https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf",
+      "note": "(a) halts algorithmic research; (b) gated restart and a 6–12-month wind-down; (c) weight and insight security from day one; (d) covers distillation, derivatives and fleet splitting."
+     },
+     "D10": {
+      "score": 1,
+      "quote": "Some safety research, such as scalable oversight, could have applications for capabilities, and should therefore be halted until Gate 1",
+      "url": "https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf",
+      "note": "One problem: some safety research is paused until secure facilities exist (low-risk safety research later gets a compute floor). Power is checked by courts, sunset and Congress."
+     },
+     "D11": {
+      "score": 2,
+      "quote": "Authorize the Department of Justice to seek injunctions, civil penalties scaled to a developer’s revenue, and criminal penalties for willful violation or concealment",
+      "url": "https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf",
+      "note": "Verification within the first two weeks; before legislation, penalties are limited to existing law (false statements, DPA orders)."
+     },
+     "R1": {
+      "score": 0,
+      "quote": "This is an interim report.",
+      "url": "https://www.iaps.ai/research/a-break-glass-plan-to-halt-and-secure-the-american-ai-frontier",
+      "note": "Research proposal by a think tank."
+     },
+     "R2": {
+      "score": 0,
+      "quote": "Assuming the decision to halt the frontier has been made, policymakers will need to achieve four goals",
+      "url": "https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf",
+      "note": "No bill or order; a contingency plan for a decision not yet made."
+     },
+     "R3": {
+      "score": 2,
+      "quote": "so a halt agreement could go into effect within days if required in an emergency",
+      "url": "https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf",
+      "note": "Day-one steps use existing executive powers and company commitments; the binding statute comes later."
+     }
+    },
+    "stack_role": [
+     "gauge",
+     "limit",
+     "brake",
+     "referee",
+     "exit"
+    ],
+    "flags": {
+     "antitrust_exposure": false,
+     "needs_china_cooperation": false,
+     "us_lead_effect": "holds or grows (paired with security)"
+    },
+    "scored_by": "Claude",
+    "scored_on": "2026-12-15",
+    "plain_summary": "A plan for how the US government could stop work on the most powerful AI within days of a crisis, enforce the stop by law, and restart in stages.",
+    "kind": "Research or policy proposal",
+    "rubric": "2",
+    "title": "IAPS (O'Brien, Rosen, Kraprayoon, Labrador, Mittelsteadt, Covino, Haykel), “A Break-Glass Plan to Halt and Secure the American AI…",
+    "section": "Non-governmental proposals",
+    "page": "proposals.html",
+    "design": 19,
+    "readiness": 2,
+    "unknown": 0
+   },
    {
     "row": "congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy",
     "primary_url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
@@ -21700,8 +22007,8 @@
   "state_laws_enacted": 3,
   "state_bills_pending": 11,
   "congress_items": 36,
-  "proposals": 68,
-  "rows": 311
+  "proposals": 69,
+  "rows": 313
  },
  "analysed": [
   "congress-monitor-act-s-5856-schiff",
@@ -21710,10 +22017,12 @@
   "proposals-dean-ball-is-insurance-the-answer",
   "proposals-gould-bostock-a-60-day-waiting-period-would-dela",
   "proposals-hardwired-pause-working-group-feasibility",
+  "proposals-iaps-break-glass-plan-halt-secure-frontier",
   "states-aug-24-2026-alabama-ag-marshall",
   "states-aug-3-nov-13-2026",
   "states-ca-ab-1-assure-act-bauer-kahan",
   "states-ca-keeping-human-control-of-ai-act-becker",
+  "states-dec-11-2026-gov-newsom-ca-eo-n-16-26",
   "states-me-ld-307-data-center-moratorium"
  ],
  "designs": [
@@ -22273,6 +22582,26 @@
    "date": "2026-11-23",
    "url": "https://www.iaps.ai/research/ensure-oversight-of-high-risk-ai-development",
    "row": "proposals-iaps-ensure-oversight-of-high-risk-ai-developmen"
+  },
+  {
+   "who": "IAPS",
+   "type": "research",
+   "design": "allocation",
+   "stance": "proposes",
+   "specifics": "Break-glass halt: covered developers at or near 100% external inference; later a mandatory compute floor for low-risk safety research",
+   "date": "2026-12-15",
+   "url": "https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf",
+   "row": "proposals-iaps-break-glass-plan-halt-secure-frontier"
+  },
+  {
+   "who": "IAPS",
+   "type": "research",
+   "design": "compute_cap",
+   "stance": "proposes",
+   "specifics": "Break-glass halt: no training run expected to cross a compute ceiling set on day one, which may be lowered over time",
+   "date": "2026-12-15",
+   "url": "https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf",
+   "row": "proposals-iaps-break-glass-plan-halt-secure-frontier"
   },
   {
    "who": "Gould & Bostock",
@@ -24030,6 +24359,24 @@
   "news": [
    {
     "date": "2026-12-15",
+    "text": "On Dec 11 Governor Newsom ordered California agencies to prepare ways to measure AI-driven AI research and guidance for emergency shutdowns of AI models, ready for bills now before the Legislature.",
+    "row": "states-dec-11-2026-gov-newsom-ca-eo-n-16-26",
+    "page": "states.html",
+    "headline": "Governor Newsom orders California agencies to prepare an AI shutdown and self-improvement cap",
+    "section": "US states",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-15",
+    "text": "Added a Dec 15 report from the Institute for AI Policy and Strategy on how the US government could halt frontier AI development in an emergency and restart it in stages.",
+    "row": "proposals-iaps-break-glass-plan-halt-secure-frontier",
+    "page": "proposals.html",
+    "headline": "IAPS lays out a plan for an emergency US halt of frontier AI",
+    "section": "Non-governmental proposals",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-15",
     "text": "Added the Oct 9 report by a Berkeley-led working group that studies a pause of at least ten years on frontier AI training, enforced by halting production of chips that can train AI.",
     "row": "proposals-hardwired-pause-working-group-feasibility",
     "page": "proposals.html",
@@ -24368,24 +24715,6 @@
     "page": "labs.html",
     "headline": "OpenAI",
     "section": "Frontier AI companies",
-    "type": "event"
-   },
-   {
-    "date": "2026-08-03",
-    "text": "Texas: The state paused connecting new data centers to the power grid while it checked the grid could cope, and paused their environmental permits from Sept 21 to Nov 13.",
-    "row": "states-aug-3-nov-13-2026",
-    "page": "states.html",
-    "headline": "Texas",
-    "section": "US states",
-    "type": "event"
-   },
-   {
-    "date": "2026-07-14",
-    "text": "New York: The governor paused environmental permits for large data centers while they are reviewed.",
-    "row": "states-jul-14-2026-gov-hochul-ny",
-    "page": "states.html",
-    "headline": "New York",
-    "section": "US states",
     "type": "event"
    }
   ],

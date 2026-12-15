@@ -14,6 +14,95 @@ tables:
   - Pace how?
   - Then what?
   rows:
+  - id: proposals-iaps-break-glass-plan-halt-secure-frontier
+    headline: IAPS lays out a plan for an emergency US halt of frontier AI
+    summary: >-
+      An interim report from the Institute for AI Policy and Strategy sets out how the US government could
+      stop frontier AI work within days of a crisis, enforce it by law, and later restart it in stages.
+    actions:
+    - halt_pause
+    - training_gate
+    - internal_ai_rd
+    - compute_cap
+    - deployment_limit
+    - evals_audits
+    status: Proposal
+    date_iso: '2026-12-15'
+    cells:
+      Proposal: >-
+        IAPS (O'Brien, Rosen, Kraprayoon, Labrador, Mittelsteadt, Covino, Haykel), “A Break-Glass Plan
+        to Halt and Secure the American AI Frontier” (interim report)
+      Date: Dec 15, 2026
+      Pace what?: >-
+        Training, deployment and derivatives of “covered” models (above a day-one compute ceiling or designated
+        on capability); capabilities research and AI-assisted AI R&D at covered developers; fleets of
+        10,000+ H100e
+      Pace how?: >-
+        Executive branch halts “within days of a triggering incident” via designations and company commitments
+        (DPA stopgaps); Congress then makes it binding; covered developers at or near 100% external inference;
+        AI R&D with models above 10²⁵ FLOP banned without approval; fleet monitoring, inspections, IVOs
+      Then what?: >-
+        Revenue-scaled civil penalties, injunctions, criminal penalties for willful violation; court confirmation
+        of orders within 30 days; broadest powers sunset after 18–24 months unless reauthorized. Exit:
+        five approval gates, the first only after RAND SL-5 security; global loosening needs Congress's
+        joint resolution
+    sources:
+    - url: >-
+        https://www.iaps.ai/research/a-break-glass-plan-to-halt-and-secure-the-american-ai-frontier
+      tier: P
+      quote: >-
+        The executive branch must stop high-risk activity within days of a triggering incident by designating
+        covered models, compute, and developers
+      accessed: '2026-12-15'
+    - url: >-
+        https://www.iaps.ai/research/a-break-glass-plan-to-halt-and-secure-the-american-ai-frontier
+      tier: P
+      quote: >-
+        Congress must then make the halt binding, funded, and enforceable, and a federal oversight body
+        must verify compliance and address violations.
+      accessed: '2026-12-15'
+    - url: >-
+        https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf
+      tier: P
+      quote: >-
+        Covered developers should be prohibited from using any model above the reportable threshold to
+        perform or assist AI R&D without approval.
+      accessed: '2026-12-15'
+    - url: >-
+        https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf
+      tier: P
+      quote: >-
+        for covered developers, as an interim measure until approved development continues
+      accessed: '2026-12-15'
+    - url: >-
+        https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf
+      tier: P
+      quote: >-
+        Authorize the Department of Justice to seek injunctions, civil penalties scaled to a developer’s
+        revenue, and criminal penalties for willful violation or concealment
+      accessed: '2026-12-15'
+    - url: >-
+        https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf
+      tier: P
+      quote: >-
+        Unless Congress reauthorizes them, the following powers should expire 18–24 months after a halt
+        begins
+      accessed: '2026-12-15'
+    - url: >-
+        https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf
+      tier: P
+      quote: >-
+        High-level decisions that loosen the halt for every developer, such as raising a capability or
+        compute threshold, or that end federal restrictions entirely, should take effect only once Congress
+        approves them by joint resolution
+      accessed: '2026-12-15'
+    - url: >-
+        https://www.iaps.ai/research/a-break-glass-plan-to-halt-and-secure-the-american-ai-frontier
+      tier: P
+      quote: This is an interim report.
+      accessed: '2026-12-15'
+    added: '2026-12-15'
+    last_checked: '2026-12-15'
   - id: proposals-dean-ball-is-insurance-the-answer
     headline: Dean Ball proposes required insurance for AI tested inside companies
     summary: >-
