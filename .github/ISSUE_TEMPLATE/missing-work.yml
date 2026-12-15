@@ -1,0 +1,25 @@
+# Adapted from The Safety Stack's data-repository form (MIT License, (c) 2026 The Safety Stack contributors).
+name: Missing work
+description: A proposal, bill, report or action that paces frontier AI and is missing from the tracker (or buried in the wrong section).
+title: "Missing: "
+labels: [missing-work]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: URL of the work itself (the bill text, the report, the company's page), not a news story about it if you can avoid it.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs
+      description: In a sentence or two, what it would pace and how (see "What we track" on the site).
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where it is now, if anywhere
+      description: Optional. If the tracker already mentions it in passing, which page or row.

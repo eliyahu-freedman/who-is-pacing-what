@@ -16,10 +16,22 @@ Two repositories:
 Setup: `pip install -q pyyaml requests` (and `poppler-utils` if you need PDFs).
 
 1. **Branch.** `git checkout -b daily/YYYY-MM-DD` from an up-to-date `main`.
-2. **Sweep** for news since `data/meta.yaml: last_sweep` (look back two extra days for
+2. **Collect.** Run `python scripts/collect.py --inbox <inbox checkout>`. It reads the fixed
+   feeds, LessWrong and arXiv searches in `sources.yaml` from each source's own watermark,
+   follows the links inside matching posts, adds the inbox's `manual_sources.yaml`, and writes
+   `collect/<today>.md` in the inbox. Work through **every** entry under "New items", "New
+   linked works" and "Linked works in the tracker only outside Proposals": add or change a row,
+   write a lead, or dismiss it with a one-line reason in your log. A work's date does not matter:
+   older work found now is in scope (the tracker began on Dec 11, 2026; much was published
+   before). If the "Recall check" says MISSING, fix it this run or write a lead saying why not.
+   Also read open GitHub issues labelled `missing-work` (`gh issue list --label missing-work`)
+   and treat each link like a manual source; when you add a row for one, comment with the row's
+   link and close the issue (never post anything unconfirmed there).
+   Then **sweep** for news since `data/meta.yaml: last_sweep` (look back two extra days for
    late-indexed items). Sources by section are listed below. Search the web as well, with
    queries such as "pace the frontier", "AI pause", "frontier AI bill", "compute cap",
-   "training run paused", "AI incident reporting law".
+   "training run paused", "AI incident reporting law". When a post you read discusses a
+   proposal, open the proposal itself: a post about a work is not the work.
 3. **Work the inbox:** the 5 oldest open entries in the inbox's `leads.yaml`. Confirm with a
    primary source and add/change a row, or record what you found and leave it open, or close it
    (`status: closed`, `resolution: ...`) if it is settled or out of scope.
@@ -39,7 +51,10 @@ Setup: `pip install -q pyyaml requests` (and `poppler-utils` if you need PDFs).
    `maintainer-approved` label.
 8. **Inbox:** add new leads to `leads.yaml`, update the ones you worked, and write
    `log/YYYY-MM-DD.md`: what you searched, what you added or changed (row ids), what you could
-   not confirm, any PR that is waiting for the maintainer and why. Commit and push to the inbox's `main`.
+   not confirm, any PR that is waiting for the maintainer and why. Include a "Collector"
+   section: candidates seen, how many became rows, leads or dismissals, the recall result and
+   any failed sources. When a work clearly matters and must never be missed again, add it to the
+   inbox's `must_have.yaml`. Commit and push to the inbox's `main` (including `collect/`).
 
 ## Rules for rows
 
@@ -192,5 +207,7 @@ A run that can't reach a required source says so in the log; it never silently s
   China (Cyberspace Administration, MIIT, TC260), Japan Cabinet Office, Korea MSIT, Canada,
   Australia, UN (ai-dialogue), OECD, Council of Europe, G7/G20.
 - **Verification:** arXiv, frontier verification groups, AVERI, hardware-governance work.
+- **Fixed feeds and searches:** `sources.yaml` (run by `scripts/collect.py`); its `no_feed` list
+  names sites that need a web search or a visit instead.
 - **Online discourse (§9):** LessWrong top posts (karma), EA Forum, Substack (Zvi, ACX,
   Transformer, Import AI). Only posts about pausing or pacing; record reach as shown.

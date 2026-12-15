@@ -1,0 +1,106 @@
+# Fixed sources for scripts/collect.py: the feeds, forum and arXiv searches, and pacing vocabulary
+# the daily agent sweeps every run before its own web searches.
+#
+# Adapted from The Safety Stack pipeline (https://github.com/thesafetystack/the-safety-stack-pipeline,
+# MIT License, (c) 2026 The Safety Stack contributors): its configs/channels.yaml feed channels,
+# ForumMagnum /api/search sweeps, newsletter link-following (collect.links) and per-source
+# coverage watermarks. This is a much smaller version of the same ideas.
+#
+# Every feed URL below answered with items on 2026-12-15. Sites with no working feed (they returned
+# 403 or 404 to a script) are listed under `no_feed`: the agent checks them by web search instead.
+
+# Pacing vocabulary. An item matches when its title or text contains any term (case-insensitive).
+# Each group names the lever key(s) it points to (see scripts/lib.py LEVERS) so the agent knows
+# where a hit probably belongs. Terms are also the forum and arXiv search queries.
+concept_groups:
+  - id: pause
+    levers: [halt_pause]
+    terms: ["AI pause", "pause AI", "pause frontier", "frontier pause", "hardwired pause", "training pause",
+            "pause on frontier", "moratorium on AI", "AI moratorium", "stop AI", "halt AI development",
+            "global pause", "conditional pause", "pause agreement"]
+  - id: pacing
+    levers: [halt_pause, training_gate]
+    terms: ["pace the frontier", "pacing AI", "pacing the frontier", "slow down AI", "AI slowdown",
+            "slowing AI", "pacing agreement", "AI race"]
+  - id: compute
+    levers: [compute_cap, chips_data_centers]
+    terms: ["compute cap", "compute threshold", "training compute limit", "FLOP threshold", "compute governance",
+            "compute allocation", "inference-only chips", "inference-only", "chip production",
+            "chip tracking", "location verification", "data center moratorium", "data center pause"]
+  - id: verification
+    levers: [compute_cap, training_gate]
+    terms: ["verifying compute", "compute verification", "hardware-enabled mechanisms", "verification of AI agreements",
+            "verifiable AI agreement", "on-chip governance", "flexHEG"]
+  - id: ai-rd
+    levers: [internal_ai_rd]
+    terms: ["automated AI R&D", "AI R&D automation", "recursive self-improvement", "intelligence explosion",
+            "internal deployment"]
+  - id: treaty
+    levers: [halt_pause, compute_cap]
+    terms: ["international AI agreement", "AI treaty", "superintelligence ban", "ban superintelligence",
+            "US-China AI agreement", "red lines for AI"]
+  - id: gates
+    levers: [training_gate, deployment_limit]
+    terms: ["licensing frontier", "frontier AI licensing", "safety case", "pre-deployment testing",
+            "if-then commitments", "responsible scaling policy", "frontier safety framework"]
+
+# RSS/Atom feeds. `follow_links: true` means: for matching items, also read the links in the body
+# and report linked works whose surrounding text matches a term (the newsletter link-following
+# that would have found the Hardwired Pause report from posts that link to it).
+# `include_re` keeps only item URLs matching the pattern.
+feeds:
+  - {id: zvi, url: "https://thezvi.substack.com/feed", follow_links: true}
+  - {id: import-ai, url: "https://jack-clark.net/feed/", follow_links: true}
+  - {id: paradigm3, url: "https://paradigm3.org/feed.xml", follow_links: true}
+  - {id: ai-safety-in-china, url: "https://aisafetychina.substack.com/feed", follow_links: true}
+  - {id: transformer, url: "https://www.transformernews.ai/feed", follow_links: true}
+  - {id: cais-newsletter, url: "https://newsletter.safe.ai/feed", follow_links: true}
+  - {id: acx, url: "https://www.astralcodexten.com/feed", follow_links: true}
+  - {id: chinatalk, url: "https://www.chinatalk.media/feed", follow_links: true}
+  - {id: hyperdimensional, url: "https://www.hyperdimensional.co/feed", follow_links: true}
+  - {id: understanding-ai, url: "https://www.understandingai.org/feed", follow_links: true}
+  - {id: real-ai, url: "https://therealartificialintelligence.substack.com/feed", follow_links: true}
+  - {id: helen-toner, url: "https://helentoner.substack.com/feed", follow_links: true}
+  - {id: miles-brundage, url: "https://milesbrundage.substack.com/feed", follow_links: true}
+  - {id: dwarkesh, url: "https://www.dwarkesh.com/feed", follow_links: true}
+  - {id: gary-marcus, url: "https://garymarcus.substack.com/feed", follow_links: true}
+  - {id: ai-frontiers, url: "https://aifrontiersmedia.substack.com/feed", follow_links: true}
+  - {id: ai-futures-project, url: "https://blog.ai-futures.org/feed", follow_links: true}
+  - {id: forethought, url: "https://www.forethought.org/feed", follow_links: true}
+  - {id: iaps, url: "https://www.iaps.ai/research?format=rss", follow_links: true}
+  - {id: metr, url: "https://metr.org/feed.xml", follow_links: true}
+  - {id: redwood, url: "https://blog.redwoodresearch.org/feed", follow_links: true}
+  - {id: fli, url: "https://futureoflife.org/feed/", follow_links: true}
+  - {id: pauseai, url: "https://www.pauseai.info/rss.xml", follow_links: true}
+  - {id: cset, url: "https://cset.georgetown.edu/feed/", follow_links: false}
+  - {id: ifp, url: "https://ifp.org/feed/", follow_links: false}
+  - {id: noema, url: "https://www.noemamag.com/feed/", follow_links: false}
+  - {id: openai-news, url: "https://openai.com/news/rss.xml", follow_links: false}
+  - {id: ea-forum-frontpage, url: "https://forum.effectivealtruism.org/feed.xml", follow_links: true}
+
+# Sites with no working feed for a script on 2026-12-15: check by web search or their news page.
+no_feed: [intelligence.org, techgov.intelligence.org, law-ai.org, lawfaremedia.org, epoch.ai,
+          governance.ai, aisi.gov.uk, anthropic.com/news, ai-frontiers.org, cnas.org,
+          carnegieendowment.org, brookings.edu, forum.effectivealtruism.org (search)]
+
+# LessWrong keyword search (ForumMagnum's unauthenticated /api/search; Alignment Forum posts are in the same index), one query per term of every concept group,
+# posts at or above min_karma. Links inside matching posts are followed (via /graphql htmlBody).
+forums:
+  - {id: lesswrong, base: "https://www.lesswrong.com", min_karma: 20, follow_links: true, delay: 0.5}
+# EA Forum search sits behind a Vercel bot check (HTTP 429 to scripts on 2026-12-15): its RSS feed is above;
+# search it by web search instead.
+
+# arXiv Atom API: one abstract-phrase query per term of these groups, in these categories. Technical
+# ML categories (cs.AI, cs.LG) and the ai-rd and gates groups are left out: on 2026-12-15 they returned
+# dozens of "recursive self-improvement" agent papers a week and no pacing work.
+arxiv:
+  groups: [pause, pacing, compute, verification, treaty]
+  categories: [cs.CY, cs.CR, econ.GN, physics.soc-ph]
+  max_per_query: 50
+
+# Links never worth reporting (social media, shops, the newsletters' own plumbing).
+skip_link_hosts: [twitter.com, x.com, t.co, bsky.app, threads.net, mastodon.social, facebook.com,
+  instagram.com, linkedin.com, youtube.com, youtu.be, tiktok.com, reddit.com, wikipedia.org, amazon.com,
+  apple.com, spotify.com, podcasts.apple.com, open.spotify.com, substackcdn.com, gstatic.com,
+  google.com, goo.gl, bit.ly, discord.gg, discord.com, patreon.com, manifold.markets, polymarket.com,
+  kalshi.com, metaculus.com, github.com, imgur.com, giphy.com, archive.org, archive.ph]
