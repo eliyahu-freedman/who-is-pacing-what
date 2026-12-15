@@ -1183,7 +1183,7 @@ function renderHappened(D, idx){
   if (E.length) h += '<section class="sec" aria-labelledby="h-chart"><h2 id="h-chart">The record for 2026</h2>' + timelineHTML(E.length, timelineTitle(E)) + "</section>";
   const G = inForce(D), total = G.gov.length + G.co.length;
   h += '<section class="sec" aria-labelledby="h-force"><h2 id="h-force">In force today</h2><p class="intro">These ' + total + " measures have at least one part that is binding or has actually been used. Everything else in the tracker is partial, voluntary or only proposed.</p>" +
-    '<h3 class="sub" id="types">The ' + nTypes + ' types of action</h3><p class="intro">A law, a company policy or a proposal can limit advanced AI in ' + nTypes + " ways. The tracker sorts every measure by which of these " + nTypes + " types of action it uses, and the tables below use the same names.</p>" + leverDefs(D, true);
+    '<h3 class="sub" id="types">The ' + nTypes + ' types of action</h3><p class="intro">A law, a company policy or a proposal can limit advanced AI in ' + nTypes + " ways. Every measure in the tracker is tagged with the ones it uses.</p>" + leverDefs(D, true);
   const table = (title, id, items, kind, none) => {
     let t = '<h3 class="sub" id="' + id + '">' + title + "</h3>";
     if (!items.length) return t + '<p style="margin-top:10px">' + none + "</p>";
@@ -1208,7 +1208,7 @@ function flagsHTML(it){
 }
 const critLabel = c => (CRIT_PLAIN[c] || [(CRIT.find(x => x[0] === c) || [c,c])[1].replace(/\bthe lab\b/g,"the company").replace(/\blab\b/g,"company"), ""]);
 function barHTML(label, v, max){ return '<div class="bar"><span class="k">' + esc(label) + " <b>" + v + " of " + max + '</b></span><i aria-hidden="true"><b style="width:' + Math.max(0, Math.min(100, v / max * 100)).toFixed(0) + '%"></b></i></div>'; }
-const BARS_NOTE = '<p class="bars-note"><strong>Design:</strong> is it well built to actually slow AI safely? <strong>Readiness:</strong> is it binding, does it have a path to adoption, could it take effect in time?</p>';
+const BARS_NOTE = '<p class="bars-note"><strong>Design:</strong> is it well built to slow AI safely? <strong>Readiness:</strong> is it binding, does it have a path to adoption, could it take effect in time?</p>';
 function barsHTML(it){ return '<div class="bars">' + barHTML("How well designed:", it.design, DMAX) + barHTML("How ready to happen:", it.readiness, RMAX) + "</div>" + BARS_NOTE + flagsHTML(it) + (v2Pending(it) ? '<p class="bars-note">Not yet rescored on the questions added in version 2 of the rubric; those earn no points for now.</p>' : ""); }
 /* Are the quotes behind an item's scores taken from news summaries rather than the official text? */
 function secInfo(it){ const q = Object.keys((it && it.scores) || {}).map(k => it.scores[k]).filter(s => s && s.quote), n = q.filter(s => s.secondary).length; return {any: n > 0, all: q.length > 0 && n === q.length}; }
@@ -1244,7 +1244,7 @@ function renderTop(D, idx, A){
     (nPend ? "<p>The rubric moved to version 2 on Dec 11, 2026, adding four design questions. " + (nPend === items.length ? "The " + items.length + " proposals are" : nPend + " of the " + items.length + " proposals " + (nPend === 1 ? "is" : "are")) + " still being rescored on the new questions; until then " + (nPend === 1 && nPend !== items.length ? "it earns" : "they earn") + " no points for them, so " + (nPend === 1 && nPend !== items.length ? "its total is" : "their totals are") + " lower than " + (nPend === 1 && nPend !== items.length ? "it" : "they") + " will be.</p>" : "") +
     '<p class="note">Scores by Claude, an AI system, using a published rubric; every score cites its source. Where a text says nothing on a question, it is marked “Not stated” and earns no points. Read <a href="about.html#rubric">the rubric</a>.</p></div></section>';
   const FIRST = 10;
-  h += '<section class="sec" aria-labelledby="h-rank"><h2 id="h-rank">The ' + items.length + ' scored proposals, best designed first</h2><p class="note" style="margin:-8px 0 18px">Ordered by design score; ties are ordered by readiness.</p><ol class="cells c1 plist" id="plist">' + items.map((it,i) => {
+  h += '<section class="sec" aria-labelledby="h-rank"><h2 id="h-rank">The ' + items.length + ' scored proposals, best designed first</h2><p class="note" style="margin:-8px 0 18px">Ties are ordered by readiness.</p><ol class="cells c1 plist" id="plist">' + items.map((it,i) => {
     const x = idx[it.row], t = itHead(idx,it), sm = it.plain_summary || (x && x.r.summary ? plain(x.r.summary) : ""), blurb = x ? x.r.blurb : "", from = fromName(it.section || (x ? secShort(x.s) : ""));
     return '<li class="prop" id="p-' + esc(it.row) + '"' + (i >= FIRST ? " hidden" : "") + '><div><p style="margin:0"><span class="pill"><span aria-hidden="true">' + (i+1) + (it.kind ? " · " : "") + "</span>" + esc(it.kind || "") + "</span></p>" + '<h3><span class="vh">Number ' + (i+1) + ": </span>" + esc(t) + "</h3>" + (from ? '<p class="from">From: ' + esc(from) + "</p>" : "") +
       (sm ? '<p class="blurb"><strong>What it would do:</strong> ' + esc(sm) + "</p>" : blurb && !/…$/.test(blurb) ? '<p class="blurb">' + esc(blurb) + "</p>" : "") + barsHTML(it) + (secInfo(it).all ? SEC_BANNER : "") +
@@ -1256,9 +1256,9 @@ function renderTop(D, idx, A){
   const HI_D = Math.ceil(DMAX * 5 / 7), HI_R = Math.ceil(RMAX * 2 / 3), both = items.filter(it => it.design >= HI_D && it.readiness >= HI_R).length;
   h += '<section class="sec" aria-labelledby="h-sc"><h2 id="h-sc">Design and readiness together</h2><figure class="chart" aria-labelledby="sc-title"><h3 class="chart-title" id="sc-title">' +
     (both ? plural(both,"proposal scores","proposals score") + " high on both design and readiness" : "No proposal scores high on both design and readiness") + "</h3>" +
-    '<p class="chart-sub">Each dot is a proposal, or several with the same two scores. Further right is better designed; higher up is closer to happening. ' + (both ? "" : "None reaches " + HI_D + " of " + DMAX + " on design together with " + HI_R + " of " + RMAX + " on readiness. ") + '<span class="tap">Select a dot to see what it stands for.</span></p>' +
-    '<div id="scatter"></div><p class="scrollhint" id="sc-hint" hidden>Slide the chart sideways to see all of it. It opens on the selected dot.</p><div class="detail" id="sc-detail" aria-live="polite"></div>' +
-    '<p class="chart-note">A number inside a dot means that many proposals share the same two scores.</p><p class="source">Source: Who Is Pacing What tracker. ' + items.length + ' proposals. Scores by Claude, an AI system, using a published rubric; every score cites its source.</p></figure></section>';
+    '<p class="chart-sub">Each dot is a proposal. Further right is better designed; higher up is closer to happening. ' + (both ? "" : "None reaches " + HI_D + " of " + DMAX + " on design together with " + HI_R + " of " + RMAX + " on readiness. ") + '<span class="tap">Select a dot to see which proposals.</span></p>' +
+    '<div id="scatter"></div><p class="scrollhint" id="sc-hint" hidden>Slide the chart sideways to see all of it.</p><div class="detail" id="sc-detail" aria-live="polite"></div>' +
+    '<p class="chart-note">A number inside a dot means that many proposals share the same two scores.</p><p class="source">Source: Who Is Pacing What tracker. ' + items.length + ' proposals, scored by Claude, an AI system.</p></figure></section>';
   return h;
 }
 function mountTop(D, idx, A){
@@ -1343,8 +1343,7 @@ function renderDesigns(D, idx){
   if (!DS.length) return h + '<p class="rest">No approaches have been recorded yet.</p></section>';
   const uniq = (d, f) => { const out = []; E.filter(e => e.design === d.key && f(e)).forEach(e => { if (!out.includes(e.who)) out.push(e.who); }); return out; };
   const ranked = DS.map(d => ({d, n: uniq(d, e => e.stance === "proposes").length})).sort((a,b) => b.n - a.n);
-  h += '<p class="answer">There are ' + DS.length + " main ways to draw a limit. “" + esc(dName(ranked[0].d)) + "” has the most supporters: " + ranked[0].n + '.</p><p class="rest">Each approach is a kind of rule a limit could use. Below, each one is explained in a sentence, with the types of action it relates to, who supports it' +
-    (bills.length ? " and what " + plural(bills.length,"leading bill") + " (" + esc(listWords(bills)) + ") " + (bills.length === 1 ? "does" : "do") + " about it" : "") + ".</p></section>";
+  h += '<p class="answer">There are ' + DS.length + " main ways to draw a limit. “" + esc(dName(ranked[0].d)) + "” has the most supporters: " + ranked[0].n + '.</p><p class="rest">Each approach is a kind of rule a limit could use.</p></section>';
   h += '<section class="sec" aria-labelledby="h-dl"><h2 id="h-dl">The ' + DS.length + ' approaches</h2><ol class="cells c2 dlist">' + DS.map((d,i) => {
     const sup = uniq(d, e => e.stance === "proposes"), pow = uniq(d, e => e.stance === "power_only" || e.stance === "disclosure_only"), mod = uniq(d, e => e.stance === "models"), ag = uniq(d, e => e.stance === "against");
     return '<li class="design" id="' + esc(d.key) + '"><div><p style="margin:0"><span class="pill">' + (d.plain_name && d.name && d.plain_name !== d.name ? esc(d.name) : '<span class="vh">Approach </span>' + (i+1)) + "</span></p><h3>" + esc(dName(d)) + "</h3>" + (d.aka ? '<p class="aka">Also called ' + esc(d.aka.replace(/;\s*/g,", ")) + ".</p>" : "") + '<p class="rule">“' + esc(rmQ(d.rule)) + '”</p><p class="def">' + esc(d.definition) + "</p>" + relTypes(D, d) +
@@ -1363,7 +1362,7 @@ function renderDesigns(D, idx){
   const types = ETYPES.filter(t => who.some(w => w.type === t[0])); who.forEach(w => { if (!types.some(t => t[0] === w.type)) types.push([w.type, w.type]); });
   const rank = s => { const i = STANCE_ORDER.indexOf(s); return i < 0 ? 9 : i; };
   if (who.length){
-    h += '<section class="sec" aria-labelledby="h-mx"><h2 id="h-mx">Everyone, side by side</h2><p class="intro">One row for each organization or person; one column for each approach. “Supports” means they have proposed that approach. Select any word in the table for the details: each paper, bill or statement, with its source.</p>' +
+    h += '<section class="sec" aria-labelledby="h-mx"><h2 id="h-mx">Everyone, side by side</h2><p class="intro">“Supports” means they have proposed that approach.</p>' +
       '<div class="tbox mxbox" tabindex="0" role="region" aria-label="Table of who supports which approach"><table class="mx" id="mx"><thead><tr><th scope="col">Who</th>' + DS.map(d => '<th scope="col"><a href="' + SELF + "#" + esc(d.key) + '">' + esc(dName(d)) + "</a></th>").join("") + "</tr></thead><tbody>" +
       types.map(t => '<tr class="g"><th colspan="' + (DS.length + 1) + '" scope="colgroup">' + esc(t[1]) + "</th></tr>" + who.filter(w => w.type === t[0]).map(w => '<tr><th scope="row">' + esc(w.who) + "</th>" + DS.map(d => {
         const es = w.by[d.key]; if (!es) return "<td></td>";
@@ -1371,16 +1370,16 @@ function renderDesigns(D, idx){
         const st = es[0].stance, S = STANCE[st] || [st, st];
         return '<td><button type="button" class="cb' + (st === "proposes" ? "" : " o") + '" data-w="' + who.indexOf(w) + '" data-d="' + esc(d.key) + '" aria-pressed="false" aria-label="' + esc(w.who + ", " + dName(d) + ": " + S[1] + (es.length > 1 ? " (" + es.length + " items)" : "") + ". Show details.") + '">' + esc(S[0]) + "</button></td>";
       }).join("") + "</tr>").join("")).join("") + "</tbody></table></div>" +
-      '<p class="scrollhint" id="mx-hint" hidden>Slide the table sideways to see all ' + DS.length + " approaches. The names stay in view.</p>" +
+      '<p class="scrollhint" id="mx-hint" hidden>Slide the table sideways to see all ' + DS.length + " approaches.</p>" +
       '<div class="detail" id="mx-detail" aria-live="polite" tabindex="-1"><p style="margin:0">Select a word in the table to see what that organization or person has said, with the source.</p></div></section>';
   }
-  if ((D.bill_coverage||[]).length) h += '<section class="sec" aria-labelledby="h-cov"><h2 id="h-cov">Who the bills would apply to</h2><p class="intro">The bills differ in which AI models and which companies they cover. “Operations” is a measure of the computing work used to train a model.</p><div class="tbox"><table class="stack"><thead><tr><th scope="col">Bill</th><th scope="col">Which AI models it covers</th><th scope="col">Which companies it covers</th></tr></thead><tbody>' +
+  if ((D.bill_coverage||[]).length) h += '<section class="sec" aria-labelledby="h-cov"><h2 id="h-cov">Who the bills would apply to</h2><p class="intro">“Operations” is a measure of the computing work used to train a model.</p><div class="tbox"><table class="stack"><thead><tr><th scope="col">Bill</th><th scope="col">Which AI models it covers</th><th scope="col">Which companies it covers</th></tr></thead><tbody>' +
     D.bill_coverage.map(b => { const m = stripCites(b.models), dv = stripCites(b.developers);
       return '<tr><th scope="row">' + esc(b.bill) + '<br><span style="font:400 17px/1.4 var(--ui);color:var(--ink2)">' + esc(b.author || "") + "</span>" + (b.url ? '<br><a style="font:600 17px var(--ui);display:inline-block;padding:6px 0" href="' + esc(b.url) + '" target="_blank" rel="noopener" aria-label="Source for ' + esc(b.bill) + '">Source</a>' : "") + '</th><td data-l="Which AI models it covers">' + inline(m.text) + citeLine(m.cites) + '</td><td data-l="Which companies it covers">' + inline(dv.text) + citeLine(dv.cites) + "</td></tr>"; }).join("") + "</tbody></table></div></section>";
-  h += '<section class="sec" aria-labelledby="h-th"><h2 id="h-th">Which worry each approach answers</h2><p class="intro">An approach only helps if it acts on the thing that makes AI dangerous. People disagree about what that is. The table shows whether each approach would act on each of 3 common worries.</p><ul class="measure" style="padding-left:1.2em">' +
+  h += '<section class="sec" aria-labelledby="h-th"><h2 id="h-th">Which worry each approach answers</h2><p class="intro">An approach only helps if it acts on what makes AI dangerous. People disagree about what that is. The table shows whether each approach would act on each of 3 common worries.</p><ul class="measure" style="padding-left:1.2em">' +
     THEORIES.map(t => "<li><strong>" + t[1] + ".</strong> " + t[2] + "</li>").join("") + '</ul><div class="tbox"><table class="stack"><thead><tr><th scope="col">Approach</th>' + THEORIES.map(t => '<th scope="col">' + t[1] + "</th>").join("") + "</tr></thead><tbody>" +
     DS.map(d => '<tr><th scope="row">' + esc(dName(d)) + "</th>" + THEORIES.map(t => { const v = (d.theories||{})[t[0]]; return '<td data-l="' + t[1] + '">' + esc(TH_WORD[v] || v || "Not recorded") + "</td>"; }).join("") + "</tr>").join("") + "</tbody></table></div>" +
-    '<p class="note" style="margin-top:18px">The answers in this table are the tracker’s own analysis of how each approach works. They are judgments, not quotations, and not the positions of the people and groups listed above.</p></section>';
+    '<p class="note" style="margin-top:18px">These answers are the tracker’s own judgments, not quotations, and not the positions of the people and groups listed above.</p></section>';
   window.__designWho = who;
   return h;
 }
@@ -1610,7 +1609,7 @@ function bRankHTML(D, idx, total){
   if (above.length){ const nx = Math.min.apply(null, above.map(i => i.design)), g = above.filter(i => i.design === nx); h += " Next above: " + some(g, 2) + " (" + nx + ")."; }
   else h += " None of them scores higher" + (tie.length ? "." : "; the best is " + link(items.slice().sort((a, b) => b.design - a.design)[0]) + " (" + Math.max.apply(null, items.map(i => i.design)) + ").");
   if (below.length && above.length){ const nx = Math.max.apply(null, below.map(i => i.design)), g = below.filter(i => i.design === nx); h += " Next below: " + some(g, 2) + " (" + nx + ")."; }
-  return h + '</p><p class="b-small">A rough comparison. The scored proposals were scored by reading their full texts; the workbench applies the short rules to your choices only, and counts only design, not readiness.' + (pend ? " " + (pend === items.length ? "The scored proposals have" : pend + " of the " + items.length + " scored proposals have") + " not yet been rescored on the four questions added in version 2, so for now their totals are lower than they will be." : "") + "</p>";
+  return h + '</p><p class="b-small">A rough comparison: the proposals were scored from their full texts; the workbench applies short rules to your choices and counts design only.' + (pend ? " " + (pend === items.length ? "The scored proposals have" : pend + " of the " + items.length + " scored proposals have") + " not yet been rescored on the four questions added in version 2, so for now their totals are lower than they will be." : "") + "</p>";
 }
 function bResultHTML(D, idx, B, st){
   const v = st.v, R = B.rules || {}, sc = bScore(B, v), QK = {}; for (const q of B.questions) QK[q.key] = q;
@@ -1663,7 +1662,7 @@ function bResultHTML(D, idx, B, st){
   h += "</section>";
   /* 4. published estimates */
   h += '<section class="b-sec" aria-labelledby="b-h4" tabindex="-1"><h2 id="b-h4">What research estimates</h2><p><strong>Published estimates, quoted. This page doesn’t forecast.</strong></p>';
-  if (!EST.length) h += '<p class="b-small">No published estimates have been added to the tracker yet. When they are, the ones that match your limits will be quoted here with their sources.</p>';
+  if (!EST.length) h += '<p class="b-small">No published estimates have been added to the tracker yet.</p>';
   else if (!L.length) h += '<p class="b-small">Switch on a limit to see the published estimates for it. The tracker holds ' + plural(EST.length, "estimate") + ".</p>";
   else if (!match.length) h += '<p class="b-small">None of the ' + plural(EST.length, "published estimate") + " in the tracker is about the limits you chose.</p>";
   const unitWord = s => String(s || "").trim().toLowerCase().replace(/^%/, "percent ").split(/\s+/)[0].replace(/s$/, "");
@@ -1742,7 +1741,7 @@ function renderBuilder(D){
   let h = '<section class="lead b-lead"><p class="kicker">Proposals · a workbench for researchers</p><h1>Design a pacing proposal</h1>';
   if (!B || !Array.isArray(B.questions) || !Array.isArray(B.parts)) return h + '<p class="rest">The workbench data did not load. <a href="top-proposals.html">See the ranked proposals</a>.</p></section>';
   const R = B.rules || {};
-  h += '<p class="rest" style="max-width:40em">For researchers drafting and comparing pacing designs. Put a proposal together part by part and a report card updates as you go: a design score, the parts of a working loop that are present or missing, the bills and people already behind each limit, and published estimates quoted with their sources. The score comes from fixed, published rules, a mechanical version of <a href="about.html#rubric">the rubric</a> used to score real proposals. <strong>This page doesn’t forecast:</strong> there is no model behind it and it predicts nothing about timelines. The layout is inspired by the AI Futures Project’s Policy Explorer.<sup><a href="' + SELF + '#b-fn" aria-label="Note 1">1</a></sup></p>' +
+  h += '<p class="rest" style="max-width:40em">Put a proposal together part by part. The report card updates as you go: a design score, which parts of a working loop are missing, the bills and people behind each limit, and published estimates with their sources. The score comes from fixed rules, a mechanical version of <a href="about.html#rubric">the rubric</a> used to score real proposals. <strong>This page doesn’t forecast.</strong><sup><a href="' + SELF + '#b-fn" aria-label="Note 1">1</a></sup></p>' +
     '<details class="b-how" id="b-how"><summary>How scoring works</summary><p class="note" style="margin:8px 0 0">Each of the ' + B_CODES.length + ' design criteria earns 2, 1 or 0 points from your choices, by the rules below (version 2 of the rubric), for a total out of ' + B_MAX + '. “' + esc((R.R3 || {}).name || "In time") + '” is scored the same way but kept out of the total.</p><dl class="defs">' +
     B_CODES.concat(["R3"]).map(c => { const r = R[c]; if (!r) return ""; return "<dt>" + esc(r.name) + (c === "R3" ? " (not in the total)" : "") + "</dt><dd>" + [r.two ? "<b>Strong, 2 points:</b> " + sup(r.two) : "", r.one ? "<b>Partly, 1 point:</b> " + sup(r.one) : "", r.zero ? "<b>No, 0 points:</b> " + sup(r.zero) : "", r.unknown ? "<b>Not stated, no points:</b> " + sup(r.unknown) : ""].filter(Boolean).join("<br>") + "</dd>"; }).join("") + "</dl>" +
     (R.readiness_note ? '<p class="note" style="margin:14px 0 0">' + esc(R.readiness_note) + "</p>" : "") + "</details></section>";
@@ -1840,7 +1839,7 @@ function renderTracker(D){
   const rowsN = s => s.tables.reduce((a,t) => a + (t.kind === "levers" ? 0 : t.rows.length), 0);
   const total = D.sections.reduce((a,s) => a + rowsN(s), 0);
   let h = '<section class="lead"><p class="kicker">Full tracker · ' + esc(D.as_of) + "</p><h1>The full tracker</h1>" +
-    '<p class="rest">Everything the tracker records: ' + total + " entries in " + D.sections.length + " sections, each with its sources. Every section opens as readable entries and can also be shown as a table. To find a bill, company or person by name, use the search at the top of the page. <a href=\"about.html#scope\">What counts →</a></p></section>";
+    '<p class="rest">' + total + " entries in " + D.sections.length + " sections, each with its sources. <a href=\"about.html#scope\">What counts →</a></p></section>";
   h += filterBarHTML({find:true}) + '<div id="hub-res"></div>';
   h += '<section class="sec" aria-labelledby="h-secs"><h2 id="h-secs">The ' + D.sections.length + ' sections</h2><ul class="cells c3">' + D.sections.map(s => {
     const main = s.tables.filter(t => t.kind !== "levers"), first = main[0];
@@ -1849,8 +1848,8 @@ function renderTracker(D){
       (s.description ? "" : first ? "Each entry records: " + esc(first.columns.map(colName).join(", ").toLowerCase().replace(/^./, c => c.toUpperCase()).replace(/\bag(s?)\b/g,"AG$1").replace(/\?$/,"")) + "." : "") + (!s.description && others.length ? " Also on the page: " + esc(others.join("; ")) + "." : "") + "</span></a></li>";
   }).join("") + "</ul></section>";
   h += '<section class="sec" aria-labelledby="h-also"><h2 id="h-also">Behind the tracker</h2><ul class="cells c3">' +
-    '<li class="lk"><a class="blk" href="sources.html"><span class="pill">Sources</span><span class="d">Every source the tracker rests on, with the verification notes for each one.</span></a></li>' +
-    '<li class="lk"><a class="blk" href="changes.html"><span class="pill">What changed</span><span class="d">The latest updates and the entries added in each update.</span></a></li>' +
+    '<li class="lk"><a class="blk" href="sources.html"><span class="pill">Sources</span><span class="d">Every source, with its verification notes.</span></a></li>' +
+    '<li class="lk"><a class="blk" href="changes.html"><span class="pill">What changed</span><span class="d">Every change, newest first.</span></a></li>' +
     '<li class="lk"><a class="blk" href="about.html"><span class="pill">About</span><span class="d">Why it exists, how it is made, the types of action, the scoring rubric and a glossary.</span></a></li></ul></section>';
   return h;
 }
@@ -1878,8 +1877,8 @@ function renderSection(D, s, idx, A){
     stat = '<p class="stat">We track ' + plural(bills.length, "federal bill or draft", "federal bills and drafts") + "; " + (law ? law + (law === 1 ? " has" : " have") : "none have") + " become law.</p>";
   }
   let h = '<section class="lead"><p class="crumbs"><a href="tracker.html">Full tracker</a> › Section ' + esc(s.order) + " of " + D.sections.length + "</p><h1>" + esc(s.title) + "</h1>" + stat +
-    '<p class="rest">' + (s.description ? esc(s.description) + " " : "") + plural(n,"entry","entries") + ", each ending with links to its sources.</p>" +
-    '<div class="toolbar"><button type="button" class="btn" id="b-view" aria-pressed="false">Show as a table</button><span id="view-note">Tables are denser and are meant for specialists.</span></div>' +
+    '<p class="rest">' + (s.description ? esc(s.description) + " " : "") + plural(n,"entry","entries") + ".</p>" +
+    '<div class="toolbar"><button type="button" class="btn" id="b-view" aria-pressed="false">Show as a table</button><span id="view-note">Tables are for specialists.</span></div>' +
     (s.tables.length > 1 ? '<ul class="onpage" aria-label="On this page">' + s.tables.map((t,j) => '<li><a href="' + SELF + "#" + esc(t.id) + '">' + esc(heads[j]) + " (" + t.rows.length + ")</a></li>").join("") + "</ul>" : "") + "</section>";
   h += (s.notes||[]).filter(nn => !nn.under).map(nn => '<p class="note" style="margin-top:24px">' + inline(nn.text) + "</p>").join("");
   h += filterBarHTML({}) + '<div id="sec-body"></div>';
@@ -1938,7 +1937,7 @@ function mountSection(D, s, A){
   function draw(){
     body.innerHTML = sectionBody(D, s, A, asTable, F); glossarize(body); decorate(body);
     btn.setAttribute("aria-pressed", asTable); btn.textContent = asTable ? "Show as readable entries" : "Show as a table";
-    note.textContent = asTable ? "You are seeing the dense table view." : "Tables are denser and are meant for specialists.";
+    note.textContent = asTable ? "" : "Tables are for specialists.";
   }
   const FB = mountFilters(D, rows, dated ? "newest" : "listed", f => { F = f; draw(); });
   body.addEventListener("click", e => { if (e.target.closest("[data-clear]")){ FB.clear(); byId("filters").scrollIntoView({block:"start"}); byId("fb-toggle").focus({preventScroll:true}); } });
@@ -1973,7 +1972,7 @@ function renderAnalysis(D, idx, A, id, an){
 function renderSources(D){
   const total = D.sources.reduce((a,g) => a + g.rows.length, 0);
   let h = '<section class="lead"><p class="crumbs"><a href="tracker.html">Full tracker</a> › Sources</p><h1>Sources and verification notes</h1>' +
-    '<p class="rest">How each entry was checked: ' + total + " source notes in " + D.sources.length + " groups, which match the sections of the tracker. A primary source is the original document, such as the text of a bill. A news or secondary source is a report about it, such as a news article.</p></section>";
+    '<p class="rest">' + total + " source notes, grouped by section. A primary source is the original document, such as the text of a bill. A news or secondary source is a report about it, such as a news article.</p></section>";
   h += '<div style="margin-top:28px">' + D.sources.map((g,i) => '<details class="srcgrp"><summary>' + esc(g.group) + ' <span>' + plural(g.rows.length,"source note") + '</span></summary><ul class="entries" style="margin-top:0">' +
     g.rows.map(r => { const m = /^\s*\\?\[(P|S)\\?\]\s*/.exec(r.source || ""), src = (r.source || "").replace(/^\s*\\?\[(P|S)\\?\]\s*/,""), x = (r.for||[]).length ? window.__idx[r.for[0]] : null;
       const notes = [r.check, r.notes].filter(Boolean).map(v => inline(v).replace(/\s+$/,"")).map(v => /[.!?]$/.test(v) ? v : v + ".").join(" ");
@@ -1984,7 +1983,7 @@ function renderSources(D){
   return h;
 }
 function renderChanges(D, idx, A){
-  let h = '<section class="lead"><p class="crumbs"><a href="tracker.html">Full tracker</a> › What changed</p><h1>What changed</h1><p class="rest">The tracker is checked every day. These are the latest changes, newest first, followed by the entries added in each update.</p></section>';
+  let h = '<section class="lead"><p class="crumbs"><a href="tracker.html">Full tracker</a> › What changed</p><h1>What changed</h1><p class="rest">Newest first.</p></section>';
   h += '<section class="sec" aria-labelledby="h-log"><h2 id="h-log">Latest changes</h2><ul class="log">' + (D.changelog||[]).map(e => "<li><time datetime=\"" + esc(e.date) + '">' + esc(fd(e.date)) + "</time>" + inline(e.change) + (idx[e.row] ? ' <br><a href="' + bestHref(idx,A,e.row) + '" aria-label="' + esc(plain(e.change)) + ' Read more.">' + (A.has(e.row) ? "Read the analysis" : "See the entry") + "</a>" : "") + "</li>").join("") + "</ul></section>";
   const byDate = {};
   for (const id in idx){ const a = idx[id].r.added; if (a) (byDate[a] = byDate[a] || []).push(id); }
@@ -2006,19 +2005,19 @@ function rubricHTML(){
   return '<section class="sec" aria-labelledby="rubric"><h2 id="rubric">How proposals are scored (version 2)</h2><div class="measure"><p>Every scored proposal is asked the same ' + (nD + nR) + ' questions. Each answer earns 2 points (“Strong”), 1 point (“Partly”) or 0 points (“No”). Where the text says nothing on a question, it is marked “Not stated” and earns no points.</p>' +
     '<p><strong>What changed from version 1:</strong> four design questions were added (a real slowdown, what happens to held-back progress, side effects, and enforcement with teeth), and four were revised (checking without trusting the company, the way out, simplicity and side costs, and “In time”, which was “Time to start”), so design is now out of ' + DMAX + ', up from 14.</p>' +
     '<p>Scores by Claude, an AI system, using this rubric; every score cites its source. <a href="top-proposals.html">See the scored proposals</a>.</p></div>' +
-    grp("D", "Design: " + nD + " questions, up to " + DMAX + " points", "Is the plan well built to actually slow AI safely?") + grp("R", "Readiness: " + nR + " questions, up to " + RMAX + " points", "Is it binding, does it have a path to adoption, and could it take effect in time?") +
+    grp("D", "Design: " + nD + " questions, up to " + DMAX + " points", "Is the plan well built to slow AI safely?") + grp("R", "Readiness: " + nR + " questions, up to " + RMAX + " points", "Is it binding, does it have a path to adoption, and could it take effect in time?") +
     '<h3 class="sub">Noted, but not scored</h3><div class="measure"><p>Three things are recorded for each proposal without points: whether it only works with China’s cooperation; its effect on the US lead over China given today’s security (may shrink, unclear, or holds or grows when paired with security); and whether it needs companies to coordinate with each other, which raises antitrust questions.</p></div></section>';
 }
 function glossaryHTML(D){
   const G = (D.glossary || []).filter(g => g && g.term).slice().sort((a,b) => a.term.toLowerCase() < b.term.toLowerCase() ? -1 : 1); if (!G.length) return "";
-  return '<section class="sec" aria-labelledby="glossary" data-nogl><h2 id="glossary">Glossary</h2><p class="intro">Short explanations of the abbreviations and technical terms used in the tracker. Anywhere on the site, a term with a dotted underline can be selected to show its meaning.</p><dl class="defs two">' +
+  return '<section class="sec" aria-labelledby="glossary" data-nogl><h2 id="glossary">Glossary</h2><p class="intro">Anywhere on the site, a term with a dotted underline can be selected to show its meaning.</p><dl class="defs two">' +
     G.map(g => "<div><dt>" + esc(g.term) + "</dt><dd>" + esc(g.meaning) + "</dd></div>").join("") + "</dl></section>";
 }
 function renderAbout(D){
   const nTypes = Object.keys(D.lever_defs||{}).length;
   return '<section class="lead" style="padding-bottom:0"><p class="crumbs"><a href="tracker.html">Full tracker</a> › About this tracker</p></section><article class="prose">' + md(D.intro, {prefix:"i"}) + "</article>" +
     (D.scope ? '<section class="sec" aria-labelledby="scope"><h2 id="scope">What we track and how</h2><div class="prose">' + md(D.scope, {shift:1, prefix:"s"}) + "</div></section>" : "") + groupSummary(D) +
-    '<section class="sec" aria-labelledby="types"><h2 id="types">The ' + nTypes + ' types of action</h2><p class="intro">A law, a company policy or a proposal can limit advanced AI in ' + nTypes + " ways. The tracker sorts every measure by which of these " + nTypes + " types of action it uses.</p>" + leverDefs(D) + "</section>" +
+    '<section class="sec" aria-labelledby="types"><h2 id="types">The ' + nTypes + ' types of action</h2><p class="intro">A law, a company policy or a proposal can limit advanced AI in ' + nTypes + " ways. Every measure in the tracker is tagged with the ones it uses.</p>" + leverDefs(D) + "</section>" +
     rubricHTML() + glossaryHTML(D) +
     '<section class="sec" aria-labelledby="h-made"><h2 id="h-made">How it is made</h2><div class="measure"><p>The tracker is updated every day by an AI agent (Claude). A change is accepted only when each quoted source can be found on the page it cites. The introduction above is written by a person.</p>' +
     '<p>The data and text are free to reuse with credit (Creative Commons Attribution 4.0). Code is under the MIT License.</p>' +
@@ -2159,7 +2158,7 @@ function mountTicker(D){
 function renderLatest(D){
   const T = tickerData(D), secName = {};
   (D.sections || []).forEach(s => { secName[s.page] = secShort(s); });
-  let h = '<section class="lead"><h1>Latest</h1><p class="rest">Every verified update to the tracker, newest first. <a href="feed.xml">Subscribe with RSS</a>.</p></section>';
+  let h = '<section class="lead"><h1>Latest</h1><p class="rest">Newest first. <a href="feed.xml">Subscribe with RSS</a>.</p></section>';
   h += '<div class="lt' + (T.ctx.length ? " has-side" : "") + '"><section class="lt-main" aria-labelledby="h-upd"><h2 class="vh" id="h-upd">Updates by date</h2>';
   if (!T.news.length) h += '<p class="note">No updates are listed yet.</p>';
   const dates = []; T.news.forEach(n => { if (dates.indexOf(n.date) < 0) dates.push(n.date); });

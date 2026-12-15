@@ -12128,7 +12128,7 @@
       {
        "id": "discourse-oct-31-against-sura-scott-alexander-lesswrong-ac",
        "headline": "Scott Alexander argues against AI companies stopping alone to raise alarm",
-       "summary": "His widely read post opposes “stop unilaterally and raise awareness” as the main strategy but still supports a global pause and AI companies pausing together.",
+       "summary": "His post opposes “stop unilaterally and raise awareness” as the main strategy but still supports a global pause and AI companies pausing together.",
        "actions": [
         "halt_pause"
        ],
@@ -12318,7 +12318,7 @@
       },
       {
        "id": "discourse-nov-29-comments-on-anthropic-s-strategy-ca23",
-       "headline": "CA23 urges Anthropic to actually try to make a pause happen",
+       "headline": "CA23 urges Anthropic to try to make a pause happen",
        "summary": "The post says Anthropic's revealed strategy is to race, then pause to use up its lead, and urges it to try to make a pause or pacing happen.",
        "actions": [
         "halt_pause"
@@ -12574,7 +12574,7 @@
       {
        "id": "discourse-dec-2-distributed-ai-training-is-less-scary-than",
        "headline": "Dan Parshall says AI training split across sites can be detected",
-       "summary": "He argues electric grid power signatures can still reveal AI training spread across multiple sites, easing a key verification worry.",
+       "summary": "He argues electric grid power signatures can still reveal AI training spread across multiple sites, easing a verification worry.",
        "actions": [
         "compute_cap",
         "training_gate",
@@ -20806,7 +20806,7 @@
     },
     "scored_by": "Claude Opus 5.5",
     "scored_on": "2026-12-11",
-    "plain_summary": "Outside evaluators would work inside AI companies to verify that announced pauses really happen.",
+    "plain_summary": "Outside evaluators would work inside AI companies to verify that announced pauses happen.",
     "kind": "Research or policy proposal",
     "rubric": "2",
     "title": "GovAI (Charnock), “Verifying Frontier AI Pause Claims Through Embedded Assessments”",
