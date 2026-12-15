@@ -172,7 +172,14 @@ def http_post(url: str, payload, tries: int = 4) -> requests.Response:
 def http_get(url: str, **kw) -> requests.Response:
     last = None
     for ua in (UA, BROWSER_UA):
-        r = requests.get(url, headers={"User-Agent": ua}, timeout=30, **kw)
+        for attempt in range(3):  # arXiv's API times out under load; back off and retry
+            try:
+                r = requests.get(url, headers={"User-Agent": ua}, timeout=60, **kw)
+                break
+            except (requests.Timeout, requests.ConnectionError):
+                if attempt == 2:
+                    raise
+                time.sleep(15 * (attempt + 1))
         if r.status_code not in (403, 406, 429):
             return r
         last = r
