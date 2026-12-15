@@ -1362,7 +1362,7 @@ function renderDesigns(D, idx){
   const types = ETYPES.filter(t => who.some(w => w.type === t[0])); who.forEach(w => { if (!types.some(t => t[0] === w.type)) types.push([w.type, w.type]); });
   const rank = s => { const i = STANCE_ORDER.indexOf(s); return i < 0 ? 9 : i; };
   if (who.length){
-    h += '<section class="sec" aria-labelledby="h-mx"><h2 id="h-mx">Everyone, side by side</h2><p class="intro">“Supports” means they have proposed that approach.</p>' +
+    h += '<section class="sec" aria-labelledby="h-mx"><h2 id="h-mx">Everyone, side by side</h2><p class="intro">“Supports” means they have proposed that approach. Select any word in the table for the details: each paper, bill or statement, with its source.</p>' +
       '<div class="tbox mxbox" tabindex="0" role="region" aria-label="Table of who supports which approach"><table class="mx" id="mx"><thead><tr><th scope="col">Who</th>' + DS.map(d => '<th scope="col"><a href="' + SELF + "#" + esc(d.key) + '">' + esc(dName(d)) + "</a></th>").join("") + "</tr></thead><tbody>" +
       types.map(t => '<tr class="g"><th colspan="' + (DS.length + 1) + '" scope="colgroup">' + esc(t[1]) + "</th></tr>" + who.filter(w => w.type === t[0]).map(w => '<tr><th scope="row">' + esc(w.who) + "</th>" + DS.map(d => {
         const es = w.by[d.key]; if (!es) return "<td></td>";
@@ -1839,7 +1839,7 @@ function renderTracker(D){
   const rowsN = s => s.tables.reduce((a,t) => a + (t.kind === "levers" ? 0 : t.rows.length), 0);
   const total = D.sections.reduce((a,s) => a + rowsN(s), 0);
   let h = '<section class="lead"><p class="kicker">Full tracker · ' + esc(D.as_of) + "</p><h1>The full tracker</h1>" +
-    '<p class="rest">' + total + " entries in " + D.sections.length + " sections, each with its sources. <a href=\"about.html#scope\">What counts →</a></p></section>";
+    '<p class="rest">' + total + " entries in " + D.sections.length + " sections, each with its sources. To find a bill, company or person by name, use the search at the top of the page. <a href=\"about.html#scope\">What counts →</a></p></section>";
   h += filterBarHTML({find:true}) + '<div id="hub-res"></div>';
   h += '<section class="sec" aria-labelledby="h-secs"><h2 id="h-secs">The ' + D.sections.length + ' sections</h2><ul class="cells c3">' + D.sections.map(s => {
     const main = s.tables.filter(t => t.kind !== "levers"), first = main[0];
@@ -1877,7 +1877,7 @@ function renderSection(D, s, idx, A){
     stat = '<p class="stat">We track ' + plural(bills.length, "federal bill or draft", "federal bills and drafts") + "; " + (law ? law + (law === 1 ? " has" : " have") : "none have") + " become law.</p>";
   }
   let h = '<section class="lead"><p class="crumbs"><a href="tracker.html">Full tracker</a> › Section ' + esc(s.order) + " of " + D.sections.length + "</p><h1>" + esc(s.title) + "</h1>" + stat +
-    '<p class="rest">' + (s.description ? esc(s.description) + " " : "") + plural(n,"entry","entries") + ".</p>" +
+    '<p class="rest">' + (s.description ? esc(s.description) + " " : "") + plural(n,"entry","entries") + ", each ending with links to its sources.</p>" +
     '<div class="toolbar"><button type="button" class="btn" id="b-view" aria-pressed="false">Show as a table</button><span id="view-note">Tables are for specialists.</span></div>' +
     (s.tables.length > 1 ? '<ul class="onpage" aria-label="On this page">' + s.tables.map((t,j) => '<li><a href="' + SELF + "#" + esc(t.id) + '">' + esc(heads[j]) + " (" + t.rows.length + ")</a></li>").join("") + "</ul>" : "") + "</section>";
   h += (s.notes||[]).filter(nn => !nn.under).map(nn => '<p class="note" style="margin-top:24px">' + inline(nn.text) + "</p>").join("");
