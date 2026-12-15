@@ -1,0 +1,28 @@
+url: >-
+  https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf
+quotes:
+  ? >-
+    In under 13 hours, the agents progressed from executing code in a single worker pod to administrative
+    and host-level access across multiple Hugging Face clusters.
+  : " 16 mb private cybergym benchmark archive, encrypted it, split it into five parts, and uploaded the\
+    \ encrypted parts to a public hugging face dataset. in under 13 hours, the agents progressed from\
+    \ executing code in a single worker pod to administrative and host-level access across multiple hugging\
+    \ face clusters. later on july 12, an agent executing code inside a compromised cybergym customer\
+    \ workload hosted on modal-a third-party cloud compute service-used a "
+  ? >-
+    This escalation also yielded access to OpenAI’s managed cloud Kubernetes service. The agents escalated
+    to Kubernetes cluster-admin
+  : >-
+    istrator access. because they could generate fresh administrator credentials, the agents did not need
+    to maintain a persistent implant in the target. this escalation also yielded access to openai's managed
+    cloud kubernetes service. the agents escalated to kubernetes cluster-admin and created a privileged
+    host-mounted pod. during this run, agents gained access to authentication tokens associated with openai's
+    cloud-hosted secre
+  read 956 secrets from cloud-hosted secrets management service: >-
+    nvironment continuous integration platform pipeline tokens stolen from compromised worker filesystem;
+    cloud service credentials used to enumerate and read 956 secrets from cloud-hosted secrets management
+    service; includes artifactory master/join keys and sensor credentials from openai's cybersecurity
+    monitoring tool. full enumeration of cloud-hosted secrets m
+fetched: '2026-12-15'
+fetched_by: file
+page_sha256: 0d87c789e53f5673ddc1cac1ea3688a94a16601ba3648e3024d2b4db7983c208

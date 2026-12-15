@@ -329,6 +329,7 @@ def site_payload(d, fns, new, total_new):
         "verdict": d["verdict"],
         "lever_defs": {l["key"]: l for l in d["levers"]},
         "events": d["events"],
+        "incidents": d["incidents"],
         "scores": scores_payload(d),
         "stats": stats(d),
         "analysed": sorted(d["analyses"]),

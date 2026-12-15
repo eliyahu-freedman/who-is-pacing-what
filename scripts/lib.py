@@ -45,6 +45,7 @@ def load_all(root=ROOT):
         "changelog": load_yaml(data / "changelog.yaml") or [],
         "meta": load_yaml(data / "meta.yaml"),
         "events": opt("events.yaml") or [],
+        "incidents": opt("incidents.yaml") or [],
         "designs": opt("designs.yaml") or [],
         "endorsements": opt("endorsements.yaml") or [],
         "bill_coverage": opt("bill_coverage.yaml") or [],

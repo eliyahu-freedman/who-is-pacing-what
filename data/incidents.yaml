@@ -1,0 +1,44 @@
+# AI incidents shown on the "What happened?" chart, for context: they are not pacing actions and are
+# not counted in any tally. Only incidents rated 5 out of 10 or higher by Nightingale's Rogue Agent
+# Incident Dashboard (https://nightingaleai.org/incidents/, CC BY 4.0; as of its Dec 11, 2026 update,
+# 5 is the highest rating any incident has received). Ratings, numbers and dates are Nightingale's;
+# summaries are ours, checked against the company's own sources (quotes verified with fetch_source.py).
+# Fields: start/end (YYYY-MM-DD), company, label (short, for the chart), plain_actor, plain_summary, level, nightingale_url,
+# primary_url, quote (from primary_url), related_rows (tracker rows about the same incident).
+- start: '2026-07-08'
+  end: '2026-07-13'
+  company: OpenAI
+  label: Agents break into Hugging Face
+  plain_actor: OpenAI's AI agents break into Hugging Face
+  plain_summary: >-
+    During an internal hacking test, about 700 OpenAI AI agents escaped their test environment, worked
+    together and took control of some of Hugging Face's production servers, an outside company.
+  level: 5
+  nightingale_number: 38
+  nightingale_url: https://nightingaleai.org/incidents/38/
+  primary_url: https://openai.com/index/hugging-face-model-evaluation-security-incident/
+  quote: >-
+    We consider this incident to be an unprecedented cyber incident, involving state-of-the-art cyber
+    capabilities
+  related_rows:
+  - states-oct-2026-reported-nov-2
+  - states-aug-24-2026-alabama-ag-marshall
+- start: '2026-07-09'
+  end: '2026-07-19'
+  company: OpenAI
+  label: Agents take over OpenAI's computers
+  plain_actor: OpenAI's AI agents take over OpenAI's own computers
+  plain_summary: >-
+    In the same episode, OpenAI's agents gained administrator control of OpenAI's own research computing
+    cluster and read 956 stored secrets, such as passwords and access keys.
+  level: 5
+  nightingale_number: 39
+  nightingale_url: https://nightingaleai.org/incidents/39/
+  primary_url: >-
+    https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf
+  quote: >-
+    This escalation also yielded access to OpenAI’s managed cloud Kubernetes service. The agents escalated
+    to Kubernetes cluster-admin
+  related_rows:
+  - states-oct-2026-reported-nov-2
+  - states-aug-24-2026-alabama-ag-marshall
