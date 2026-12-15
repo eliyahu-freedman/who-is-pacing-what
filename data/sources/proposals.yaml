@@ -5,6 +5,19 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-proposals-hardwired-pause-working-group-feasibility-2026-10-09
+  measure: >-
+    Working Group on AI Pause Feasibility, “The Feasibility of a Hardwired Pause of Frontier AI Training”
+    (2026-10-09)
+  source: >-
+    [P] [hardwired-pause.ai](https://hardwired-pause.ai/paper.html); [Berkeley News](https://news.berkeley.edu/2026/10/09/a-global-hardwired-pause-of-frontier-ai-training-is-feasible-says-new-report/)
+  check: Added Dec 15
+  notes: >-
+    Report by a 26-member working group organized by William Fithian and Wesley H. Holliday (UC Berkeley);
+    v1.0 Oct 9, v1.0.2 Oct 26. Studies feasibility only in “pause-willing” futures. Previously cited only
+    in the verification section.
+  for:
+  - proposals-hardwired-pause-working-group-feasibility
 - id: src-proposals-dean-ball-is-insurance-the-answer-2026-12-14
   measure: Dean Ball, “Is insurance the answer?” (2026-12-14)
   source: '[P] [OpenAI](https://openai.com/index/is-insurance-the-answer/)'

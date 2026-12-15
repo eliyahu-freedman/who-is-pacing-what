@@ -4448,3 +4448,149 @@
     growing.
   kind: Research paper or analysis
   rubric: '2'
+- row: proposals-hardwired-pause-working-group-feasibility
+  primary_url: https://hardwired-pause.ai/paper.html
+  scores:
+    D1:
+      score: 1
+      quote: Prohibit the training of new frontier AI models during the pause.
+      url: https://hardwired-pause.ai/paper.html
+      note: >-
+        A general ban on new frontier training also stops AI-automated research from producing new frontier
+        models, but research using whitelisted models is not restricted; the report notes such inference
+        could help suggest “algorithmic improvements to engineers”.
+    D2:
+      score: 2
+      quote: >-
+        the core negative mandates of a hardwired pause, namely bans on training new frontier AI models
+        and on manufacturing new training-capable AI chips, could be implemented immediately by the U.S.
+        and China alone
+      url: https://hardwired-pause.ai/paper.html
+      note: Governments and a treaty authority decide; companies have no say over the pause.
+    D3:
+      score: 2
+      quote: >-
+        operationalizes technical aspects of verification primarily through quantitative accounting of
+        hardware capacity, with a focus on enforcement through denial of sufficient model training capacity
+        to would-be defectors.
+      url: https://hardwired-pause.ai/paper.html
+      note: >-
+        Chip counts, location attestation, wafer logs and inspections by treaty authorities; whitelisting
+        safety judgments are made by governing authorities, not companies.
+    D4:
+      score: 2
+      quote: >-
+        Use of existing accelerator hardware would be prohibited for any use other than licensed inference
+        on whitelisted models or designated exceptional uses
+      url: https://hardwired-pause.ai/paper.html
+      note: >-
+        Covers all actors and hardware, pre- and post-training, unapproved fine-tunes, chip and lithography
+        production, with penalties. Gaps the report names: scaffolding of existing models and small-scale
+        fine-tuning of sub-frontier models are not covered.
+    D5:
+      score: 1
+      quote: >-
+        To reduce the risk of arbitrary or discriminatory licensing, authorities could, e.g. follow published
+        criteria and procedures; provide reasons for whitelisting decisions; decide applications within
+        clearly defined periods; and provide timely review, including judicial review under domestic law.
+      url: https://hardwired-pause.ai/paper.html
+      note: >-
+        Offered as options (in a footnote), alongside a fixed initial term with renewals and de-whitelisting
+        insurance; no review of the decision to pause itself.
+    D6:
+      score: 1
+      quote: >-
+        it would be premature to name technical conditions under which a pause might be lifted, but a
+        pause would need to clearly specify procedural steps for any exit condition.
+      url: https://hardwired-pause.ai/paper.html
+      note: >-
+        A 10-year initial term with mandated renewals and states parties' mutual decision to dissolve
+        are named, but no conditions for ending it are stated.
+    D7:
+      score: 0
+      quote: >-
+        we predict the need for a substantial international inspection process to verify a number of the
+        treaty’s provisions.
+      url: https://hardwired-pause.ai/paper.html
+      note: >-
+        Four phases, a treaty organization, a global chip census, license auctions, compute ledgers with
+        discount factors and lithography tracking; consumer GPUs and CPUs are left alone.
+    R1:
+      score: 0
+      quote: >-
+        This report presents preliminary assessments by an interdisciplinary academic working group created
+        to study the feasibility of mechanisms for pausing frontier AI training
+      url: https://hardwired-pause.ai/paper.html
+      note: Academic feasibility study.
+    R2:
+      score: 0
+      quote: >-
+        the idea that either the U.S. or China would agree to pause further development of its frontier
+        AI models, let alone negotiate and ratify a verifiable, reciprocal agreement might seem chimerical.
+      url: https://hardwired-pause.ai/paper.html
+      note: >-
+        No government vehicle; the analysis is conditional on “pause-willing” leaders and does not estimate
+        the probability of a pause.
+    R3:
+      score: 0
+      quote: >-
+        We consider Phase 1 to begin as soon as the U.S. and China agree to a pause minimally implementing
+        the two core mandates against training new frontier
+      url: https://hardwired-pause.ai/paper.html
+      note: >-
+        Needs a US–China agreement first (informal at the start, a treaty later) and, in the US, new federal
+        legislation; once agreed, a training halt could come “in short order”.
+    D8:
+      score: 2
+      quote: >-
+        It follows that a hardwired pause, if implemented in the near future, could likely endure for
+        at least a decade
+      url: https://hardwired-pause.ai/executive-summary.html
+      note: >-
+        A full stop of frontier training; the decade holds if post-pause efficiency gains stay at or below
+        one order of magnitude every five years (about half as long at 2.7x a year).
+    D9:
+      score: 1
+      quote: >-
+        Conduct a global census to account for the pre-pause stock of training-capable AI chips, and govern
+        all training-capable chips
+      url: https://hardwired-pause.ai/paper.html
+      note: >-
+        (d) closes routes: production halt, chip census, lithography tracking, all actors. Its phase-out
+        of “dry tinder” chips targets the computing-power overhang, but it sets no limit on algorithmic
+        research, no gradual release and no weight-security rule.
+    D10:
+      score: 0
+      quote: >-
+        Depending on its implementation, it could entrench the market positions of leading companies,
+        requiring regulation of AI developers as government-created oligopolies.
+      url: https://hardwired-pause.ai/executive-summary.html
+      note: >-
+        Two problems the report names: entrenching incumbents, and frozen models that “would potentially
+        create black market niches for sub-frontier models”; security fixes must also avoid retraining.
+    D11:
+      score: 2
+      quote: >-
+        Failure to comply would incur graduated legal penalties including seizure upon discovery of undeclared
+        hardware; late compliance would entail financial penalties and lost profits.
+      url: https://hardwired-pause.ai/paper.html
+      note: >-
+        Seizure, fines, loss of licenses and inspections; verification is to be “ramped up quickly at
+        the outset of Phase 1”. Penalty sizes are not set.
+  stack_role:
+  - gauge
+  - limit
+  - brake
+  - referee
+  - exit
+  flags:
+    antitrust_exposure: false
+    needs_china_cooperation: true
+    us_lead_effect: unclear
+  scored_by: Claude Opus 5.5
+  scored_on: '2026-12-15'
+  plain_summary: >-
+    A study finding that a pause of a decade or more on training more powerful AI could be enforced through
+    AI chips, if US and Chinese leaders wanted one.
+  kind: Research or policy proposal
+  rubric: '2'

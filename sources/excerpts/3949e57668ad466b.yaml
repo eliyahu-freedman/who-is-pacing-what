@@ -1,0 +1,39 @@
+url: https://hardwired-pause.ai/abstract.html
+quotes:
+  ? >-
+    It replaces training-capable chips with inference-only chips, which can run approved AI models for
+    inference, potentially at much higher speeds and with much greater energy efficiency, but cannot practically
+    train new frontier AI models, due to the way the chips are constructed.
+  : >-
+    during the pause. second, over time it phases out the pre-pause stock of training-capable chips, which
+    constitute "dry tinder" for a resumed ai race. it replaces training-capable chips with inference-only
+    chips, which can run approved ai models for inference, potentially at much higher speeds and with
+    much greater energy efficiency, but cannot practically train new frontier ai models, due to the way
+    the chips are constructed. if successful, this replacement-together with other mitigations against
+    harms from deployed ai systems-would allow the diffusion of inference on exis
+  ? >-
+    We assess that a hardwired pause would be feasible to implement now or in the near future, if world
+    leaders wanted to pause, and that its durability would depend on geopolitical and technical conditions
+    that we analyze in the report.
+  : >-
+    while avoiding the additional risks to economic and social well-being and to national security posed
+    by the training of increasingly powerful models. we assess that a hardwired pause would be feasible
+    to implement now or in the near future, if world leaders wanted to pause, and that its durability
+    would depend on geopolitical and technical conditions that we analyze in the report. read the executive
+    summary
+  ? >-
+    over time it phases out the pre-pause stock of training-capable chips, which constitute “dry tinder”
+    for a resumed AI race.
+  : ' a decade or longer, the hardwired pause goes further in two ways. first, it stops the production
+    of training-capable chips during the pause. second, over time it phases out the pre-pause stock of
+    training-capable chips, which constitute "dry tinder" for a resumed ai race. it replaces training-capable
+    chips with inference-only chips, which can run approved ai models for inference, potentially at much
+    higher speeds and w'
+  over time it phases out the pre-pause stock of training-capable chips: " a decade or longer, the hardwired\
+    \ pause goes further in two ways. first, it stops the production of training-capable chips during\
+    \ the pause. second, over time it phases out the pre-pause stock of training-capable chips, which\
+    \ constitute \"dry tinder\" for a resumed ai race. it replaces training-capable chips with inference-only\
+    \ chips, which can run approved ai models "
+fetched: '2026-12-15'
+fetched_by: file
+page_sha256: 870ac030564518540913917af67a21929665ae99f308ea5a995e6d87a8460bd6

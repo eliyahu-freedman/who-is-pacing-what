@@ -15,8 +15,8 @@ tables:
   - id: verification-hardware-throttles
     headline: Researchers show chips can be built to throttle AI work
     summary: >-
-      Princeton work shows chip-level throttles can slow work by up to about 80%; a Hardwired Pause report
-      says halting training-chip production could enforce a verified pause of 10+ years.
+      Princeton work shows chip-level throttles can slow work by up to about 80%; a Berkeley-led report
+      finds a pause of a decade or more feasible under four conditions, by halting training-chip production.
     actions:
     - compute_cap
     - training_gate
@@ -30,9 +30,18 @@ tables:
         Ma et al. (Princeton), arXiv 2607.18069; Hardwired Pause working group (inference-only chips)
       Makes checkable: Compute cap; training gate
       Key finding: >-
-        Graduated slowdowns of up to ~80% via cache and bandwidth throttles, adding under 10K flip-flops
-        Hardwired Pause report (Oct 9): a verified pause of ≥10 years by halting training-chip production.
-    last_checked: '2026-12-06'
+        Graduated slowdowns of up to ~80% via cache and bandwidth throttles, adding under 10K flip-flops;
+        Hardwired Pause report (Oct 9): a pause of a decade or more is feasible if states govern chip
+        making, find existing chips, build inference-only chips in time and efficiency gains stay at the
+        pre-pause rate (see Proposals).
+    last_checked: '2026-12-15'
+    sources:
+    - url: https://hardwired-pause.ai/executive-summary.html
+      tier: P
+      quote: >-
+        We assess a durable hardwired pause of a decade or more to be feasible if (1) states cooperate
+        to govern the manufacture of AI chips, (2) states share information to locate pre-pause chips,
+      accessed: '2026-12-15'
   - id: verification-hardware-governance-taxonomy
     headline: Study finds treaty-critical chip controls are the least developed
     summary: >-
