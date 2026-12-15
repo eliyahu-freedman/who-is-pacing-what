@@ -105,10 +105,10 @@ tables:
         base models
       accessed: '2026-12-13'
   - id: labs-openai-preparedness-framework-no-v3-found-restru
-    headline: OpenAI says it is pacing its models after two 2026 training pauses
+    headline: OpenAI says it is not pursuing fully self-improving AI
     summary: >-
-      OpenAI says it will “pause training or withhold release” until safety requirements are met; GPT-6.2
-      and GPT-6.3 Astra (Dec 11) meet its High self-improvement threshold.
+      On Dec 14 OpenAI said it is “not pursuing full recursive self-improvement” and keeps humans reviewing
+      AI research; it has paused training twice in 2026.
     actions:
     - halt_pause
     - training_gate
@@ -116,7 +116,7 @@ tables:
     - evals_audits
     - internal_ai_rd
     status: Voluntary commitment
-    date_iso: '2026-12-11'
+    date_iso: '2026-12-14'
     cells:
       Lab: OpenAI
       Framework and pause commitment: >-
@@ -156,9 +156,12 @@ tables:
         are committed to not crossing”; publishes internal pretraining loss (“below 0.8”; expects “further
         transformative capabilities” at ~0.68–0.7). Altman and Brockman, “People must remain in control
         of the future” (Nov 30): “evolving limits on how smart superintelligence becomes relative to people”;
-        “a commitment every frontier lab should be willing to make.” No numbers, enforcer or government
-        role.
-    last_checked: '2026-12-14'
+        “a commitment every frontier lab should be willing to make.” Chen (head of alignment), “Preserving
+        human understanding in the age of superintelligence” (Dec 14): “We are not pursuing full recursive
+        self-improvement”; before a method enters large-scale training, “a human research owner should
+        present the experimental evidence”; “RSI” team renamed “Research Intelligence”; will “work towards
+        shared rules on pacing development.” No numbers, enforcer or government role.
+    last_checked: '2026-12-15'
     sources:
     - url: https://openai.com/index/introducing-gpt-6-3-astra/
       tier: P
@@ -197,6 +200,24 @@ tables:
       tier: P
       quote: It covers June 4 through September 4, 2026
       accessed: '2026-12-14'
+    - url: https://openai.com/index/preserving-human-understanding/
+      tier: P
+      quote: We are not pursuing full recursive self-improvement
+      accessed: '2026-12-15'
+    - url: https://openai.com/index/preserving-human-understanding/
+      tier: P
+      quote: >-
+        before incorporating a method into large-scale training, a human research owner should present
+        the experimental evidence and answer questions from researchers with relevant expertise
+      accessed: '2026-12-15'
+    - url: https://openai.com/index/preserving-human-understanding/
+      tier: P
+      quote: work towards shared rules on pacing development
+      accessed: '2026-12-15'
+    - url: https://openai.com/index/preserving-human-understanding/
+      tier: P
+      quote: we are renaming that team Research Intelligence
+      accessed: '2026-12-15'
   - id: labs-google-deepmind
     headline: Google DeepMind gives cyber defenders first access to new Gemini 4 models
     summary: >-

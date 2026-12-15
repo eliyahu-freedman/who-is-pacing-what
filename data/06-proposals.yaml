@@ -14,6 +14,70 @@ tables:
   - Pace how?
   - Then what?
   rows:
+  - id: proposals-dean-ball-is-insurance-the-answer
+    headline: Dean Ball proposes required insurance for AI tested inside companies
+    summary: >-
+      In an essay on OpenAI's site, Ball says a law requiring loss-of-control insurance for AI systems
+      used inside AI companies could slow development if insurers refuse to cover them.
+    actions:
+    - internal_ai_rd
+    - evals_audits
+    - halt_pause
+    status: Proposal
+    date_iso: '2026-12-14'
+    cells:
+      Proposal: >-
+        Dean Ball, “Is insurance the answer?” (guest essay on OpenAI's site; “the author’s own views”)
+      Date: Dec 14, 2026
+      Pace what?: Internal deployment of frontier agents (testing and internal research)
+      Pace how?: >-
+        Loss-of-control insurance, by choice or by law, for agents “deployed for testing or internal research”;
+        insurers pick independent assessors; a lab whose risk is “too large to insure” would have to “stop
+        advancing the frontier”; mutual insurance an option
+      Then what?: >-
+        If no insurer can cover any frontier deployment, the industry is “effectively forced to pause”;
+        uninsurability as “a market-based trigger to impel further government action.” Trigger: insurer
+        refusal or price; exit: changed R&D practices
+    sources:
+    - url: https://openai.com/index/is-insurance-the-answer/
+      tier: P
+      quote: >-
+        If a law required an insurance policy for frontier agents deployed within AI companies, it could
+        serve as a de facto means of pacing the frontier
+      accessed: '2026-12-15'
+    - url: https://openai.com/index/is-insurance-the-answer/
+      tier: P
+      quote: >-
+        loses control over a frontier agent the developer has deployed for testing or internal research
+      accessed: '2026-12-15'
+    - url: https://openai.com/index/is-insurance-the-answer/
+      tier: P
+      quote: >-
+        that developer would have to stop advancing the frontier until they changed their research and
+        development practices
+      accessed: '2026-12-15'
+    - url: https://openai.com/index/is-insurance-the-answer/
+      tier: P
+      quote: >-
+        If no insurer could economically underwrite any frontier agent deployment, the industry as a whole
+        would be effectively forced to pause
+      accessed: '2026-12-15'
+    - url: https://openai.com/index/is-insurance-the-answer/
+      tier: P
+      quote: >-
+        One might almost think of it as a market-based trigger to impel further government action
+      accessed: '2026-12-15'
+    - url: https://openai.com/index/is-insurance-the-answer/
+      tier: P
+      quote: assessors could be picked for industry by their insurer
+      accessed: '2026-12-15'
+    - url: https://openai.com/index/is-insurance-the-answer/
+      tier: P
+      quote: >-
+        This post reflects the author’s own views, and not necessarily the views of OpenAI
+      accessed: '2026-12-15'
+    added: '2026-12-15'
+    last_checked: '2026-12-15'
   - id: proposals-gould-bostock-a-60-day-waiting-period-would-dela
     headline: Gould and Bostock estimate a 60-day wait delays superintelligence 126 days
     summary: >-

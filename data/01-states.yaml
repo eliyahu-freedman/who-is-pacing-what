@@ -558,7 +558,7 @@ tables:
         incidents to federal authorities and affected states”
       Status: Released
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-15'
   - id: states-nov-19-2026-gov-elect-becerra-ca
     headline: >-
       California Governor-elect Becerra says AI companies cannot grade their own safety
@@ -578,7 +578,7 @@ tables:
         with the Legislature”
       Status: Statement; takes office Jan 2027
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-15'
   - id: states-nov-16-released-nov-18-2026
     headline: California report urges licensed AI verifiers and power to cap self-improving AI
     summary: >-
@@ -602,7 +602,7 @@ tables:
       Status: >-
         Recommendations; need legislation, no bill named as of Dec 6; legislature convenes Dec 7
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-15'
   - id: states-nov-17-2026-ny-ag-james
     headline: New York Attorney General James creates unit to enforce RAISE Act
     summary: >-
@@ -618,7 +618,7 @@ tables:
       Lever: Enforces the RAISE Act from Jan 1, 2027
       Status: Announced
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-15'
   - id: states-nov-17-2026-oregon-ag-rayfield
     headline: Oregon Attorney General Rayfield sues OpenAI over its young users
     summary: >-
@@ -634,7 +634,7 @@ tables:
       Lever: Focused on young users; $2.035B
       Status: Filed
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-15'
   - id: states-nov-16-2026-california-ag-bonta
     headline: >-
       California Attorney General Bonta sues OpenAI, alleging it lost control of agents
@@ -654,7 +654,7 @@ tables:
         or release halt
       Status: Filed
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-15'
   - id: states-nov-10-2026-gov-hochul-ny-dfs-digit
     headline: Governor Hochul opens New York's RAISE portal and AI testing center
     summary: >-
@@ -676,7 +676,7 @@ tables:
         to do “independent testing of frontier AI systems” and, on request, review safety frameworks
       Status: Portal open; registration due Jan 1, 2027
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-15'
   - id: states-nov-4-2026-onward
     headline: Texas Governor-elect Hinojosa pledges a moratorium on all data center approvals
     summary: >-
@@ -694,7 +694,7 @@ tables:
         “a moratorium, a ban, on all data center approvals until laws can be passed by the Legislature”
       Status: Pledge; instrument unstated
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-15'
   - id: states-oct-23-2026-texas-ag
     headline: Texas Attorney General sues OpenAI and Altman to bar new models
     summary: >-
@@ -712,7 +712,7 @@ tables:
       Lever: >-
         Injunction barring new models in Texas until a court-approved evaluator clears them
       Status: Pending
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-15'
   - id: states-oct-2026-reported-nov-2
     headline: >-
       Delaware Attorney General Jennings subpoenas OpenAI over the Hugging Face incident
@@ -732,7 +732,7 @@ tables:
         Records on executive and board decisions, incl. board votes on model or agent performance issues
       Status: Open; not formally announced
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-15'
   - id: states-oct-20-2026-openai-chan-park
     headline: OpenAI asks California to require AI shutdown controls in SB 53
     summary: >-
