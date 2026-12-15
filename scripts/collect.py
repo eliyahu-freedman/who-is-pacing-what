@@ -244,27 +244,36 @@ def read_forum(forum: dict, start: dt.date, end: dt.date, match: Matcher, skip: 
     found: dict[str, dict] = {}
     # The backend honours one date bound only (The Safety Stack, collect.forums, D-SWEEP1): send the
     # lower bound, drop anything after `end` here.
+    # One page of 100 covers a few days; long windows (a backfill) page further.
+    max_pages = 1 if (end - start).days <= 31 else 5
+    hits_by_term = []
     for gid, term in match.terms():
-        params = {"query": term, "hitsPerPage": 100, "page": 0,
-                  "numericFilters": [f"publicDateMs>={ms(start)}", f"baseScore>={forum.get('min_karma', 0)}"]}
-        r = http_post(f"{base}/api/search", [{"indexName": "posts", "params": params}])
-        r.raise_for_status()
-        for h in r.json()[0].get("hits", []):
-            date = parse_date(h.get("postedAt"))
-            if not date or not (start <= date <= end) or (h.get("baseScore") or 0) < forum.get("min_karma", 0):
-                continue
-            # Forum search is loose: require the term (or any pacing term) in the title or text.
-            groups = match((h.get("title") or "") + " " + (h.get("body") or "")[:20000])
-            if not groups:
-                continue
-            pid = h["_id"]
-            c = found.setdefault(pid, {
-                "source": f"forum:{forum['id']}", "kind": "post",
-                "url": f"{base}/posts/{pid}/{h.get('slug', '')}", "title": h.get("title", ""),
-                "date": date.isoformat(), "author": h.get("authorDisplayName"), "karma": h.get("baseScore"),
-                "groups": groups})
-            c["karma"] = max(c.get("karma") or 0, h.get("baseScore") or 0)
+        for page in range(max_pages):
+            params = {"query": term, "hitsPerPage": 100, "page": page,
+                      "numericFilters": [f"publicDateMs>={ms(start)}", f"baseScore>={forum.get('min_karma', 0)}"]}
+            r = http_post(f"{base}/api/search", [{"indexName": "posts", "params": params}])
+            r.raise_for_status()
+            res = r.json()[0]
+            hits_by_term += res.get("hits", [])
+            if page + 1 >= res.get("nbPages", 1):
+                break
+            time.sleep(forum.get("delay", 0.5))
         time.sleep(forum.get("delay", 0.5))
+    for h in hits_by_term:
+        date = parse_date(h.get("postedAt"))
+        if not date or not (start <= date <= end) or (h.get("baseScore") or 0) < forum.get("min_karma", 0):
+            continue
+        # Forum search is loose: require the term (or any pacing term) in the title or text.
+        groups = match((h.get("title") or "") + " " + (h.get("body") or "")[:20000])
+        if not groups:
+            continue
+        pid = h["_id"]
+        c = found.setdefault(pid, {
+            "source": f"forum:{forum['id']}", "kind": "post",
+            "url": f"{base}/posts/{pid}/{h.get('slug', '')}", "title": h.get("title", ""),
+            "date": date.isoformat(), "author": h.get("authorDisplayName"), "karma": h.get("baseScore"),
+            "groups": groups})
+        c["karma"] = max(c.get("karma") or 0, h.get("baseScore") or 0)
     if forum.get("follow_links"):
         for pid, c in found.items():
             q = '{post(input:{selector:{_id:"%s"}}){result{htmlBody}}}' % pid
