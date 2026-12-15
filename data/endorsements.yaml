@@ -234,6 +234,28 @@
   date: '2026-11-23'
   url: https://www.iaps.ai/research/ensure-oversight-of-high-risk-ai-development
   row: proposals-iaps-ensure-oversight-of-high-risk-ai-developmen
+- who: IAPS
+  type: research
+  design: allocation
+  stance: proposes
+  specifics: >-
+    Break-glass halt: covered developers at or near 100% external inference; later a mandatory compute
+    floor for low-risk safety research
+  date: '2026-12-15'
+  url: >-
+    https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf
+  row: proposals-iaps-break-glass-plan-halt-secure-frontier
+- who: IAPS
+  type: research
+  design: compute_cap
+  stance: proposes
+  specifics: >-
+    Break-glass halt: no training run expected to cross a compute ceiling set on day one, which may be
+    lowered over time
+  date: '2026-12-15'
+  url: >-
+    https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf
+  row: proposals-iaps-break-glass-plan-halt-secure-frontier
 - who: Gould & Bostock
   type: research
   design: deployment_gap

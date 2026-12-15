@@ -2,6 +2,18 @@
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
 - date: '2026-12-15'
+  row: states-dec-11-2026-gov-newsom-ca-eo-n-16-26
+  kind: news
+  change: >-
+    On Dec 11 Governor Newsom ordered California agencies to prepare ways to measure AI-driven AI research
+    and guidance for emergency shutdowns of AI models, ready for bills now before the Legislature.
+- date: '2026-12-15'
+  row: proposals-iaps-break-glass-plan-halt-secure-frontier
+  kind: news
+  change: >-
+    Added a Dec 15 report from the Institute for AI Policy and Strategy on how the US government could
+    halt frontier AI development in an emergency and restart it in stages.
+- date: '2026-12-15'
   row: proposals-hardwired-pause-working-group-feasibility
   kind: news
   change: >-

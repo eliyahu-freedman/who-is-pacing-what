@@ -1,0 +1,219 @@
+url: >-
+  https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf
+quotes:
+  ? >-
+    Covered developers should be prohibited from using any model above the reportable threshold to perform
+    or assist AI R&D without approval.
+  : >-
+    red fleets that do not develop general-purpose models are not covered developers; they are subject
+    to the compute duties in figure 2. ●​ banning rsi. covered developers should be prohibited from using
+    any model above the reportable threshold to perform or assist ai r&d without approval. once development
+    resumes, a lag on internal deployment of newly trained models (for example, roughly nine months) is
+    one way to pace rsi. this prohib
+  ? >-
+    Its total training compute (pre-training through post-training and reinforcement learning) is at or
+    above the compute ceiling declared by the federal oversight body on day one.
+  : >-
+    overed models can include existing models, deployed externally or internally. coverage applies if
+    a model meets any of the following three tests: 1.​ its total training compute (pre-training through
+    post-training and reinforcement learning) is at or above the compute ceiling declared by the federal
+    oversight body on day one.5 2.​ the federal oversight body designates the model as exceeding a specified
+    level of capability in domains such as ai r&d, offensive cybersecurity,
+  ? >-
+    It is derived from a covered model, via measures such as fine-tuning, distillation, merging weights
+    with another model, or agent systems built around it.
+  : >-
+    ing a specified level of capability in domains such as ai r&d, offensive cybersecurity, or biological
+    weapons development, regardless of compute. 3.​ it is derived from a covered model, via measures such
+    as fine-tuning, distillation, merging weights with another model, or agent systems built around it.
+    ●​ reportable: a model with total training compute at or above, for example, 1025 floating- point
+    operations (flops) must be declared by its develope
+  Growing a fleet to or beyond this scale requires federal approval.: >-
+    ons by customer, provide auditors access to usage data, and use available telemetry to report whether
+    workloads are inference or training (figure 2). growing a fleet to or beyond this scale requires federal
+    approval. efforts to deliberately split a fleet to stay under a threshold constitute a violation,
+    enforceable as described in section 3.2. developers: a covere
+  ? >-
+    Authorize the Department of Justice to seek injunctions, civil penalties scaled to a developer’s revenue,
+    and criminal penalties for willful violation or concealment
+  : >-
+    nforcement: authorize the federal oversight body to order compute providers to suspend a violator's
+    workloads and to withdraw approvals and licenses. authorize the department of justice to seek injunctions,
+    civil penalties scaled to a developer's revenue, and criminal penalties for willful violation or concealment
+    (see section 3.2). 8.​ whistleblower protections: create a protected whistleblower line for staff
+    working at covered developers. lines should be avai
+  ? >-
+    Require the government to ask a court to confirm any order against a company, such as a capability
+    designation or an order to halt training, within 30 days of its issuance.
+  : " suspending a customer's workload. this should not cover negligence or action beyond the scope of\
+    \ what is required by this plan. 10.​judicial review: require the government to ask a court to confirm\
+    \ any order against a company, such as a capability designation or an order to halt training, within\
+    \ 30 days of its issuance. a single court, such as the d.c. circuit, should hear these cases and should\
+    \ be able to privately examine classified evidence. orders should stay in "
+  "Unless Congress reauthorizes them, the following powers should expire 18–24 months after a halt begins": >-
+    tion (see section 5.3). 12.​sunset provision (18-24 months): the broadest powers in this proposal
+    should not be indefinite and warrant strong checks. unless congress reauthorizes them, the following
+    powers should expire 18-24 months after a halt begins: a.​ prohibiting and licensing covered development
+    and training-capable compute b.​ issuing emergency cease orders c.​ making high-level decisions, s
+  "Each successive gate should require an evidentiary standard that builds on the one before it.": >-
+    xceptions for research or use, capability scaling, new capability deployment, global changes to thresholds,
+    and ending federal restrictions entirely. each successive gate should require an evidentiary standard
+    that builds on the one before it. each approval should be revocable in response to anomalous behavior,
+    scope creep, evaluation results, incidents, or security lapses. each approval sh
+  ? >-
+    Within the first two weeks, the federal oversight body should confirm that covered development has
+    stopped and required rollbacks have taken place.
+  : >-
+    iling, adversarial capabilities advancing faster than expected, one developer defecting, or public
+    support for the halt waning. 3.1 verify compliance within the first two weeks, the federal oversight
+    body should confirm that covered development has stopped and required rollbacks have taken place.
+    the federal oversight body, in coordination with federal evaluators and independent verification organizations
+    (ivos), should complete the initial in
+  Left unmanaged, this research could produce an algorithmic overhang: >-
+    nt which are a significant driver of current ai progress. halting algorithmic progress is therefore
+    similarly important to halting model development. left unmanaged, this research could produce an algorithmic
+    overhang-an accumulation of insights on ai r&d that may produce a sudden jump in capability when training
+    resumes-and also could be stolen by adversaries to a
+  ? >-
+    Over a fixed period of 6–12 months, the federal oversight body relaxes the external-inference requirement
+    in controlled steps
+  : ' an up-to-date review of the frontier (section 5.1). if congress does not reauthorize, the statute
+    should provide a wind- down, not an immediate end. over a fixed period of 6-12 months, the federal
+    oversight body relaxes the external-inference requirement in controlled steps (section 3.5). these
+    18 this design draws on arbel, goldstein, and salib, "ai nationalization and the halt right" (ssrn,
+    2026), part iii.c, see https'
+  ? >-
+    Each company should commit separately to the government, as a joint agreement among competitors would
+    be exposed to antitrust suits.
+  : >-
+    arge reservations by customers, give access rights to usage data, and provide no new training- scale
+    capacity to covered developers without approval. each company should commit separately to the government,
+    as a joint agreement among competitors would be exposed to antitrust suits.14 commitments should follow
+    the same published terms for each class of signatory (i.e., covered developers, operators of monitored
+    fleets). the white
+  The plan focuses on executing and sustaining a domestic halt if required.: >-
+    overnment can use, new authorities congress would need to provide, technical measures to consider,
+    and federal bodies responsible for implementation. the plan focuses on executing and sustaining a
+    domestic halt if required. second-order effects, such as the economic response and international measures
+    including agreements with china or efforts to slow its ai development,
+  "Assuming the decision to halt the frontier has been made, policymakers will need to achieve four goals": ' not
+    buy sufficient time. plan goals in a crisis, the u.s. government must be prepared to halt frontier
+    development as a temporary emergency measure. assuming the decision to halt the frontier has been
+    made, policymakers will need to achieve four goals: 1. mitigating immediate and growing national security
+    risks from ai models by initiating a halt on further capability development and freezing dange'
+  ? >-
+    Some safety research, such as scalable oversight, could have applications for capabilities, and should
+    therefore be halted until Gate 1
+  : >-
+    alt and controlled development, this agenda must be carefully scrutinized under the presumption that
+    ai research is dual use unless proven otherwise. some safety research, such as scalable oversight,
+    could have applications for capabilities, and should therefore be halted until gate 1 opens (see section
+    5.3), as capability-relevant findings could leak to non-compliant or foreign developers through careless
+    security practices, delib
+  The White House should draft the executive order that initiates the halt.: >-
+    efuses to halt. preparatory actions: planning day one a halt may be necessary with little warning,
+    so the white house should prepare measures now: ●​ the white house should draft the executive order
+    that initiates the halt. the order assigns the functions described in section 1.4 to specific bodies,
+    sets out the models and data centers the halt applies to, and directs ot
+  "Each approval should be published with a summary of the federal oversight body’s reasoning": >-
+    e one before it. each approval should be revocable in response to anomalous behavior, scope creep,
+    evaluation results, incidents, or security lapses. each approval should be published with a summary
+    of the federal oversight body's reasoning, and approvals involving classified information should instead
+    go to cleared congressional committees. the federal oversight body should build the ga
+  "for covered developers, as an interim measure until approved development continues": >-
+    s are hard to separate from product or even safety work. to halt algorithmic progress, we recommend:
+    ●​ requiring at or near 100% external inference8 for covered developers, as an interim measure until
+    approved development continues. this is designed to prevent covered developers from performing capabilities
+    research using ai models, and from training new models.9 during the init
+  ? >-
+    This is designed to prevent covered developers from performing capabilities research using AI models,
+    and from training new models.
+  : >-
+    s, we recommend: ●​ requiring at or near 100% external inference8 for covered developers, as an interim
+    measure until approved development continues. this is designed to prevent covered developers from
+    performing capabilities research using ai models, and from training new models.9 during the initial
+    halt, a small percentage of internal inference may be permissible for narrowly scoped non-capabilities
+    activities, such as runnin
+  "provide auditors access to usage data, and use available telemetry to report whether workloads are inference or training": >-
+    0e or more must declare it to the federal oversight body. the fleet is then monitored: its operator
+    must declare verifiable reservations by customer, provide auditors access to usage data, and use available
+    telemetry to report whether workloads are inference or training (figure 2). growing a fleet to or
+    beyond this scale requires federal approval. efforts to deliberately split a fleet to stay under a
+    threshold consti
+  ? >-
+    High-level decisions that loosen the halt for every developer, such as raising a capability or compute
+    threshold, or that end federal restrictions entirely, should take effect only once Congress approves
+    them by joint resolution
+  : >-
+    body. the government accountability office should have access to the records of all four functions,
+    so that congress can check what it is being told. high-level decisions that loosen the halt for every
+    developer, such as raising a capability or compute threshold, or that end federal restrictions entirely,
+    should take effect only once congress approves them by joint resolution (see section 5.3). 12.​sunset
+    provision (18-24 months): the broadest powers in this proposal should not be indefinite and warrant
+    strong checks. unle
+  so a halt agreement could go into effect within days if required in an emergency: >-
+    egal counsel. ●​ the white house should establish antitrust-compliant options for companies to do
+    any necessary coordination stipulated by this plan, so a halt agreement could go into effect within
+    days if required in an emergency. this may include coordinating agencies to complete dpa §708 pre-work
+    to support industry coordination and completing doj and ftc consultations, amon
+  ? >-
+    Sub-threshold: A model below the 10²⁵ FLOP threshold carries no requirements unless designated as
+    covered by the federal oversight body
+  : "lude the model's existence, associated training compute, checkpoints and weight copies with locations,\
+    \ deployments, and in-progress training runs. ●​ sub-threshold: a model below the 1025 flop threshold\
+    \ carries no requirements unless designated as covered by the federal oversight body based on conditions\
+    \ (2) and/or (3) in the coverage description above. no developer may start a training run expected\
+    \ to cross the stipulated compute "
+  "we define five “gates” of AI activity that should be subject to review and approval": >-
+    i activities should resume by default while the halt authorities are in force and additional activities
+    should require federal approval. in figure 6, we define five "gates" of ai activity that should be
+    subject to review and approval: bounded exceptions for research or use, capability scaling, new capability
+    deployment, global changes to thresholds, and ending federal restrictions
+  "Note that there is a risk that dangerous capabilities research may be conducted by developers outside the halt’s coverage.": >-
+    pute used for any ●​ distillation, of own or approved activity others' covered models ●​ list of personnel
+    with weight ●​ any use, including high- 10 note that there is a risk that dangerous capabilities research
+    may be conducted by developers outside the halt's coverage. while we expect non-frontier firm r&d
+    to be naturally limited by capital and talent constraints, it is imperative that caissi still assess
+    the capabi
+  ? >-
+    Development should resume only once AI companies can demonstrably protect their models and research
+    from highly capable state-level threat actors.
+  : >-
+    e the halt is temporary, the federal government should lay out a clear plan for resuming development,
+    specifying the conditions developers must meet. development should resume only once ai companies can
+    demonstrably protect their models and research from highly capable state-level threat actors. it should
+    then proceed gradually through a series of federal approvals, each requiring stronger evidence of
+    safety than the last. this report provide
+  "Efforts to deliberately split a fleet to stay under a threshold constitute a violation": >-
+    ilable telemetry to report whether workloads are inference or training (figure 2). growing a fleet
+    to or beyond this scale requires federal approval. efforts to deliberately split a fleet to stay under
+    a threshold constitute a violation, enforceable as described in section 3.2. developers: a covered
+    developer is any entity that (1) controls a covered model, or (2) develops general-pu
+  ? >-
+    the federal government should set a mandatory compute floor for low-risk AI safety research, with
+    an approvals process for higher-risk research
+  : "ts, and hardening critical infrastructure and biosecurity. once secure inference and training facilities\
+    \ are built and controlled development begins, the federal government should set a mandatory compute\
+    \ floor for low-risk ai safety research, with an approvals process for higher-risk research. 4. setting\
+    \ the conditions and process for resuming development safely. because the halt is temporary, the federal\
+    \ government should lay out a clear "
+  ? >-
+    No developer may start a training run expected to cross the stipulated compute ceiling or produce
+    a covered capability, or distill from a covered model.
+  : "ries no requirements unless designated as covered by the federal oversight body based on conditions\
+    \ (2) and/or (3) in the coverage description above. no developer may start a training run expected\
+    \ to cross the stipulated compute ceiling or produce a covered capability, or distill from a covered\
+    \ model. once gate 2 opens (see section 5.3), a developer may apply for approval to do so. external\
+    \ deployments of uncovered models may continue; signatories "
+  ? >-
+    Once development resumes, a lag on internal deployment of newly trained models (for example, roughly
+    nine months) is one way to pace RSI.
+  : >-
+    anning rsi. covered developers should be prohibited from using any model above the reportable threshold
+    to perform or assist ai r&d without approval. once development resumes, a lag on internal deployment
+    of newly trained models (for example, roughly nine months) is one way to pace rsi. this prohibition
+    is intentionally redundant with the external inference requirement to add multiple layers of defense.
+    ●​ curtailing circumvention. t
+fetched: '2026-12-15'
+fetched_by: script
+page_sha256: cc9b7d0194ce0fec4e2bb3b0523f38bd7630600c1cb2cf6c9ff290ae61a40f69

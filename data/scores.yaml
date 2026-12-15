@@ -4594,3 +4594,154 @@
     AI chips, if US and Chinese leaders wanted one.
   kind: Research or policy proposal
   rubric: '2'
+- row: proposals-iaps-break-glass-plan-halt-secure-frontier
+  primary_url: >-
+    https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf
+  scores:
+    D1:
+      score: 2
+      quote: >-
+        Covered developers should be prohibited from using any model above the reportable threshold to
+        perform or assist AI R&D without approval.
+      url: >-
+        https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf
+      note: >-
+        Bans AI-assisted AI R&D at covered developers and, redundantly, requires at or near 100% external
+        inference so compute cannot go to internal research.
+    D2:
+      score: 2
+      quote: >-
+        The executive branch must stop high-risk activity within days of a triggering incident by designating
+        covered models, compute, and developers
+      url: >-
+        https://www.iaps.ai/research/a-break-glass-plan-to-halt-and-secure-the-american-ai-frontier
+      note: >-
+        The government decides to halt and designates what is covered; companies only sign commitments.
+    D3:
+      score: 2
+      quote: >-
+        provide auditors access to usage data, and use available telemetry to report whether workloads
+        are inference or training
+      url: >-
+        https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf
+      note: >-
+        Compute thresholds, fleet registration, inspections and licensed independent verification organizations
+        alongside federal auditors; capability designations are made by the government.
+    D4:
+      score: 2
+      quote: >-
+        It is derived from a covered model, via measures such as fine-tuning, distillation, merging weights
+        with another model, or agent systems built around it.
+      url: >-
+        https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf
+      note: >-
+        Covers derivatives, post-training and RL, internal use, affiliates and leased capacity abroad,
+        fleet splitting and capability-designated small models. The report names a gap: capabilities research
+        by developers outside coverage.
+    D5:
+      score: 2
+      quote: >-
+        Require the government to ask a court to confirm any order against a company, such as a capability
+        designation or an order to halt training, within 30 days of its issuance.
+      url: >-
+        https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf
+      note: >-
+        Orders expire after 60 days without a ruling; 18–24-month sunset of the broadest powers; published
+        reasons for approvals; GAO access and congressional reports.
+    D6:
+      score: 2
+      quote: >-
+        High-level decisions that loosen the halt for every developer, such as raising a capability or
+        compute threshold, or that end federal restrictions entirely, should take effect only once Congress
+        approves them by joint resolution
+      url: >-
+        https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf
+      note: >-
+        Five approval gates, each with stated evidence (first: RAND SL-5 security) and a named decider
+        (federal oversight body; President and Congress for gates 4–5).
+    D7:
+      score: 0
+      quote: >-
+        we define five “gates” of AI activity that should be subject to review and approval
+      url: >-
+        https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf
+      note: >-
+        Three model tiers, two compute tiers, four federal functions, five gates and secure facilities;
+        models under 10²⁵ FLOP carry no requirements unless designated.
+    D8:
+      score: 2
+      quote: >-
+        In a crisis, the U.S. government must be prepared to halt frontier development as a temporary
+        emergency measure.
+      url: >-
+        https://www.iaps.ai/research/a-break-glass-plan-to-halt-and-secure-the-american-ai-frontier
+      note: >-
+        A full stop of covered development and AI R&D; no estimate of length, and the broadest powers
+        lapse after 18–24 months unless Congress reauthorizes them.
+    D9:
+      score: 2
+      quote: Left unmanaged, this research could produce an algorithmic overhang
+      url: >-
+        https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf
+      note: >-
+        (a) halts algorithmic research; (b) gated restart and a 6–12-month wind-down; (c) weight and insight
+        security from day one; (d) covers distillation, derivatives and fleet splitting.
+    D10:
+      score: 1
+      quote: >-
+        Some safety research, such as scalable oversight, could have applications for capabilities, and
+        should therefore be halted until Gate 1
+      url: >-
+        https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf
+      note: >-
+        One problem: some safety research is paused until secure facilities exist (low-risk safety research
+        later gets a compute floor). Power is checked by courts, sunset and Congress.
+    D11:
+      score: 2
+      quote: >-
+        Authorize the Department of Justice to seek injunctions, civil penalties scaled to a developer’s
+        revenue, and criminal penalties for willful violation or concealment
+      url: >-
+        https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf
+      note: >-
+        Verification within the first two weeks; before legislation, penalties are limited to existing
+        law (false statements, DPA orders).
+    R1:
+      score: 0
+      quote: This is an interim report.
+      url: >-
+        https://www.iaps.ai/research/a-break-glass-plan-to-halt-and-secure-the-american-ai-frontier
+      note: Research proposal by a think tank.
+    R2:
+      score: 0
+      quote: >-
+        Assuming the decision to halt the frontier has been made, policymakers will need to achieve four
+        goals
+      url: >-
+        https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf
+      note: No bill or order; a contingency plan for a decision not yet made.
+    R3:
+      score: 2
+      quote: so a halt agreement could go into effect within days if required in an emergency
+      url: >-
+        https://www.iaps.ai/s/A-Break-Glass-Plan-to-Halt-and-Secure-the-American-AI-Frontier.pdf
+      note: >-
+        Day-one steps use existing executive powers and company commitments; the binding statute comes
+        later.
+  stack_role:
+  - gauge
+  - limit
+  - brake
+  - referee
+  - exit
+  flags:
+    antitrust_exposure: false
+    needs_china_cooperation: false
+    us_lead_effect: holds or grows (paired with security)
+  scored_by: Claude
+  scored_on: '2026-12-15'
+  plain_summary: >-
+    A plan for how the US government could stop work on the most powerful AI within days of a crisis,
+    enforce the stop by law, and restart in stages.
+  kind: Research or policy proposal
+  rubric: '2'

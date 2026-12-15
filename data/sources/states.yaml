@@ -5,6 +5,19 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-states-gov-newsom-ca-eo-n-16-26-2026-12-11
+  measure: >-
+    Gov. Newsom, CA: EO N-16-26: agencies to prepare RSI metrics and emergency-shutdown guidance for pending
+    bills (2026-12-11)
+  source: >-
+    [P] [CA Governor](https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf)
+  check: Added Dec 15
+  notes: >-
+    Signed Dec 11, 2026; follow-up to EO N-9-26 and the Nov GovOps report. Preparatory: metrics and guidance
+    are to be implemented with authorizing legislation. Also orders encryption upgrades (not tracked).
+    Press release on gov.ca.gov the same day. Missed by Dec 12–15 runs (gov.ca.gov 403).
+  for:
+  - states-dec-11-2026-gov-newsom-ca-eo-n-16-26
 - id: src-states-ny-s10642-delivered-to-governor-2026-12-11
   measure: >-
     NY: Responsible Data Center Development Act, S10642/A11560, delivered to governor (2026-12-11)

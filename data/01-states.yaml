@@ -538,6 +538,70 @@ tables:
   - Lever
   - Status
   rows:
+  - id: states-dec-11-2026-gov-newsom-ca-eo-n-16-26
+    headline: >-
+      Governor Newsom orders California agencies to prepare an AI shutdown and self-improvement cap
+    summary: >-
+      His Dec 11, 2026 order tells state agencies to draft measures of AI-driven AI research and guidance
+      for emergency shutdowns, ready to use once the Legislature passes pending bills.
+    actions:
+    - internal_ai_rd
+    - halt_pause
+    status: In force
+    date_iso: '2026-12-11'
+    cells:
+      Date: Dec 11, 2026
+      Actor: Gov. Newsom, CA
+      Action: EO N-16-26
+      Lever: >-
+        GovOps to draft metrics on automated AI R&D “to inform deliberations to cap the development and
+        use of RSI”; Cal OES guidance on risk containment protocols “to facilitate orderly shutdowns”;
+        both to apply with authorizing legislation
+      Status: >-
+        Signed; preparatory only. Says bills introduced that week match the GovOps report's recommendations
+    sources:
+    - url: >-
+        https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf
+      tier: P
+      quote: >-
+        GovOps shall prioritize the development of a draft list of metrics on automated AI research and
+        development
+      accessed: '2026-12-15'
+    - url: >-
+        https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf
+      tier: P
+      quote: >-
+        These metrics shall be selected to inform deliberations to cap the development and use of RSI.
+      accessed: '2026-12-15'
+    - url: >-
+        https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf
+      tier: P
+      quote: >-
+        designed to facilitate orderly shutdowns in case of emergency and be implemented quickly with
+        authorizing legislation
+      accessed: '2026-12-15'
+    - url: >-
+        https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf
+      tier: P
+      quote: >-
+        members of the California Legislature this week have introduced significant AI safety and security
+        bills that are consistent with these recommendations, including new measures on independent verification,
+        emergency shutdown authority, and RSI
+      accessed: '2026-12-15'
+    - url: >-
+        https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf
+      tier: P
+      quote: this 11th day of December 2026
+      accessed: '2026-12-15'
+    - url: >-
+        https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/
+      tier: P
+      quote: >-
+        ADVANCE STATE’S ABILITY TO ORDER A SHUTDOWN by establishing guidelines for strong risk containment
+        protocols, including an emergency shut-off procedure for rogue AI
+      accessed: '2026-12-15'
+    added: '2026-12-15'
+    last_checked: '2026-12-15'
   - id: states-nov-22-2026-national-governors-association
     headline: Governors' association asks Congress for federal AI rules that keep state laws
     summary: >-
@@ -753,7 +817,7 @@ tables:
         IL SB 315
       Status: Submitted; GovOps report followed Nov 16/18
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-15'
   - id: states-oct-14-2026-eight-ags-az-ar-id-ia-ks-mt-ne-wv
     headline: Eight state attorneys general file separate suits against OpenAI
     summary: >-
@@ -768,7 +832,7 @@ tables:
       Action: Eight separate state-court suits against OpenAI
       Lever: Focused on young users
       Status: Filed
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-15'
   - id: states-oct-9-2026-gov-kotek-or
     headline: Oregon Governor Kotek pauses environmental permits for new data centers
     summary: >-
@@ -786,7 +850,7 @@ tables:
       Lever: Data-center build-out
       Status: In effect to Jul 1, 2027
     added: '2026-11-11'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-15'
   - id: states-sept-28-2026
     headline: Florida Attorney General Uthmeier seeks to halt new OpenAI model development
     summary: >-
@@ -802,7 +866,7 @@ tables:
       Action: Temporary-injunction motion (suit filed June 1)
       Lever: Halt new OpenAI model development “without independent safety guardrails”
       Status: No ruling; no hearing set
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-15'
   - id: states-sept-23-2026
     headline: Twenty-six attorneys general ask Congress for an “intentional pace” on AI
     summary: >-
@@ -821,7 +885,7 @@ tables:
         federal oversight of testing; no preemption
       Status: Sent
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-15'
   - id: states-sept-21-2026
     headline: Governor Hochul sets out steps to implement New York's RAISE Act
     summary: >-
@@ -840,7 +904,7 @@ tables:
         deemed feasible”
       Status: Registration portal open Nov 10; due Jan 1, 2027
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-15'
   - id: states-sept-18-2026
     headline: >-
       Governor Newsom's executive order studies a kill switch and embedded AI verifiers
@@ -860,7 +924,7 @@ tables:
       Lever: >-
         Statutory options: embedded verification organizations, a kill switch, loss-of-control incidents
       Status: Report released Nov 18 (dated Nov 16); see row above
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-15'
   - id: states-sept-17-2026
     headline: Governor Healey urges independent AI evaluations in Massachusetts bill talks
     summary: >-
@@ -879,7 +943,7 @@ tables:
         Mandatory independent evaluations once standards exist; incident threshold cut to 1 death or $10M
       Status: Conference pending
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-15'
   - id: states-sept-14-2026
     headline: Utah Governor Cox asks Congress for a frontier AI framework
     summary: >-
@@ -900,7 +964,7 @@ tables:
         floor — not a ceiling”; no moratorium
       Status: Statement
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-15'
   - id: states-sept-8-and-23-2026
     headline: Oregon Governor Kotek pauses state-land data-center deals to Jul 1, 2027
     summary: >-
@@ -919,7 +983,7 @@ tables:
         Pause on state-land data-center deals to Jul 1, 2027; kill-switch assessment. DEQ permit pause
         followed Oct 9 (see row above)
       Status: In effect
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-15'
   - id: states-sept-3-2026-five-state-legislators-wiener-bores
     headline: Five state legislators ask AI companies for a mutually agreed pacing framework
     summary: >-
