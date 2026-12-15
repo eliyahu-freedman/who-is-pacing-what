@@ -1,0 +1,207 @@
+url: https://hardwired-pause.ai/paper.html
+quotes:
+  "we decided to study an intended pause of at least ten years, to be extended for as long as states parties": >-
+    . because the suitability of an implementation depends on the intended duration of the pause, we made
+    some assumptions about duration. in particular, we decided to study an intended pause of at least
+    ten years, to be extended for as long as states parties ⁠ 3 wish to maintain it. with this time horizon
+    in mind, we selected a hardwired pause to study first because of several observations that made it
+    se
+  ? >-
+    A hardwired pause could take effect for an initial time period, for example ten years, with mandated
+    renewals, through a process managed by states parties or treaty-implementing authorities
+  : >-
+    eserves, or destroyed. 3.5 possible exit conditions in this section we consider the conditions under
+    which a pause might be exited by states parties. a hardwired pause could take effect for an initial
+    time period, for example ten years, with mandated renewals, through a process managed by states parties
+    or treaty-implementing authorities ( finke 2026 ) . there is currently no agreed-upon paradigm for
+    deciding whether, or under what conditions, building more powerful ai models would be
+  Treaty parameter ceiling 13B parameters: >-
+    er 2 × 10 27 f l o p s 2\times 10^{27}\,\mathrm{flops} c t c_{t} treaty compute ceiling 2 × 10 24
+    f l o p s 2\times 10^{24}\,\mathrm{flops} n t n_{t} treaty parameter ceiling 13b parameters c e c_{e}
+    training budget for strategically relevant covert evasion 2 × 10 28 f l o p s 2\times 10^{28}\,\mathrm{flops}
+    c b c_{b} training budget for
+  Prohibit the training of new frontier AI models during the pause.: >-
+    o turn to try to reach an international agreement. hardwired pause a hardwired pause would require
+    participating states to do at least the following: prohibit the training of new frontier ai models
+    during the pause. create a whitelist of existing ai models considered sufficiently safe to deploy
+    (safety depends on deployment context; see § 3.2.4 ). allow the produ
+  ? >-
+    the core negative mandates of a hardwired pause, namely bans on training new frontier AI models and
+    on manufacturing new training-capable AI chips, could be implemented immediately by the U.S. and China
+    alone
+  : >-
+    e and ratify, we expect that other, more informal agreements could be a basis for the initial phases
+    of a hardwired pause. as we discuss in § 3.4.2 , the core negative mandates of a hardwired pause,
+    namely bans on training new frontier ai models and on manufacturing new training-capable ai chips,
+    could be implemented immediately by the u.s. and china alone ,⁠ 10 with a handful of allies and partners
+    joining shortly thereafter. for u.s. implementation, this proposal assumes enactment of domestic implemen
+  ? >-
+    operationalizes technical aspects of verification primarily through quantitative accounting of hardware
+    capacity, with a focus on enforcement through denial of sufficient model training capacity to would-be
+    defectors.
+  : " treaty authorities would likely be needed in these phases to ensure feasibility. in the remainder\
+    \ of § 3 , we describe a hardwired pause treaty that operationalizes technical aspects of verification\
+    \ primarily through quantitative accounting of hardware capacity, with a focus on enforcement through\
+    \ denial of sufficient model training capacity to would-be defectors. we begin by identifying the\
+    \ core political and technical objectives that such a treaty would need to achieve. 3.1.1 political\
+    \ objectives in order to "
+  ? >-
+    Use of existing accelerator hardware would be prohibited for any use other than licensed inference
+    on whitelisted models or designated exceptional uses
+  : >-
+    ates would become operative in all participating states: training of beyond-threshold models, using
+    any hardware, would be prohibited (see § 3.2.4 ). use of existing accelerator hardware would be prohibited
+    for any use other than licensed inference on whitelisted models or designated exceptional uses such
+    as those in § 3.3.1 . manufacturers would be directed to stop production of accelerator hardware not
+    included on the provisional whitelist of in
+  ? >-
+    To reduce the risk of arbitrary or discriminatory licensing, authorities could, e.g. follow published
+    criteria and procedures; provide reasons for whitelisting decisions; decide applications within clearly
+    defined periods; and provide timely review, including judicial review under domestic law.
+  : >-
+    erminations and politically legitimate processes for making them involves pressing technical and political
+    questions outside the scope of this paper. to reduce the risk of arbitrary or discriminatory licensing,
+    authorities could, e.g. follow published criteria and procedures; provide reasons for whitelisting
+    decisions; decide applications within clearly defined periods; and provide timely review, including
+    judicial review under domestic law. ↩︎ whitelisting processes would need to be designed for consistency
+    with states' norms and constitutional restrictions. in particular, u.s. implement
+  ? >-
+    it would be premature to name technical conditions under which a pause might be lifted, but a pause
+    would need to clearly specify procedural steps for any exit condition.
+  : >-
+    y small fraction of people across the globe. even technical alignment is still in many ways an open
+    scientific problem ( bengio 2026 ) . as a result, it would be premature to name technical conditions
+    under which a pause might be lifted, but a pause would need to clearly specify procedural steps for
+    any exit condition. we can envision several possible conditions for exiting a hardwired pause: first,
+    states parties might mutually decide to dissolve the treaty because
+  "we predict the need for a substantial international inspection process to verify a number of the treaty’s provisions.": >-
+    nal data center (idc). the hardwired pause treaty authorities could require similar infrastructure
+    to bolster the regime's credibility. additionally, we predict the need for a substantial international
+    inspection process to verify a number of the treaty's provisions. how that inspection cadre is recruited,
+    trained, deployed, and retained implies a potentially large standing unit of inspectors, support personnel,
+    a
+  ? >-
+    Failure to comply would incur graduated legal penalties including seizure upon discovery of undeclared
+    hardware; late compliance would entail financial penalties and lost profits.
+  : ' and register any accelerator hardware that they wished to continue operating under the treaty, and
+    it would be retrofitted for location attestation. failure to comply would incur graduated legal penalties
+    including seizure upon discovery of undeclared hardware; late compliance would entail financial penalties
+    and lost profits. if the u.s. and china wished to halt frontier training on an urgent timeline, they
+    could do so in short order⁠ 35 by directing the several leading co'
+  ? >-
+    This report presents preliminary assessments by an interdisciplinary academic working group created
+    to study the feasibility of mechanisms for pausing frontier AI training
+  : >-
+    ty advisor susan rice wrote in the new york times that the u.s. should negotiate with china toward
+    a "freeze in place" of advanced ai ( rice 2026 ) . this report presents preliminary assessments by
+    an interdisciplinary academic working group created to study the feasibility of mechanisms for pausing
+    frontier ai training .⁠ 2 we explain our notion of "feasibility" in § 1.2 . the working group did
+    not assess the desirability of a pause or the probability that world lea
+  ? >-
+    the idea that either the U.S. or China would agree to pause further development of its frontier AI
+    models, let alone negotiate and ratify a verifiable, reciprocal agreement might seem chimerical.
+  : >-
+    onomic, military, political, and technological dimensions, and ai features prominently in all of them
+    (see, e.g. brandt et al. 2026 ) . consequently, the idea that either the u.s. or china would agree
+    to pause further development of its frontier ai models, let alone negotiate and ratify a verifiable,
+    reciprocal agreement might seem chimerical. nevertheless, history makes clear that international agreements
+    that may seem impossible or fantastical at one political juncture become feasible rea
+  ? >-
+    We consider Phase 1 to begin as soon as the U.S. and China agree to a pause minimally implementing
+    the two core mandates against training new frontier
+  : >-
+    process and excessive-fines requirements would need to be assessed separately ( davidson and mulvaney
+    2025 ; saxer 2025 ) . ↩︎ 3.4.2 phase 1 (design) we consider phase 1 to begin as soon as the u.s. and
+    china agree to a pause minimally implementing the two core mandates against training new frontier
+    ai models and manufacturing new training-capable accelerator chips; however, these two decisions might
+    not occur simultaneously and might go into for
+  "Our work does not discuss restrictions on such attempts, although that topic is also worthy of consideration.": >-
+    e define "the frontier" in terms of models rather than systems. we assume there will be attempts to
+    build more capable systems using existing models. our work does not discuss restrictions on such attempts,
+    although that topic is also worthy of consideration. ↩︎ by a general-purpose generative ai model,
+    we include at least all deep learning architectures for autoregressive language models that generate
+    lan
+  ? >-
+    efficient inference on frozen frontier models could contribute to training efficiency gains in a variety
+    of ways, such as generating data sets for distillation, grading RL rollouts, or suggesting algorithmic
+    improvements to engineers.
+  : >-
+    vernance thresholds c t c_{t} and n t n_{t} and frontier capabilities could mitigate this acceleration
+    by reducing the temptation to evade. likewise, efficient inference on frozen frontier models could
+    contribute to training efficiency gains in a variety of ways, such as generating data sets for distillation,
+    grading rl rollouts, or suggesting algorithmic improvements to engineers. continued training efficiency
+    gains would not necessarily be fatal to an adaptable governance regime. as governance matures, hardware
+    and software in
+  "the duration of transitional inference service on training-capable compute could be less than five years": >-
+    mpirical analysis in § 4.4 suggests that if production of inference-only compute follows a similar
+    design schedule as recent inference-leaning chips, the duration of transitional inference service
+    on training-capable compute could be less than five years, but the actual duration might be somewhat
+    faster or slower. in § 3.3.3 we discussed workload verification for training-capable hardware, including
+    o
+  The comprehensive framework proposed here assumes new federal legislation.: >-
+    tions powers and its provisions for government-approved voluntary agreements); bullock et al. ( 2024
+    ) discuss possible applications and limitations. the comprehensive framework proposed here assumes
+    new federal legislation. ↩︎ at the time of writing, the top 100 models in the epoch capability index
+    leaderboard were all built by seven american companies (openai, anthropic
+  Halt or significantly reduce the production of training-capable AI chips: >-
+    ich can serve inference on whitelisted models but are not capable of practically training a new frontier
+    model even if stolen or seized (see § 4.3 ). halt or significantly reduce the production of training-capable
+    ai chips (see § 3.3.4 ), which enable frontier ai training. if training-capable ai chips are still
+    produced for some purposes, they must have built-in technic
+  ? >-
+    Conduct a global census to account for the pre-pause stock of training-capable AI chips, and govern
+    all training-capable chips
+  : >-
+    produced for some purposes, they must have built-in technical features that facilitate governance
+    and be deployed in ways that facilitate governance. conduct a global census to account for the pre-pause
+    stock of training-capable ai chips, and govern all training-capable chips (see §§ 3.3.2 - 3.3.3 and
+    5.4 ). inference-only chips have previously been proposed as an option for facilitating agreements
+    that halt or restrict fr
+  Under the 2.7x annual training efficiency gain estimated by Ho et al.: >-
+    thrm{h100e} and l b ( s ) ≤ 440 k h 100 e l_{b}(s) \le 440\mathrm{k}\,\mathrm{h100e} for each state)
+    well before the end of the pause's first decade. under the 2.7x annual training efficiency gain estimated
+    by ho et al. ( 2024 ) , the treaty would be about half as durable. however, as discussed in § 6.3
+    , those gains were largely scale-dependent, and were observed du
+  the treaty would be about half as durable.: >-
+    0e} for each state) well before the end of the pause's first decade. under the 2.7x annual training
+    efficiency gain estimated by ho et al. ( 2024 ) , the treaty would be about half as durable. however,
+    as discussed in § 6.3 , those gains were largely scale-dependent, and were observed during a period
+    of rapid scaling growth. in our analysis
+  "they would potentially create black market niches for sub-frontier models with more updated knowledge.": ' be
+    a double-edged sword for treaty reliability and durability. by gradually eroding the power of the
+    best available models on the legitimate market, they would potentially create black market niches
+    for sub-frontier models with more updated knowledge. on the other hand, preventing models from fully
+    updating on technical breakthroughs in computer science or synthetic biology could plausibly be desir'
+  "If the U.S. and China wished to halt frontier training on an urgent timeline, they could do so in short order": >-
+    graduated legal penalties including seizure upon discovery of undeclared hardware; late compliance
+    would entail financial penalties and lost profits. if the u.s. and china wished to halt frontier training
+    on an urgent timeline, they could do so in short order⁠ 35 by directing the several leading companies
+    in each of their states to halt training .⁠ 36 they could also stop the production of accelerator
+    hard
+  Pause-willing futures: >-
+    nent de-whitelisting of models 7.4 impacts on concentration of power 7.5 consequences of receding
+    knowledge cutoffs 7.6 the need for other measures 8 pause-willing futures: conditions favoring international
+    ai restraint 8.1 introduction 8.2 theoretical drivers of pause willingness 8.2.1 fundamental changes
+    in the techno
+  premature to name technical conditions: >-
+    tion of people across the globe. even technical alignment is still in many ways an open scientific
+    problem ( bengio 2026 ) . as a result, it would be premature to name technical conditions under which
+    a pause might be lifted, but a pause would need to clearly specify procedural steps for any exit condition.
+    we can envision several possi
+  ramped up quickly at the outset of Phase 1: ' of inference-only hardware. international verification
+    and domestic verification and enforcement measures in support of these mandates would also be ramped
+    up quickly at the outset of phase 1. the global accelerator census would also begin, and all training-capable
+    ai chips performing transitional inference service would be registered unde'
+  the verification plan of AI 2040: >-
+    . for a second example, monitoring the remaining training-capable compute in a given phase might build
+    on ideas from flexheg ( petrie et al. 2025 ) , the verification plan of ai 2040 ( dean 2026b ) , and
+    other proposals (see § 3.3.3 ). for a third, a hardwired pause may be combined with deterrence measures,
+    as emphasized in the ma
+  suggesting algorithmic improvements to engineers: >-
+    ier models could contribute to training efficiency gains in a variety of ways, such as generating
+    data sets for distillation, grading rl rollouts, or suggesting algorithmic improvements to engineers.
+    continued training efficiency gains would not necessarily be fatal to an adaptable governance regime.
+    as governance matures, hardware and software i
+fetched: '2026-12-15'
+fetched_by: file
+page_sha256: 382da93e73bb142c42af6a66c8ebfd33788ef76e2e7840ff8b5830248447bacd

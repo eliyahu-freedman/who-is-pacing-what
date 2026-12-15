@@ -75,8 +75,9 @@
     Related idea: stop producing training-capable chips rather than capping runs; a verified pause of
     "a decade or longer"
   date: '2026-10-09'
-  url: https://hardwired-pause.ai/
-  row: verification-hardware-throttles
+  url: https://hardwired-pause.ai/paper.html
+  row: proposals-hardwired-pause-working-group-feasibility
+  work: “The Feasibility of a Hardwired Pause of Frontier AI Training”
 - who: AI Futures Project
   type: research
   design: allocation

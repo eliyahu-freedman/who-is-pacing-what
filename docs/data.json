@@ -9043,6 +9043,97 @@
        "blurb": "Mutual restraint while compute grows"
       },
       {
+       "id": "proposals-hardwired-pause-working-group-feasibility",
+       "headline": "Berkeley-led working group studies a decade-long pause enforced through AI chips",
+       "summary": "If world leaders want a pause, it finds one lasting a decade or more feasible by halting training-chip production and shifting to chips that only run approved models.",
+       "actions": [
+        "halt_pause",
+        "compute_cap",
+        "chips_data_centers",
+        "deployment_limit"
+       ],
+       "status": "Proposal",
+       "date_iso": "2026-10-09",
+       "cells": {
+        "Proposal": "Working Group on AI Pause Feasibility (organizers Fithian & Holliday, UC Berkeley), “The Feasibility of a Hardwired Pause of Frontier AI Training”",
+        "Date": "Oct 9, 2026 (v1.0; v1.0.2 Oct 26)",
+        "Pace what?": "Frontier AI training; production of training-capable AI chips; the pre-pause chip stock. Studied conditional on “pause-willing” US and Chinese leaders",
+        "Pace how?": "Ban on training new models above treaty ceilings (illustrative: 2×10^24 FLOP or 13B parameters); halt or sharply cut training-capable chip production; global census and licensing of pre-pause chips; whitelist of existing models, served on inference-only chips that replace training-capable chips (transition est. under 5 years); treaty authority with inspections and per-state compute ledgers",
+        "Then what?": "Intended pause of at least 10 years, e.g. a 10-year initial term “with mandated renewals”; exit if states parties agree the problems are solved, the regime fails, or after major defection; no technical exit conditions named. Durable for a decade if post-pause training-efficiency gains stay at or below the pre-pause rate."
+       },
+       "sources": [
+        {
+         "url": "https://hardwired-pause.ai/abstract.html",
+         "tier": "P",
+         "quote": "It replaces training-capable chips with inference-only chips, which can run approved AI models for inference, potentially at much higher speeds and with much greater energy efficiency, but cannot practically train new frontier AI models, due to the way the chips are constructed.",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://hardwired-pause.ai/abstract.html",
+         "tier": "P",
+         "quote": "We assess that a hardwired pause would be feasible to implement now or in the near future, if world leaders wanted to pause, and that its durability would depend on geopolitical and technical conditions that we analyze in the report.",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://hardwired-pause.ai/executive-summary.html",
+         "tier": "P",
+         "quote": "We assess a durable hardwired pause of a decade or more to be feasible if (1) states cooperate to govern the manufacture of AI chips, (2) states share information to locate pre-pause chips, (3) inference-only chips are developed and manufactured in time",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://hardwired-pause.ai/paper.html",
+         "tier": "P",
+         "quote": "we decided to study an intended pause of at least ten years, to be extended for as long as states parties",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://hardwired-pause.ai/paper.html",
+         "tier": "P",
+         "quote": "A hardwired pause could take effect for an initial time period, for example ten years, with mandated renewals, through a process managed by states parties or treaty-implementing authorities",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://hardwired-pause.ai/paper.html",
+         "tier": "P",
+         "quote": "Treaty parameter ceiling 13B parameters",
+         "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://hardwired-pause.ai/paper.html",
+         "tier": "P",
+         "quote": "the duration of transitional inference service on training-capable compute could be less than five years",
+         "accessed": "2026-12-15"
+        }
+       ],
+       "added": "2026-12-15",
+       "last_checked": "2026-12-15",
+       "fn": [
+        {
+         "url": "https://hardwired-pause.ai/abstract.html",
+         "tier": "P",
+         "label": "hardwired-pause.ai"
+        },
+        {
+         "url": "https://hardwired-pause.ai/executive-summary.html",
+         "tier": "P",
+         "label": "hardwired-pause.ai"
+        },
+        {
+         "url": "https://hardwired-pause.ai/paper.html",
+         "tier": "P",
+         "label": "hardwired-pause.ai"
+        },
+        {
+         "url": "https://news.berkeley.edu/2026/10/09/a-global-hardwired-pause-of-frontier-ai-training-is-feasible-says-new-report/",
+         "tier": "P",
+         "label": "Berkeley News"
+        }
+       ],
+       "title": "Working Group on AI Pause Feasibility (organizers Fithian & Holliday, UC Berkeley), “The Feasibility of a Hardwired Pause of…",
+       "date": "Oct 9, 2026 (v1.0; v1.0.2 Oct 26)",
+       "blurb": "Frontier AI training; production of training-capable AI chips; the pre-pause chip stock. Studied conditional on “pause-willing” US and Chinese leaders"
+      },
+      {
        "id": "proposals-goldstein-salib-trade-throttling-for-pacing-lawf",
        "headline": "Goldstein and Salib propose easing chip restrictions in exchange for Chinese pacing",
        "summary": "Writing in Lawfare, they propose the US lift chip restrictions if China paces, with a joint ban on AI-automated AI research.",
@@ -11054,7 +11145,7 @@
       {
        "id": "verification-hardware-throttles",
        "headline": "Researchers show chips can be built to throttle AI work",
-       "summary": "Princeton work shows chip-level throttles can slow work by up to about 80%; a Hardwired Pause report says halting training-chip production could enforce a verified pause of 10+ years.",
+       "summary": "Princeton work shows chip-level throttles can slow work by up to about 80%; a Berkeley-led report finds a pause of a decade or more feasible under four conditions, by halting training-chip production.",
        "actions": [
         "compute_cap",
         "training_gate",
@@ -11067,10 +11158,23 @@
         "Mechanism": "Hardware throttles",
         "Example work": "Ma et al. (Princeton), arXiv 2607.18069; Hardwired Pause working group (inference-only chips)",
         "Makes checkable": "Compute cap; training gate",
-        "Key finding": "Graduated slowdowns of up to ~80% via cache and bandwidth throttles, adding under 10K flip-flops Hardwired Pause report (Oct 9): a verified pause of ≥10 years by halting training-chip production."
+        "Key finding": "Graduated slowdowns of up to ~80% via cache and bandwidth throttles, adding under 10K flip-flops; Hardwired Pause report (Oct 9): a pause of a decade or more is feasible if states govern chip making, find existing chips, build inference-only chips in time and efficiency gains stay at the pre-pause rate (see Proposals)."
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-15",
+       "sources": [
+        {
+         "url": "https://hardwired-pause.ai/executive-summary.html",
+         "tier": "P",
+         "quote": "We assess a durable hardwired pause of a decade or more to be feasible if (1) states cooperate to govern the manufacture of AI chips, (2) states share information to locate pre-pause chips,",
+         "accessed": "2026-12-15"
+        }
+       ],
        "fn": [
+        {
+         "url": "https://hardwired-pause.ai/executive-summary.html",
+         "tier": "P",
+         "label": "hardwired-pause.ai"
+        },
         {
          "url": "https://arxiv.org/abs/2607.18069",
          "tier": "P",
@@ -12823,6 +12927,12 @@
  ],
  "new": [
   {
+   "row": "proposals-hardwired-pause-working-group-feasibility",
+   "date": "2026-12-15",
+   "change": "Added the Oct 9 report by a Berkeley-led working group that studies a pause of at least ten years on frontier AI training, enforced by halting production of chips that can train AI.",
+   "status": "new"
+  },
+  {
    "row": "labs-openai-preparedness-framework-no-v3-found-restru",
    "date": "2026-12-15",
    "change": "On Dec 14 OpenAI said it is not pursuing full recursive self-improvement, in which AI builds its successors without human review, and will work toward shared industry rules on pacing.",
@@ -12863,15 +12973,9 @@
    "date": "2026-12-12",
    "change": "On Dec 11 President Trump signed NSPM-19, ordering civilian agencies to use advanced AI to find and fix weaknesses in their computer systems on set deadlines.",
    "status": "new"
-  },
-  {
-   "row": "executive-white-house-dec-7-2026",
-   "date": "2026-12-12",
-   "change": "A White House memo dated Dec 7 reportedly gives agencies 12 months to encourage companies to share cyber threats voluntarily, with less legal risk for good-faith reports.",
-   "status": "new"
   }
  ],
- "new_total": 75,
+ "new_total": 76,
  "picks": [],
  "sources": [
   {
@@ -15189,6 +15293,16 @@
    ],
    "rows": [
     {
+     "id": "src-proposals-hardwired-pause-working-group-feasibility-2026-10-09",
+     "measure": "Working Group on AI Pause Feasibility, “The Feasibility of a Hardwired Pause of Frontier AI Training” (2026-10-09)",
+     "source": "[P] [hardwired-pause.ai](https://hardwired-pause.ai/paper.html); [Berkeley News](https://news.berkeley.edu/2026/10/09/a-global-hardwired-pause-of-frontier-ai-training-is-feasible-says-new-report/)",
+     "check": "Added Dec 15",
+     "notes": "Report by a 26-member working group organized by William Fithian and Wesley H. Holliday (UC Berkeley); v1.0 Oct 9, v1.0.2 Oct 26. Studies feasibility only in “pause-willing” futures. Previously cited only in the verification section.",
+     "for": [
+      "proposals-hardwired-pause-working-group-feasibility"
+     ]
+    },
+    {
      "id": "src-proposals-dean-ball-is-insurance-the-answer-2026-12-14",
      "measure": "Dean Ball, “Is insurance the answer?” (2026-12-14)",
      "source": "[P] [OpenAI](https://openai.com/index/is-insurance-the-answer/)",
@@ -16902,6 +17016,18 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-15",
+   "row": "proposals-hardwired-pause-working-group-feasibility",
+   "kind": "news",
+   "change": "Added the Oct 9 report by a Berkeley-led working group that studies a pause of at least ten years on frontier AI training, enforced by halting production of chips that can train AI."
+  },
+  {
+   "date": "2026-12-15",
+   "row": "verification-hardware-throttles",
+   "kind": "correction",
+   "change": "Corrected the summary of the Hardwired Pause report: it finds a pause of a decade or more feasible only under four conditions, rather than promising one."
+  },
   {
    "date": "2026-12-15",
    "row": "labs-openai-preparedness-framework-no-v3-found-restru",
@@ -18888,6 +19014,119 @@
     "design": 14,
     "readiness": 0,
     "unknown": 2
+   },
+   {
+    "row": "proposals-hardwired-pause-working-group-feasibility",
+    "primary_url": "https://hardwired-pause.ai/paper.html",
+    "scores": {
+     "D1": {
+      "score": 1,
+      "quote": "Prohibit the training of new frontier AI models during the pause.",
+      "url": "https://hardwired-pause.ai/paper.html",
+      "note": "A general ban on new frontier training also stops AI-automated research from producing new frontier models, but research using whitelisted models is not restricted; the report notes such inference could help suggest “algorithmic improvements to engineers”."
+     },
+     "D2": {
+      "score": 2,
+      "quote": "the core negative mandates of a hardwired pause, namely bans on training new frontier AI models and on manufacturing new training-capable AI chips, could be implemented immediately by the U.S. and China alone",
+      "url": "https://hardwired-pause.ai/paper.html",
+      "note": "Governments and a treaty authority decide; companies have no say over the pause."
+     },
+     "D3": {
+      "score": 2,
+      "quote": "operationalizes technical aspects of verification primarily through quantitative accounting of hardware capacity, with a focus on enforcement through denial of sufficient model training capacity to would-be defectors.",
+      "url": "https://hardwired-pause.ai/paper.html",
+      "note": "Chip counts, location attestation, wafer logs and inspections by treaty authorities; whitelisting safety judgments are made by governing authorities, not companies."
+     },
+     "D4": {
+      "score": 2,
+      "quote": "Use of existing accelerator hardware would be prohibited for any use other than licensed inference on whitelisted models or designated exceptional uses",
+      "url": "https://hardwired-pause.ai/paper.html",
+      "note": "Covers all actors and hardware, pre- and post-training, unapproved fine-tunes, chip and lithography production, with penalties. Gaps the report names: scaffolding of existing models and small-scale fine-tuning of sub-frontier models are not covered."
+     },
+     "D5": {
+      "score": 1,
+      "quote": "To reduce the risk of arbitrary or discriminatory licensing, authorities could, e.g. follow published criteria and procedures; provide reasons for whitelisting decisions; decide applications within clearly defined periods; and provide timely review, including judicial review under domestic law.",
+      "url": "https://hardwired-pause.ai/paper.html",
+      "note": "Offered as options (in a footnote), alongside a fixed initial term with renewals and de-whitelisting insurance; no review of the decision to pause itself."
+     },
+     "D6": {
+      "score": 1,
+      "quote": "it would be premature to name technical conditions under which a pause might be lifted, but a pause would need to clearly specify procedural steps for any exit condition.",
+      "url": "https://hardwired-pause.ai/paper.html",
+      "note": "A 10-year initial term with mandated renewals and states parties' mutual decision to dissolve are named, but no conditions for ending it are stated."
+     },
+     "D7": {
+      "score": 0,
+      "quote": "we predict the need for a substantial international inspection process to verify a number of the treaty’s provisions.",
+      "url": "https://hardwired-pause.ai/paper.html",
+      "note": "Four phases, a treaty organization, a global chip census, license auctions, compute ledgers with discount factors and lithography tracking; consumer GPUs and CPUs are left alone."
+     },
+     "R1": {
+      "score": 0,
+      "quote": "This report presents preliminary assessments by an interdisciplinary academic working group created to study the feasibility of mechanisms for pausing frontier AI training",
+      "url": "https://hardwired-pause.ai/paper.html",
+      "note": "Academic feasibility study."
+     },
+     "R2": {
+      "score": 0,
+      "quote": "the idea that either the U.S. or China would agree to pause further development of its frontier AI models, let alone negotiate and ratify a verifiable, reciprocal agreement might seem chimerical.",
+      "url": "https://hardwired-pause.ai/paper.html",
+      "note": "No government vehicle; the analysis is conditional on “pause-willing” leaders and does not estimate the probability of a pause."
+     },
+     "R3": {
+      "score": 0,
+      "quote": "We consider Phase 1 to begin as soon as the U.S. and China agree to a pause minimally implementing the two core mandates against training new frontier",
+      "url": "https://hardwired-pause.ai/paper.html",
+      "note": "Needs a US–China agreement first (informal at the start, a treaty later) and, in the US, new federal legislation; once agreed, a training halt could come “in short order”."
+     },
+     "D8": {
+      "score": 2,
+      "quote": "It follows that a hardwired pause, if implemented in the near future, could likely endure for at least a decade",
+      "url": "https://hardwired-pause.ai/executive-summary.html",
+      "note": "A full stop of frontier training; the decade holds if post-pause efficiency gains stay at or below one order of magnitude every five years (about half as long at 2.7x a year)."
+     },
+     "D9": {
+      "score": 1,
+      "quote": "Conduct a global census to account for the pre-pause stock of training-capable AI chips, and govern all training-capable chips",
+      "url": "https://hardwired-pause.ai/paper.html",
+      "note": "(d) closes routes: production halt, chip census, lithography tracking, all actors. Its phase-out of “dry tinder” chips targets the computing-power overhang, but it sets no limit on algorithmic research, no gradual release and no weight-security rule."
+     },
+     "D10": {
+      "score": 0,
+      "quote": "Depending on its implementation, it could entrench the market positions of leading companies, requiring regulation of AI developers as government-created oligopolies.",
+      "url": "https://hardwired-pause.ai/executive-summary.html",
+      "note": "Two problems the report names: entrenching incumbents, and frozen models that “would potentially create black market niches for sub-frontier models”; security fixes must also avoid retraining."
+     },
+     "D11": {
+      "score": 2,
+      "quote": "Failure to comply would incur graduated legal penalties including seizure upon discovery of undeclared hardware; late compliance would entail financial penalties and lost profits.",
+      "url": "https://hardwired-pause.ai/paper.html",
+      "note": "Seizure, fines, loss of licenses and inspections; verification is to be “ramped up quickly at the outset of Phase 1”. Penalty sizes are not set."
+     }
+    },
+    "stack_role": [
+     "gauge",
+     "limit",
+     "brake",
+     "referee",
+     "exit"
+    ],
+    "flags": {
+     "antitrust_exposure": false,
+     "needs_china_cooperation": true,
+     "us_lead_effect": "unclear"
+    },
+    "scored_by": "Claude Opus 5.5",
+    "scored_on": "2026-12-15",
+    "plain_summary": "A study finding that a pause of a decade or more on training more powerful AI could be enforced through AI chips, if US and Chinese leaders wanted one.",
+    "kind": "Research or policy proposal",
+    "rubric": "2",
+    "title": "Working Group on AI Pause Feasibility (organizers Fithian & Holliday, UC Berkeley), “The Feasibility of a Hardwired Pause of…",
+    "section": "Non-governmental proposals",
+    "page": "proposals.html",
+    "design": 14,
+    "readiness": 0,
+    "unknown": 0
    },
    {
     "row": "congress-ai-kill-switch-act-h-r-9917-lieu-moran",
@@ -21461,8 +21700,8 @@
   "state_laws_enacted": 3,
   "state_bills_pending": 11,
   "congress_items": 36,
-  "proposals": 67,
-  "rows": 310
+  "proposals": 68,
+  "rows": 311
  },
  "analysed": [
   "congress-monitor-act-s-5856-schiff",
@@ -21470,6 +21709,7 @@
   "labs-deepseek-risk-management-framework-dec-3-the-fir",
   "proposals-dean-ball-is-insurance-the-answer",
   "proposals-gould-bostock-a-60-day-waiting-period-would-dela",
+  "proposals-hardwired-pause-working-group-feasibility",
   "states-aug-24-2026-alabama-ag-marshall",
   "states-aug-3-nov-13-2026",
   "states-ca-ab-1-assure-act-bauer-kahan",
@@ -21860,8 +22100,9 @@
    "stance": "proposes",
    "specifics": "Related idea: stop producing training-capable chips rather than capping runs; a verified pause of \"a decade or longer\"",
    "date": "2026-10-09",
-   "url": "https://hardwired-pause.ai/",
-   "row": "verification-hardware-throttles"
+   "url": "https://hardwired-pause.ai/paper.html",
+   "row": "proposals-hardwired-pause-working-group-feasibility",
+   "work": "“The Feasibility of a Hardwired Pause of Frontier AI Training”"
   },
   {
    "who": "AI Futures Project",
@@ -23789,6 +24030,15 @@
   "news": [
    {
     "date": "2026-12-15",
+    "text": "Added the Oct 9 report by a Berkeley-led working group that studies a pause of at least ten years on frontier AI training, enforced by halting production of chips that can train AI.",
+    "row": "proposals-hardwired-pause-working-group-feasibility",
+    "page": "proposals.html",
+    "headline": "Berkeley-led working group studies a decade-long pause enforced through AI chips",
+    "section": "Non-governmental proposals",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-15",
     "text": "On Dec 14 OpenAI said it is not pursuing full recursive self-improvement, in which AI builds its successors without human review, and will work toward shared industry rules on pacing.",
     "row": "labs-openai-preparedness-framework-no-v3-found-restru",
     "page": "labs.html",
@@ -24136,15 +24386,6 @@
     "page": "states.html",
     "headline": "New York",
     "section": "US states",
-    "type": "event"
-   },
-   {
-    "date": "2026-06-26",
-    "text": "White House: At the White House's request, OpenAI gave its GPT-5.6 model to trusted partners first instead of releasing it widely.",
-    "row": "executive-white-house-jun-26-2026",
-    "page": "executive.html",
-    "headline": "White House",
-    "section": "US executive branch, by agency",
     "type": "event"
    }
   ],

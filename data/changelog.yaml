@@ -2,6 +2,18 @@
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
 - date: '2026-12-15'
+  row: proposals-hardwired-pause-working-group-feasibility
+  kind: news
+  change: >-
+    Added the Oct 9 report by a Berkeley-led working group that studies a pause of at least ten years
+    on frontier AI training, enforced by halting production of chips that can train AI.
+- date: '2026-12-15'
+  row: verification-hardware-throttles
+  kind: correction
+  change: >-
+    Corrected the summary of the Hardwired Pause report: it finds a pause of a decade or more feasible
+    only under four conditions, rather than promising one.
+- date: '2026-12-15'
   row: labs-openai-preparedness-framework-no-v3-found-restru
   kind: news
   change: >-
