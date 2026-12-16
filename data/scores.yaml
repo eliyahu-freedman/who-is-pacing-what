@@ -1,4 +1,229 @@
 # Scores on RUBRIC.md version 2 (D1-D11, R1-R3). Scored by Claude; single scorer; not peer-reviewed. Every numeric score has a verified quote.
+- row: congress-s5953-frontier-model-visibility-act
+  primary_url: >-
+    https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+  scores:
+    D1:
+      score: 1
+      quote: the use of models to materially accelerate research and development
+      url: >-
+        https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+      note: >-
+        Fast notice of AI-accelerated R&D with limited human review; orders can stop a specific risky
+        act, including training or internal deployment, but nothing limits automated R&D as such.
+    D2:
+      score: 2
+      quote: may issue a temporary order requiring the covered developer to cease and desist
+      url: >-
+        https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+      note: The Commerce Secretary decides on orders, not the company.
+    D3:
+      score: 1
+      quote: The Secretary shall conduct examinations of covered developers as necessary
+      url: >-
+        https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+      note: >-
+        Commerce examinations and examiner access, but most information comes from the developers' own
+        reports.
+    D4:
+      score: 1
+      quote: authorize the Secretary to regulate the development, release, distribution
+      url: >-
+        https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+      note: >-
+        Covers internal deployment, affiliates and designated developers; open-weight models are excluded
+        entirely.
+    D5:
+      score: 2
+      quote: the covered developer may apply to the United States District Court
+      url: >-
+        https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+      note: >-
+        Written findings, 30-day orders, renewals reviewable, a court case needed beyond 120 days, expedited
+        judicial review.
+    D6:
+      score: 1
+      quote: remain in effect for not more than 30 days
+      url: >-
+        https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+      note: Orders lapse unless renewed; no stated conditions for lifting them early.
+    D7:
+      score: 1
+      quote: limited to information reasonably relevant to carrying out this Act
+      url: >-
+        https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+      note: >-
+        Narrow national-security scope and data minimisation, but a new reporting and examination regime
+        set by rules.
+    R1:
+      score: 1
+      quote: Mr. Banks (for himself and Mr. Kim) introduced the following bill
+      url: >-
+        https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+      note: >-
+        Introduced Dec 14, 2026 (S.5953); GovInfo text not yet published, quotes from the bill text the
+        sponsors link.
+    R2:
+      score: 1
+      quote: Mr. Banks (for himself and Mr. Kim) introduced the following bill
+      url: >-
+        https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+      note: >-
+        Bipartisan pair, but the 119th Congress ends Jan 3, 2027, so it must be reintroduced.
+    R3:
+      score: 1
+      quote: Not later than 180 days after the date of enactment
+      url: >-
+        https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+      note: >-
+        Rules on coverage and reporting due within 180 days; orders depend on who is covered.
+    D8:
+      score: 0
+      quote: to cease developing, training, or deploying models
+      url: >-
+        https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+      note: >-
+        Bars orders to stop development generally; only specific acts, 30 days at a time. No published
+        estimate.
+    D9:
+      score: 0
+      quote: internally or externally deploying a model
+      url: >-
+        https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+      note: >-
+        No limit on banked progress, no staged relaxation, no security duty paired with orders; open-weight
+        route left open.
+    D10:
+      score: 2
+      quote: limited to information reasonably relevant to carrying out this Act
+      url: >-
+        https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+      note: None of the listed problems found in the text.
+    D11:
+      score: 2
+      quote: 1 percent of the aggregate expenditures incurred by the person
+      url: >-
+        https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+      note: >-
+        Up to $5M per violation per day, or 1% of model spending for knowing and willful violations; injunctions
+        via the Attorney General; Commerce examinations.
+  stack_role:
+  - gauge
+  - brake
+  flags:
+    antitrust_exposure: false
+    needs_china_cooperation: false
+    us_lead_effect: unclear
+  scored_by: Claude
+  scored_on: '2026-12-16'
+  plain_summary: >-
+    A federal bill making large AI companies report national security risks to the Commerce Department,
+    which could order a specific risky activity stopped for up to 30 days.
+  kind: Federal bill
+  rubric: '2'
+- row: congress-s5889-moratorium-on-ai-data-centers-act
+  primary_url: https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm
+  scores:
+    D1:
+      score: 0
+      quote: for artificial intelligence training or inference
+      url: https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm
+      note: >-
+        Pauses new and upgraded data-center capacity; nothing aimed at AI-automated research.
+    D2:
+      score: 2
+      quote: >-
+        such compliance is verified by a third-party auditor determined by the relevant public utility
+        commission
+      url: https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm
+      note: >-
+        The pause is set by statute; exceptions turn on utility-commission agreements and outside audits.
+    D3:
+      score: 2
+      quote: >-
+        such compliance is verified by a third-party auditor determined by the relevant public utility
+        commission
+      url: https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm
+      note: Construction is observable; exception compliance checked by an auditor.
+    D4:
+      score: 1
+      quote: by a contractor on behalf of a covered agency
+      url: https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm
+      note: >-
+        Exceptions via ratepayer agreements, federal-contractor exclusion, 20 MW threshold; existing capacity
+        keeps running.
+    D5:
+      score: 1
+      quote: >-
+        may not commence or proceed during the 1-year period beginning on the date of enactment of this
+        Act
+      url: https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm
+      note: A one-year sunset; no other review of the moratorium itself.
+    D6:
+      score: 2
+      quote: >-
+        such compliance is verified by a third-party auditor determined by the relevant public utility
+        commission
+      url: https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm
+      note: States the conditions for proceeding and who verifies them; ends after one year.
+    D7:
+      score: 1
+      quote: >-
+        guarantees no utility rate increases to residential ratepayers deriving from the AI data center
+      url: https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm
+      note: Simple pause, but five sets of local conditions to clear.
+    R1:
+      score: 1
+      quote: Mr. Hawley introduced the following bill
+      url: https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm
+      note: Introduced Dec 9, 2026.
+    R2:
+      score: 1
+      quote: Mr. Hawley introduced the following bill
+      url: https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm
+      note: Sole sponsor; the 119th Congress ends Jan 3, 2027, so it must be reintroduced.
+    R3:
+      score: 2
+      quote: >-
+        may not commence or proceed during the 1-year period beginning on the date of enactment of this
+        Act
+      url: https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm
+      note: Binds on enactment.
+    D8:
+      score: '?'
+      note: No estimate; the ratepayer exceptions could let most projects proceed.
+    D9:
+      score: 0
+      quote: >-
+        may not commence or proceed during the 1-year period beginning on the date of enactment of this
+        Act
+      url: https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm
+      note: >-
+        Ends all at once after a year; no limit on algorithmic progress, no security, no closing of other
+        routes.
+    D10:
+      score: 1
+      quote: for artificial intelligence training or inference
+      url: https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm
+      note: Also stops inference capacity that poses no frontier risk.
+    D11:
+      score: 1
+      quote: to obtain appropriate relief, including monetary damages
+      url: https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm
+      note: Enforced by state attorneys general suits; no set penalties.
+  stack_role:
+  - limit
+  flags:
+    antitrust_exposure: false
+    needs_china_cooperation: false
+    us_lead_effect: may shrink
+  scored_by: Claude
+  scored_on: '2026-12-16'
+  plain_summary: >-
+    A federal bill pausing construction of large AI data centers for a year unless deals protect household
+    utility bills and meet local conditions.
+  kind: Federal bill
+  rubric: '2'
 - row: states-ca-keeping-human-control-of-ai-act-becker
   primary_url: >-
     https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB27

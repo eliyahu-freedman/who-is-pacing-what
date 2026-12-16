@@ -27,6 +27,168 @@ tables:
   - Then what?
   - Status
   rows:
+  - id: congress-s5953-frontier-model-visibility-act
+    headline: Banks and Kim's S.5953 lets Commerce halt risky frontier AI work for 30 days
+    summary: >-
+      Large AI companies would report national security risks to the Commerce Department, which could
+      order a specific risky activity, including training or internal use, stopped for up to 30 days.
+    actions:
+    - halt_pause
+    - incident_reports
+    - evals_audits
+    - internal_ai_rd
+    status: Introduced bill
+    date_iso: '2026-12-14'
+    bill:
+      numbers:
+      - S.5953
+      title: Frontier Model Visibility Act
+      sponsor: Sen. Jim Banks
+      party_state: R-IN
+      cosponsors: 1
+      committees:
+      - Senate Commerce, Science, and Transportation
+      introduced: '2026-12-14'
+      text_url: >-
+        https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+      status: Introduced
+      status_date: '2026-12-14'
+    cells:
+      Bill (sponsors): Frontier Model Visibility Act, S.5953 (Banks, Kim)
+      Date: Dec 14, 2026
+      Pace what?: >-
+        Closed models of developers with ≥$500M annual revenue or ≥$1B a year spent on frontier models;
+        training, internal or external deployment and weight access that create “an imminent or substantial”
+        national security risk; open-weight models excluded
+      Pace how?: >-
+        Quarterly reports to Commerce on cybersecurity, insider threats, theft, incident response and
+        evaluations; acute-risk notice within 72 hours, incl. use of models “to materially accelerate
+        research and development”; Commerce examinations; temporary cease-and-desist orders, “no more
+        than 30 days at a time”
+      Then what?: >-
+        Orders renewable with new findings; beyond 120 days Commerce must sue in federal court; judicial
+        review; no license “before developing, training, deploying, or operating” a model; civil penalties
+      Status: >-
+        Introduced; referred to Senate Commerce. GovInfo has the bill status but no text yet
+    added: '2026-12-16'
+    last_checked: '2026-12-16'
+    sources:
+    - url: >-
+        https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/
+      tier: P
+      quote: >-
+        Allows Commerce to issue a temporary cease-and-desist order when a specific action creates an
+        imminent or substantial national security risk
+      accessed: '2026-12-16'
+    - url: >-
+        https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/
+      tier: P
+      quote: last no more than 30 days at a time
+      accessed: '2026-12-16'
+    - url: >-
+        https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/
+      tier: P
+      quote: >-
+        Requires developers to notify Commerce within 72 hours after learning of a material event involving
+        an acute or imminent national security risk
+      accessed: '2026-12-16'
+    - url: >-
+        https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/
+      tier: P
+      quote: >-
+        at least $500 million in annual revenue or $1 billion in annual expenditures on frontier model
+        development
+      accessed: '2026-12-16'
+    - url: >-
+        https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/
+      tier: P
+      quote: >-
+        The legislation only applies to closed models and explicitly excludes open-weight models.
+      accessed: '2026-12-16'
+    - url: >-
+        https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+      tier: P
+      quote: initiating or continuing the training or development of a model
+      accessed: '2026-12-16'
+    - url: >-
+        https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+      tier: P
+      quote: internally or externally deploying a model
+      accessed: '2026-12-16'
+    - url: >-
+        https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+      tier: P
+      quote: the use of models to materially accelerate research and development
+      accessed: '2026-12-16'
+    - url: >-
+        https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+      tier: P
+      quote: beyond 120 days
+      accessed: '2026-12-16'
+    - url: >-
+        https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+      tier: P
+      quote: require a license or permit before developing, training, deploying, or operating
+      accessed: '2026-12-16'
+  - id: congress-s5889-moratorium-on-ai-data-centers-act
+    headline: Hawley's S.5889 pauses AI data-center construction for one year
+    summary: >-
+      Building or upgrading AI data centers of 20 megawatts or more would stop for a year unless binding
+      deals protect household utility bills and meet other local conditions.
+    actions:
+    - chips_data_centers
+    - halt_pause
+    status: Introduced bill
+    date_iso: '2026-12-09'
+    bill:
+      numbers:
+      - S.5889
+      title: Moratorium on AI Data Centers Act
+      sponsor: Sen. Josh Hawley
+      party_state: R-MO
+      cosponsors: 0
+      committees:
+      - Senate Commerce, Science, and Transportation
+      introduced: '2026-12-09'
+      text_url: https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm
+      status: Introduced
+      status_date: '2026-12-09'
+    cells:
+      Bill (sponsors): Moratorium on AI Data Centers Act, S.5889 (Hawley)
+      Date: Dec 9, 2026
+      Pace what?: >-
+        Construction or upgrading of AI data centers (training or inference) of ≥20 MW, new or existing;
+        federal and public-research facilities excluded
+      Pace how?: >-
+        Work “may not commence or proceed” for 1 year from enactment, unless a binding utility-commission
+        agreement or law guarantees no residential rate increases, demand disclosure and no stranded costs,
+        verified by a third-party auditor; plus no NDAs, local hearings and incentive disclosure, and
+        150% compensation for eminent-domain takings
+      Then what?: State attorneys general may sue as parens patriae; moratorium ends after 1 year
+      Status: Introduced; referred to Senate Commerce
+    added: '2026-12-16'
+    last_checked: '2026-12-16'
+    sources:
+    - url: https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm
+      tier: P
+      quote: >-
+        may not commence or proceed during the 1-year period beginning on the date of enactment of this
+        Act
+      accessed: '2026-12-16'
+    - url: https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm
+      tier: P
+      quote: >-
+        has a maximum rated power capacity or total peak power load of 20 megawatts or more
+      accessed: '2026-12-16'
+    - url: https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm
+      tier: P
+      quote: >-
+        guarantees no utility rate increases to residential ratepayers deriving from the AI data center
+      accessed: '2026-12-16'
+    - url: https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm
+      tier: P
+      quote: the attorney general of the State may, as parens patriae, bring a civil action
+      accessed: '2026-12-16'
   - id: congress-slotkin-ai-plan-frontier-pause
     headline: Senator Slotkin's AI plan calls for pausing frontier AI development
     summary: >-
@@ -1309,6 +1471,42 @@ tables:
   kind: levers
   row_label: Bill
   rows:
+  - id: congress-lv-s5953-frontier-model-visibility-act
+    name: Frontier Model Visibility Act S.5953
+    levers:
+      internal_ai_rd: ○
+      evals_audits: ○
+      incident_reports: ○
+      halt_pause: ○
+    added: '2026-12-16'
+    last_checked: '2026-12-16'
+    sources:
+    - url: >-
+        https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/
+      tier: P
+      quote: >-
+        Allows Commerce to issue a temporary cease-and-desist order when a specific action creates an
+        imminent or substantial national security risk
+      accessed: '2026-12-16'
+    - url: >-
+        https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0
+      tier: P
+      quote: the use of models to materially accelerate research and development
+      accessed: '2026-12-16'
+  - id: congress-lv-s5889-moratorium-on-ai-data-centers
+    name: Moratorium on AI Data Centers Act S.5889
+    levers:
+      halt_pause: ○
+      chips_data_centers: ○
+    added: '2026-12-16'
+    last_checked: '2026-12-16'
+    sources:
+    - url: https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm
+      tier: P
+      quote: >-
+        may not commence or proceed during the 1-year period beginning on the date of enactment of this
+        Act
+      accessed: '2026-12-16'
   - id: congress-lv-slotkin-ai-plan
     name: Slotkin AI plan (not a bill)
     levers:

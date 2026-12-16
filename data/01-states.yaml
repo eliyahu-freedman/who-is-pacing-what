@@ -998,7 +998,7 @@ tables:
       Action: '[Joint letter to labs](https://senatorgounardes.nyc/ai-pacing-statement)'
       Lever: Asks for a “Mutually Agreed Pacing (MAP) Framework”
       Status: No lab response recorded; Wiener elected to Congress Nov 2026
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-16'
   - id: states-aug-24-2026-alabama-ag-marshall
     headline: >-
       Alabama Attorney General Marshall subpoenas OpenAI over the Hugging Face incident
@@ -1047,7 +1047,7 @@ tables:
         paths” “unless and until” it can do so “in a controlled and responsible way”
       Status: Sent; no OpenAI reply found
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-16'
   - id: states-aug-3-nov-13-2026
     headline: >-
       Texas Governor Abbott orders data-center grid audit and permit pause, since lifted
@@ -1101,7 +1101,7 @@ tables:
         Pauses DEC permits for data centers of 50 MW+ pending environmental review (press materials: up
         to one year)
       Status: In effect
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-16'
   - id: states-may-27-jun-25-2026
     headline: Ohio, Illinois, Massachusetts and Arizona pause tax breaks for new data centers
     summary: >-
@@ -1119,7 +1119,7 @@ tables:
       Status: >-
         Active as of Dec 2. OH runs until DeWine leaves office (Jan 2027); AZ Jul 1, 2026 – Jun 30, 2029
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-16'
   - id: states-through-dec-2026
     headline: Local governments across the US adopt data-center moratoria
     summary: >-
@@ -1140,7 +1140,7 @@ tables:
         County IL, Chowan County NC, Rutherford County TN (12 months each); Guilford County NC (18 months);
         Effingham County GA approved OpenAI's $20B site and put off its vote to January. Dec 1: Bulloch
         County GA extended its pause to Jul 1, 2027
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-16'
 lever_legend: >-
   ● binding or used · ◐ voluntary, partial, or single-source · ○ proposed · ✕ removed · blank = nothing
   in the tracker

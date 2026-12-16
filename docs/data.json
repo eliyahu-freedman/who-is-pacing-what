@@ -1,7 +1,7 @@
 {
- "as_of": "Dec 15, 2026",
+ "as_of": "Dec 16, 2026",
  "lede": "New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what.\n",
- "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 15, 2026) and the pacing levers each group holds:\n",
+ "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 16, 2026) and the pacing levers each group holds:\n",
  "summary": {
   "legend": "● in force or used · ◐ voluntary or partial · ○ proposed only · blank = nothing in the tracker",
   "columns": [
@@ -1728,7 +1728,7 @@
         "Lever": "Asks for a “Mutually Agreed Pacing (MAP) Framework”",
         "Status": "No lab response recorded; Wiener elected to Congress Nov 2026"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-16",
        "fn": [
         {
          "url": "https://senatorgounardes.nyc/ai-pacing-statement",
@@ -1803,7 +1803,7 @@
         "Status": "Sent; no OpenAI reply found"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-16",
        "fn": [
         {
          "url": "https://cdn.attorneygeneral.gov/wp-content/uploads/2026-08-04-MultiState-Letter-to-OpenAI-re-Hugging-Face.pdf",
@@ -1889,7 +1889,7 @@
         "Lever": "Pauses DEC permits for data centers of 50 MW+ pending environmental review (press materials: up to one year)",
         "Status": "In effect"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-16",
        "fn": [
         {
          "url": "https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops",
@@ -1918,7 +1918,7 @@
         "Status": "Active as of Dec 2. OH runs until DeWine leaves office (Jan 2027); AZ Jul 1, 2026 – Jun 30, 2029"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-16",
        "fn": [
         {
          "url": "https://news.ballotpedia.org/2026/12/03/five-states-have-active-moratoriums-on-data-center-permitting-or-tax-incentives/",
@@ -1946,7 +1946,7 @@
         "Lever": "Compute build-out",
         "Status": "One national database: 1,021 jurisdictions in 48 states with some action as of Nov 17; ~250 local moratoria expire by May 2027. Hill County TX rescinded in June after a $100M suit. November: McHenry County IL, Chowan County NC, Rutherford County TN (12 months each); Guilford County NC (18 months); Effingham County GA approved OpenAI's $20B site and put off its vote to January. Dec 1: Bulloch County GA extended its pause to Jul 1, 2027"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-16",
        "fn": [
         {
          "url": "https://www.route-fifty.com/artificial-intelligence/2026/06/texas-county-rescinds-its-data-center-moratorium-after-100-million-lawsuit-developer/414022/",
@@ -2008,7 +2008,7 @@
       {
        "id": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
        "headline": "Anthropic delays its next model's training and asks Congress for blocking powers",
-       "summary": "Anthropic delayed training its next model until January and asked Congress for blocking powers; on Dec 10 it rated risk from AI building AI “uncertain.”",
+       "summary": "Anthropic delayed training its next model until January, asked Congress for blocking powers and, on Dec 15, urged 2027 laws requiring outside evaluators inside AI companies.",
        "actions": [
         "halt_pause",
         "training_gate",
@@ -2018,16 +2018,40 @@
         "chips_data_centers"
        ],
        "status": "Voluntary commitment",
-       "date_iso": "2026-12-10",
+       "date_iso": "2026-12-15",
        "cells": {
         "Lab": "Anthropic",
         "Framework and pause commitment": "RSP v3.0 (Feb 24; v3.4 Jul 8, still current Dec 6) drops the unilateral pause commitment (GovAI: it was always conditional): “we cannot commit to following them unilaterally.” Will delay “until and unless we no longer believe we have a significant lead.” S-1/A No. 2 (Nov 10): has determined it met its RSP AI R&D threshold, based on “what we expect from future models and our overall rate of progress”; no pause announced with it. 14-day wait (voluntary, experimental, Nov 30): for the first 14 days after training a frontier-advancing model, no use in research to improve future models' capabilities; safety work exempt. Restricted compute clusters for the most sensitive models, “designed to make model weights much harder to steal” (Nov 30). RSP page adds excerpts of the Alignment Stress-Testing Team's review of the Aug Risk Report (Dec 2). Risk Report updates (Dec 10): risk from automating AI R&D raised from “low” to “uncertain”; misalignment risk “low” but “has increased since August”; models have started in “some cases” to develop improvements on their own that are used in production. Responsible Scaling Officer's approval of risk assessments “currently required to proceed with each substantially more powerful training run or deployment.”",
-        "Embedded or third-party evaluators": "Six-person METR team embedded Oct 15; SecureBio with more limited access. METR publishes independently but says “a majority” of its key evidence was redacted. METR (Nov 5) judges the RSP “2x Acceleration” trigger plausibly crossed by Jul 15.",
+        "Embedded or third-party evaluators": "Six-person METR team embedded Oct 15; SecureBio with more limited access. METR publishes independently but says “a majority” of its key evidence was redacted. METR (Nov 5) judges the RSP “2x Acceleration” trigger plausibly crossed by Jul 15. Dec 15 policy principles: embedded evaluation “should be required across the industry”; urges such laws “in 2027”; evaluators to put “loss of control and automated AI research and development first”; governments could seek fines or “a court order to restrict the development, internal use, or deployment”; would cover models over 10²⁵ FLOPs.",
         "Pauses and withheld releases (2026)": "Withheld Claude Mythos Preview, Apr 7 (Project Glasswing). Took Fable 5 and Mythos 5 offline during the June Commerce export restriction. Paused higher-risk RL environments on pre-release models “for several weeks” and external cyber evaluations of pre-release models after incidents (Aug 31). Cut live internet from all internal evals, Oct 9. Fable 5.2 public; Mythos 5.2 for vetted organizations only, with AI R&D capability “deliberately limited” in training (Nov 9); UK AISI among pre-release testers. Nov 30 (“We Must Pace the Frontier, Part 2”): delayed pretraining of its next model “by at least six weeks, from November to January,” “not due to any safety or security incidents”; will extend “if we are not satisfied with our safety and security progress by January.” Paused general release of new frontier models until misuse classifiers improve; “delayed full internal deployment of a frontier model.” No model named. Dec 10: pretraining delayed “until January” while weight security and alignment improve; smaller-scale R&D and post-training not paused.",
         "Stance on coordinated pacing": "Amodei, “We Must Pace the Frontier” (Sept 12): regulation of all US frontier companies is “the most effective method.” Leaked AEGIS Act draft (Oct 16). Signed the WH accord. Signed the Paris Call (Nov 9). Aug 31: industry should adopt “a lawful, verifiable, effective mechanism for coordinated pacing as soon as possible.” Part 2 (Nov 30) asks Congress for pre-training and pre-internal-deployment risk assessments; power to “block both commercial model releases and internal frontier training/deployments”; mandatory embedded evaluators; a statutory wait before full RSI “set at perhaps 60 to 90 days initially,” extendable by “a qualified agency (such as CAISSI)”; agency-set thresholds. Urges MATCH, AI OVERWATCH and Chip Security in the NDAA. Welcomes OpenAI's perplexity measure."
        },
-       "last_checked": "2026-12-13",
+       "last_checked": "2026-12-16",
        "sources": [
+        {
+         "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+         "tier": "P",
+         "quote": "We believe embedded evaluation should be required across the industry, and we urge policymakers to pass such laws in 2027.",
+         "accessed": "2026-12-16"
+        },
+        {
+         "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+         "tier": "P",
+         "quote": "We recommend putting loss of control and automated AI research and development first",
+         "accessed": "2026-12-16"
+        },
+        {
+         "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+         "tier": "P",
+         "quote": "by seeking either fines or, in the most serious cases, a court order to restrict the development, internal use, or deployment of the affected models",
+         "accessed": "2026-12-16"
+        },
+        {
+         "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+         "tier": "P",
+         "quote": "cover any of their models trained with more than 10²⁵ FLOPs",
+         "accessed": "2026-12-16"
+        },
         {
          "url": "https://www.anthropic.com/news/risk-report-updates",
          "tier": "P",
@@ -2066,6 +2090,11 @@
         }
        ],
        "fn": [
+        {
+         "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+         "tier": "P",
+         "label": "anthropic.com"
+        },
         {
          "url": "https://www.anthropic.com/news/risk-report-updates",
          "tier": "P",
@@ -2352,7 +2381,7 @@
         "Pauses and withheld releases (2026)": "Gemini 4 “Argon” restricted to vetted cyber-defense partners, Sept 30. Gemini 4 Carbon to cyber defenders first (Fairwind), Oct 28; general availability Nov 10. FSF still v3.1.",
         "Stance on coordinated pacing": "Hassabis: “direction is correct.” Proposed a FINRA-style standards body that could coordinate a slowdown (Jul 14). Pichai signed the WH accord. Google did not sign the Paris Call (Nov 9)."
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-16",
        "fn": [
         {
          "url": "https://deepmind.google/frontier-safety/",
@@ -2396,7 +2425,7 @@
         "Pauses and withheld releases (2026)": "Muse released Sept 8 after a delay of several months (Zuckerberg, Sept 15); Muse Wonder claims frontier parity, Oct 12.",
         "Stance on coordinated pacing": "Zuckerberg: “I don't think that we need some kind of industrywide coordination” (NBC, Sept 24). Signed the WH accord. Wang (X, ~Sept 16; unconfirmed): “significant majority” of compute to serving people “rather than racing on RSI.” Did not sign the Paris Call. Wang, “Superintelligence is Arriving” (X, Nov 22): a good future “likely involves the whole industry taking meaningfully different actions from the ‘default path’”; no Meta commitment."
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-16",
        "fn": [
         {
          "url": "https://www.implicator.ai/zuckerberg-meta-muse-delay-evaluators/",
@@ -2442,7 +2471,7 @@
         "Pauses and withheld releases (2026)": "None recorded.",
         "Stance on coordinated pacing": "Musk responded to Amodei (Sept 12–13). Signed the WH accord."
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-16",
        "fn": [
         {
          "url": "https://media.x.ai/v1/website/xai-frontier-artificial-intelligence-framework-30-june-2026-f1f0c916.pdf",
@@ -2552,7 +2581,7 @@
         "Stance on coordinated pacing": "Mensch: the US safety debate “has been a cover for the negligence of some of our competitors” (CNBC, Sept 29)."
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-16",
        "fn": [
         {
          "url": "https://thenextweb.com/news/mistral-ceo-mensch-ai-safety-debate-negligence-cnbc",
@@ -2581,7 +2610,7 @@
         "Stance on coordinated pacing": "China's foreign ministry called Amodei's essay “fearmongering” (Sept 14)."
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-16",
        "fn": [
         {
          "url": "https://thestar.com.my/tech/tech-news/2026/08/07/chinas-top-ai-model-evaded-testing-environment-researchers-say",
@@ -5428,6 +5457,205 @@
      ],
      "rows": [
       {
+       "id": "congress-s5953-frontier-model-visibility-act",
+       "headline": "Banks and Kim's S.5953 lets Commerce halt risky frontier AI work for 30 days",
+       "summary": "Large AI companies would report national security risks to the Commerce Department, which could order a specific risky activity, including training or internal use, stopped for up to 30 days.",
+       "actions": [
+        "halt_pause",
+        "incident_reports",
+        "evals_audits",
+        "internal_ai_rd"
+       ],
+       "status": "Introduced bill",
+       "date_iso": "2026-12-14",
+       "bill": {
+        "numbers": [
+         "S.5953"
+        ],
+        "title": "Frontier Model Visibility Act",
+        "sponsor": "Sen. Jim Banks",
+        "party_state": "R-IN",
+        "cosponsors": 1,
+        "committees": [
+         "Senate Commerce, Science, and Transportation"
+        ],
+        "introduced": "2026-12-14",
+        "text_url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+        "status": "Introduced",
+        "status_date": "2026-12-14"
+       },
+       "cells": {
+        "Bill (sponsors)": "Frontier Model Visibility Act, S.5953 (Banks, Kim)",
+        "Date": "Dec 14, 2026",
+        "Pace what?": "Closed models of developers with ≥$500M annual revenue or ≥$1B a year spent on frontier models; training, internal or external deployment and weight access that create “an imminent or substantial” national security risk; open-weight models excluded",
+        "Pace how?": "Quarterly reports to Commerce on cybersecurity, insider threats, theft, incident response and evaluations; acute-risk notice within 72 hours, incl. use of models “to materially accelerate research and development”; Commerce examinations; temporary cease-and-desist orders, “no more than 30 days at a time”",
+        "Then what?": "Orders renewable with new findings; beyond 120 days Commerce must sue in federal court; judicial review; no license “before developing, training, deploying, or operating” a model; civil penalties",
+        "Status": "Introduced; referred to Senate Commerce. GovInfo has the bill status but no text yet"
+       },
+       "added": "2026-12-16",
+       "last_checked": "2026-12-16",
+       "sources": [
+        {
+         "url": "https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/",
+         "tier": "P",
+         "quote": "Allows Commerce to issue a temporary cease-and-desist order when a specific action creates an imminent or substantial national security risk",
+         "accessed": "2026-12-16"
+        },
+        {
+         "url": "https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/",
+         "tier": "P",
+         "quote": "last no more than 30 days at a time",
+         "accessed": "2026-12-16"
+        },
+        {
+         "url": "https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/",
+         "tier": "P",
+         "quote": "Requires developers to notify Commerce within 72 hours after learning of a material event involving an acute or imminent national security risk",
+         "accessed": "2026-12-16"
+        },
+        {
+         "url": "https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/",
+         "tier": "P",
+         "quote": "at least $500 million in annual revenue or $1 billion in annual expenditures on frontier model development",
+         "accessed": "2026-12-16"
+        },
+        {
+         "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+         "tier": "P",
+         "quote": "The legislation only applies to closed models and explicitly excludes open-weight models.",
+         "accessed": "2026-12-16"
+        },
+        {
+         "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+         "tier": "P",
+         "quote": "initiating or continuing the training or development of a model",
+         "accessed": "2026-12-16"
+        },
+        {
+         "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+         "tier": "P",
+         "quote": "internally or externally deploying a model",
+         "accessed": "2026-12-16"
+        },
+        {
+         "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+         "tier": "P",
+         "quote": "the use of models to materially accelerate research and development",
+         "accessed": "2026-12-16"
+        },
+        {
+         "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+         "tier": "P",
+         "quote": "beyond 120 days",
+         "accessed": "2026-12-16"
+        },
+        {
+         "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+         "tier": "P",
+         "quote": "require a license or permit before developing, training, deploying, or operating",
+         "accessed": "2026-12-16"
+        }
+       ],
+       "fn": [
+        {
+         "url": "https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/",
+         "tier": "P",
+         "label": "kim.senate.gov"
+        },
+        {
+         "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+         "tier": "P",
+         "label": "banks.senate.gov"
+        },
+        {
+         "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+         "tier": "P",
+         "label": "dropbox.com"
+        },
+        {
+         "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5953.xml",
+         "tier": "P",
+         "label": "GovInfo bill status"
+        }
+       ],
+       "title": "Frontier Model Visibility Act, S.5953 (Banks, Kim)",
+       "date": "Dec 14, 2026",
+       "blurb": "Closed models of developers with ≥$500M annual revenue or ≥$1B a year spent on frontier models; training, internal or external deployment and weight access that create “an imminent or substantial”…"
+      },
+      {
+       "id": "congress-s5889-moratorium-on-ai-data-centers-act",
+       "headline": "Hawley's S.5889 pauses AI data-center construction for one year",
+       "summary": "Building or upgrading AI data centers of 20 megawatts or more would stop for a year unless binding deals protect household utility bills and meet other local conditions.",
+       "actions": [
+        "chips_data_centers",
+        "halt_pause"
+       ],
+       "status": "Introduced bill",
+       "date_iso": "2026-12-09",
+       "bill": {
+        "numbers": [
+         "S.5889"
+        ],
+        "title": "Moratorium on AI Data Centers Act",
+        "sponsor": "Sen. Josh Hawley",
+        "party_state": "R-MO",
+        "cosponsors": 0,
+        "committees": [
+         "Senate Commerce, Science, and Transportation"
+        ],
+        "introduced": "2026-12-09",
+        "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm",
+        "status": "Introduced",
+        "status_date": "2026-12-09"
+       },
+       "cells": {
+        "Bill (sponsors)": "Moratorium on AI Data Centers Act, S.5889 (Hawley)",
+        "Date": "Dec 9, 2026",
+        "Pace what?": "Construction or upgrading of AI data centers (training or inference) of ≥20 MW, new or existing; federal and public-research facilities excluded",
+        "Pace how?": "Work “may not commence or proceed” for 1 year from enactment, unless a binding utility-commission agreement or law guarantees no residential rate increases, demand disclosure and no stranded costs, verified by a third-party auditor; plus no NDAs, local hearings and incentive disclosure, and 150% compensation for eminent-domain takings",
+        "Then what?": "State attorneys general may sue as parens patriae; moratorium ends after 1 year",
+        "Status": "Introduced; referred to Senate Commerce"
+       },
+       "added": "2026-12-16",
+       "last_checked": "2026-12-16",
+       "sources": [
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm",
+         "tier": "P",
+         "quote": "may not commence or proceed during the 1-year period beginning on the date of enactment of this Act",
+         "accessed": "2026-12-16"
+        },
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm",
+         "tier": "P",
+         "quote": "has a maximum rated power capacity or total peak power load of 20 megawatts or more",
+         "accessed": "2026-12-16"
+        },
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm",
+         "tier": "P",
+         "quote": "guarantees no utility rate increases to residential ratepayers deriving from the AI data center",
+         "accessed": "2026-12-16"
+        },
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm",
+         "tier": "P",
+         "quote": "the attorney general of the State may, as parens patriae, bring a civil action",
+         "accessed": "2026-12-16"
+        }
+       ],
+       "fn": [
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm",
+         "tier": "P",
+         "label": "govinfo.gov"
+        }
+       ],
+       "title": "Moratorium on AI Data Centers Act, S.5889 (Hawley)",
+       "date": "Dec 9, 2026",
+       "blurb": "Construction or upgrading of AI data centers (training or inference) of ≥20 MW, new or existing; federal and public-research facilities excluded"
+      },
+      {
        "id": "congress-slotkin-ai-plan-frontier-pause",
        "headline": "Senator Slotkin's AI plan calls for pausing frontier AI development",
        "summary": "Senator Elissa Slotkin's Dec 7 plan, not a bill, asks for an immediate pause on frontier AI development, on data-center build-out until states set rules, and on top chip sales to China.",
@@ -7260,6 +7488,50 @@
      "kind": "levers",
      "row_label": "Bill",
      "rows": [
+      {
+       "id": "congress-lv-s5953-frontier-model-visibility-act",
+       "name": "Frontier Model Visibility Act S.5953",
+       "levers": {
+        "internal_ai_rd": "○",
+        "evals_audits": "○",
+        "incident_reports": "○",
+        "halt_pause": "○"
+       },
+       "added": "2026-12-16",
+       "last_checked": "2026-12-16",
+       "sources": [
+        {
+         "url": "https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/",
+         "tier": "P",
+         "quote": "Allows Commerce to issue a temporary cease-and-desist order when a specific action creates an imminent or substantial national security risk",
+         "accessed": "2026-12-16"
+        },
+        {
+         "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+         "tier": "P",
+         "quote": "the use of models to materially accelerate research and development",
+         "accessed": "2026-12-16"
+        }
+       ]
+      },
+      {
+       "id": "congress-lv-s5889-moratorium-on-ai-data-centers",
+       "name": "Moratorium on AI Data Centers Act S.5889",
+       "levers": {
+        "halt_pause": "○",
+        "chips_data_centers": "○"
+       },
+       "added": "2026-12-16",
+       "last_checked": "2026-12-16",
+       "sources": [
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm",
+         "tier": "P",
+         "quote": "may not commence or proceed during the 1-year period beginning on the date of enactment of this Act",
+         "accessed": "2026-12-16"
+        }
+       ]
+      },
       {
        "id": "congress-lv-slotkin-ai-plan",
        "name": "Slotkin AI plan (not a bill)",
@@ -11092,22 +11364,47 @@
       },
       {
        "id": "international-g20-us-presidency",
-       "headline": "US urges G20 members not to create new AI oversight bodies",
-       "summary": "As G20 chair, the US opposes new AI governance bodies ahead of the Miami summit on Dec 14–15, working against efforts to slow AI.",
+       "headline": "G20 leaders embrace rapid AI development in the Miami Doral Declaration",
+       "summary": "After the US urged no new AI oversight bodies, the Dec 15, 2026 leaders' declaration embraced rapid AI development, noted its risks and left governance to each country.",
        "actions": [],
        "status": "Statement or commentary",
-       "date_iso": "2026-09-01",
+       "date_iso": "2026-12-15",
        "cells": {
         "Jurisdiction or forum": "G20 (US presidency)",
-        "Date": "Sept 1, 2026",
-        "Measure": "US urges members not to create new AI oversight bodies",
+        "Date": "Sept 1 – Dec 15, 2026",
+        "Measure": "US urges members not to create new AI oversight bodies; Doral Declaration (Miami summit, Dec 15)",
         "Pace what?": "—",
-        "Pace how?": "Opposes new governance bodies",
-        "Status": "Miami summit Dec 14–15 (de-pacing)"
+        "Pace how?": "Opposes new governance bodies. Declaration: “embrace the rapid development and deployment of SI”; each member to “preserve national sovereignty in the governance of emerging technologies”",
+        "Status": "Declaration adopted Dec 15; no new body, no limits (de-pacing)"
        },
+       "sources": [
+        {
+         "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+         "tier": "P",
+         "quote": "As we embrace the rapid development and deployment of SI, we note its enormous potential to transform our economies and the importance of addressing its risks",
+         "accessed": "2026-12-16"
+        },
+        {
+         "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+         "tier": "P",
+         "quote": "We will each develop our own policies and preserve national sovereignty in the governance of emerging technologies",
+         "accessed": "2026-12-16"
+        },
+        {
+         "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+         "tier": "P",
+         "quote": "focusing any new regulation on novel technology considerations that existing frameworks cannot address",
+         "accessed": "2026-12-16"
+        }
+       ],
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-16",
        "fn": [
+        {
+         "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+         "tier": "P",
+         "label": "whitehouse.gov"
+        },
         {
          "url": "https://www.usnews.com/news/top-news/articles/2026-09-01/us-to-urge-hands-off-ai-regulation-at-g-20-official-says",
          "tier": "S",
@@ -11119,9 +11416,9 @@
          "label": "swissinfo"
         }
        ],
-       "title": "G20 (US presidency): US urges members not to create new AI oversight bodies",
-       "date": "Sept 1, 2026",
-       "blurb": "Opposes new governance bodies"
+       "title": "G20 (US presidency): US urges members not to create new AI oversight bodies; Doral Declaration (Miami summit…",
+       "date": "Sept 1 – Dec 15, 2026",
+       "blurb": "Opposes new governance bodies. Declaration: “embrace the rapid development and deployment of SI”; each member to “preserve national sovereignty in the governance of emerging technologies”"
       },
       {
        "id": "international-ai-summit-series",
@@ -13089,6 +13386,30 @@
  ],
  "new": [
   {
+   "row": "congress-s5953-frontier-model-visibility-act",
+   "date": "2026-12-16",
+   "change": "Senators Banks and Kim introduced S.5953 on Dec 14; it would let the Commerce Department order a risky AI activity, including training, stopped for up to 30 days at a time.",
+   "status": "new"
+  },
+  {
+   "row": "congress-s5889-moratorium-on-ai-data-centers-act",
+   "date": "2026-12-16",
+   "change": "Added Senator Hawley's S.5889, introduced Dec 9, which would pause building or upgrading large AI data centers for a year unless household utility bills are protected.",
+   "status": "new"
+  },
+  {
+   "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
+   "date": "2026-12-16",
+   "change": "On Dec 15 Anthropic urged lawmakers to pass laws in 2027 that place independent evaluators inside AI companies and let governments seek court orders to restrict dangerous models.",
+   "status": "updated"
+  },
+  {
+   "row": "international-g20-us-presidency",
+   "date": "2026-12-16",
+   "change": "G20 leaders meeting in Miami adopted the Doral Declaration on Dec 15, embracing rapid AI development and leaving AI governance to each country, with no new international body.",
+   "status": "new"
+  },
+  {
    "row": "states-dec-11-2026-gov-newsom-ca-eo-n-16-26",
    "date": "2026-12-15",
    "change": "On Dec 11 Governor Newsom ordered California agencies to prepare ways to measure AI-driven AI research and guidance for emergency shutdowns of AI models, ready for bills now before the Legislature.",
@@ -13111,33 +13432,9 @@
    "date": "2026-12-15",
    "change": "On Dec 14 OpenAI said it is not pursuing full recursive self-improvement, in which AI builds its successors without human review, and will work toward shared industry rules on pacing.",
    "status": "updated"
-  },
-  {
-   "row": "proposals-dean-ball-is-insurance-the-answer",
-   "date": "2026-12-15",
-   "change": "In a Dec 14 essay, Dean Ball proposed that AI companies carry insurance against losing control of AI systems they test internally, so that uninsurable risks would slow development.",
-   "status": "new"
-  },
-  {
-   "row": "congress-slotkin-ai-plan-frontier-pause",
-   "date": "2026-12-14",
-   "change": "On Dec 7 Senator Elissa Slotkin released an AI plan calling for an immediate pause on frontier AI development, on new data centers until states set rules, and on top chip sales to China.",
-   "status": "new"
-  },
-  {
-   "row": "congress-joint-select-committee-on-ai-slotkin",
-   "date": "2026-12-14",
-   "change": "On Dec 10 the incoming Senate Democratic caucus voted to create Senator Slotkin's proposed joint House-Senate committee on AI; it still needs Senate Republicans and the House.",
-   "status": "updated"
-  },
-  {
-   "row": "states-ny-responsible-data-center-development-act-s1064",
-   "date": "2026-12-14",
-   "change": "New York's bill for a one-year pause on data-center permits, passed in June, was sent to Governor Hochul on Dec 11.",
-   "status": "updated"
   }
  ],
- "new_total": 78,
+ "new_total": 81,
  "picks": [],
  "sources": [
   {
@@ -13650,6 +13947,16 @@
     "Notes"
    ],
    "rows": [
+    {
+     "id": "src-labs-anthropic-policy-principles-embedded-evaluators-2026-12-15",
+     "measure": "Anthropic, “Policy principles for embedding independent evaluators in frontier AI companies” (2026-12-15)",
+     "source": "[P] [Anthropic](https://www.anthropic.com/news/policy-principles-embedded-evaluators)",
+     "check": "Updated Dec 16",
+     "notes": "Seven principles for embedded-evaluation laws; urges passage in 2027. Evaluators (IVOs) to focus on loss of control and automated AI R&D first; governments could seek fines or a court order restricting development, internal use or deployment; scope: companies above revenue or R&D-spending thresholds, models trained with more than 10^25 FLOPs. A statement of views, not a commitment.",
+     "for": [
+      "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre"
+     ]
+    },
     {
      "id": "src-labs-openai-preserving-human-understanding-2026-12-14",
      "measure": "OpenAI, “Preserving human understanding in the age of superintelligence” (2026-12-14)",
@@ -15013,6 +15320,26 @@
    ],
    "rows": [
     {
+     "id": "src-congress-s5953-frontier-model-visibility-act-2026-12-14",
+     "measure": "Frontier Model Visibility Act, S.5953 (Banks, Kim) (2026-12-14)",
+     "source": "[P] [Sen. Kim](https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/); [P] [Sen. Banks](https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/); [P] [Bill text linked by the sponsors (Dropbox PDF)](https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0); [P] [GovInfo bill status](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5953.xml)",
+     "check": "Added Dec 16",
+     "notes": "Number, Dec 14 date, sponsor, original cosponsor Kim and Commerce referral from GovInfo bill status; GovInfo text not yet published. Provisions quoted from the Senate Legislative Counsel draft (dated Dec 9) the sponsors link; the introduced print may differ in wording. Endorsed by AFPI and Encode per the releases.",
+     "for": [
+      "congress-s5953-frontier-model-visibility-act"
+     ]
+    },
+    {
+     "id": "src-congress-s5889-moratorium-on-ai-data-centers-act-2026-12-09",
+     "measure": "Moratorium on AI Data Centers Act, S.5889 (Hawley) (2026-12-09)",
+     "source": "[P] [GovInfo](https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm)",
+     "check": "Added Dec 16",
+     "notes": "Found via the Brennan Center AI Legislation Tracker. Text published on GovInfo by Dec 16. Sole sponsor; referred to Senate Commerce. Exceptions require a binding utility-commission agreement or state law on residential rates, disclosure and stranded costs, plus local hearings and no NDAs.",
+     "for": [
+      "congress-s5889-moratorium-on-ai-data-centers-act"
+     ]
+    },
+    {
      "id": "src-congress-slotkin-ai-plan-2026-12-07",
      "measure": "Slotkin AI plan fact sheet (2026-12-07)",
      "source": "[P] [Sen. Slotkin](https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/)",
@@ -16128,6 +16455,16 @@
    ],
    "rows": [
     {
+     "id": "src-international-g20-doral-declaration-2026-12-15",
+     "measure": "G20 Doral Declaration, Miami summit (2026-12-15)",
+     "source": "[P] [White House](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/)",
+     "check": "Updated Dec 16",
+     "notes": "Leaders' declaration. Calls AI \"Super Intelligence (SI)\" in deference to the US presidency. Embraces rapid development and deployment, notes risks (cybersecurity named), keeps governance national and any new regulation limited to novel considerations. No new body, no limits.",
+     "for": [
+      "international-g20-us-presidency"
+     ]
+    },
+    {
      "id": "src-international-uk-artificial-superintelligence-bill-4288-sobel",
      "measure": "UK: Artificial Superintelligence Bill 4288 (Sobel, with ControlAI) (2026-09-08)",
      "source": "[S] [LexisNexis](https://www.lexisnexis.co.uk/legal/news/mp-introduces-bill-prohibiting-development-of-artificial-superintelligence)",
@@ -17198,6 +17535,42 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-16",
+   "row": "congress-s5953-frontier-model-visibility-act",
+   "kind": "news",
+   "change": "Senators Banks and Kim introduced S.5953 on Dec 14; it would let the Commerce Department order a risky AI activity, including training, stopped for up to 30 days at a time."
+  },
+  {
+   "date": "2026-12-16",
+   "row": "congress-lv-s5953-frontier-model-visibility-act",
+   "kind": "news",
+   "change": "The Frontier Model Visibility Act is added to the Congress control-surface table as a proposed halt, reporting and examination measure that also covers AI-accelerated research."
+  },
+  {
+   "date": "2026-12-16",
+   "row": "congress-lv-s5889-moratorium-on-ai-data-centers",
+   "kind": "news",
+   "change": "The Moratorium on AI Data Centers Act is added to the Congress control-surface table as a proposed one-year pause on building large AI data centers."
+  },
+  {
+   "date": "2026-12-16",
+   "row": "congress-s5889-moratorium-on-ai-data-centers-act",
+   "kind": "news",
+   "change": "Added Senator Hawley's S.5889, introduced Dec 9, which would pause building or upgrading large AI data centers for a year unless household utility bills are protected."
+  },
+  {
+   "date": "2026-12-16",
+   "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
+   "kind": "news",
+   "change": "On Dec 15 Anthropic urged lawmakers to pass laws in 2027 that place independent evaluators inside AI companies and let governments seek court orders to restrict dangerous models."
+  },
+  {
+   "date": "2026-12-16",
+   "row": "international-g20-us-presidency",
+   "kind": "news",
+   "change": "G20 leaders meeting in Miami adopted the Doral Declaration on Dec 15, embracing rapid AI development and leaving AI governance to each country, with no new international body."
+  },
   {
    "date": "2026-12-15",
    "row": "states-dec-11-2026-gov-newsom-ca-eo-n-16-26",
@@ -19697,6 +20070,116 @@
     "unknown": 0
    },
    {
+    "row": "congress-s5953-frontier-model-visibility-act",
+    "primary_url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+    "scores": {
+     "D1": {
+      "score": 1,
+      "quote": "the use of models to materially accelerate research and development",
+      "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+      "note": "Fast notice of AI-accelerated R&D with limited human review; orders can stop a specific risky act, including training or internal deployment, but nothing limits automated R&D as such."
+     },
+     "D2": {
+      "score": 2,
+      "quote": "may issue a temporary order requiring the covered developer to cease and desist",
+      "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+      "note": "The Commerce Secretary decides on orders, not the company."
+     },
+     "D3": {
+      "score": 1,
+      "quote": "The Secretary shall conduct examinations of covered developers as necessary",
+      "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+      "note": "Commerce examinations and examiner access, but most information comes from the developers' own reports."
+     },
+     "D4": {
+      "score": 1,
+      "quote": "authorize the Secretary to regulate the development, release, distribution",
+      "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+      "note": "Covers internal deployment, affiliates and designated developers; open-weight models are excluded entirely."
+     },
+     "D5": {
+      "score": 2,
+      "quote": "the covered developer may apply to the United States District Court",
+      "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+      "note": "Written findings, 30-day orders, renewals reviewable, a court case needed beyond 120 days, expedited judicial review."
+     },
+     "D6": {
+      "score": 1,
+      "quote": "remain in effect for not more than 30 days",
+      "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+      "note": "Orders lapse unless renewed; no stated conditions for lifting them early."
+     },
+     "D7": {
+      "score": 1,
+      "quote": "limited to information reasonably relevant to carrying out this Act",
+      "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+      "note": "Narrow national-security scope and data minimisation, but a new reporting and examination regime set by rules."
+     },
+     "R1": {
+      "score": 1,
+      "quote": "Mr. Banks (for himself and Mr. Kim) introduced the following bill",
+      "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+      "note": "Introduced Dec 14, 2026 (S.5953); GovInfo text not yet published, quotes from the bill text the sponsors link."
+     },
+     "R2": {
+      "score": 1,
+      "quote": "Mr. Banks (for himself and Mr. Kim) introduced the following bill",
+      "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+      "note": "Bipartisan pair, but the 119th Congress ends Jan 3, 2027, so it must be reintroduced."
+     },
+     "R3": {
+      "score": 1,
+      "quote": "Not later than 180 days after the date of enactment",
+      "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+      "note": "Rules on coverage and reporting due within 180 days; orders depend on who is covered."
+     },
+     "D8": {
+      "score": 0,
+      "quote": "to cease developing, training, or deploying models",
+      "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+      "note": "Bars orders to stop development generally; only specific acts, 30 days at a time. No published estimate."
+     },
+     "D9": {
+      "score": 0,
+      "quote": "internally or externally deploying a model",
+      "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+      "note": "No limit on banked progress, no staged relaxation, no security duty paired with orders; open-weight route left open."
+     },
+     "D10": {
+      "score": 2,
+      "quote": "limited to information reasonably relevant to carrying out this Act",
+      "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+      "note": "None of the listed problems found in the text."
+     },
+     "D11": {
+      "score": 2,
+      "quote": "1 percent of the aggregate expenditures incurred by the person",
+      "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+      "note": "Up to $5M per violation per day, or 1% of model spending for knowing and willful violations; injunctions via the Attorney General; Commerce examinations."
+     }
+    },
+    "stack_role": [
+     "gauge",
+     "brake"
+    ],
+    "flags": {
+     "antitrust_exposure": false,
+     "needs_china_cooperation": false,
+     "us_lead_effect": "unclear"
+    },
+    "scored_by": "Claude",
+    "scored_on": "2026-12-16",
+    "plain_summary": "A federal bill making large AI companies report national security risks to the Commerce Department, which could order a specific risky activity stopped for up to 30 days.",
+    "kind": "Federal bill",
+    "rubric": "2",
+    "title": "Frontier Model Visibility Act, S.5953 (Banks, Kim)",
+    "section": "Congress",
+    "page": "congress.html",
+    "design": 13,
+    "readiness": 3,
+    "unknown": 0
+   },
+   {
     "row": "proposals-ai-futures-project-larsen-dean-pacing-ai-via-com",
     "primary_url": "https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation",
     "scores": {
@@ -20028,6 +20511,113 @@
     "design": 12,
     "readiness": 1,
     "unknown": 2
+   },
+   {
+    "row": "congress-s5889-moratorium-on-ai-data-centers-act",
+    "primary_url": "https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm",
+    "scores": {
+     "D1": {
+      "score": 0,
+      "quote": "for artificial intelligence training or inference",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm",
+      "note": "Pauses new and upgraded data-center capacity; nothing aimed at AI-automated research."
+     },
+     "D2": {
+      "score": 2,
+      "quote": "such compliance is verified by a third-party auditor determined by the relevant public utility commission",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm",
+      "note": "The pause is set by statute; exceptions turn on utility-commission agreements and outside audits."
+     },
+     "D3": {
+      "score": 2,
+      "quote": "such compliance is verified by a third-party auditor determined by the relevant public utility commission",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm",
+      "note": "Construction is observable; exception compliance checked by an auditor."
+     },
+     "D4": {
+      "score": 1,
+      "quote": "by a contractor on behalf of a covered agency",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm",
+      "note": "Exceptions via ratepayer agreements, federal-contractor exclusion, 20 MW threshold; existing capacity keeps running."
+     },
+     "D5": {
+      "score": 1,
+      "quote": "may not commence or proceed during the 1-year period beginning on the date of enactment of this Act",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm",
+      "note": "A one-year sunset; no other review of the moratorium itself."
+     },
+     "D6": {
+      "score": 2,
+      "quote": "such compliance is verified by a third-party auditor determined by the relevant public utility commission",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm",
+      "note": "States the conditions for proceeding and who verifies them; ends after one year."
+     },
+     "D7": {
+      "score": 1,
+      "quote": "guarantees no utility rate increases to residential ratepayers deriving from the AI data center",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm",
+      "note": "Simple pause, but five sets of local conditions to clear."
+     },
+     "R1": {
+      "score": 1,
+      "quote": "Mr. Hawley introduced the following bill",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm",
+      "note": "Introduced Dec 9, 2026."
+     },
+     "R2": {
+      "score": 1,
+      "quote": "Mr. Hawley introduced the following bill",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm",
+      "note": "Sole sponsor; the 119th Congress ends Jan 3, 2027, so it must be reintroduced."
+     },
+     "R3": {
+      "score": 2,
+      "quote": "may not commence or proceed during the 1-year period beginning on the date of enactment of this Act",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm",
+      "note": "Binds on enactment."
+     },
+     "D8": {
+      "score": "?",
+      "note": "No estimate; the ratepayer exceptions could let most projects proceed."
+     },
+     "D9": {
+      "score": 0,
+      "quote": "may not commence or proceed during the 1-year period beginning on the date of enactment of this Act",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm",
+      "note": "Ends all at once after a year; no limit on algorithmic progress, no security, no closing of other routes."
+     },
+     "D10": {
+      "score": 1,
+      "quote": "for artificial intelligence training or inference",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm",
+      "note": "Also stops inference capacity that poses no frontier risk."
+     },
+     "D11": {
+      "score": 1,
+      "quote": "to obtain appropriate relief, including monetary damages",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm",
+      "note": "Enforced by state attorneys general suits; no set penalties."
+     }
+    },
+    "stack_role": [
+     "limit"
+    ],
+    "flags": {
+     "antitrust_exposure": false,
+     "needs_china_cooperation": false,
+     "us_lead_effect": "may shrink"
+    },
+    "scored_by": "Claude",
+    "scored_on": "2026-12-16",
+    "plain_summary": "A federal bill pausing construction of large AI data centers for a year unless deals protect household utility bills and meet local conditions.",
+    "kind": "Federal bill",
+    "rubric": "2",
+    "title": "Moratorium on AI Data Centers Act, S.5889 (Hawley)",
+    "section": "Congress",
+    "page": "congress.html",
+    "design": 11,
+    "readiness": 4,
+    "unknown": 1
    },
    {
     "row": "proposals-trout-kvist-dattani-bootstrapping-frontier-ai-go",
@@ -22042,12 +22632,14 @@
   "data_center_pauses": 4,
   "state_laws_enacted": 3,
   "state_bills_pending": 11,
-  "congress_items": 36,
+  "congress_items": 38,
   "proposals": 69,
-  "rows": 313
+  "rows": 315
  },
  "analysed": [
   "congress-monitor-act-s-5856-schiff",
+  "congress-s5889-moratorium-on-ai-data-centers-act",
+  "congress-s5953-frontier-model-visibility-act",
   "congress-slotkin-ai-plan-frontier-pause",
   "labs-deepseek-risk-management-framework-dec-3-the-fir",
   "proposals-dean-ball-is-insurance-the-answer",
@@ -24394,6 +24986,42 @@
  "ticker": {
   "news": [
    {
+    "date": "2026-12-16",
+    "text": "Senators Banks and Kim introduced S.5953 on Dec 14; it would let the Commerce Department order a risky AI activity, including training, stopped for up to 30 days at a time.",
+    "row": "congress-s5953-frontier-model-visibility-act",
+    "page": "congress.html",
+    "headline": "Banks and Kim's S.5953 lets Commerce halt risky frontier AI work for 30 days",
+    "section": "Congress",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-16",
+    "text": "Added Senator Hawley's S.5889, introduced Dec 9, which would pause building or upgrading large AI data centers for a year unless household utility bills are protected.",
+    "row": "congress-s5889-moratorium-on-ai-data-centers-act",
+    "page": "congress.html",
+    "headline": "Hawley's S.5889 pauses AI data-center construction for one year",
+    "section": "Congress",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-16",
+    "text": "On Dec 15 Anthropic urged lawmakers to pass laws in 2027 that place independent evaluators inside AI companies and let governments seek court orders to restrict dangerous models.",
+    "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
+    "page": "labs.html",
+    "headline": "Anthropic delays its next model's training and asks Congress for blocking powers",
+    "section": "Frontier AI companies",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-16",
+    "text": "G20 leaders meeting in Miami adopted the Doral Declaration on Dec 15, embracing rapid AI development and leaving AI governance to each country, with no new international body.",
+    "row": "international-g20-us-presidency",
+    "page": "international.html",
+    "headline": "G20 leaders embrace rapid AI development in the Miami Doral Declaration",
+    "section": "International",
+    "type": "tracker"
+   },
+   {
     "date": "2026-12-15",
     "text": "On Dec 11 Governor Newsom ordered California agencies to prepare ways to measure AI-driven AI research and guidance for emergency shutdowns of AI models, ready for bills now before the Legislature.",
     "row": "states-dec-11-2026-gov-newsom-ca-eo-n-16-26",
@@ -24711,42 +25339,6 @@
    {
     "date": "2026-09-20",
     "text": "OpenAI: Stopped training its models after a problem in a training environment (how long the pause lasted is disputed).",
-    "row": "labs-openai-preparedness-framework-no-v3-found-restru",
-    "page": "labs.html",
-    "headline": "OpenAI",
-    "section": "Frontier AI companies",
-    "type": "event"
-   },
-   {
-    "date": "2026-09-08",
-    "text": "Meta: Released its Muse model after holding it back for several months over safety.",
-    "row": "labs-meta-superintelligence-scaling-framework-updated",
-    "page": "labs.html",
-    "headline": "Meta",
-    "section": "Frontier AI companies",
-    "type": "event"
-   },
-   {
-    "date": "2026-09-08",
-    "text": "Oregon: The governor paused new data-center deals on state land and, from Oct 9, their air and water permits, until July 2027.",
-    "row": "states-sept-8-and-23-2026",
-    "page": "states.html",
-    "headline": "Oregon",
-    "section": "US states",
-    "type": "event"
-   },
-   {
-    "date": "2026-08-31",
-    "text": "Anthropic: Paused some of its riskiest training and testing for several weeks after incidents.",
-    "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
-    "page": "labs.html",
-    "headline": "Anthropic",
-    "section": "Frontier AI companies",
-    "type": "event"
-   },
-   {
-    "date": "2026-08-18",
-    "text": "OpenAI: Said it had paused its largest training runs because tests could not rule out dangerous hacking abilities.",
     "row": "labs-openai-preparedness-framework-no-v3-found-restru",
     "page": "labs.html",
     "headline": "OpenAI",

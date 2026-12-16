@@ -1,6 +1,42 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
+- date: '2026-12-16'
+  row: congress-s5953-frontier-model-visibility-act
+  kind: news
+  change: >-
+    Senators Banks and Kim introduced S.5953 on Dec 14; it would let the Commerce Department order a risky
+    AI activity, including training, stopped for up to 30 days at a time.
+- date: '2026-12-16'
+  row: congress-lv-s5953-frontier-model-visibility-act
+  kind: news
+  change: >-
+    The Frontier Model Visibility Act is added to the Congress control-surface table as a proposed halt,
+    reporting and examination measure that also covers AI-accelerated research.
+- date: '2026-12-16'
+  row: congress-lv-s5889-moratorium-on-ai-data-centers
+  kind: news
+  change: >-
+    The Moratorium on AI Data Centers Act is added to the Congress control-surface table as a proposed
+    one-year pause on building large AI data centers.
+- date: '2026-12-16'
+  row: congress-s5889-moratorium-on-ai-data-centers-act
+  kind: news
+  change: >-
+    Added Senator Hawley's S.5889, introduced Dec 9, which would pause building or upgrading large AI
+    data centers for a year unless household utility bills are protected.
+- date: '2026-12-16'
+  row: labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
+  kind: news
+  change: >-
+    On Dec 15 Anthropic urged lawmakers to pass laws in 2027 that place independent evaluators inside
+    AI companies and let governments seek court orders to restrict dangerous models.
+- date: '2026-12-16'
+  row: international-g20-us-presidency
+  kind: news
+  change: >-
+    G20 leaders meeting in Miami adopted the Doral Declaration on Dec 15, embracing rapid AI development
+    and leaving AI governance to each country, with no new international body.
 - date: '2026-12-15'
   row: states-dec-11-2026-gov-newsom-ca-eo-n-16-26
   kind: news

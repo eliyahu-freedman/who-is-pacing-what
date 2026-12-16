@@ -5,6 +5,19 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-labs-anthropic-policy-principles-embedded-evaluators-2026-12-15
+  measure: >-
+    Anthropic, “Policy principles for embedding independent evaluators in frontier AI companies” (2026-12-15)
+  source: >-
+    [P] [Anthropic](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
+  check: Updated Dec 16
+  notes: >-
+    Seven principles for embedded-evaluation laws; urges passage in 2027. Evaluators (IVOs) to focus on
+    loss of control and automated AI R&D first; governments could seek fines or a court order restricting
+    development, internal use or deployment; scope: companies above revenue or R&D-spending thresholds,
+    models trained with more than 10^25 FLOPs. A statement of views, not a commitment.
+  for:
+  - labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
 - id: src-labs-openai-preserving-human-understanding-2026-12-14
   measure: >-
     OpenAI, “Preserving human understanding in the age of superintelligence” (2026-12-14)

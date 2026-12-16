@@ -5,6 +5,17 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-international-g20-doral-declaration-2026-12-15
+  measure: G20 Doral Declaration, Miami summit (2026-12-15)
+  source: >-
+    [P] [White House](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/)
+  check: Updated Dec 16
+  notes: >-
+    Leaders' declaration. Calls AI "Super Intelligence (SI)" in deference to the US presidency. Embraces
+    rapid development and deployment, notes risks (cybersecurity named), keeps governance national and
+    any new regulation limited to novel considerations. No new body, no limits.
+  for:
+  - international-g20-us-presidency
 - id: src-international-uk-artificial-superintelligence-bill-4288-sobel
   measure: 'UK: Artificial Superintelligence Bill 4288 (Sobel, with ControlAI) (2026-09-08)'
   source: >-

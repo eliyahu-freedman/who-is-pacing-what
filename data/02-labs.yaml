@@ -16,8 +16,8 @@ tables:
   - id: labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
     headline: Anthropic delays its next model's training and asks Congress for blocking powers
     summary: >-
-      Anthropic delayed training its next model until January and asked Congress for blocking powers;
-      on Dec 10 it rated risk from AI building AI “uncertain.”
+      Anthropic delayed training its next model until January, asked Congress for blocking powers and,
+      on Dec 15, urged 2027 laws requiring outside evaluators inside AI companies.
     actions:
     - halt_pause
     - training_gate
@@ -26,7 +26,7 @@ tables:
     - evals_audits
     - chips_data_centers
     status: Voluntary commitment
-    date_iso: '2026-12-10'
+    date_iso: '2026-12-15'
     cells:
       Lab: Anthropic
       Framework and pause commitment: >-
@@ -46,7 +46,10 @@ tables:
       Embedded or third-party evaluators: >-
         Six-person METR team embedded Oct 15; SecureBio with more limited access. METR publishes independently
         but says “a majority” of its key evidence was redacted. METR (Nov 5) judges the RSP “2x Acceleration”
-        trigger plausibly crossed by Jul 15.
+        trigger plausibly crossed by Jul 15. Dec 15 policy principles: embedded evaluation “should be
+        required across the industry”; urges such laws “in 2027”; evaluators to put “loss of control and
+        automated AI research and development first”; governments could seek fines or “a court order to
+        restrict the development, internal use, or deployment”; would cover models over 10²⁵ FLOPs.
       Pauses and withheld releases (2026): >-
         Withheld Claude Mythos Preview, Apr 7 (Project Glasswing). Took Fable 5 and Mythos 5 offline during
         the June Commerce export restriction. Paused higher-risk RL environments on pre-release models
@@ -68,8 +71,29 @@ tables:
         mandatory embedded evaluators; a statutory wait before full RSI “set at perhaps 60 to 90 days
         initially,” extendable by “a qualified agency (such as CAISSI)”; agency-set thresholds. Urges
         MATCH, AI OVERWATCH and Chip Security in the NDAA. Welcomes OpenAI's perplexity measure.
-    last_checked: '2026-12-13'
+    last_checked: '2026-12-16'
     sources:
+    - url: https://www.anthropic.com/news/policy-principles-embedded-evaluators
+      tier: P
+      quote: >-
+        We believe embedded evaluation should be required across the industry, and we urge policymakers
+        to pass such laws in 2027.
+      accessed: '2026-12-16'
+    - url: https://www.anthropic.com/news/policy-principles-embedded-evaluators
+      tier: P
+      quote: >-
+        We recommend putting loss of control and automated AI research and development first
+      accessed: '2026-12-16'
+    - url: https://www.anthropic.com/news/policy-principles-embedded-evaluators
+      tier: P
+      quote: >-
+        by seeking either fines or, in the most serious cases, a court order to restrict the development,
+        internal use, or deployment of the affected models
+      accessed: '2026-12-16'
+    - url: https://www.anthropic.com/news/policy-principles-embedded-evaluators
+      tier: P
+      quote: cover any of their models trained with more than 10²⁵ FLOPs
+      accessed: '2026-12-16'
     - url: https://www.anthropic.com/news/risk-report-updates
       tier: P
       quote: >-
@@ -238,7 +262,7 @@ tables:
       Stance on coordinated pacing: >-
         Hassabis: “direction is correct.” Proposed a FINRA-style standards body that could coordinate
         a slowdown (Jul 14). Pichai signed the WH accord. Google did not sign the Paris Call (Nov 9).
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-16'
   - id: labs-meta-superintelligence-scaling-framework-updated
     headline: Meta's updated framework lets automated monitors halt high-risk training runs
     summary: >-
@@ -264,7 +288,7 @@ tables:
         people “rather than racing on RSI.” Did not sign the Paris Call. Wang, “Superintelligence is Arriving”
         (X, Nov 22): a good future “likely involves the whole industry taking meaningfully different actions
         from the ‘default path’”; no Meta commitment.
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-16'
   - id: labs-xai-frontier-ai-framework-jun-30-pause-language
     headline: xAI has a Frontier AI Framework and signed the White House accord
     summary: >-
@@ -279,7 +303,7 @@ tables:
       Embedded or third-party evaluators: None recorded.
       Pauses and withheld releases (2026): None recorded.
       Stance on coordinated pacing: Musk responded to Amodei (Sept 12–13). Signed the WH accord.
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-16'
   - id: labs-microsoft-humanist-ai-code-sept-14-human-control
     headline: Microsoft asks Congress for government power to halt and delay AI releases
     summary: >-
@@ -353,7 +377,7 @@ tables:
         Mensch: the US safety debate “has been a cover for the negligence of some of our competitors”
         (CNBC, Sept 29).
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-16'
   - id: labs-chinese-labs-no-training-pause-commitment-found
     headline: Chinese AI companies have made no commitments to pause training
     summary: >-
@@ -376,7 +400,7 @@ tables:
       Stance on coordinated pacing: China's foreign ministry called Amodei's essay “fearmongering” (Sept
         14).
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-16'
   - id: labs-deepseek-risk-management-framework-dec-3-the-fir
     headline: DeepSeek issues the first Chinese AI risk framework, limiting open releases
     summary: >-
