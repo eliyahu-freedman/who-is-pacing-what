@@ -1,0 +1,30 @@
+url: https://www.anthropic.com/news/policy-principles-embedded-evaluators
+quotes:
+  "We believe embedded evaluation should be required across the industry, and we urge policymakers to pass such laws in 2027.": ' of
+    internal safety staff. we have since embedded a team from metr at anthropic and are expanding our
+    work with other independent evaluators as well. we believe embedded evaluation should be required
+    across the industry, and we urge policymakers to pass such laws in 2027. the most capable ai models
+    could pose serious risks to global security and safety if they are not trained, secured, and deployed
+    with adequate risk m'
+  "We recommend putting loss of control and automated AI research and development first": >-
+    vernments should be able to choose which risks ivos prioritize across the industry, and should start
+    with the developers furthest along the frontier. we recommend putting loss of control and automated
+    ai research and development first, since both are highly consequential and especially hard to evaluate
+    from outside a company. requirements can then expand to the other risks mentione
+  ? >-
+    by seeking either fines or, in the most serious cases, a court order to restrict the development,
+    internal use, or deployment of the affected models
+  : >-
+    nt and fix any problems it identifies. as we have advocated in the past , governments should be able
+    to step in if that response proves insufficient, by seeking either fines or, in the most serious cases,
+    a court order to restrict the development, internal use, or deployment of the affected models. when
+    a risk is too urgent to wait for the developer to respond, there should be a faster path where ivos
+    can alert governments right away and govern
+  cover any of their models trained with more than 10²⁵ FLOPs: ' think embedded evaluation laws should
+    apply to frontier developers that pass set thresholds for either ai revenue or spending on ai development,
+    and cover any of their models trained with more than 1025 flops, although we acknowledge that this
+    is an imperfect metric. beyond that, we make specific recommendations where we believe the case for
+    them is strong'
+fetched: '2026-12-16'
+fetched_by: script
+page_sha256: fbd34e08c3c235c4466101223096b9489fab162b3b5de8297ff78eaa00d123f6

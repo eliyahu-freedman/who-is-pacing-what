@@ -5,6 +5,32 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-congress-s5953-frontier-model-visibility-act-2026-12-14
+  measure: Frontier Model Visibility Act, S.5953 (Banks, Kim) (2026-12-14)
+  source: >-
+    [P] [Sen. Kim](https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/);
+    [P] [Sen. Banks](https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/);
+    [P] [Bill text linked by the sponsors (Dropbox PDF)](https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0);
+    [P] [GovInfo bill status](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5953.xml)
+  check: Added Dec 16
+  notes: >-
+    Number, Dec 14 date, sponsor, original cosponsor Kim and Commerce referral from GovInfo bill status;
+    GovInfo text not yet published. Provisions quoted from the Senate Legislative Counsel draft (dated
+    Dec 9) the sponsors link; the introduced print may differ in wording. Endorsed by AFPI and Encode
+    per the releases.
+  for:
+  - congress-s5953-frontier-model-visibility-act
+- id: src-congress-s5889-moratorium-on-ai-data-centers-act-2026-12-09
+  measure: Moratorium on AI Data Centers Act, S.5889 (Hawley) (2026-12-09)
+  source: >-
+    [P] [GovInfo](https://www.govinfo.gov/content/pkg/BILLS-119s5889is/html/BILLS-119s5889is.htm)
+  check: Added Dec 16
+  notes: >-
+    Found via the Brennan Center AI Legislation Tracker. Text published on GovInfo by Dec 16. Sole sponsor;
+    referred to Senate Commerce. Exceptions require a binding utility-commission agreement or state law
+    on residential rates, disclosure and stranded costs, plus local hearings and no NDAs.
+  for:
+  - congress-s5889-moratorium-on-ai-data-centers-act
 - id: src-congress-slotkin-ai-plan-2026-12-07
   measure: Slotkin AI plan fact sheet (2026-12-07)
   source: >-

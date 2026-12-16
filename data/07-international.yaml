@@ -490,22 +490,44 @@ tables:
       Status: Feeds the Global Dialogue, May 3–4, 2027, New York
     last_checked: '2026-12-06'
   - id: international-g20-us-presidency
-    headline: US urges G20 members not to create new AI oversight bodies
+    headline: G20 leaders embrace rapid AI development in the Miami Doral Declaration
     summary: >-
-      As G20 chair, the US opposes new AI governance bodies ahead of the Miami summit on Dec 14–15, working
-      against efforts to slow AI.
+      After the US urged no new AI oversight bodies, the Dec 15, 2026 leaders' declaration embraced rapid
+      AI development, noted its risks and left governance to each country.
     actions: []
     status: Statement or commentary
-    date_iso: '2026-09-01'
+    date_iso: '2026-12-15'
     cells:
       Jurisdiction or forum: G20 (US presidency)
-      Date: Sept 1, 2026
-      Measure: US urges members not to create new AI oversight bodies
+      Date: Sept 1 – Dec 15, 2026
+      Measure: >-
+        US urges members not to create new AI oversight bodies; Doral Declaration (Miami summit, Dec 15)
       Pace what?: —
-      Pace how?: Opposes new governance bodies
-      Status: Miami summit Dec 14–15 (de-pacing)
+      Pace how?: >-
+        Opposes new governance bodies. Declaration: “embrace the rapid development and deployment of SI”;
+        each member to “preserve national sovereignty in the governance of emerging technologies”
+      Status: Declaration adopted Dec 15; no new body, no limits (de-pacing)
+    sources:
+    - url: https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/
+      tier: P
+      quote: >-
+        As we embrace the rapid development and deployment of SI, we note its enormous potential to transform
+        our economies and the importance of addressing its risks
+      accessed: '2026-12-16'
+    - url: https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/
+      tier: P
+      quote: >-
+        We will each develop our own policies and preserve national sovereignty in the governance of emerging
+        technologies
+      accessed: '2026-12-16'
+    - url: https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/
+      tier: P
+      quote: >-
+        focusing any new regulation on novel technology considerations that existing frameworks cannot
+        address
+      accessed: '2026-12-16'
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-16'
   - id: international-ai-summit-series
     headline: Next global AI summit set for Geneva in June 2027
     summary: >-

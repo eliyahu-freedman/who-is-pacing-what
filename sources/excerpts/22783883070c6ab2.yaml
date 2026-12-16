@@ -1,0 +1,35 @@
+url: >-
+  https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/
+quotes:
+  ? >-
+    Allows Commerce to issue a temporary cease-and-desist order when a specific action creates an imminent
+    or substantial national security risk
+  : >-
+    es necessary to assess covered national security risks while protecting proprietary and confidential
+    information. creates narrow emergency authority: allows commerce to issue a temporary cease-and-desist
+    order when a specific action creates an imminent or substantial national security risk. orders are
+    subject to judicial review and must include written findings, be narrowly tailored, and last no more
+    than 30 days at a time. protects ope
+  last no more than 30 days at a time: >-
+    an imminent or substantial national security risk. orders are subject to judicial review and must
+    include written findings, be narrowly tailored, and last no more than 30 days at a time. protects
+    open innovation: makes clear that the legislation does not authorize commerce to regulate the development,
+    release, distribution, modificat
+  ? >-
+    Requires developers to notify Commerce within 72 hours after learning of a material event involving
+    an acute or imminent national security risk
+  : >-
+    n cybersecurity, insider threats, unauthorized access or theft, incident response, and model evaluations.
+    requires rapid notification of acute risks: requires developers to notify commerce within 72 hours
+    after learning of a material event involving an acute or imminent national security risk. authorizes
+    targeted examinations: allows commerce to examine records, evaluations, systems, controls, and practices
+    necessary to assess covered nati
+  "at least $500 million in annual revenue or $1 billion in annual expenditures on frontier model development": >-
+    nt or substantial threat to u.s. national security. the legislation applies only to frontier model
+    developers that meet specified thresholds, such as at least $500 million in annual revenue or $1 billion
+    in annual expenditures on frontier model development. key provisions of the frontier model visibility
+    act: provides visibility into model capabilities and emerging threats: requires covered developers
+    t
+fetched: '2026-12-16'
+fetched_by: script
+page_sha256: 89100f64de83b9740ee8433f5cee962aadd7bac901e21ffb5c153101fd7f423c
