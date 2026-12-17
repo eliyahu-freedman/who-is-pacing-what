@@ -5,6 +5,22 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-congress-hr11406-international-ai-safety-act-2026-12-14
+  measure: >-
+    International AI Safety Act, H.R.11406 (Liccardo, Kiley, Moran, Ansari) (2026-12-14)
+  source: >-
+    [P] [Rep. Liccardo](https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act);
+    [P] [Bill text linked by the sponsor (PDF)](https://liccardo.house.gov/sites/evo-subsites/liccardo.house.gov/files/evo-media-document/international-ai-safety-act.pdf);
+    [P] [GovInfo bill status](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11406.xml)
+  check: Added Dec 17
+  notes: >-
+    Number, Dec 14 date, sponsor, three cosponsors and Foreign Affairs and Science referrals from GovInfo
+    bill status; GovInfo text not yet published. Provisions quoted from the sponsor's release; the linked
+    draft (dated Dec 10) matches it. The September framework announced by Liccardo and Kiley also listed
+    "capability pacing" as a negotiating topic; the bill text does not. Not scored: it sets negotiating
+    aims, not a pacing mechanism.
+  for:
+  - congress-hr11406-international-ai-safety-act
 - id: src-congress-s5953-frontier-model-visibility-act-2026-12-14
   measure: Frontier Model Visibility Act, S.5953 (Banks, Kim) (2026-12-14)
   source: >-

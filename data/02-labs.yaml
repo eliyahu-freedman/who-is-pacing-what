@@ -245,12 +245,12 @@ tables:
   - id: labs-google-deepmind
     headline: Google DeepMind gives cyber defenders first access to new Gemini 4 models
     summary: >-
-      Gemini 4 Argon was restricted to vetted cyber-defense partners Sept 30; Carbon went to defenders
-      first, then general release Nov 10; Google did not sign the Paris Call.
+      Gemini 4 Argon (Sept 30) and Gemini Titanium (Dec 16) went only to vetted cyber-defense partners;
+      Carbon went to defenders first, then general release Nov 10.
     actions:
     - deployment_limit
     status: Voluntary commitment
-    date_iso: '2026-09-30'
+    date_iso: '2026-12-16'
     cells:
       Lab: Google DeepMind
       Framework and pause commitment: Frontier Safety Framework v3.1 (Apr 17), with Tracked Capability
@@ -258,11 +258,37 @@ tables:
       Embedded or third-party evaluators: None recorded.
       Pauses and withheld releases (2026): >-
         Gemini 4 “Argon” restricted to vetted cyber-defense partners, Sept 30. Gemini 4 Carbon to cyber
-        defenders first (Fairwind), Oct 28; general availability Nov 10. FSF still v3.1.
+        defenders first (Fairwind), Oct 28; general availability Nov 10. Gemini Titanium (cyber defense)
+        “available to approved partners through the new Fairwind Beacon tier”, limited to vetted organizations,
+        Dec 16. FSF still v3.1.
       Stance on coordinated pacing: >-
         Hassabis: “direction is correct.” Proposed a FINRA-style standards body that could coordinate
         a slowdown (Jul 14). Pichai signed the WH accord. Google did not sign the Paris Call (Nov 9).
-    last_checked: '2026-12-16'
+    sources:
+    - url: >-
+        https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+      tier: P
+      quote: Titanium is available to approved partners through the new Fairwind Beacon tier
+      accessed: '2026-12-17'
+    - url: >-
+        https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+      tier: P
+      quote: >-
+        Access to Fairwind Beacon is limited to vetted organizations that meet eligibility and security
+        standards.
+      accessed: '2026-12-17'
+    - url: >-
+        https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+      tier: P
+      quote: >-
+        Access is reserved for approved critical infrastructure operators, allied governments
+      accessed: '2026-12-17'
+    - url: >-
+        https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+      tier: P
+      quote: Dec 16, 2026
+      accessed: '2026-12-17'
+    last_checked: '2026-12-17'
   - id: labs-meta-superintelligence-scaling-framework-updated
     headline: Meta's updated framework lets automated monitors halt high-risk training runs
     summary: >-
@@ -422,7 +448,7 @@ tables:
       Pauses and withheld releases (2026): None found.
       Stance on coordinated pacing: No statement. “Remains committed to releasing models' open weights.”
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-17'
   - id: labs-industry-wide
     headline: >-
       Six companies sign White House superintelligence accord without pause or penalties
@@ -453,7 +479,7 @@ tables:
         Mistral and seven other firms commit to “fail-safe mechanisms to shut down model operations… including
         during training and internal use”; no pause; Google, Meta and xAI did not sign.
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-17'
 - id: labs-t2
   title: Control surfaces each lab has used
   kind: levers
@@ -468,7 +494,7 @@ tables:
       evals_audits: ●
       incident_reports: ◐
       halt_pause: ●
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-17'
   - id: labs-lv-openai
     name: OpenAI
     levers:
@@ -479,24 +505,24 @@ tables:
       evals_audits: ◐
       incident_reports: ●
       halt_pause: ●
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-17'
   - id: labs-lv-google-deepmind
     name: Google DeepMind
     levers:
       deployment_limit: ●
       evals_audits: ◐
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-17'
   - id: labs-lv-meta
     name: Meta
     levers:
       training_gate: ◐
       deployment_limit: ●
       evals_audits: ◐
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-17'
   - id: labs-lv-xai
     name: xAI
     levers: {}
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-17'
   - id: labs-lv-microsoft
     name: Microsoft
     levers:
@@ -520,12 +546,12 @@ tables:
     levers:
       deployment_limit: ◐
       evals_audits: ◐
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-17'
   - id: labs-lv-wh-accord-all-signatories
     name: WH accord (all signatories)
     levers:
       evals_audits: ◐
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-17'
   - id: labs-lv-paris-call-signatories-openai-anthropic-microsof
     name: Paris Call signatories (OpenAI, Anthropic, Microsoft, Mistral)
     levers:
@@ -533,7 +559,7 @@ tables:
       evals_audits: ◐
       incident_reports: ◐
       halt_pause: ◐
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-17'
 lever_legend: >-
   ● binding or used · ◐ voluntary, partial, or single-source · ○ proposed · ✕ removed · blank = nothing
   in the tracker

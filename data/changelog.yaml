@@ -1,6 +1,38 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
+- date: '2026-12-17'
+  row: congress-hr11406-international-ai-safety-act
+  kind: news
+  change: >-
+    Representatives Liccardo, Kiley, Moran and Ansari introduced H.R.11406 on Dec 14; it would have the
+    State Department seek talks with China on AI testing, outside audits and incident reporting, plus
+    an AI hotline.
+- date: '2026-12-17'
+  row: congress-lv-hr11406-international-ai-safety-act
+  kind: news
+  change: >-
+    The International AI Safety Act is added to the Congress control-surface table as a proposed testing
+    and incident-reporting measure pursued through talks with China.
+- date: '2026-12-17'
+  row: labs-google-deepmind
+  kind: news
+  change: >-
+    Google DeepMind released its Gemini Titanium cyber-defense model on Dec 16 only to vetted organizations,
+    such as infrastructure operators and allied governments.
+- date: '2026-12-17'
+  row: states-dec-16-2026-ri-ky-nh-nm-ags-high-risk-ai
+  kind: news
+  change: >-
+    Rhode Island, Kentucky, New Hampshire and New Mexico sued major US and Chinese AI companies on Dec
+    16, asking a federal court to pause training and release of high-risk AI until an independent monitor
+    approves it.
+- date: '2026-12-17'
+  row: states-lv-ri-ky-nh-nm-ags-high-risk-ai-suit
+  kind: news
+  change: >-
+    The four-state lawsuit is added to the states control-surface table as a sought (not yet ordered)
+    pause, release gate, independent testing and incident-reporting measure.
 - date: '2026-12-16'
   row: congress-s5953-frontier-model-visibility-act
   kind: news

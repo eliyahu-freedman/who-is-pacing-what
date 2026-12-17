@@ -206,6 +206,19 @@ rows:
     followed Oct 13, so the restriction was a staged rollout.
   for:
   - labs-google-deepmind
+- id: src-labs-google-deepmind-gemini-titanium-fairwind-beacon-2026-12-16
+  measure: >-
+    Google DeepMind: Gemini Titanium limited to vetted cyber-defense partners via the Fairwind Beacon
+    tier (2026-12-16)
+  source: >-
+    [P] [Google blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
+  check: Added Dec 17
+  notes: >-
+    Dec 16, 2026: access reserved for approved critical infrastructure operators, allied governments and
+    authorized security testers; Google says it is working on expanding access. The post does not cite
+    the Frontier Safety Framework.
+  for:
+  - labs-google-deepmind
 - id: src-labs-meta-muse-released-after-a-months-long-safety-de
   measure: >-
     Meta: Muse released after a months-long safety delay (disclosed Sept 15) (2026-09-08)
