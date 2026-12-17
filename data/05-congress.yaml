@@ -27,6 +27,83 @@ tables:
   - Then what?
   - Status
   rows:
+  - id: congress-hr11406-international-ai-safety-act
+    headline: Liccardo bill H.R.11406 seeks US–China talks on frontier AI testing standards
+    summary: >-
+      The House bill would direct the State Department to negotiate with China on AI testing, outside
+      audits, incident reporting and compliance checks, and set up an AI emergency hotline.
+    actions:
+    - evals_audits
+    - incident_reports
+    status: Introduced bill
+    date_iso: '2026-12-14'
+    bill:
+      numbers:
+      - H.R.11406
+      title: International Artificial Intelligence Safety Act of 2026
+      sponsor: Rep. Sam Liccardo
+      party_state: D-CA
+      cosponsors: 3
+      committees:
+      - House Foreign Affairs
+      - House Science, Space, and Technology
+      introduced: '2026-12-14'
+      text_url: >-
+        https://liccardo.house.gov/sites/evo-subsites/liccardo.house.gov/files/evo-media-document/international-ai-safety-act.pdf
+      status: Introduced
+      status_date: '2026-12-14'
+    cells:
+      Bill (sponsors): International AI Safety Act, H.R.11406 (Liccardo, Kiley, Moran, Ansari)
+      Date: Dec 14, 2026
+      Pace what?: >-
+        Frontier AI; talks focus on loss of control and alignment failures, CBRN and cyber risks
+      Pace how?: >-
+        State Dept to seek talks with China on model testing and evaluation, third-party auditing, incident
+        reporting and compliance verification; a US–China AI hotline; $20M for CAISI to work on common
+        testing and verification standards; registered, observed expert contacts with Chinese peers
+      Then what?: Monthly State–Commerce reports to Congress; no domestic duties on companies
+      Status: >-
+        Introduced; referred to House Foreign Affairs and Science. GovInfo has the bill status but no
+        text yet
+    added: '2026-12-17'
+    last_checked: '2026-12-17'
+    sources:
+    - url: >-
+        https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act
+      tier: P
+      quote: >-
+        Direct the State Department to seek diplomatic engagement with China covering model testing and
+        evaluation, third-party auditing, transparency, incident reporting, and mechanisms to verify compliance.
+      accessed: '2026-12-17'
+    - url: >-
+        https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act
+      tier: P
+      quote: >-
+        Establish a formal, direct hotline between the U.S. and Chinese governments for urgent communication
+        involving significant AI risks or incidents.
+      accessed: '2026-12-17'
+    - url: >-
+        https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act
+      tier: P
+      quote: >-
+        Authorize $20 million for the Center for AI Standards and Innovation (CAISI) to work with international
+        counterparts on common testing, evaluation, and verification standards.
+      accessed: '2026-12-17'
+    - url: >-
+        https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act
+      tier: P
+      quote: Focus negotiations on loss of control and alignment failures
+      accessed: '2026-12-17'
+    - url: >-
+        https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act
+      tier: P
+      quote: Monday, December 14, 2026
+      accessed: '2026-12-17'
+    - url: >-
+        https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act
+      tier: P
+      quote: Kevin Kiley (I-CA), Nathaniel Moran (TX-01), and Yassamin Ansari (AZ-03)
+      accessed: '2026-12-17'
   - id: congress-s5953-frontier-model-visibility-act
     headline: Banks and Kim's S.5953 lets Commerce halt risky frontier AI work for 30 days
     summary: >-
@@ -1471,6 +1548,21 @@ tables:
   kind: levers
   row_label: Bill
   rows:
+  - id: congress-lv-hr11406-international-ai-safety-act
+    name: International AI Safety Act H.R.11406 (US–China talks)
+    levers:
+      evals_audits: ○
+      incident_reports: ○
+    added: '2026-12-17'
+    last_checked: '2026-12-17'
+    sources:
+    - url: >-
+        https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act
+      tier: P
+      quote: >-
+        Direct the State Department to seek diplomatic engagement with China covering model testing and
+        evaluation, third-party auditing, transparency, incident reporting, and mechanisms to verify compliance.
+      accessed: '2026-12-17'
   - id: congress-lv-s5953-frontier-model-visibility-act
     name: Frontier Model Visibility Act S.5953
     levers:

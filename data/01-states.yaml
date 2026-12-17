@@ -481,6 +481,31 @@ tables:
       internal_ai_rd: ○
       halt_pause: ○
     last_checked: '2026-12-13'
+  - id: states-lv-ri-ky-nh-nm-ags-high-risk-ai-suit
+    name: RI, KY, NH, NM AGs' suit (Dec 16; pause sought)
+    levers:
+      training_gate: ○
+      deployment_limit: ○
+      internal_ai_rd: ○
+      evals_audits: ○
+      incident_reports: ○
+      halt_pause: ○
+    added: '2026-12-17'
+    last_checked: '2026-12-17'
+    sources:
+    - url: https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models
+      tier: S
+      quote: >-
+        The suit asks for a court-mandated pause of the development of “high-risk” systems until an independent
+        third party is created to verify their safety.
+      accessed: '2026-12-17'
+    - url: >-
+        https://turnto10.com/news/instagram/rhode-island-among-4-states-suing-ai-companies-over-safety-measures
+      tier: S
+      quote: >-
+        barring companies from using AI to replace people who develop high-risk AI unless the companies
+        can show that doing so would pose no risk
+      accessed: '2026-12-17'
   - id: states-lv-delaware-ag-subpoena-to-openai
     name: Delaware AG subpoena to OpenAI
     levers:
@@ -538,6 +563,75 @@ tables:
   - Lever
   - Status
   rows:
+  - id: states-dec-16-2026-ri-ky-nh-nm-ags-high-risk-ai
+    headline: Four states sue AI companies to pause high-risk AI training and release
+    summary: >-
+      Rhode Island, Kentucky, New Hampshire and New Mexico sued US and Chinese AI companies in federal
+      court on Dec 16, 2026, seeking a pause until an independent monitor approves new models.
+    actions:
+    - halt_pause
+    - training_gate
+    - deployment_limit
+    - evals_audits
+    - incident_reports
+    - internal_ai_rd
+    status: Investigation or lawsuit
+    date_iso: '2026-12-16'
+    cells:
+      Date: Dec 16, 2026
+      Actor: RI, KY, NH, NM AGs (bipartisan)
+      Action: >-
+        Suit in US District Court for RI vs OpenAI, Anthropic, Google/Alphabet, Meta, SpaceX, Alibaba,
+        DeepSeek, Moonshot AI, Z.ai; preliminary-injunction motion vs the five US companies
+      Lever: >-
+        Pause training and release of “high-risk” AI until an independent third party verifies safety;
+        monitor approval before release; incident reports; no AI replacing people developing high-risk
+        AI; at least 10% of computing power to safety research (press reports)
+      Status: Filed; no ruling
+    sources:
+    - url: https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models
+      tier: S
+      quote: >-
+        The attorneys general filed a simultaneous motion for preliminary injunction from the court against
+        OpenAI, Anthropic, Google, SpaceX, and Meta to pause the training and release of new advanced
+        AI models until an independent assessment determines they are safe.
+      accessed: '2026-12-17'
+    - url: https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models
+      tier: S
+      quote: >-
+        The suit also calls for requirements of at least 10% of computing power to be dedicated to research
+        into safety.
+      accessed: '2026-12-17'
+    - url: >-
+        https://www.oceanstatemedia.org/technology/2026-12-16/they-cant-control-it-rhode-island-ag-takes-aim-at-ai-giants
+      tier: S
+      quote: >-
+        A bipartisan group of attorneys general from four states – Rhode Island, New Hampshire, Kentucky,
+        and New Mexico – announced Wednesday they are suing major AI companies in the U.S. and China
+      accessed: '2026-12-17'
+    - url: >-
+        https://www.oceanstatemedia.org/technology/2026-12-16/they-cant-control-it-rhode-island-ag-takes-aim-at-ai-giants
+      tier: S
+      quote: >-
+        the suit asks the court to appoint a third-party independent monitoring system to approve any
+        new AI model before it is released to the public
+      accessed: '2026-12-17'
+    - url: >-
+        https://www.oceanstatemedia.org/technology/2026-12-16/they-cant-control-it-rhode-island-ag-takes-aim-at-ai-giants
+      tier: S
+      quote: >-
+        The states are suing U.S.-based companies Alphabet, Anthropic, Google, OpenAI, Meta, and SpaceX,
+        as well as Chinese companies Alibaba, Deepseek, Moonshot AI, and Z.ai.
+      accessed: '2026-12-17'
+    - url: >-
+        https://turnto10.com/news/instagram/rhode-island-among-4-states-suing-ai-companies-over-safety-measures
+      tier: S
+      quote: >-
+        barring companies from using AI to replace people who develop high-risk AI unless the companies
+        can show that doing so would pose no risk
+      accessed: '2026-12-17'
+    added: '2026-12-17'
+    last_checked: '2026-12-17'
   - id: states-dec-11-2026-gov-newsom-ca-eo-n-16-26
     headline: >-
       Governor Newsom orders California agencies to prepare an AI shutdown and self-improvement cap

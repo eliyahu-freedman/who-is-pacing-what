@@ -183,3 +183,14 @@
   plain_summary: >-
     Reportedly asked OpenAI, Anthropic and Google to pause AI cryptography research (reported by the New
     York Times and Reuters); the agency says it is not slowing technology.
+- start: '2026-12-16'
+  lane: labs
+  kind: release_limited
+  actor: Google DeepMind
+  summary: >-
+    Restricts Gemini Titanium to vetted cyber-defense partners via the Fairwind Beacon tier.
+  row: labs-google-deepmind
+  plain_actor: Google DeepMind
+  plain_summary: >-
+    Gave its new Gemini Titanium cyber-defense model only to vetted organizations such as infrastructure
+    operators and allied governments.

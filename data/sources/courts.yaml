@@ -5,6 +5,21 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-courts-ri-ky-nh-nm-ags-high-risk-ai-suit-2026-12-16
+  measure: >-
+    RI, KY, NH, NM AGs: federal suit and preliminary-injunction motion to pause training and release of
+    high-risk AI (2026-12-16)
+  source: >-
+    [S] [The Record](https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models);
+    [S] [Ocean State Media](https://www.oceanstatemedia.org/technology/2026-12-16/they-cant-control-it-rhode-island-ag-takes-aim-at-ai-giants);
+    [S] [AP via NBC 10](https://turnto10.com/news/instagram/rhode-island-among-4-states-suing-ai-companies-over-safety-measures)
+  check: Added Dec 17
+  notes: >-
+    Filed Wed Dec 16, 2026 in the US District Court for the District of Rhode Island; PI motion covers
+    the five US companies only. Primary AG pages (riag.ri.gov/ai, other AGs) returned 403; complaint text
+    not read, so relief terms rest on three press reports.
+  for:
+  - states-dec-16-2026-ri-ky-nh-nm-ags-high-risk-ai
 - id: src-courts-texas-ag-texas-v-openai-altman-injunction-barrin
   measure: >-
     Texas AG: Texas v. OpenAI & Altman: injunction barring new models in Texas until a court-approved
