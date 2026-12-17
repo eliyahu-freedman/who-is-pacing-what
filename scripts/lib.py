@@ -36,6 +36,14 @@ def load_all(root=ROOT):
             head, body = text[4:].split("\n---\n", 1)
             meta = yaml.safe_load(head) or {}
         analyses[p.stem] = {"meta": meta, "body": body.strip()}
+    explainers = {}
+    for p in sorted((data / "explainers").glob("*.md")) if (data / "explainers").exists() else []:
+        text = p.read_text(encoding="utf-8")
+        meta, body = {}, text
+        if text.startswith("---\n"):
+            head, body = text[4:].split("\n---\n", 1)
+            meta = yaml.safe_load(head) or {}
+        explainers[p.stem] = {"meta": meta, "body": body.strip()}
     opt = lambda name: load_yaml(data / name) if (data / name).exists() else []
     content = root / "content"
     return {
@@ -55,6 +63,7 @@ def load_all(root=ROOT):
         "context": opt("context.yaml") or [],
         "scores": opt("scores.yaml") or [],
         "analyses": analyses,
+        "explainers": explainers,
         "levers": load_yaml(content / "levers.yaml") if (content / "levers.yaml").exists() else [],
         "verdict": (content / "verdict.md").read_text().strip() if (content / "verdict.md").exists() else "",
     }
