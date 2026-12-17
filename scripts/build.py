@@ -334,7 +334,6 @@ def site_payload(d, fns, new, total_new):
         "stats": stats(d),
         "analysed": sorted(d["analyses"]),
         "designs": d["designs"],
-        "explainers": d["explainers"],
         "endorsements": d["endorsements"],
         "bill_coverage": d["bill_coverage"],
         "glossary": d["glossary"],
@@ -550,12 +549,6 @@ def write_pages(payload):
     def atitle(aid):
         return "Analysis: " + clip(titles.get(aid, aid), 90) + " · Who Is Pacing What?"
     pages += [(f"analysis/{aid}.html", "analysis:" + aid, atitle(aid)) for aid in payload["analysed"]]
-    xnames = {x["key"]: x.get("plain_name") or x["name"] for x in payload["designs"]} | {"theories": "Three views of where AI risk comes from"}
-    pages += [(f"explain/{k}.html", "explain:" + k, "Explainer: " + xnames.get(k, k) + " · Who Is Pacing What?") for k in sorted(payload["explainers"])]
-    xdir = docs / "explain"
-    xdir.mkdir(exist_ok=True)
-    for old in xdir.glob("*.html"):
-        old.unlink()
     adir = docs / "analysis"
     adir.mkdir(exist_ok=True)
     for old in adir.glob("*.html"):

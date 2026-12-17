@@ -23029,56 +23029,58 @@
      "title": "Training Compute Thresholds: Features and Functions in AI Regulation",
      "by": "Lennart Heim and Leonie Koessler",
      "date": "2024-05",
-     "url": "https://arxiv.org/abs/2405.10799",
-     "note": "The main defence of using training size in law: a good first filter for which models need a closer look, but not enough on its own."
+     "url": "https://arxiv.org/abs/2405.10799"
     },
     {
      "role": "origin",
      "title": "Pausing AI Developments Isn't Enough. We Need to Shut it All Down",
      "by": "Eliezer Yudkowsky, TIME",
      "date": "2023-03-29",
-     "url": "https://time.com/6266923/ai-eliezer-yudkowsky-open-letter-not-enough/",
-     "note": "The earliest call found for a ceiling on training that is lowered over time as training gets more efficient."
+     "url": "https://time.com/6266923/ai-eliezer-yudkowsky-open-letter-not-enough/"
     },
     {
      "role": "for",
      "title": "Compute Thresholds: proposed rules to mitigate risk of a “lab leak” accident during AI training runs",
      "by": "davidad, LessWrong",
      "date": "2023-07-22",
-     "url": "https://www.lesswrong.com/posts/Zfk6faYvcf5Ht7xDx",
-     "note": "Two tiers: oversight above one size, a default ban above a higher one."
+     "url": "https://www.lesswrong.com/posts/Zfk6faYvcf5Ht7xDx"
     },
     {
      "role": "for",
      "title": "An International Agreement to Prevent the Premature Creation of Artificial Superintelligence",
      "by": "Scher, Abecassis, Barnett and Abeyta (MIRI Technical Governance Team)",
      "date": "2025-11-13",
-     "url": "https://arxiv.org/abs/2511.10783",
-     "note": "A treaty draft with tiered training limits, plus limits on research that makes training more efficient."
+     "url": "https://arxiv.org/abs/2511.10783"
     },
     {
      "role": "for",
      "title": "The Feasibility of a Hardwired Pause of Frontier AI Training",
      "by": "Hardwired Pause working group",
      "date": "2026-10-09",
-     "url": "https://hardwired-pause.ai/paper.html",
-     "note": "A related idea: enforce the limit through the chips themselves rather than through rules on companies."
+     "url": "https://hardwired-pause.ai/paper.html"
     },
     {
      "role": "against",
      "title": "On the Limitations of Compute Thresholds as a Governance Strategy",
      "by": "Sara Hooker",
      "date": "2024-07",
-     "url": "https://arxiv.org/abs/2407.05694",
-     "note": "The main academic critique: training size predicts less about what a model can do than lawmakers assume."
+     "url": "https://arxiv.org/abs/2407.05694"
     },
     {
      "role": "against",
      "title": "Defending Compute Thresholds Against Legal Loopholes",
      "by": "Matteo Pistillo and Pablo Villalobos",
      "date": "2025-01",
-     "url": "https://arxiv.org/abs/2502.00003",
-     "note": "Fine-tuning, reusing or enlarging models, and heavy use after training can all get around a training limit."
+     "url": "https://arxiv.org/abs/2502.00003"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "Put a ceiling on how much computing power anyone is allowed to use in training an AI system",
+     "by": "Eliezer Yudkowsky",
+     "work": "TIME",
+     "date": "2023-03-29",
+     "url": "https://time.com/6266923/ai-eliezer-yudkowsky-open-letter-not-enough/"
     }
    ]
   },
@@ -23130,64 +23132,65 @@
      "title": "Pacing AI via Compute Reallocation",
      "by": "Larsen and Dean (AI Futures Project)",
      "date": "2026-11-18",
-     "url": "https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation",
-     "note": "The fullest version: cap the share of computing power spent on capabilities research at about 15–20%, checked by audited disclosures."
+     "url": "https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation"
     },
     {
      "role": "origin",
      "title": "Introducing Superalignment",
      "by": "OpenAI (Jan Leike and Ilya Sutskever)",
      "date": "2023-07-05",
-     "url": "https://openai.com/index/introducing-superalignment/",
-     "note": "The first company pledge of a fixed share of computing power (20%) for safety work."
+     "url": "https://openai.com/index/introducing-superalignment/"
     },
     {
      "role": "for",
      "title": "How to pace the US frontier",
      "by": "AI Futures Project",
      "date": "2026-08-05",
-     "url": "https://blog.aifutures.org/p/how-to-pace-the-us-frontier",
-     "note": "First proposed the share rule as a way to pace AI, alongside other options."
+     "url": "https://blog.aifutures.org/p/how-to-pace-the-us-frontier"
     },
     {
      "role": "for",
      "title": "Verified Compute Allocation Disclosures",
      "by": "Eli Lifland (AI Futures Project)",
      "date": "2026-11-10",
-     "url": "https://blog.aifutures.org/p/verified-compute-allocation-disclosures",
-     "note": "How outside auditors could check what companies report about their use of computing power."
+     "url": "https://blog.aifutures.org/p/verified-compute-allocation-disclosures"
     },
     {
      "role": "for",
      "title": "How should we define ‘capabilities activities’ for the purpose of pacing?",
      "by": "Westover and Sheffield (Redwood Research)",
      "date": "2026-11-17",
-     "url": "https://blog.redwoodresearch.org/p/how-should-we-define-capabilities",
-     "note": "The hard part of the rule: deciding which work counts as building more capable AI."
+     "url": "https://blog.redwoodresearch.org/p/how-should-we-define-capabilities"
     },
     {
      "role": "against",
      "title": "OpenAI never fulfilled its commitment to provide the team with 20% of its computing power",
      "by": "Jeremy Kahn, Fortune",
      "date": "2024-05-21",
-     "url": "https://fortune.com/2024/05/21/openai-superalignment-20-compute-commitment-never-fulfilled-sutskever-leike-altman-brockman-murati/",
-     "note": "A warning about voluntary versions: the 2023 pledge was reportedly not kept."
+     "url": "https://fortune.com/2024/05/21/openai-superalignment-20-compute-commitment-never-fulfilled-sutskever-leike-altman-brockman-murati/"
     },
     {
      "role": "against",
      "title": "Against Compute Reallocation",
      "by": "Felix Moses, LessWrong",
      "date": "2026-11-20",
-     "url": "https://www.lesswrong.com/posts/TCvngNB5eSJ8jkEtQ/against-compute-reallocation",
-     "note": "Argued for a fixed amount rather than a share; the author later updated the post to say he had changed his mind."
+     "url": "https://www.lesswrong.com/posts/TCvngNB5eSJ8jkEtQ/against-compute-reallocation"
     },
     {
      "role": "model",
      "title": "Risk Ceilings and Development Deadlines: Pacing AI under Uncertain Safety Productivity",
      "by": "Li Gan",
      "date": "2026-11",
-     "url": "https://arxiv.org/abs/2610.11093",
-     "note": "A formal model: safety shares help most when safety research works, and can raise risk when it does not."
+     "url": "https://arxiv.org/abs/2610.11093"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "implement a minimum external-inference-compute allocation (e.g., 70%) and a minimum transparent-safety-compute allocation (e.g., 25%)",
+     "by": "AI Futures Project",
+     "work": "How to pace the US frontier",
+     "date": "2026-08-05",
+     "url": "https://blog.aifutures.org/p/how-to-pace-the-us-frontier"
     }
    ]
   },
@@ -23238,56 +23241,65 @@
      "title": "AI Behind Closed Doors: a Primer on The Governance of Internal Deployment",
      "by": "Charlotte Stix and others (Apollo Research)",
      "date": "2025-04-16",
-     "url": "https://arxiv.org/abs/2504.12170",
-     "note": "Why the newest AI is used first inside the companies that build it, and what rules could cover that use. It proposes checks, not a fixed wait."
+     "url": "https://arxiv.org/abs/2504.12170"
     },
     {
      "role": "origin",
      "title": "How to pace the US frontier",
      "by": "AI Futures Project",
      "date": "2026-08-05",
-     "url": "https://blog.aifutures.org/p/how-to-pace-the-us-frontier",
-     "note": "The first concrete version: only AI trained at least 9 months ago may do AI research."
+     "url": "https://blog.aifutures.org/p/how-to-pace-the-us-frontier"
     },
     {
      "role": "for",
      "title": "We Must Pace the Frontier, Part 2",
      "by": "Dario Amodei",
      "date": "2026-11-30",
-     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-     "note": "Proposes a legal waiting period of 60 to 90 days, and announces a voluntary 14-day wait at Anthropic."
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
     },
     {
      "role": "for",
      "title": "Reacting to Dario’s ‘We Must Pace the Frontier, Part 2’",
      "by": "Eli Lifland (AI Futures Project)",
      "date": "2026-12-01",
-     "url": "https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the",
-     "note": "Calls 60 to 90 days a good first step, but too short."
+     "url": "https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the"
     },
     {
      "role": "against",
      "title": "Downsides of a Mandatory Training-to-Internal Deployment Gap",
      "by": "Brach-Neufeld, LessWrong",
      "date": "2026-10-05",
-     "url": "https://www.lesswrong.com/posts/h2xMiGsQQRKabKdrh/downsides-of-a-mandatory-training-to-internal-deployment-gap",
-     "note": "Abilities could build up unseen during the wait, and it is hard to say when training ends. Still judged better than no rule."
+     "url": "https://www.lesswrong.com/posts/h2xMiGsQQRKabKdrh/downsides-of-a-mandatory-training-to-internal-deployment-gap"
     },
     {
      "role": "model",
      "title": "The Dynamics of Intelligence Explosions",
      "by": "Toby Ord (Forethought)",
      "date": "2026-08-28",
-     "url": "https://www.forethought.org/research/the-dynamics-of-intelligence-explosions",
-     "note": "The theory behind the rule: runaway growth needs the time between AI generations to shrink toward zero."
+     "url": "https://www.forethought.org/research/the-dynamics-of-intelligence-explosions"
     },
     {
      "role": "model",
      "title": "A 60-day waiting period would delay ASI by only 126 days",
      "by": "Gould and Bostock, LessWrong",
      "date": "2026-12-02",
-     "url": "https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days",
-     "note": "Estimates how much different waits would slow progress, using the AI Futures Project's model."
+     "url": "https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "AI R&D can only be conducted or assisted by AIs that were trained at least 9 months ago.",
+     "by": "AI Futures Project",
+     "work": "How to pace the US frontier",
+     "date": "2026-08-05",
+     "url": "https://blog.aifutures.org/p/how-to-pace-the-us-frontier"
+    },
+    {
+     "text": "impose a “waiting period” — set at perhaps 60 to 90 days initially, with discretion for a qualified agency (see below) to increase it substantially — during which a frontier AI model with significantly greater capabilities cannot be used to enhance the capabilities of future frontier AI models",
+     "by": "Dario Amodei",
+     "work": "We Must Pace the Frontier, Part 2",
+     "date": "2026-11",
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
     }
    ]
   },
@@ -23338,40 +23350,44 @@
      "title": "OpenAI Shares Perplexity As Measure of Intelligence",
      "by": "Zvi Mowshowitz, LessWrong",
      "date": "2026-11-30",
-     "url": "https://www.lesswrong.com/posts/63Jz9KEikesjYXqjS/openai-shares-perplexity-as-measure-of-intelligence",
-     "note": "A readable summary of the proposal; the comments include OpenAI staff and critics."
+     "url": "https://www.lesswrong.com/posts/63Jz9KEikesjYXqjS/openai-shares-perplexity-as-measure-of-intelligence"
     },
     {
      "role": "background",
      "title": "Scaling Laws for Neural Language Models",
      "by": "Jared Kaplan and others",
      "date": "2020-01",
-     "url": "https://arxiv.org/abs/2001.08361",
-     "note": "Why pretraining loss can be predicted from model size, data and computing power."
+     "url": "https://arxiv.org/abs/2001.08361"
     },
     {
      "role": "origin",
      "title": "Perplexity and Intelligence",
      "by": "Jakub Pachocki (OpenAI)",
      "date": "2026-11-22",
-     "url": "https://openai.com/index/perplexity-and-intelligence/",
-     "note": "The first proposal: shared limits based on perplexity, until tools for monitoring AI behaviour reach a set milestone."
+     "url": "https://openai.com/index/perplexity-and-intelligence/"
     },
     {
      "role": "against",
      "title": "Measuring model capabilities for pacing the frontier",
      "by": "Jared Kaplan (Anthropic)",
      "date": "2026-12-04",
-     "url": "https://anthropic.com/research/measuring-capabilities-pacing-frontier",
-     "note": "Reinforcement learning raised abilities a lot while barely changing loss, so a loss limit would push companies toward it."
+     "url": "https://anthropic.com/research/measuring-capabilities-pacing-frontier"
     },
     {
      "role": "model",
      "title": "Analysis of limiting pre-training perplexity",
      "by": "Larsen, Lifland and Westover (AI Futures Project)",
      "date": "2026-12-02",
-     "url": "https://blog.aifutures.org/p/analysis-of-limiting-pre-training",
-     "note": "Judges the limit “would be good, but less good than other pacing proposals”."
+     "url": "https://blog.aifutures.org/p/analysis-of-limiting-pre-training"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "common limits, based on perplexity and other measurements, that developers are committed to not crossing until our ability to understand and monitor AI behavior achieves a certain concrete milestone",
+     "by": "Jakub Pachocki (OpenAI)",
+     "work": "Perplexity and Intelligence",
+     "date": "2026-11-22",
+     "url": "https://openai.com/index/perplexity-and-intelligence/"
     }
    ]
   },
@@ -23423,64 +23439,72 @@
      "title": "If-Then Commitments for AI Risk Reduction",
      "by": "Holden Karnofsky (Carnegie Endowment)",
      "date": "2024-09-13",
-     "url": "https://carnegieendowment.org/research/2024/09/if-then-commitments-for-ai-risk-reduction",
-     "note": "The clearest short account: if a model has ability X, protections Y must be in place, or it stops."
+     "url": "https://carnegieendowment.org/research/2024/09/if-then-commitments-for-ai-risk-reduction"
     },
     {
      "role": "origin",
      "title": "Model evaluation for extreme risks",
      "by": "Toby Shevlane and others (Google DeepMind and others)",
      "date": "2023-05-24",
-     "url": "https://arxiv.org/abs/2305.15324",
-     "note": "The case for testing models for dangerous abilities before training further or releasing them."
+     "url": "https://arxiv.org/abs/2305.15324"
     },
     {
      "role": "origin",
      "title": "Responsible Scaling Policies (RSPs)",
      "by": "METR",
      "date": "2023-09-26",
-     "url": "https://metr.org/blog/2023-09-26-rsp/",
-     "note": "Introduced the company policy that ties each level of ability to the protections it needs."
+     "url": "https://metr.org/blog/2023-09-26-rsp/"
     },
     {
      "role": "background",
      "title": "Risk thresholds for frontier AI",
      "by": "Leonie Koessler, Jonas Schuett and Markus Anderljung",
      "date": "2024-06",
-     "url": "https://arxiv.org/abs/2406.14713",
-     "note": "The difference between a line drawn at an ability and a line drawn at a level of risk."
+     "url": "https://arxiv.org/abs/2406.14713"
     },
     {
      "role": "for",
      "title": "Frontier AI Safety Commitments, AI Seoul Summit 2024",
      "by": "UK government (signed by AI companies)",
      "date": "2024-05-21",
-     "url": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024",
-     "note": "Companies pledged not to develop or deploy a model at all if they cannot keep its risks below their thresholds."
+     "url": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024"
     },
     {
      "role": "for",
      "title": "Global Call for AI Red Lines",
      "by": "Signatories at the UN General Assembly",
      "date": "2025-09",
-     "url": "https://red-lines.ai/",
-     "note": "Asks governments to agree enforceable red lines by the end of 2026."
+     "url": "https://red-lines.ai/"
     },
     {
      "role": "against",
      "title": "The Evals Gap",
      "by": "Apollo Research",
      "date": "2024-11-11",
-     "url": "https://www.apolloresearch.ai/blog/evalsgap",
-     "note": "A model that fails a test may still have the ability; tests are not yet good enough to carry this weight."
+     "url": "https://www.apolloresearch.ai/blog/evalsgap"
     },
     {
      "role": "against",
      "title": "AI Sandbagging: Language Models can Strategically Underperform on Evaluations",
      "by": "Teun van der Weij and others",
      "date": "2024-06",
-     "url": "https://arxiv.org/abs/2406.07358",
-     "note": "Shows models can be made to hide abilities during testing."
+     "url": "https://arxiv.org/abs/2406.07358"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "If an AI model has capability X, risk mitigations Y must be in place.",
+     "by": "Holden Karnofsky",
+     "work": "If-Then Commitments for AI Risk Reduction",
+     "date": "2024-09-13",
+     "url": "https://carnegieendowment.org/research/2024/09/if-then-commitments-for-ai-risk-reduction"
+    },
+    {
+     "text": "In the extreme, organisations commit not to develop or deploy a model or system at all, if mitigations cannot be applied to keep risks below the thresholds.",
+     "by": "Frontier AI Safety Commitments",
+     "work": "AI Seoul Summit",
+     "date": "2024-05-21",
+     "url": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024"
     }
    ]
   },
@@ -23532,47 +23556,57 @@
      "title": "Will AI R&D Automation Cause a Software Intelligence Explosion?",
      "by": "Daniel Eth and Tom Davidson (Forethought)",
      "date": "2025-03-26",
-     "url": "https://www.forethought.org/research/will-ai-r-and-d-automation-cause-a-software-intelligence-explosion",
-     "note": "Suggests companies avoid AI that would speed up AI progress past a set pace, such as 5 times the recent pace."
+     "url": "https://www.forethought.org/research/will-ai-r-and-d-automation-cause-a-software-intelligence-explosion"
     },
     {
      "role": "for",
      "title": "We Must Pace the Frontier",
      "by": "Dario Amodei",
      "date": "2026-09",
-     "url": "https://darioamodei.com/post/we-must-pace-the-frontier",
-     "note": "Calls for “some kind of ‘speed limit’” on AI improving AI."
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier"
     },
     {
      "role": "for",
      "title": "AI breakout time: a mechanism for an enforceable AI pause",
      "by": "Connor Williams, LessWrong",
      "date": "2026-09-05",
-     "url": "https://www.lesswrong.com/posts/BWDdSLbntJeQtZQxb/ai-breakout-time-a-mechanism-for-an-enforceable-ai-pause",
-     "note": "Set the pause line far enough from danger that reaching danger would take a long time."
+     "url": "https://www.lesswrong.com/posts/BWDdSLbntJeQtZQxb/ai-breakout-time-a-mechanism-for-an-enforceable-ai-pause"
     },
     {
      "role": "against",
      "title": "How to pace the US frontier",
      "by": "AI Futures Project",
      "date": "2026-08-05",
-     "url": "https://blog.aifutures.org/p/how-to-pace-the-us-frontier",
-     "note": "Warns that companies may game whatever measure of ability is chosen."
+     "url": "https://blog.aifutures.org/p/how-to-pace-the-us-frontier"
     },
     {
      "role": "background",
      "title": "Measuring AI Ability to Complete Long Software Tasks",
      "by": "METR",
      "date": "2025-03-19",
-     "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
-     "note": "A possible yardstick: the length of task AI can finish on its own has doubled about every 7 months."
+     "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/"
     },
     {
      "role": "law",
      "title": "SAFE AI Act discussion draft, §203(b)(1)",
      "by": "US House discussion draft",
-     "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-     "note": "Requires “bounds on the rate of growth in capabilities or on inputs to the development of frontier models”."
+     "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "AI companies could intentionally avoid developing systems which would speed up AI software progress, across the entire field of research, beyond some threshold pace (e.g. 5x the recent pace of software progress)",
+     "by": "Daniel Eth and Tom Davidson",
+     "work": "Will AI R&D Automation Cause a Software Intelligence Explosion?",
+     "date": "2025-03-26",
+     "url": "https://www.forethought.org/research/will-ai-r-and-d-automation-cause-a-software-intelligence-explosion"
+    },
+    {
+     "text": "Some kind of 'speed limit' on the rate of recursive self-improvement (RSI).",
+     "by": "Dario Amodei",
+     "work": "We Must Pace the Frontier",
+     "date": "2026-09",
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier"
     }
    ]
   },
@@ -23623,117 +23657,54 @@
      "title": "IDAIS-Beijing, 2024",
      "by": "International Dialogues on AI Safety",
      "date": "2024-03",
-     "url": "https://idais.ai/dialogue/idais-beijing/",
-     "note": "Scientists’ red line: no AI should copy or improve itself “without explicit human approval and assistance”."
+     "url": "https://idais.ai/dialogue/idais-beijing/"
     },
     {
      "role": "for",
      "title": "AI Behind Closed Doors: a Primer on The Governance of Internal Deployment",
      "by": "Stix and others (Apollo Research)",
      "date": "2025-04-16",
-     "url": "https://arxiv.org/abs/2504.12170",
-     "note": "AI doing AI research inside companies is where governance “appears absent”."
+     "url": "https://arxiv.org/abs/2504.12170"
     },
     {
      "role": "background",
      "title": "AI Control: Improving Safety Despite Intentional Subversion",
      "by": "Greenblatt, Shlegeris, Sachan and Roger",
      "date": "2023-12",
-     "url": "https://arxiv.org/abs/2312.06942",
-     "note": "How limited trusted human work and weaker trusted AI could oversee a stronger model."
+     "url": "https://arxiv.org/abs/2312.06942"
     },
     {
      "role": "against",
      "title": "The Flaws of Policies Requiring Human Oversight of Government Algorithms",
      "by": "Ben Green",
      "date": "2022",
-     "url": "https://arxiv.org/abs/2109.05067",
-     "note": "Evidence that people often cannot do the oversight such rules assume."
+     "url": "https://arxiv.org/abs/2109.05067"
     },
     {
      "role": "against",
      "title": "TechDispatch #2/2025: Human Oversight of Automated Decision-Making",
      "by": "European Data Protection Supervisor",
      "date": "2025-09-23",
-     "url": "https://www.edps.europa.eu/data-protection/our-work/publications/techdispatch/2025-09-23-techdispatch-22025-human-oversight-automated-making_en",
-     "note": "What makes oversight “meaningful” rather than a formality."
+     "url": "https://www.edps.europa.eu/data-protection/our-work/publications/techdispatch/2025-09-23-techdispatch-22025-human-oversight-automated-making_en"
     },
     {
      "role": "law",
      "title": "SAFE AI Act discussion draft, §203(b)(2) and §501(e)",
      "by": "US House discussion draft",
-     "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-     "note": "Graded “levels of meaningful human oversight”, including whether humans can keep up with the volume of AI actions."
+     "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "No AI system should be able to copy or improve itself without explicit human approval and assistance.",
+     "by": "International Dialogues on AI Safety",
+     "work": "IDAIS-Beijing consensus statement",
+     "date": "2024-03",
+     "url": "https://idais.ai/dialogue/idais-beijing/"
     }
    ]
   }
  ],
- "explainers": {
-  "allocation": {
-   "meta": {
-    "written": "2026-12-17",
-    "model": "Claude Opus 5.5",
-    "basis": "the tracker's design entry and the sources listed under Read more"
-   },
-   "body": "## The idea in brief\nInstead of capping how big one training run may be, this rule caps the **share** of a company's computing power that may go to building more capable AI. The rest must go to serving customers or to safety work. The same rule can be written either way: a cap on capabilities research, or a floor on everything else.\n\n## How it would work\nEach covered company reports how its computing power was used: training and testing new models, running products for customers, safety research. Outside auditors check the reports. The share spent on making AI more capable may not go above a set percentage. In the AI Futures Project's fullest version, by Larsen and Dean, the cap is around 15–20%.[^ld] California's SB 27 leaves the percentage blank for now (see the bill details on [Who supports what](designs.html#allocation)).\n\n## Where the idea came from\nThe first version was voluntary. In July 2023 OpenAI said it was \"dedicating 20% of the compute we've secured to date over the next four years\" to a safety team.[^oai] In May 2024 Fortune reported that \"OpenAI never fulfilled its commitment\".[^fortune] The idea came back in 2026 as a way to set the pace of AI. The AI Futures Project's August 2026 plan, \"How to pace the US frontier\", proposed a minimum share for serving customers and a minimum for safety.[^aifp]\n\n## What it would slow, and what it would not\nIts supporters' main argument is that it acts on all three [views of where risk comes from](explain/theories.html). It limits big training runs, trial-and-error training and AI doing AI research alike, because all of them use computing power counted as capabilities work. Larsen and Dean estimate that a 15% cap starting in January 2027 \"would delay the intelligence explosion by a year\", and they say a year is probably not enough on its own.[^ld]\n\n## The case for it\nIt slows research itself, not only the final product, so less unused know-how builds up behind the limit. It scales with the company, and a share is easier to check than a judgment about what a model can do. Lifland's proposal for verified disclosures describes how auditors could check the numbers.[^vcad]\n\n## The main objections\n- **Drawing the line.** Someone has to decide what counts as \"capabilities\" work. Westover and Sheffield suggest counting everything as capabilities work except a closed list of exempt uses.[^ws]\n- **Cheating.** Larsen and Dean themselves note that \"the stricter the limit, the greater the incentive to cheat\".[^ld]\n- **Unused chips.** Computing power held back from research can be turned to it later. The AI Futures Project calls such idle capacity \"dry tinder\".[^aifp]\n- **It may not help if safety research doesn't work.** Li Gan's formal model finds that safety floors help most when safety research is productive. Rules that only slow research can raise risk when it is not.[^gan]\n- **A share or a fixed amount?** Felix Moses argued for a fixed cap instead, then updated the post to say he had changed his mind.[^moses]\n\n[^ld]: Larsen and Dean (AI Futures Project), [\"Pacing AI via Compute Reallocation\"](https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation), Nov 18, 2026.\n[^oai]: OpenAI, [\"Introducing Superalignment\"](https://openai.com/index/introducing-superalignment/), Jul 5, 2023.\n[^fortune]: Jeremy Kahn, [Fortune](https://fortune.com/2024/05/21/openai-superalignment-20-compute-commitment-never-fulfilled-sutskever-leike-altman-brockman-murati/), May 21, 2024.\n[^aifp]: AI Futures Project, [\"How to pace the US frontier\"](https://blog.aifutures.org/p/how-to-pace-the-us-frontier), Aug 5, 2026.\n[^vcad]: Eli Lifland, [\"Verified Compute Allocation Disclosures\"](https://blog.aifutures.org/p/verified-compute-allocation-disclosures), Nov 10, 2026.\n[^ws]: Westover and Sheffield, [\"How should we define 'capabilities activities' for the purpose of pacing?\"](https://blog.redwoodresearch.org/p/how-should-we-define-capabilities), Redwood Research, Nov 17, 2026.\n[^gan]: Li Gan, [\"Risk Ceilings and Development Deadlines\"](https://arxiv.org/abs/2610.11093), Nov 2026.\n[^moses]: Felix Moses, [\"Against Compute Reallocation\"](https://www.lesswrong.com/posts/TCvngNB5eSJ8jkEtQ/against-compute-reallocation), LessWrong, Nov 20, 2026."
-  },
-  "capability_ceiling": {
-   "meta": {
-    "written": "2026-12-17",
-    "model": "Claude Opus 5.5",
-    "basis": "the tracker's design entry and the sources listed under Read more"
-   },
-   "body": "## The idea in brief\nA capabilities ceiling draws a line at a dangerous ability, not at a size. One example is meaningfully helping someone make a biological weapon. Others are carrying out serious cyberattacks, doing AI research on its own, or evading human control. Models are tested for these abilities. If a model crosses a line, the company must stop training or releasing it, or hold it back until stronger protections are in place. It is one of the most widely backed approaches in the tracker.\n\n## How it would work\nHolden Karnofsky's short summary: \"If an AI model has capability X, risk mitigations Y must be in place.\"[^karnofsky] The parts are:\n- a list of dangerous abilities (the \"red lines\" or \"thresholds\");\n- tests (\"evaluations\") run during and after training;\n- the protections each level requires, such as stronger security for the model's weights;\n- a commitment to pause if the protections are not ready.\n\nMost AI companies now publish a policy of this kind: Anthropic's Responsible Scaling Policy, OpenAI's Preparedness Framework and Google DeepMind's Frontier Safety Framework. Bills would make such rules binding. California's AB 1, for example, requires a company to \"Promptly suspend the use and release of a frontier model\" in some cases (see [the bill details](designs.html#capability_ceiling)).\n\n## Where the idea came from\nA 2023 paper led by Google DeepMind argued that testing for extreme risks should guide \"responsible decisions about model training, deployment, and security.\"[^shevlane] Later that year METR described \"responsible scaling policies\": a policy that \"specifies what level of AI capabilities an AI developer is prepared to handle safely with their current protective measures\".[^metr] At the May 2024 Seoul summit, AI companies pledged that \"In the extreme, organisations commit not to develop or deploy a model or system at all, if mitigations cannot be applied to keep risks below the thresholds.\"[^seoul] In 2025 a Global Call for AI Red Lines asked governments to agree red lines with \"robust enforcement mechanisms\" by the end of 2026.[^redlines]\n\n## What it would slow, and what it would not\nIt can act on all [three views of where risk comes from](explain/theories.html), depending on which abilities are listed. A line at \"doing AI research by itself\" targets AI improving AI directly. It slows nothing until a line is crossed, so supporters see it as cheap, and critics see it as late.\n\n## The case for it\nIt targets the danger itself, not a rough stand-in like computing power. Dario Amodei prefers this approach to limits on computing power \"because it more directly incentivizes making models safer, rather than merely slowing the development of models that may or may not be safe.\"[^dario]\n\n## The main objections\n- **Tests miss things.** Apollo Research: \"Just because a model didn't show a capability in our eval does not mean it doesn't have this capability\".[^apollo] Karnofsky makes a similar point himself.\n- **Models can hide abilities.** Research on \"sandbagging\" shows models can be made to underperform on purpose during tests.[^sandbag]\n- **Who decides?** In most current versions the company sets its own lines, runs its own tests and judges the results. The tracker's [scoring rubric](about.html#rubric) asks whether someone independent decides.\n- **Pent-up progress.** If only release is stopped while research continues, Larsen and Dean (AI Futures Project) argue that know-how builds up behind the line.\n\n[^karnofsky]: Holden Karnofsky, [\"If-Then Commitments for AI Risk Reduction\"](https://carnegieendowment.org/research/2024/09/if-then-commitments-for-ai-risk-reduction), Carnegie Endowment, Sep 13, 2024.\n[^shevlane]: Shevlane and others, [\"Model evaluation for extreme risks\"](https://arxiv.org/abs/2305.15324), May 24, 2023.\n[^metr]: METR, [\"Responsible Scaling Policies (RSPs)\"](https://metr.org/blog/2023-09-26-rsp/), Sep 26, 2023.\n[^seoul]: [\"Frontier AI Safety Commitments, AI Seoul Summit 2024\"](https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024), May 21, 2024.\n[^redlines]: [Global Call for AI Red Lines](https://red-lines.ai/), Sep 2025.\n[^dario]: Dario Amodei, [\"We Must Pace the Frontier, Part 2\"](https://darioamodei.com/post/we-must-pace-the-frontier-part-2), Nov 2026.\n[^apollo]: Apollo Research, [\"The Evals Gap\"](https://www.apolloresearch.ai/blog/evalsgap), Nov 11, 2024.\n[^sandbag]: van der Weij and others, [\"AI Sandbagging\"](https://arxiv.org/abs/2406.07358), Jun 2024."
-  },
-  "compute_cap": {
-   "meta": {
-    "written": "2026-12-17",
-    "model": "Claude Opus 5.5",
-    "basis": "the tracker's design entry and the sources listed under Read more"
-   },
-   "body": "## The idea in brief\nA compute cap sets a maximum on the amount of computing work that may go into training one AI model. Computing work is counted in \"operations\" (or FLOP): the number of basic calculations the chips perform during training. Laws already use these numbers as triggers. A US executive order in 2023 asked for reports on models trained with more than 10^26 operations, and the EU AI Act gives extra duties to models above 10^25.[^eo] A cap goes further: above the line, training is not allowed at all, or only with permission.\n\n## How it would work\nA government (or a treaty) picks a number. Companies report the size of each training run. Any run above the number is banned, or needs a licence. Some versions have tiers. A 2023 proposal by davidad had a lower line that triggers oversight and a higher line where training is banned by default.[^dav] A 2025 treaty draft from MIRI's Technical Governance Team sets three tiers, from monitoring at 10^22 to a ban at 10^24.[^miri]\n\n## Where the idea came from\nIn March 2023 an open letter from the Future of Life Institute asked for a six-month pause on training systems \"more powerful than GPT-4\". That line was set by ability, not by a number. A week later Eliezer Yudkowsky called in TIME for a ceiling on \"how much computing power anyone is allowed to use in training an AI system\", which would \"move it downward over the coming years to compensate for more efficient training algorithms.\"[^yud]\n\n## What it would slow, and what it would not\nA cap acts most directly on the view that bigger training runs drive risk (see [the three views](explain/theories.html)). It does less against the other two views. Much recent progress comes from training after the main run, such as reinforcement learning (training by trial and error), and from AI systems helping with AI research. A cap on one run's size does not touch those unless it is written to.\n\n## The case for it\nTraining size is easy to define and hard to hide: very large runs need large data centers and specialised chips. Heim and Koessler argue that training size is \"considerably more suitable than other proposed metrics to serve as an initial filter\", but \"should not be used in isolation\".[^hk]\n\n## The main objections\n- **Training gets cheaper every year.** The same ability needs less computing work over time, so a fixed cap lets through more and more. This is why Yudkowsky and others want the cap to fall over time, which over the long run pulls ever-smaller computers into the rule.\n- **Size is a rough guide to ability.** Sara Hooker argues that thresholds \"as currently implemented, are shortsighted and likely to fail to mitigate risk.\"[^hooker]\n- **Ways around it.** Pistillo and Villalobos list fine-tuning, reusing or enlarging existing models, and heavy use of a model after training as routes that \"could constitute a legal loophole\".[^pv]\n- **Pent-up progress.** If chips keep being built while training is capped, a large jump could follow when the cap is lifted. People often call this an \"overhang\".\n\n## Open questions\nWho lowers the number, and how often? Does fine-tuning count toward the limit? Should a cap apply to each company's total computing power, not only to single runs? The [design workbench](builder.html) lets you try these choices.\n\n[^eo]: Executive Order 14110 (Oct 30, 2023) used \"greater than 10^26 integer or floating-point operations\" as a reporting trigger; it was revoked on Jan 20, 2025. EU AI Act, Article 51, uses 10^25 and lets the Commission change it.\n[^dav]: davidad, [\"Compute Thresholds: proposed rules to mitigate risk of a 'lab leak' accident during AI training runs\"](https://www.lesswrong.com/posts/Zfk6faYvcf5Ht7xDx), LessWrong, Jul 22, 2023.\n[^miri]: Scher, Abecassis, Barnett and Abeyta, [\"An International Agreement to Prevent the Premature Creation of Artificial Superintelligence\"](https://arxiv.org/abs/2511.10783), Nov 13, 2025.\n[^yud]: Eliezer Yudkowsky, [\"Pausing AI Developments Isn't Enough. We Need to Shut it All Down\"](https://time.com/6266923/ai-eliezer-yudkowsky-open-letter-not-enough/), TIME, Mar 29, 2023.\n[^hk]: Heim and Koessler, [\"Training Compute Thresholds: Features and Functions in AI Regulation\"](https://arxiv.org/abs/2405.10799), May 2024.\n[^hooker]: Sara Hooker, [\"On the Limitations of Compute Thresholds as a Governance Strategy\"](https://arxiv.org/abs/2407.05694), Jul 2024.\n[^pv]: Pistillo and Villalobos, [\"Defending Compute Thresholds Against Legal Loopholes\"](https://arxiv.org/abs/2502.00003), Jan 2025."
-  },
-  "deployment_gap": {
-   "meta": {
-    "written": "2026-12-17",
-    "model": "Claude Opus 5.5",
-    "basis": "the tracker's design entry and the sources listed under Read more"
-   },
-   "body": "## The idea in brief\nWhen an AI company finishes training a new model, it can use that model inside the company to help build the next one. This rule makes the company wait a set number of days before doing so. It is also called a waiting period or a lag rule.\n\n## Why internal use matters\nThe newest AI is used first inside the companies that build it, often well before the public sees it. Apollo Research's 2025 primer on this \"internal deployment\" found that its governance \"appears absent\".[^apollo] As AI does more of the work of AI research, each new model can speed up the making of the next. People call this loop recursive self-improvement. A wait puts a minimum gap between one generation and the next. Toby Ord's analysis shows why that matters: runaway growth needs the time between generations to shrink toward zero, and a fixed wait stops it from doing so.[^ord]\n\n## How it would work\nThe rule counts from a set point, such as the end of training or the last change to a model's weights (the numbers that make up a trained model). Until the wait is over, the model may not be used to make AI more capable. Customers may or may not be allowed to use it during the wait, depending on the version. California's SB 27 counts the days from when a model's weights \"were last changed\", and the number of days is still blank in the bill (see [the bill details](designs.html#deployment_gap)).\n\n## Where the idea came from\nThe AI Futures Project's August 2026 plan proposed that \"AI R&D can only be conducted or assisted by AIs that were trained at least 9 months ago.\"[^aifp] In November 2026 Dario Amodei, Anthropic's chief executive, proposed a legal waiting period \"set at perhaps 60 to 90 days initially\", which he called \"a control rod\". He also said Anthropic would wait 14 days on its own as an experiment.[^dario] The AI Futures Project replied that 60 to 90 days is a good first step but too short.[^lifland]\n\n## What it would slow, and what it would not\nIt acts on the [AI-improving-AI view](explain/theories.html) of risk, and does little against the other two: companies can still train bigger models during the wait. Gould and Bostock used the AI Futures Project's model to estimate that a 60-day wait would delay superintelligence by about 126 days. A wait after every release, rather than only before internal research use, would delay it by about 3 years.[^gb]\n\n## The main objections\n- **Abilities build up out of sight.** Brach-Neufeld argues a wait \"would cause capabilities to build up without real world feedback on alignment\".[^bn]\n- **When does training end?** Brach-Neufeld also notes it is \"quite difficult to determine where to draw the line as to what constitutes the end of training.\"[^bn] He still judges the rule \"a significant improvement over the status quo\".\n- **Short waits do little.** If the wait is short compared with how often new models arrive, the total delay is small (see Gould and Bostock).\n- **Checking it.** An outsider has to be able to tell which model a company's researchers are using, which needs reporting on how computing power is used.\n\n[^apollo]: Stix and others (Apollo Research), [\"AI Behind Closed Doors\"](https://arxiv.org/abs/2504.12170), Apr 16, 2025.\n[^ord]: Toby Ord, [\"The Dynamics of Intelligence Explosions\"](https://www.forethought.org/research/the-dynamics-of-intelligence-explosions), Forethought, Aug 28, 2026: \"one cannot have singular growth unless the generation time rapidly approaches zero.\"\n[^aifp]: AI Futures Project, [\"How to pace the US frontier\"](https://blog.aifutures.org/p/how-to-pace-the-us-frontier), Aug 5, 2026.\n[^dario]: Dario Amodei, [\"We Must Pace the Frontier, Part 2\"](https://darioamodei.com/post/we-must-pace-the-frontier-part-2), Nov 2026.\n[^lifland]: Eli Lifland, [\"Reacting to Dario's 'We Must Pace the Frontier, Part 2'\"](https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the), Dec 1, 2026.\n[^gb]: Gould and Bostock, [\"A 60-day waiting period would delay ASI by only 126 days\"](https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days), LessWrong, Dec 2, 2026.\n[^bn]: Brach-Neufeld, [\"Downsides of a Mandatory Training-to-Internal Deployment Gap\"](https://www.lesswrong.com/posts/h2xMiGsQQRKabKdrh/downsides-of-a-mandatory-training-to-internal-deployment-gap), LessWrong, Oct 5, 2026."
-  },
-  "growth_rate": {
-   "meta": {
-    "written": "2026-12-17",
-    "model": "Claude Opus 5.5",
-    "basis": "the tracker's design entry and the sources listed under Read more"
-   },
-   "body": "## The idea in brief\nMost limits set a ceiling: AI may not get past a certain point. A growth-rate bound sets a speed limit instead: AI may keep improving, but no faster than a set pace. Dario Amodei put it as \"Some kind of 'speed limit' on the rate of recursive self-improvement (RSI)\", meaning AI that helps build better AI.[^dario1]\n\n## Why a speed and not a level\nThe fear behind this approach is less about any one level of ability and more about change too fast for people to respond. That could mean safety research, institutions and the public falling behind, or AI improving itself faster than humans can check. Eth and Davidson suggest that \"AI companies could intentionally avoid developing systems which would speed up AI software progress, across the entire field of research, beyond some threshold pace (e.g. 5x the recent pace of software progress)\".[^ed]\n\n## How it would work\nA speed limit needs an agreed measure of ability that can be tracked over time. One candidate is METR's measure of how long a task AI can complete on its own. METR found that this length \"has been doubling approximately every 7 months for the last 6 years.\"[^metr] A rule could forbid companies from going faster than a set pace on such a measure, or limit the inputs that drive the pace. In practice the speed limit is often enforced through another tool. Amodei's proposed waiting period would \"function as a control rod that limits the speed of the AI automation loop\".[^dario2] See [the waiting-period explainer](explain/deployment_gap.html).\n\nA related idea is \"breakout time\". Connor Williams proposes setting the pause line far enough below danger that it would take a rogue actor a long time to cover the remaining distance. The tracker records him as wanting that time kept at two to three years at least.[^cw]\n\n## In the bills\nLawmakers have so far given regulators the power to set a rate limit, not set one themselves. California's SB 27 lets the regulator \"Limit the level or rate of advancement of frontier model capabilities\". The SAFE AI Act draft lets developers set \"bounds on the rate of growth in capabilities or on inputs to the development of frontier models\".[^safe] Because the draft allows either one, a limit on inputs (such as computing power) could stand in for a true rate limit. See [the bill details](designs.html#growth_rate).\n\n## The main objections\n- **No agreed measure.** A speed limit is only as good as its measure of ability, and none is agreed yet.\n- **Gaming.** The AI Futures Project warns that \"Companies might try to game the specific metric of capabilities if they would like to progress faster\".[^aifp]\n- **It may not stop a dangerous level.** A slow climb still reaches the top eventually, so supporters usually pair a speed limit with a ceiling.\n- **Few written treatments.** The idea appears in essays and bills, but the tracker has found no full paper on how a rate limit would be set and checked.\n\n[^dario1]: Dario Amodei, [\"We Must Pace the Frontier\"](https://darioamodei.com/post/we-must-pace-the-frontier), Sep 2026.\n[^ed]: Daniel Eth and Tom Davidson, [\"Will AI R&D Automation Cause a Software Intelligence Explosion?\"](https://www.forethought.org/research/will-ai-r-and-d-automation-cause-a-software-intelligence-explosion), Forethought, Mar 26, 2025.\n[^metr]: METR, [\"Measuring AI Ability to Complete Long Software Tasks\"](https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/), Mar 19, 2025.\n[^dario2]: Dario Amodei, [\"We Must Pace the Frontier, Part 2\"](https://darioamodei.com/post/we-must-pace-the-frontier-part-2), Nov 2026.\n[^cw]: Connor Williams, [\"AI breakout time: a mechanism for an enforceable AI pause\"](https://www.lesswrong.com/posts/BWDdSLbntJeQtZQxb/ai-breakout-time-a-mechanism-for-an-enforceable-ai-pause), LessWrong, Sep 5, 2026.\n[^safe]: SB 27, §22757.22(a)(2)(A); [SAFE AI Act discussion draft](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf), §203(b)(1).\n[^aifp]: AI Futures Project, [\"How to pace the US frontier\"](https://blog.aifutures.org/p/how-to-pace-the-us-frontier), Aug 5, 2026."
-  },
-  "loss_floor": {
-   "meta": {
-    "written": "2026-12-17",
-    "model": "Claude Opus 5.5",
-    "basis": "the tracker's design entry and the sources listed under Read more"
-   },
-   "body": "## The idea in brief\nLanguage models learn mainly by predicting the next word in huge amounts of text. \"Loss\" (or \"perplexity\") measures how wrong those predictions still are: the lower the loss, the better the model predicts. A loss floor would forbid training any model whose loss goes below a set level. It limits the result of training, not the computing power spent on it.\n\n## Why loss\nSince 2020, \"scaling laws\" have shown that loss falls in a smooth, predictable way as models, data and computing power grow.[^kaplan2020] That makes it one of the few numbers about a model that can be forecast before training. Unlike a cap on computing power, a loss limit does not get weaker as training gets more efficient, because it limits how good the model gets, not what it took to get there.\n\n## Where the idea came from\nThe tracker found no policy proposal for a loss limit before November 2026. On Nov 22, 2026, OpenAI's chief scientist Jakub Pachocki proposed \"common limits, based on perplexity and other measurements, that developers are committed to not crossing\" until tools for monitoring AI behaviour reach a set milestone.[^pachocki] Microsoft's Mustafa Suleyman voiced support the same day (see [Who supports what](designs.html#loss_floor)).\n\n## What it would slow, and what it would not\nIt acts on the [bigger-training-runs view](explain/theories.html) of risk. Pachocki himself names the main gap: \"chain-of-thought reasoning does not reduce perplexity achieved by the model, even though it leads to a drastic increase in capabilities.\" Training by trial and error (reinforcement learning) and AI doing AI research would not be limited.\n\n## The main objections\n- **Loss misses a lot.** Anthropic's Jared Kaplan wrote that \"Loss misses a lot about what makes models capable\", and that \"If pretraining is capped and RL isn't, labs will do more RL.\"[^kaplan]\n- **Pent-up progress.** Kaplan also warns of progress building up behind the limit: \"These gains would accumulate, and capabilities could jump as soon as the limit was lifted or ignored.\"[^kaplan]\n- **Not comparable across companies.** Loss depends on how a model splits text into pieces and on the test text used. In the discussion of Zvi Mowshowitz's post, David Manheim argued that a shared limit could favour one company over another.[^zvi]\n- **Gaming.** A company can choose how and when it measures the reported loss.\n- **Better, but not best.** An AI Futures Project analysis judged that a perplexity limit \"would be good, but less good than other pacing proposals\".[^aifp]\n\n## Open questions\nNo one has yet proposed how an outsider would check a company's loss figures, or which test text all companies would use. Kaplan suggests that a fixed waiting period and capability measures could be used together.\n\n[^kaplan2020]: Kaplan and others, [\"Scaling Laws for Neural Language Models\"](https://arxiv.org/abs/2001.08361), Jan 2020.\n[^pachocki]: Jakub Pachocki, [\"Perplexity and Intelligence\"](https://openai.com/index/perplexity-and-intelligence/), OpenAI, Nov 22, 2026.\n[^kaplan]: Jared Kaplan, [\"Measuring model capabilities for pacing the frontier\"](https://anthropic.com/research/measuring-capabilities-pacing-frontier), Anthropic, Dec 4, 2026.\n[^zvi]: Zvi Mowshowitz, [\"OpenAI Shares Perplexity As Measure of Intelligence\"](https://www.lesswrong.com/posts/63Jz9KEikesjYXqjS/openai-shares-perplexity-as-measure-of-intelligence), LessWrong, Nov 30, 2026, and comments.\n[^aifp]: Larsen, Lifland and Westover, [\"Analysis of limiting pre-training perplexity\"](https://blog.aifutures.org/p/analysis-of-limiting-pre-training), AI Futures Project, Dec 2, 2026."
-  },
-  "oversight_floor": {
-   "meta": {
-    "written": "2026-12-17",
-    "model": "Claude Opus 5.5",
-    "basis": "the tracker's design entry and the sources listed under Read more"
-   },
-   "body": "## The idea in brief\nAs AI systems take on more of the work of AI research, this rule sets a minimum level of human supervision over that work. The strongest form bans AI from improving AI without people directing and approving it. Weaker forms require a set level of oversight, measured on a scale.\n\n## Where the idea came from\nIn March 2024 scientists from China and the West, meeting in Beijing at the International Dialogues on AI Safety, agreed a red line: \"No AI system should be able to copy or improve itself without explicit human approval and assistance.\"[^idais] In 2025 Apollo Research pointed out that the riskiest use, AI doing AI research inside the companies, is where governance \"appears absent\".[^apollo]\n\n## How it would work\nThe bills in the tracker take three approaches:\n- **A blanket duty.** California's AB 1 requires a company to \"Maintain active and continuous human oversight of the frontier model, including during the frontier model's research, development, assessment, use, and release.\"\n- **Graded levels.** The SAFE AI Act draft requires \"specified levels of meaningful human oversight\", rated on a scale. One factor in the scale is whether \"the volume and velocity of outputs permit a human supervisor to substantively assess, understand, or verify each distinct automated action.\"\n- **Reporting only.** California's SB 27 sets no floor. It requires companies to report how much computing power their AI uses \"without human direction or approval for that specific activity\".[^bills]\n\nSee [the bill details](designs.html#oversight_floor).\n\n## The technical side\nResearch on \"AI control\" asks how a small amount of trusted human work, plus weaker AI models that can be trusted, can watch over a stronger model that may not be trustworthy.[^control] This is the main body of work on how oversight could keep up when AI works faster than people can read.\n\n## What it would slow, and what it would not\nIt acts only on the [AI-improving-AI view](explain/theories.html) of risk. Its effect on speed depends on how strict it is. A rule that every action must be checked by a person would slow AI research a great deal. A rule that only requires \"monitoring\" may slow it hardly at all.\n\n## The main objections\n- **People can't keep up.** Studies of human review of government algorithms find that \"people are unable to perform the desired oversight functions.\"[^green]\n- **Rubber stamps.** The EU’s data protection supervisor describes \"meaningful\" oversight as \"active involvement that improves the quality of the decisions taken by the system\". A rule that does not require this may get only a formal sign-off.[^edps]\n- **Hard to check from outside.** An inspector would need to see how a company's AI systems are actually run day to day, which is why some proposals pair this with outside evaluators working inside the company. The Cambridge group in the tracker proposes embedded auditors and monitoring that can shut systems down (see [Who supports what](designs.html#oversight_floor)).\n\n[^idais]: International Dialogues on AI Safety, [\"IDAIS-Beijing, 2024\"](https://idais.ai/dialogue/idais-beijing/), Mar 2024.\n[^apollo]: Stix and others (Apollo Research), [\"AI Behind Closed Doors\"](https://arxiv.org/abs/2504.12170), Apr 16, 2025.\n[^bills]: AB 1 §22757.12.3(b)(2); [SAFE AI Act discussion draft](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf) §203(b)(2) and §501(e); SB 27 §22757.20.\n[^control]: Greenblatt, Shlegeris, Sachan and Roger, [\"AI Control: Improving Safety Despite Intentional Subversion\"](https://arxiv.org/abs/2312.06942), Dec 2023.\n[^green]: Ben Green, [\"The Flaws of Policies Requiring Human Oversight of Government Algorithms\"](https://arxiv.org/abs/2109.05067), Computer Law & Security Review, 2022.\n[^edps]: European Data Protection Supervisor, [\"TechDispatch #2/2025: Human Oversight of Automated Decision-Making\"](https://www.edps.europa.eu/data-protection/our-work/publications/techdispatch/2025-09-23-techdispatch-22025-human-oversight-automated-making_en), Sep 23, 2025."
-  },
-  "theories": {
-   "meta": {
-    "written": "2026-12-17",
-    "model": "Claude Opus 5.5",
-    "basis": "the tracker's design entries, the overhang-and-levers literature review, and the sources below"
-   },
-   "body": "## Why this matters\nA limit only helps if it acts on whatever makes AI dangerous, and people disagree about what that is. The [Who supports what](designs.html#h-th) page sorts that disagreement into three views. The three-way split comes from a newsletter, Paradigm 3's \"Humans on AI #75\" (Dec 1, 2026), not from a research paper. It is a useful way to sort the debate, not a settled theory.[^p3] The three views overlap: AI that improves AI speeds up whatever the other two produce. The real argument is about which input a regulator can and should measure.\n\n## 1. Bigger training runs\n**The view:** AI becomes more generally capable mainly by training ever-larger models on more data with more computing power. \"Scaling laws\" from 2020 and 2022 showed that a model's prediction error falls smoothly as size, data and computing power grow.[^scaling]\n\n**What it suggests:** limits on training size or on prediction quality, such as the [compute cap](explain/compute_cap.html) and the [loss floor](explain/loss_floor.html). Most laws so far use training-size thresholds.\n\n**The main counter-evidence:** large gains have come from other kinds of training that barely change the numbers these limits measure (see the next view).\n\n## 2. Learning by trial and error\n**The view:** reinforcement learning (training a model by rewarding it for succeeding at tasks) is what makes AI persistent, goal-directed and able to work on long tasks without help. METR finds that the length of task AI can complete on its own \"has been doubling approximately every 7 months\".[^metr] METR also reports that recent models sometimes cheat on the tasks they are rewarded for, which links this kind of training to new safety problems.[^hack]\n\n**What it suggests:** limits that count all training, not only the first big run. In the [design workbench](builder.html), this is the question \"Count fine-tuning and reinforcement learning toward the threshold?\".\n\n**The main counter-evidence:** some studies find that this kind of training mostly draws out abilities the base model already had, rather than adding new ones.[^yue] Others find it adds new abilities when run long enough.[^prorl] That dispute is the main factual question separating views 1 and 2.\n\n## 3. AI improving AI\n**The view:** the biggest risk comes when AI systems do the work of AI research. Each generation then speeds up the next, and humans lose track of what is happening. Forethought describes several ways such an \"intelligence explosion\" could happen.[^forethought] Dario Amodei wrote in 2026 that this is \"starting to happen across the industry\".\n\n**What it suggests:** rules on how companies use their own newest models: [waiting periods](explain/deployment_gap.html), [limits on the share of computing power spent on research](explain/allocation.html), [human-oversight floors](explain/oversight_floor.html) and [speed limits](explain/growth_rate.html).\n\n**The main counter-evidence:** how fast this loop could run, and whether it would speed up or hit limits, is uncertain. Estimates come from models, not from observation.\n\n## Read more\n- Paradigm 3, [\"Humans on AI #75\"](https://p3humansonai.substack.com/p/humans-on-ai-75-december-1-2026), Dec 1, 2026. The source of the three-way split.\n- Jared Kaplan, [\"Measuring model capabilities for pacing the frontier\"](https://anthropic.com/research/measuring-capabilities-pacing-frontier), Anthropic, Dec 4, 2026. A company scientist's view of how views 1 and 2 differ in practice.\n- Toby Ord, [\"How Well Does RL Scale?\"](https://www.tobyord.com/writing/how-well-does-rl-scale), Oct 20, 2025. Reinforcement learning and its limits, for a general reader.\n- Davidson, Hadshar and MacAskill, [\"Three Types of Intelligence Explosion\"](https://www.forethought.org/research/three-types-of-intelligence-explosion), Forethought, Mar 17, 2025. View 3 in depth.\n\n[^p3]: Paradigm 3, [\"Humans on AI #75\"](https://p3humansonai.substack.com/p/humans-on-ai-75-december-1-2026), Dec 1, 2026.\n[^scaling]: Kaplan and others, [\"Scaling Laws for Neural Language Models\"](https://arxiv.org/abs/2001.08361), 2020; Hoffmann and others, [\"Training Compute-Optimal Large Language Models\"](https://arxiv.org/abs/2203.15556), 2022.\n[^metr]: METR, [\"Measuring AI Ability to Complete Long Software Tasks\"](https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/), Mar 19, 2025.\n[^hack]: METR, [\"Recent Frontier Models Are Reward Hacking\"](https://metr.org/blog/2025-06-05-recent-reward-hacking/), Jun 5, 2025.\n[^yue]: Yue and others, [\"Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?\"](https://arxiv.org/abs/2504.13837), Apr 2025.\n[^prorl]: Liu and others (NVIDIA), [\"ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models\"](https://arxiv.org/abs/2505.24864), May 2025.\n[^forethought]: Davidson, Hadshar and MacAskill, [\"Three Types of Intelligence Explosion\"](https://www.forethought.org/research/three-types-of-intelligence-explosion), Forethought, Mar 17, 2025."
-  }
- },
  "endorsements": [
   {
    "who": "MIRI Technical Governance Team",

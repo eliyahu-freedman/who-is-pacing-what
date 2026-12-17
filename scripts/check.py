@@ -182,11 +182,9 @@ def schema(d):
         for i, r in enumerate(x.get("reading") or []):
             if r.get("role") not in roles or not r.get("title") or not r.get("by") or not str(r.get("url", "")).startswith("http"):
                 err(f"designs.yaml {x['key']} reading #{i + 1}: needs role ({'/'.join(sorted(roles))}), title, by and url")
-    for k, x in (d.get("explainers") or {}).items():
-        if k != "theories" and k not in dkeys:
-            err(f"data/explainers/{k}.md: file name must be a design key or 'theories'")
-        if not x["body"] or not x["meta"].get("written"):
-            err(f"data/explainers/{k}.md: needs front matter with written: YYYY-MM-DD and a body")
+        for i, q in enumerate(x.get("quotes") or []):
+            if not q.get("text") or not q.get("by") or not str(q.get("url", "")).startswith("http"):
+                err(f"designs.yaml {x['key']} quote #{i + 1}: needs verbatim text, by and url")
     for aid, a in d["analyses"].items():
         if aid not in table_ids:
             err(f"data/analyses/{aid}.md: file name must be a table row id")
