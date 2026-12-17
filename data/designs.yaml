@@ -37,6 +37,52 @@
     url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
     row: congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy
   plain_name: Limit the size of training runs
+  reading:
+  - role: start
+    title: 'Training Compute Thresholds: Features and Functions in AI Regulation'
+    by: Lennart Heim and Leonie Koessler
+    date: 2024-05
+    url: https://arxiv.org/abs/2405.10799
+  - role: origin
+    title: Pausing AI Developments Isn't Enough. We Need to Shut it All Down
+    by: Eliezer Yudkowsky, TIME
+    date: '2023-03-29'
+    url: https://time.com/6266923/ai-eliezer-yudkowsky-open-letter-not-enough/
+  - role: for
+    title: >-
+      Compute Thresholds: proposed rules to mitigate risk of a “lab leak” accident during AI training
+      runs
+    by: davidad, LessWrong
+    date: '2023-07-22'
+    url: https://www.lesswrong.com/posts/Zfk6faYvcf5Ht7xDx
+  - role: for
+    title: >-
+      An International Agreement to Prevent the Premature Creation of Artificial Superintelligence
+    by: Scher, Abecassis, Barnett and Abeyta (MIRI Technical Governance Team)
+    date: '2025-11-13'
+    url: https://arxiv.org/abs/2511.10783
+  - role: for
+    title: The Feasibility of a Hardwired Pause of Frontier AI Training
+    by: Hardwired Pause working group
+    date: '2026-10-09'
+    url: https://hardwired-pause.ai/paper.html
+  - role: against
+    title: On the Limitations of Compute Thresholds as a Governance Strategy
+    by: Sara Hooker
+    date: 2024-07
+    url: https://arxiv.org/abs/2407.05694
+  - role: against
+    title: Defending Compute Thresholds Against Legal Loopholes
+    by: Matteo Pistillo and Pablo Villalobos
+    date: 2025-01
+    url: https://arxiv.org/abs/2502.00003
+  quotes:
+  - text: >-
+      Put a ceiling on how much computing power anyone is allowed to use in training an AI system
+    by: Eliezer Yudkowsky
+    work: TIME
+    date: '2023-03-29'
+    url: https://time.com/6266923/ai-eliezer-yudkowsky-open-letter-not-enough/
 - key: allocation
   name: Compute allocation floor
   rule: >-
@@ -77,6 +123,58 @@
     url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
     row: congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy
   plain_name: Limit the share of computing power spent on building more capable AI
+  reading:
+  - role: start
+    title: Pacing AI via Compute Reallocation
+    by: Larsen and Dean (AI Futures Project)
+    date: '2026-11-18'
+    url: https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation
+  - role: origin
+    title: Introducing Superalignment
+    by: OpenAI (Jan Leike and Ilya Sutskever)
+    date: '2023-07-05'
+    url: https://openai.com/index/introducing-superalignment/
+  - role: for
+    title: How to pace the US frontier
+    by: AI Futures Project
+    date: '2026-08-05'
+    url: https://blog.aifutures.org/p/how-to-pace-the-us-frontier
+  - role: for
+    title: Verified Compute Allocation Disclosures
+    by: Eli Lifland (AI Futures Project)
+    date: '2026-11-10'
+    url: https://blog.aifutures.org/p/verified-compute-allocation-disclosures
+  - role: for
+    title: How should we define ‘capabilities activities’ for the purpose of pacing?
+    by: Westover and Sheffield (Redwood Research)
+    date: '2026-11-17'
+    url: https://blog.redwoodresearch.org/p/how-should-we-define-capabilities
+  - role: against
+    title: >-
+      OpenAI never fulfilled its commitment to provide the team with 20% of its computing power
+    by: Jeremy Kahn, Fortune
+    date: '2024-05-21'
+    url: >-
+      https://fortune.com/2024/05/21/openai-superalignment-20-compute-commitment-never-fulfilled-sutskever-leike-altman-brockman-murati/
+  - role: against
+    title: Against Compute Reallocation
+    by: Felix Moses, LessWrong
+    date: '2026-11-20'
+    url: https://www.lesswrong.com/posts/TCvngNB5eSJ8jkEtQ/against-compute-reallocation
+  - role: model
+    title: >-
+      Risk Ceilings and Development Deadlines: Pacing AI under Uncertain Safety Productivity
+    by: Li Gan
+    date: 2026-11
+    url: https://arxiv.org/abs/2610.11093
+  quotes:
+  - text: >-
+      implement a minimum external-inference-compute allocation (e.g., 70%) and a minimum transparent-safety-compute
+      allocation (e.g., 25%)
+    by: AI Futures Project
+    work: How to pace the US frontier
+    date: '2026-08-05'
+    url: https://blog.aifutures.org/p/how-to-pace-the-us-frontier
 - key: deployment_gap
   name: Internal deployment gap
   rule: You can't use a new model for AI R&D for n days.
@@ -111,6 +209,59 @@
     url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
     row: congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy
   plain_name: Wait before using new AI to build the next AI
+  reading:
+  - role: start
+    title: 'AI Behind Closed Doors: a Primer on The Governance of Internal Deployment'
+    by: Charlotte Stix and others (Apollo Research)
+    date: '2025-04-16'
+    url: https://arxiv.org/abs/2504.12170
+  - role: origin
+    title: How to pace the US frontier
+    by: AI Futures Project
+    date: '2026-08-05'
+    url: https://blog.aifutures.org/p/how-to-pace-the-us-frontier
+  - role: for
+    title: We Must Pace the Frontier, Part 2
+    by: Dario Amodei
+    date: '2026-11-30'
+    url: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+  - role: for
+    title: Reacting to Dario’s ‘We Must Pace the Frontier, Part 2’
+    by: Eli Lifland (AI Futures Project)
+    date: '2026-12-01'
+    url: https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the
+  - role: against
+    title: Downsides of a Mandatory Training-to-Internal Deployment Gap
+    by: Brach-Neufeld, LessWrong
+    date: '2026-10-05'
+    url: >-
+      https://www.lesswrong.com/posts/h2xMiGsQQRKabKdrh/downsides-of-a-mandatory-training-to-internal-deployment-gap
+  - role: model
+    title: The Dynamics of Intelligence Explosions
+    by: Toby Ord (Forethought)
+    date: '2026-08-28'
+    url: https://www.forethought.org/research/the-dynamics-of-intelligence-explosions
+  - role: model
+    title: A 60-day waiting period would delay ASI by only 126 days
+    by: Gould and Bostock, LessWrong
+    date: '2026-12-02'
+    url: >-
+      https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days
+  quotes:
+  - text: >-
+      AI R&D can only be conducted or assisted by AIs that were trained at least 9 months ago.
+    by: AI Futures Project
+    work: How to pace the US frontier
+    date: '2026-08-05'
+    url: https://blog.aifutures.org/p/how-to-pace-the-us-frontier
+  - text: >-
+      impose a “waiting period” — set at perhaps 60 to 90 days initially, with discretion for a qualified
+      agency (see below) to increase it substantially — during which a frontier AI model with significantly
+      greater capabilities cannot be used to enhance the capabilities of future frontier AI models
+    by: Dario Amodei
+    work: We Must Pace the Frontier, Part 2
+    date: 2026-11
+    url: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
 - key: loss_floor
   name: Loss floor
   rule: You can't train anything this good at the general task of compressing data.
@@ -144,6 +295,41 @@
     url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
     row: congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy
   plain_name: Limit how good a model may get at predicting text
+  reading:
+  - role: start
+    title: OpenAI Shares Perplexity As Measure of Intelligence
+    by: Zvi Mowshowitz, LessWrong
+    date: '2026-11-30'
+    url: >-
+      https://www.lesswrong.com/posts/63Jz9KEikesjYXqjS/openai-shares-perplexity-as-measure-of-intelligence
+  - role: background
+    title: Scaling Laws for Neural Language Models
+    by: Jared Kaplan and others
+    date: 2020-01
+    url: https://arxiv.org/abs/2001.08361
+  - role: origin
+    title: Perplexity and Intelligence
+    by: Jakub Pachocki (OpenAI)
+    date: '2026-11-22'
+    url: https://openai.com/index/perplexity-and-intelligence/
+  - role: against
+    title: Measuring model capabilities for pacing the frontier
+    by: Jared Kaplan (Anthropic)
+    date: '2026-12-04'
+    url: https://anthropic.com/research/measuring-capabilities-pacing-frontier
+  - role: model
+    title: Analysis of limiting pre-training perplexity
+    by: Larsen, Lifland and Westover (AI Futures Project)
+    date: '2026-12-02'
+    url: https://blog.aifutures.org/p/analysis-of-limiting-pre-training
+  quotes:
+  - text: >-
+      common limits, based on perplexity and other measurements, that developers are committed to not
+      crossing until our ability to understand and monitor AI behavior achieves a certain concrete milestone
+    by: Jakub Pachocki (OpenAI)
+    work: Perplexity and Intelligence
+    date: '2026-11-22'
+    url: https://openai.com/index/perplexity-and-intelligence/
 - key: capability_ceiling
   name: Capabilities ceiling
   rule: You can't train or deploy anything this good at a specific dangerous task.
@@ -179,6 +365,64 @@
     url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
     row: congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy
   plain_name: Stop at dangerous abilities
+  reading:
+  - role: start
+    title: If-Then Commitments for AI Risk Reduction
+    by: Holden Karnofsky (Carnegie Endowment)
+    date: '2024-09-13'
+    url: >-
+      https://carnegieendowment.org/research/2024/09/if-then-commitments-for-ai-risk-reduction
+  - role: origin
+    title: Model evaluation for extreme risks
+    by: Toby Shevlane and others (Google DeepMind and others)
+    date: '2023-05-24'
+    url: https://arxiv.org/abs/2305.15324
+  - role: origin
+    title: Responsible Scaling Policies (RSPs)
+    by: METR
+    date: '2023-09-26'
+    url: https://metr.org/blog/2023-09-26-rsp/
+  - role: background
+    title: Risk thresholds for frontier AI
+    by: Leonie Koessler, Jonas Schuett and Markus Anderljung
+    date: 2024-06
+    url: https://arxiv.org/abs/2406.14713
+  - role: for
+    title: Frontier AI Safety Commitments, AI Seoul Summit 2024
+    by: UK government (signed by AI companies)
+    date: '2024-05-21'
+    url: >-
+      https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024
+  - role: for
+    title: Global Call for AI Red Lines
+    by: Signatories at the UN General Assembly
+    date: 2025-09
+    url: https://red-lines.ai/
+  - role: against
+    title: The Evals Gap
+    by: Apollo Research
+    date: '2024-11-11'
+    url: https://www.apolloresearch.ai/blog/evalsgap
+  - role: against
+    title: 'AI Sandbagging: Language Models can Strategically Underperform on Evaluations'
+    by: Teun van der Weij and others
+    date: 2024-06
+    url: https://arxiv.org/abs/2406.07358
+  quotes:
+  - text: If an AI model has capability X, risk mitigations Y must be in place.
+    by: Holden Karnofsky
+    work: If-Then Commitments for AI Risk Reduction
+    date: '2024-09-13'
+    url: >-
+      https://carnegieendowment.org/research/2024/09/if-then-commitments-for-ai-risk-reduction
+  - text: >-
+      In the extreme, organisations commit not to develop or deploy a model or system at all, if mitigations
+      cannot be applied to keep risks below the thresholds.
+    by: Frontier AI Safety Commitments
+    work: AI Seoul Summit
+    date: '2024-05-21'
+    url: >-
+      https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024
 - key: growth_rate
   name: Growth-rate bound
   rule: Your capabilities can't grow faster than this.
@@ -214,6 +458,53 @@
     url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
     row: congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy
   plain_name: Limit how fast AI abilities grow
+  reading:
+  - role: start
+    title: Will AI R&D Automation Cause a Software Intelligence Explosion?
+    by: Daniel Eth and Tom Davidson (Forethought)
+    date: '2025-03-26'
+    url: >-
+      https://www.forethought.org/research/will-ai-r-and-d-automation-cause-a-software-intelligence-explosion
+  - role: for
+    title: We Must Pace the Frontier
+    by: Dario Amodei
+    date: 2026-09
+    url: https://darioamodei.com/post/we-must-pace-the-frontier
+  - role: for
+    title: 'AI breakout time: a mechanism for an enforceable AI pause'
+    by: Connor Williams, LessWrong
+    date: '2026-09-05'
+    url: >-
+      https://www.lesswrong.com/posts/BWDdSLbntJeQtZQxb/ai-breakout-time-a-mechanism-for-an-enforceable-ai-pause
+  - role: against
+    title: How to pace the US frontier
+    by: AI Futures Project
+    date: '2026-08-05'
+    url: https://blog.aifutures.org/p/how-to-pace-the-us-frontier
+  - role: background
+    title: Measuring AI Ability to Complete Long Software Tasks
+    by: METR
+    date: '2025-03-19'
+    url: https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/
+  - role: law
+    title: SAFE AI Act discussion draft, §203(b)(1)
+    by: US House discussion draft
+    url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+  quotes:
+  - text: >-
+      AI companies could intentionally avoid developing systems which would speed up AI software progress,
+      across the entire field of research, beyond some threshold pace (e.g. 5x the recent pace of software
+      progress)
+    by: Daniel Eth and Tom Davidson
+    work: Will AI R&D Automation Cause a Software Intelligence Explosion?
+    date: '2025-03-26'
+    url: >-
+      https://www.forethought.org/research/will-ai-r-and-d-automation-cause-a-software-intelligence-explosion
+  - text: Some kind of 'speed limit' on the rate of recursive self-improvement (RSI).
+    by: Dario Amodei
+    work: We Must Pace the Frontier
+    date: 2026-09
+    url: https://darioamodei.com/post/we-must-pace-the-frontier
 - key: oversight_floor
   name: Human-oversight floor
   rule: Automated R&D may only run under this much human oversight.
@@ -247,3 +538,41 @@
     url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
     row: congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy
   plain_name: Require humans to oversee AI that does AI research
+  reading:
+  - role: start
+    title: IDAIS-Beijing, 2024
+    by: International Dialogues on AI Safety
+    date: 2024-03
+    url: https://idais.ai/dialogue/idais-beijing/
+  - role: for
+    title: 'AI Behind Closed Doors: a Primer on The Governance of Internal Deployment'
+    by: Stix and others (Apollo Research)
+    date: '2025-04-16'
+    url: https://arxiv.org/abs/2504.12170
+  - role: background
+    title: 'AI Control: Improving Safety Despite Intentional Subversion'
+    by: Greenblatt, Shlegeris, Sachan and Roger
+    date: 2023-12
+    url: https://arxiv.org/abs/2312.06942
+  - role: against
+    title: The Flaws of Policies Requiring Human Oversight of Government Algorithms
+    by: Ben Green
+    date: '2022'
+    url: https://arxiv.org/abs/2109.05067
+  - role: against
+    title: 'TechDispatch #2/2025: Human Oversight of Automated Decision-Making'
+    by: European Data Protection Supervisor
+    date: '2025-09-23'
+    url: >-
+      https://www.edps.europa.eu/data-protection/our-work/publications/techdispatch/2025-09-23-techdispatch-22025-human-oversight-automated-making_en
+  - role: law
+    title: SAFE AI Act discussion draft, §203(b)(2) and §501(e)
+    by: US House discussion draft
+    url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+  quotes:
+  - text: >-
+      No AI system should be able to copy or improve itself without explicit human approval and assistance.
+    by: International Dialogues on AI Safety
+    work: IDAIS-Beijing consensus statement
+    date: 2024-03
+    url: https://idais.ai/dialogue/idais-beijing/

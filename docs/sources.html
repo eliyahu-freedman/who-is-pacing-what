@@ -359,6 +359,12 @@ tbody th{font-weight:700}
 .design ul{margin:0 0 10px;padding-left:1.2em}
 .design li{margin:0 0 6px}
 .design p{margin:0 0 6px}
+.design blockquote{margin:6px 0 10px;padding-left:14px;border-left:3px solid var(--link);max-width:36em}
+.design blockquote p{margin:0}
+.design blockquote cite{display:block;font:400 15.5px/1.5 var(--ui);color:var(--ink2);font-style:normal;margin-top:2px}
+.reading{list-style:none;padding-left:0!important}
+.reading li{margin:0 0 6px}
+.reading .role{display:block;font:600 13.5px/1.5 var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--ink2);margin-top:8px}
 .mx{font-size:16px}
 .mx th,.mx td{padding:4px 6px;text-align:center;vertical-align:middle}
 .mx thead th{padding:10px 6px;vertical-align:bottom;min-width:104px;line-height:1.3}
@@ -1336,6 +1342,16 @@ function relTypes(D, d){
   return '<p class="rel">Related ' + (ks.length === 1 ? "type" : "types") + " of action: " + ks.map(k => '<a href="happened.html#type-' + esc(k) + '">' + esc(leverName(D,k)) + "</a>").join(", ") + ".</p>";
 }
 const akaLine = d => d.plain_name && d.name && d.plain_name !== d.name ? '<p class="aka">Also called “' + esc(d.name) + "”" + (d.aka ? ", " + esc(d.aka.replace(/;\s*/g,", ")) : "") + ".</p>" : "";
+const READ_ROLE = {start:"Start here", background:"Background", origin:"Where the idea began", for:"For", against:"Against", model:"Estimates and models", law:"In law"};
+const READ_ORDER = ["start","background","origin","for","against","model","law"];
+function readingHTML(d){
+  const rs = ((d && d.reading) || []).slice().sort((a,b) => READ_ORDER.indexOf(a.role) - READ_ORDER.indexOf(b.role)); if (!rs.length) return "";
+  return '<h4>Read more</h4><ul class="reading">' + rs.map((r,i) => "<li>" + (i && rs[i-1].role === r.role ? "" : '<span class="role">' + esc(READ_ROLE[r.role] || r.role) + "</span>") + '<a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(rmQ(r.title)) + "</a>, " + esc(r.by) + (r.date ? " (" + esc(fd(String(r.date))) + ")" : "") + "</li>").join("") + "</ul>";
+}
+function quotesHTML(d){
+  const qs = (d && d.quotes) || []; if (!qs.length) return "";
+  return "<h4>In their words</h4>" + qs.map(q => "<blockquote><p>“" + esc(rmQ(q.text)) + '”</p><cite>— <a href="' + esc(q.url) + '" target="_blank" rel="noopener">' + esc(q.by + (q.work ? ", " + q.work : "")) + "</a>" + (q.date ? " (" + esc(fd(String(q.date))) + ")" : "") + "</cite></blockquote>").join("");
+}
 function renderDesigns(D, idx){
   const DS = D.designs || [], E = D.endorsements || [];
   const bills = []; DS.forEach(d => (d.bills||[]).forEach(b => { if (!bills.includes(b.bill)) bills.push(b.bill); }));
@@ -1346,7 +1362,7 @@ function renderDesigns(D, idx){
   h += '<p class="answer">There are ' + DS.length + " main ways to draw a limit. “" + esc(dName(ranked[0].d)) + "” has the most supporters: " + ranked[0].n + '.</p><p class="rest">Each approach is a kind of rule a limit could use.</p></section>';
   h += '<section class="sec" aria-labelledby="h-dl"><h2 id="h-dl">The ' + DS.length + ' approaches</h2><ol class="cells c2 dlist">' + DS.map((d,i) => {
     const sup = uniq(d, e => e.stance === "proposes"), pow = uniq(d, e => e.stance === "power_only" || e.stance === "disclosure_only"), mod = uniq(d, e => e.stance === "models"), ag = uniq(d, e => e.stance === "against");
-    return '<li class="design" id="' + esc(d.key) + '"><div><p style="margin:0"><span class="pill">' + (d.plain_name && d.name && d.plain_name !== d.name ? esc(d.name) : '<span class="vh">Approach </span>' + (i+1)) + "</span></p><h3>" + esc(dName(d)) + "</h3>" + (d.aka ? '<p class="aka">Also called ' + esc(d.aka.replace(/;\s*/g,", ")) + ".</p>" : "") + '<p class="rule">“' + esc(rmQ(d.rule)) + '”</p><p class="def">' + esc(d.definition) + "</p>" + relTypes(D, d) +
+    return '<li class="design" id="' + esc(d.key) + '"><div><p style="margin:0"><span class="pill">' + (d.plain_name && d.name && d.plain_name !== d.name ? esc(d.name) : '<span class="vh">Approach </span>' + (i+1)) + "</span></p><h3>" + esc(dName(d)) + "</h3>" + (d.aka ? '<p class="aka">Also called ' + esc(d.aka.replace(/;\s*/g,", ")) + ".</p>" : "") + '<p class="rule">“' + esc(rmQ(d.rule)) + '”</p><p class="def">' + esc(d.definition) + "</p>" + quotesHTML(d) + relTypes(D, d) +
       "<h4>Who supports it</h4>" + (sup.length ? "<p><strong>" + plural(sup.length,"supporter") + ":</strong> " + esc(sup.join("; ")) + ".</p>" : "<p>No one in the tracker has proposed it outright.</p>") +
       (pow.length ? "<p><strong>Supports only the power to impose it, or disclosure:</strong> " + esc(pow.join("; ")) + ".</p>" : "") +
       (mod.length ? "<p><strong>Has studied it without arguing for it:</strong> " + esc(mod.join("; ")) + ".</p>" : "") +
@@ -1354,7 +1370,7 @@ function renderDesigns(D, idx){
       ((d.bills||[]).length ? "<h4>What the bills do</h4><ul>" + d.bills.map(b => {
         const nm = idx[b.row] ? '<a href="' + rowHref(idx,b.row) + '">' + esc(b.bill) + "</a>" : esc(b.bill), on = b.status !== "none";
         const cite = on && (b.section || b.url) ? '<span class="cite">Source: ' + (b.url ? '<a href="' + esc(b.url) + '" target="_blank" rel="noopener" aria-label="Source for ' + esc(b.bill) + " on this approach: " + esc(dName(d)) + '">' + esc(b.bill + (b.section ? ", " + b.section : "")) + "</a>" : esc(b.bill + ", " + b.section)) + "</span>" : "";
-        return "<li><strong>" + nm + "</strong> " + (BILL_DOES[b.status] || esc(b.status)) + "." + (on && b.quote ? " It says: “" + esc(rmQ(b.quote)) + "”" : "") + cite + "</li>"; }).join("") + "</ul>" : "") +
+        return "<li><strong>" + nm + "</strong> " + (BILL_DOES[b.status] || esc(b.status)) + "." + (on && b.quote ? " It says: “" + esc(rmQ(b.quote)) + "”" : "") + cite + "</li>"; }).join("") + "</ul>" : "") + readingHTML(d) +
       "</div></li>";
   }).join("") + "</ol></section>";
   /* matrix: one row per organization or person, however many papers or bills they have */
@@ -1379,7 +1395,7 @@ function renderDesigns(D, idx){
   h += '<section class="sec" aria-labelledby="h-th"><h2 id="h-th">Which worry each approach answers</h2><p class="intro">An approach only helps if it acts on what makes AI dangerous. People disagree about what that is. The table shows whether each approach would act on each of 3 common worries.</p><ul class="measure" style="padding-left:1.2em">' +
     THEORIES.map(t => "<li><strong>" + t[1] + ".</strong> " + t[2] + "</li>").join("") + '</ul><div class="tbox"><table class="stack"><thead><tr><th scope="col">Approach</th>' + THEORIES.map(t => '<th scope="col">' + t[1] + "</th>").join("") + "</tr></thead><tbody>" +
     DS.map(d => '<tr><th scope="row">' + esc(dName(d)) + "</th>" + THEORIES.map(t => { const v = (d.theories||{})[t[0]]; return '<td data-l="' + t[1] + '">' + esc(TH_WORD[v] || v || "Not recorded") + "</td>"; }).join("") + "</tr>").join("") + "</tbody></table></div>" +
-    '<p class="note" style="margin-top:18px">These answers are the tracker’s own judgments, not quotations, and not the positions of the people and groups listed above.</p></section>';
+    '<p class="note" style="margin-top:18px">These answers are the tracker’s own judgments, not quotations, and not the positions of the people and groups listed above. The three-way split is from <a href="https://p3humansonai.substack.com/p/humans-on-ai-75-december-1-2026" target="_blank" rel="noopener">Paradigm 3, “Humans on AI #75”</a> (Dec 1, 2026).</p></section>';
   window.__designWho = who;
   return h;
 }
