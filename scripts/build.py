@@ -340,6 +340,7 @@ def site_payload(d, fns, new, total_new):
         "builder": d["builder"],
         "scope": (ROOT / "content" / "scope.md").read_text() if (ROOT / "content" / "scope.md").exists() else "",
         "estimates": d["estimates"],
+        "how_pacing": d["how_pacing"],
         "ticker": ticker(d),
     }
 
@@ -537,6 +538,7 @@ def write_pages(payload):
              ("changes.html", "changes", "What changed · Who Is Pacing What?"),
              ("about.html", "about", "Why this tracker · Who Is Pacing What?")]
     pages += [("top-proposals.html", "top", "Top proposals · Who Is Pacing What?"),
+              ("how-pacing-works.html", "how", "How pacing works · Who Is Pacing What?"),
               ("designs.html", "designs", "Who supports what · Who Is Pacing What?"),
               ("happened.html", "happened", "What has happened · Who Is Pacing What?"),
               ("tracker.html", "tracker", "The full tracker · Who Is Pacing What?"),
