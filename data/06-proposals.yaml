@@ -14,6 +14,88 @@ tables:
   - Pace how?
   - Then what?
   rows:
+  - id: proposals-sam-marks-why-i-like-input-controls
+    headline: Anthropic researcher Sam Marks argues for caps on AI research inputs
+    summary: >-
+      In a personal post, Marks argues that limits on computing power and waiting periods for AI used
+      in AI research would give safety work time, and backs California's SB 27.
+    actions:
+    - compute_cap
+    - internal_ai_rd
+    status: Proposal
+    date_iso: '2026-12-17'
+    cells:
+      Proposal: >-
+        Sam Marks (leads Anthropic's Scalable Oversight team; “personal views”), “Why I like input controls
+        for pacing AI development,” LessWrong
+      Date: Dec 17, 2026
+      Pace what?: >-
+        Inputs to AI R&D inside US AI developers: compute, and the use of new models for AI R&D; aim is
+        to slow AI R&D “while ideally not slowing down safety and security work”
+      Pace how?: >-
+        Examples: a cap on the share of compute used for AI R&D; a wait of X months before a new model
+        is used internally for AI R&D; capability caps; “pulsing.” Prefers deployment lags if only one;
+        compute caps as “an urgent measure … now.” Skeptical of gating on assessed risk
+      Then what?: >-
+        Regulator-set “dials” can be “re-jiggered” so US developers keep their lead over China; no trigger
+        or end date. Backs SB 27 (§1). 202 karma (Dec 18)
+    sources:
+    - url: >-
+        https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development
+      tier: P
+      quote: These are my personal views, not those of my employer.
+      accessed: '2026-12-18'
+    - url: >-
+        https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development
+      tier: P
+      quote: I lead the Scalable Oversight team at Anthropic
+      accessed: '2026-12-18'
+    - url: >-
+        https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development
+      tier: P
+      quote: >-
+        The goal of input controls is to slow down the pace of AI R&D (while ideally not slowing down
+        safety and security work).
+      accessed: '2026-12-18'
+    - url: >-
+        https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development
+      tier: P
+      quote: >-
+        AI developers must wait X months after training a new model before internally using it for AI
+        R&D.
+      accessed: '2026-12-18'
+    - url: >-
+        https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development
+      tier: P
+      quote: >-
+        I generally tend to prefer AI R&D deployment lags over compute caps, if I could only have one
+        or the other.
+      accessed: '2026-12-18'
+    - url: >-
+        https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development
+      tier: P
+      quote: Compute caps could serve as an urgent measure to slow down AI progress now
+      accessed: '2026-12-18'
+    - url: >-
+        https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development
+      tier: P
+      quote: I’m just skeptical about gating on assessed risk.
+      accessed: '2026-12-18'
+    - url: >-
+        https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development
+      tier: P
+      quote: >-
+        these dials could, in principle, be re-jiggered to ensure that US developers don’t lose their
+        lead
+      accessed: '2026-12-18'
+    - url: >-
+        https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development
+      tier: P
+      quote: >-
+        Nevertheless, I'm excited that they are being explored, particularly by California SB 27.
+      accessed: '2026-12-18'
+    added: '2026-12-18'
+    last_checked: '2026-12-18'
   - id: proposals-iaps-break-glass-plan-halt-secure-frontier
     headline: IAPS lays out a plan for an emergency US halt of frontier AI
     summary: >-

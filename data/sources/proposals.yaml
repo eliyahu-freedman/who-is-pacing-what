@@ -5,6 +5,19 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-proposals-sam-marks-why-i-like-input-controls-2026-12-17
+  measure: >-
+    Sam Marks, “Why I like input controls for pacing AI development” (LessWrong) (2026-12-17)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development)
+  check: Added Dec 18
+  notes: >-
+    Personal post by the lead of Anthropic's Scalable Oversight team, “not those of my employer”; based
+    on a November internal document. Argues for input controls in general and names no numbers of its
+    own; cites AI Futures Project modelling. Not scored: an argument for a class of measures, not a specified
+    proposal. Karma 202 when read (Dec 18).
+  for:
+  - proposals-sam-marks-why-i-like-input-controls
 - id: src-proposals-hardwired-pause-working-group-feasibility-2026-10-09
   measure: >-
     Working Group on AI Pause Feasibility, “The Feasibility of a Hardwired Pause of Frontier AI Training”

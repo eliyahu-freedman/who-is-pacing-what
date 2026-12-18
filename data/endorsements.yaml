@@ -456,3 +456,25 @@
   date: '2026-08-06'
   url: https://ifp.org/preparing-for-ai-research-automation/
   row: proposals-institute-for-progress-23-recommendations
+- who: Sam Marks (Anthropic, personal views)
+  type: writer
+  design: allocation
+  stance: proposes
+  specifics: >-
+    Caps on the share of compute used for AI R&D, as “an urgent measure” now; backs SB 27's cap
+  date: '2026-12-17'
+  url: >-
+    https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development
+  row: proposals-sam-marks-why-i-like-input-controls
+  work: “Why I like input controls for pacing AI development”
+- who: Sam Marks (Anthropic, personal views)
+  type: writer
+  design: deployment_gap
+  stance: proposes
+  specifics: >-
+    A wait of X months before a new model is used for AI R&D; preferred over compute caps if only one
+  date: '2026-12-17'
+  url: >-
+    https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development
+  row: proposals-sam-marks-why-i-like-input-controls
+  work: “Why I like input controls for pacing AI development”

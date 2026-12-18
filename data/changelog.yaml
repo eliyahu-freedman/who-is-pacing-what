@@ -1,6 +1,49 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
+- date: '2026-12-18'
+  row: congress-s6004-independent-ai-examiner-act
+  kind: news
+  change: >-
+    Senator Mark Kelly introduced S.6004 on Dec 16; it would station Commerce Department examiners inside
+    the largest AI companies and let them pause a model's training or internal use, with longer pauses
+    needing a court.
+- date: '2026-12-18'
+  row: congress-lv-s6004-independent-ai-examiner-act
+  kind: news
+  change: >-
+    Kelly's Independent AI Examiner Act is added to the Congress control-surface table as a proposed pause,
+    examination, training-notice and incident-reporting measure.
+- date: '2026-12-18'
+  row: proposals-sam-marks-why-i-like-input-controls
+  kind: news
+  change: >-
+    Anthropic researcher Sam Marks published a personal post on Dec 17 arguing for limits on computing
+    power for AI research and waiting periods before new models are used to build AI.
+- date: '2026-12-18'
+  row: labs-industry-wide
+  kind: news
+  change: >-
+    President Trump said on Dec 16 that Amazon and Microsoft may also sign the White House accord on superintelligence
+    and make the same commitments as the six original signers.
+- date: '2026-12-18'
+  row: compute-amazon-aws-largest-cloud-anthropic-s-main-host
+  kind: news
+  change: >-
+    Trump said on Dec 16 that Amazon may sign the White House accord; Amazon said the accord builds on
+    how it already works.
+- date: '2026-12-18'
+  row: compute-microsoft-azure
+  kind: news
+  change: >-
+    Trump said on Dec 16 that Microsoft may sign the White House accord; Microsoft said it is committed
+    to carrying it out.
+- date: '2026-12-18'
+  row: compute-nvidia-designs-the-chips-behind-over-60-of-globa
+  kind: news
+  change: >-
+    NVIDIA told a House committee on Dec 10 that cloud providers abroad will get its newest Vera Rubin
+    systems only on lease, with NVIDIA keeping ownership and inspecting sites.
 - date: '2026-12-17'
   row: congress-hr11406-international-ai-safety-act
   kind: news
