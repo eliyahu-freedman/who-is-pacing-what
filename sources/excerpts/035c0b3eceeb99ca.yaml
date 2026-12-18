@@ -1,0 +1,68 @@
+url: >-
+  https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf
+quotes:
+  may issue a written halt directive requiring a: "4 (1) authority.- 15 (a) halt directives for trainings,\
+    \ 16 evaluations, and internal deployment.- 17 the examiner-in-charge or the under secretary 18 may\
+    \ issue a written halt directive requiring a 19 covered developer to suspend a specific training 20\
+    \ run, evaluation, or internal deployment of a 21 covered model, including automated artificial "
+  the activity presents a national se: "ce research and development, if the ex- 23 aminer-in-charge or\
+    \ the under secretary, as ap- 24 plicable, determines that- hla26a93 wwd s.l.c. 31 1 (i) the activity\
+    \ presents a national se- 2 curity risk described in section 6(c), such 3 as- 4 (i) the theft or exfiltration\
+    \ of 5 model weights; 6 (ii) the loss or degradation of 7 control "
+  shall lapse 72 hours after: >-
+    ) initial period.-except as provided 16 in subparagraphs (b) and (c), a directive 17 issued under
+    paragraph (1) shall take effect 18 upon service and shall lapse 72 hours after 19 issuance. 20 (b)
+    confirmation.-a directive may re- 21 main in effect for not more than 14 days after 22 issuance only
+    if the secretary confirms th
+  A covered developer shall provide Fed: "onably necessary to assess risks to the national secu- 16 rity\
+    \ of the united states within the scope specified in sub- 17 section (c). 18 (b) access.-a covered\
+    \ developer shall provide fed- 19 eral examiners timely and continuing access, as reasonably 20 necessary\
+    \ to carry out an examination or supervisory ac- 21 tivity under this act, "
+  the computing resources reasonably nec: >-
+    undergoing training, unreleased versions, 14 versions prior to the application of safeguards, and
+    15 versions without system-level safeguards; 16 (6) the computing resources reasonably nec- 17 essary
+    for the examiners to conduct their own test- 18 ing and evaluation of any model or model weight de-
+    19 scribed in paragraph (5); and 20 (7
+  be no broader than necessary to ad: >-
+    ) scope.-a directive under paragraph (1) 2 shall- 3 (a) identify the specific activity to be sus-
+    4 pended and the basis for the directive; and 5 (b) be no broader than necessary to ad- 6 dress the
+    risk. 7 (3) applicability.-a directive issued under 8 paragraph (1) shall apply to the activity of
+    the cov- 9 ered model or model weight
+  After a directive lapses: >-
+    applica- hla26a93 wwd s.l.c. 36 1 tion submitted under clause (i) not later 2 than 7 days after receipt
+    of such applica- 3 tion. 4 (7) no reissuance.-after a directive lapses, 5 a new directive may not
+    be issued on the basis of the 6 same facts. 7 (8) notice to congress.-not later than 72 8 hours after
+    a directive describe
+  trained using, or is undergoing: >-
+    , a covered model. 17 (7) covered model.- 18 (a) in general.-the term ''covered 19 model'' means an
+    artificial intelligence model 20 that- 21 (i) was trained using, or is undergoing 22 training that
+    is intended to use, a quantity 23 of computing power as described in sub- 24 paragraph (b) of greater
+    than 10l26l in- 25 teger or fl
+  outpacing the ability of the covered: >-
+    ghts; 6 (ii) the loss or degradation of 7 control of a covered model; or 8 (iii) automated artificial
+    intel- 9 ligence research and development is 10 outpacing the ability of the covered 11 developer
+    to oversee it; and 12 (ii) delay in suspending the activity 13 would materially increase that risk.
+    14 (b) halt directives for customer-
+  including if the covered developer or an affiliate: >-
+    lity.-a directive issued under 8 paragraph (1) shall apply to the activity of the cov- 9 ered model
+    or model weights specified in the direc- 10 tive, including if the covered developer or an affiliate
+    11 of the covered developer continue the suspended ac- 12 tivity using the same model or model weights
+    at a 13 different facility or under a differen
+  bility-based or risk-based criteria, estab: >-
+    paragraph (b) of greater than 10l26l in- 25 teger or floating-point operations; or hla26a93 wwd s.l.c.
+    4 1 (ii) meets the criteria, including capa- 2 bility-based or risk-based criteria, estab- 3 lished
+    by the under secretary under sec- 4 tion 13(b). 5 (b) computing power.-the quantity of 6 computing
+    power described in subparagraph 7 (a)(i)
+  tive under paragraph (1) shall be pre: >-
+    2 sion requested. 3 (iv) burden of proof.-following 4 an initial finding by the court under clause
+    5 (i), the conditions for issuance of the direc- 6 tive under paragraph (1) shall be pre- 7 sumed
+    to continue. the covered developer 8 shall produce evidence that such conditions 9 have been remediated
+    under paragraph (5) 10 to have a dir
+  run, evaluation, or internal deployment of a: >-
+    he examiner-in-charge or the under secretary 18 may issue a written halt directive requiring a 19
+    covered developer to suspend a specific training 20 run, evaluation, or internal deployment of a 21
+    covered model, including automated artificial in- 22 telligence research and development, if the ex-
+    23 aminer-in-charge or the under secretary, a
+fetched: '2026-12-18'
+fetched_by: script
+page_sha256: 572d1f4104fbdd3eadc6e9ddfb9955d6e9334b572cfa1e12c570dd53c717e249

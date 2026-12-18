@@ -1,0 +1,66 @@
+url: >-
+  https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development
+quotes:
+  These are my personal views, not those of my employer.: >-
+    ols for pacing ai development this post is based off of a document i wrote in november for my colleagues
+    at anthropic, revised for a public audience. these are my personal views, not those of my employer.
+    input controls on ai development are policies that place limits on the factors of production for ai
+    progress, such as compute, human labor, and ai it
+  AI developers cannot use more than X% of their compute for AI R&amp;D.: >-
+    some common examples: input control description example compute caps limiting the amount of compute
+    that can be spent on ai r&d within ai developers. ai developers cannot use more than x% of their compute
+    for ai r&d. ai r&d deployment lags establishing a "waiting period" between when new models are trained
+    and when they can be used for ai r&d within ai developers.
+  "AI developers must wait X months after training a new model before internally using it for AI R&D.": >-
+    ai r&d deployment lags establishing a "waiting period" between when new models are trained and when
+    they can be used for ai r&d within ai developers. ai developers must wait x months after training
+    a new model before internally using it for ai r&d. ai r&d capabilities caps banning the use of strong
+    models for ai r&d within an ai developer. ai developers cannot use models with an eci > x for ai r
+  "The goal of input controls is to slow down the pace of AI R&D (while ideally not slowing down safety and security work).": "ds\
+    \ as \"off\" periods for ai r&d. r&d in september , april, june, and november. in all the rest there\
+    \ shall be none, though safety work may always run. the goal of input controls is to slow down the\
+    \ pace of ai r&d (while ideally not slowing down safety and security work). this is counterintuitive\
+    \ to many people: why would we slow down just for the sake of slowing down? if the problem is that\
+    \ ai is unsafe, shouldn't we "
+  "I generally tend to prefer AI R&D deployment lags over compute caps, if I could only have one or the other.": >-
+    . the extreme case of an "infinite-duration" deployment lag-i.e. developers can't use ai for ai r&d-basically
+    amounts to a ban on rsi. based on this, i generally tend to prefer ai r&d deployment lags over compute
+    caps, if i could only have one or the other. that said, i think they can work quite well in tandem.
+    compute caps could serve as an urgent measure to slow down ai progress now, buying time to add
+  Compute caps could serve as an urgent measure to slow down AI progress now: >-
+    end to prefer ai r&d deployment lags over compute caps, if i could only have one or the other. that
+    said, i think they can work quite well in tandem. compute caps could serve as an urgent measure to
+    slow down ai progress now, buying time to address near-term risk and work out the finer points of
+    ai policy. in general, given a finite "lead budget" over chinese ai developer
+  I lead the Scalable Oversight team at Anthropic: >-
+    gress would make safety work at developers go better this is a point that i really "feel in my bones"
+    based on my on-the-job experience. for context, i lead the scalable oversight team at anthropic, a
+    subteam of alignment training. our job is to train ais to be aligned-that is, roughly speaking, to
+    act safely, follow instructions, be honest, and
+  I’m just skeptical about gating on assessed risk.: " for informing the public. i'm very supportive of\
+    \ rules that require ai developers to do internal risk assessment or embed independent risk assessors-i'm\
+    \ just skeptical about gating on assessed risk. slamming on the brakes at the right moment will be\
+    \ difficult to coordinate imagine the following scenario: ai development proceeds full-steam ahead, "
+  "these dials could, in principle, be re-jiggered to ensure that US developers don’t lose their lead": >-
+    e set, and ai r&d deployment lags come with a waiting period that can be lengthened or shortened.
+    if the us was at risk of falling behind china, then these dials could, in principle, be re-jiggered
+    to ensure that us developers don't lose their lead. though note: this requires having a competent
+    regulator with the ability to adjust these dials. (i'm excited that sb 27 gives california's office
+    of
+  "Nevertheless, I'm excited that they are being explored, particularly by California SB 27.": >-
+    ithout additional standards-setting or movement of resources. input controls aren't perfect. they
+    have many potential downsides i did not cover here. nevertheless, i'm excited that they are being
+    explored, particularly by california sb 27. appendix: compute caps vs. ai r&d deployment lags compute
+    caps and ai r&d deployment lags are similar in many ways. they both (a) slow the rate of ai
+  ? >-
+    the most extreme input controls commonly proposed, e.g. 10% compute caps or 6-month AI R&D deployment
+    lags, only actually tend to slow the pace of AI R&D progress by 2x
+  : >-
+    tely trying to get above water" than a place where we might start taking weekends off or other such
+    extreme leisures. also, to give a sense of scale, the most extreme input controls commonly proposed,
+    e.g. 10% compute caps or 6-month ai r&d deployment lags, only actually tend to slow the pace of ai
+    r&d progress by 2x. i easily feel like my team could use that just to get to a point where we're not
+    rushing and constantly dropping balls. overall, given the amount th
+fetched: '2026-12-18'
+fetched_by: file
+page_sha256: afac10e30255c70f05dc644d64af4f7de2a8680b31efa39875ff20a1064850f0

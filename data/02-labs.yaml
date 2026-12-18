@@ -451,10 +451,10 @@ tables:
     last_checked: '2026-12-17'
   - id: labs-industry-wide
     headline: >-
-      Six companies sign White House superintelligence accord without pause or penalties
+      White House superintelligence accord, without pause or penalties, opens to Amazon and Microsoft
     summary: >-
-      The Sept 29 accord commits Anthropic, OpenAI, Google, Meta, xAI and NVIDIA to monitoring and outside
-      auditors; separately, eleven firms committed to shutdown mechanisms in the Paris Call.
+      The Sept 29 accord commits six companies to monitoring and outside auditors; on Dec 16 Trump said
+      Amazon and Microsoft may also sign. Eleven firms separately committed to shutdown mechanisms.
     actions:
     - evals_audits
     - halt_pause
@@ -466,8 +466,10 @@ tables:
         White House Accord on Super Intelligence (“Joint Commitment on Frontier Responsibilities”) (Sept
         29): monitoring, internal verification teams, an “independent external auditor or evaluator”.
         No pause, no penalties. Signatories: Anthropic, OpenAI, Google, Meta, xAI (now SpaceXSI) and NVIDIA;
-        Microsoft and Amazon attended but did not sign (see §3). Labs' own posts call it the “White House
-        Accord on Super Intelligence.”
+        Microsoft and Amazon attended but did not sign (see §3). Dec 16: Trump (Truth Social) “agreed
+        to allow” Amazon and Microsoft “to also sign … and make the same Commitments”; Amazon backs it
+        and Microsoft is “committed to implementing the Accord” (Reuters via Fox Business). Labs' own
+        posts call it the “White House Accord on Super Intelligence.”
       Embedded or third-party evaluators: Lab-chosen auditors only.
       Pauses and withheld releases (2026): >-
         Axios (Nov 24, two dozen+ anonymous staff): many at Anthropic and OpenAI think their most capable
@@ -479,7 +481,28 @@ tables:
         Mistral and seven other firms commit to “fail-safe mechanisms to shut down model operations… including
         during training and internal use”; no pause; Google, Meta and xAI did not sign.
     added: '2026-11-24'
-    last_checked: '2026-12-17'
+    last_checked: '2026-12-18'
+    sources:
+    - url: >-
+        https://www.washingtonexaminer.com/news/white-house/4837113/trump-amazon-microsoft-sign-white-house-ai-accord/
+      tier: S
+      quote: >-
+        I have agreed to allow two great American Technology Companies, Amazon and Microsoft, to also
+        sign the White House Accord and make the same Commitments to the American People that the other
+        Signatories made with me at the White House
+      accessed: '2026-12-18'
+    - url: >-
+        https://www.foxbusiness.com/fox-news-tech/trump-says-amazon-microsoft-sign-white-house-super-intelligence-accord
+      tier: S
+      quote: >-
+        I have agreed to allow two great American Technology Companies, Amazon and Microsoft, to also
+        sign the White House Accord
+      accessed: '2026-12-18'
+    - url: >-
+        https://www.foxbusiness.com/fox-news-tech/trump-says-amazon-microsoft-sign-white-house-super-intelligence-accord
+      tier: S
+      quote: committed to implementing the Accord
+      accessed: '2026-12-18'
 - id: labs-t2
   title: Control surfaces each lab has used
   kind: levers

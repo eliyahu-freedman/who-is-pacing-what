@@ -27,6 +27,111 @@ tables:
   - Then what?
   - Status
   rows:
+  - id: congress-s6004-independent-ai-examiner-act
+    headline: Kelly's S.6004 puts federal examiners inside AI companies with a pause power
+    summary: >-
+      Commerce Department examiners stationed at the largest AI companies could pause a model's training
+      or internal use for up to 14 days; longer pauses would need a court.
+    actions:
+    - halt_pause
+    - internal_ai_rd
+    - evals_audits
+    - incident_reports
+    - training_gate
+    status: Introduced bill
+    date_iso: '2026-12-16'
+    bill:
+      numbers:
+      - S.6004
+      title: Independent Artificial Intelligence Examiner Act
+      sponsor: Sen. Mark Kelly
+      party_state: D-AZ
+      cosponsors: 0
+      committees:
+      - Senate Commerce, Science, and Transportation
+      introduced: '2026-12-16'
+      text_url: >-
+        https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf
+      status: Introduced
+      status_date: '2026-12-16'
+    cells:
+      Bill (sponsors): Independent AI Examiner Act, S.6004 (Kelly)
+      Date: Dec 16, 2026
+      Pace what?: >-
+        Developers of models trained with over 10²⁶ operations (fine-tuning and RL counted) or meeting
+        capability or risk criteria set by BIS; training runs, evaluations and internal deployment, incl.
+        automated AI R&D; public deployment by the Secretary only
+      Pace how?: >-
+        BIS examination teams with continuous on-site presence and annual full-scope exams; access to
+        staff, facilities, models and weights; 30-day advance notice of covered training runs (no approval
+        needed); incident and vulnerability reports within 24 hours; halt directives, e.g. if automated
+        AI R&D is “outpacing the ability of the covered” developer to oversee it
+      Then what?: >-
+        Halts lapse after 72 hours unless the Commerce Secretary confirms (up to 14 days); longer only
+        by a court, 90 days at a time; resumption after verified remediation. Daily penalties up to the
+        greater of $10M or 1% of revenue
+      Status: >-
+        Introduced Dec 16 with S.5995 (risk-assessment framework) and S.5996 (defense AI safety cases);
+        referred to Senate Commerce. GovInfo has the bill status but no text yet
+    added: '2026-12-18'
+    last_checked: '2026-12-18'
+    sources:
+    - url: >-
+        https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/
+      tier: P
+      quote: >-
+        Give examiners an emergency brake to pause the training or internal use of a model that poses
+        an urgent national security threat.
+      accessed: '2026-12-18'
+    - url: >-
+        https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/
+      tier: P
+      quote: >-
+        The Commerce Secretary must sign off within 72 hours, and any pause longer than 14 days needs
+        a court’s approval.
+      accessed: '2026-12-18'
+    - url: >-
+        https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/
+      tier: P
+      quote: >-
+        Embed federal examiners directly inside companies responsible for developing the most advanced
+        AI models.
+      accessed: '2026-12-18'
+    - url: >-
+        https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/
+      tier: P
+      quote: >-
+        Require companies to report national security incidents or security vulnerabilities within 24
+        hours.
+      accessed: '2026-12-18'
+    - url: >-
+        https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf
+      tier: P
+      quote: >-
+        Developers undergo annual on-site examinations and continuous supervision between examinations.
+      accessed: '2026-12-18'
+    - url: >-
+        https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf
+      tier: P
+      quote: >-
+        Companies must demonstrate that they addressed the risk before a court will let them resume.
+      accessed: '2026-12-18'
+    - url: >-
+        https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf
+      tier: P
+      quote: >-
+        daily civil penalties of up to the greater of $10 million or 1 percent of annual gross revenue
+      accessed: '2026-12-18'
+    - url: >-
+        https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf
+      tier: P
+      quote: outpacing the ability of the covered
+      accessed: '2026-12-18'
+    - url: >-
+        https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf
+      tier: P
+      quote: run, evaluation, or internal deployment of a
+      accessed: '2026-12-18'
   - id: congress-hr11406-international-ai-safety-act
     headline: Liccardo bill H.R.11406 seeks US–China talks on frontier AI testing standards
     summary: >-
@@ -1548,6 +1653,24 @@ tables:
   kind: levers
   row_label: Bill
   rows:
+  - id: congress-lv-s6004-independent-ai-examiner-act
+    name: Independent AI Examiner Act S.6004
+    levers:
+      training_gate: ○
+      internal_ai_rd: ○
+      evals_audits: ○
+      incident_reports: ○
+      halt_pause: ○
+    added: '2026-12-18'
+    last_checked: '2026-12-18'
+    sources:
+    - url: >-
+        https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/
+      tier: P
+      quote: >-
+        Give examiners an emergency brake to pause the training or internal use of a model that poses
+        an urgent national security threat.
+      accessed: '2026-12-18'
   - id: congress-lv-hr11406-international-ai-safety-act
     name: International AI Safety Act H.R.11406 (US–China talks)
     levers:

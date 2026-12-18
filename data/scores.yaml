@@ -1,4 +1,129 @@
 # Scores on RUBRIC.md version 2 (D1-D11, R1-R3). Scored by Claude; single scorer; not peer-reviewed. Every numeric score has a verified quote.
+- row: congress-s6004-independent-ai-examiner-act
+  primary_url: >-
+    https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf
+  scores:
+    D1:
+      score: 1
+      quote: outpacing the ability of the covered
+      url: >-
+        https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf
+      note: >-
+        Halts may target automated AI R&D that outpaces the developer's oversight, but only case by case;
+        no standing limit on AI-driven AI research.
+    D2:
+      score: 2
+      quote: may issue a written halt directive requiring a
+      url: >-
+        https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf
+      note: The BIS examiner-in-charge or the Under Secretary issues halts, not the company.
+    D3:
+      score: 2
+      quote: Federal examiners assess model security, dangerous capabilities, and safeguards.
+      url: >-
+        https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf
+      note: >-
+        Federal examiners test models themselves, with access to weights and computing resources.
+    D4:
+      score: 2
+      quote: including if the covered developer or an affiliate
+      url: >-
+        https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf
+      note: >-
+        Covers affiliates, internal deployment, fine-tuning and RL compute, capability-based coverage
+        below the compute line, and moving the same weights to another site.
+    D5:
+      score: 2
+      quote: any halt longer than 14 days needs a court's approval
+      url: >-
+        https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf
+      note: >-
+        Halts lapse in 72 hours unless the Secretary confirms; court needed beyond 14 days; no reissue
+        on the same facts; Inspector General audits; notice to Congress.
+    D6:
+      score: 2
+      quote: >-
+        Companies must demonstrate that they addressed the risk before a court will let them resume.
+      url: >-
+        https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf
+      note: >-
+        Exit is verified remediation; BIS must rescind once the risk is addressed, and the court can dissolve
+        an extended halt.
+    D7:
+      score: 1
+      quote: >-
+        Developers undergo annual on-site examinations and continuous supervision between examinations.
+      url: >-
+        https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf
+      note: >-
+        Narrow national-security scope and only very large models, but a new on-site examination regime.
+    D8:
+      score: 0
+      quote: run, evaluation, or internal deployment of a
+      url: >-
+        https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf
+      note: >-
+        Halts reach only a specific activity and are temporary; the text bars approval before training.
+        No published estimate.
+    D9:
+      score: 1
+      quote: Federal examiners assess model security, dangerous capabilities, and safeguards.
+      url: >-
+        https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf
+      note: >-
+        Pairs examinations with weight-security and exfiltration review (c); no limit on banked progress
+        or staged relaxation.
+    D10:
+      score: 2
+      quote: be no broader than necessary to ad
+      url: >-
+        https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf
+      note: None of the listed problems found in the text.
+    D11:
+      score: 2
+      quote: >-
+        daily civil penalties of up to the greater of $10 million or 1 percent of annual gross revenue
+      url: >-
+        https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf
+      note: >-
+        Revenue-scaled daily penalties and court enforcement; first full examinations within 12 months
+        of enactment.
+    R1:
+      score: 1
+      quote: Today, Senator Mark Kelly (D-AZ) introduced three bills
+      url: >-
+        https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/
+      note: Introduced Dec 16, 2026 (S.6004); GovInfo text not yet published.
+    R2:
+      score: 1
+      quote: Today, Senator Mark Kelly (D-AZ) introduced three bills
+      url: >-
+        https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/
+      note: >-
+        Sole sponsor, no cosponsors; the 119th Congress ends Jan 3, 2027, so it must be reintroduced.
+    R3:
+      score: 1
+      quote: >-
+        Developers undergo annual on-site examinations and continuous supervision between examinations.
+      url: >-
+        https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf
+      note: >-
+        Program within 180 days, teams within 6 months of notice, first full examination within 12 months.
+  stack_role:
+  - gauge
+  - brake
+  - referee
+  flags:
+    antitrust_exposure: false
+    needs_china_cooperation: false
+    us_lead_effect: unclear
+  scored_by: Claude
+  scored_on: '2026-12-18'
+  plain_summary: >-
+    A federal bill placing Commerce Department examiners inside the largest AI companies, able to pause
+    a model's training or internal use for up to 14 days, longer with a court's approval.
+  kind: Federal bill
+  rubric: '2'
 - row: congress-s5953-frontier-model-visibility-act
   primary_url: >-
     https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0

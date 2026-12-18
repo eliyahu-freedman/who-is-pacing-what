@@ -5,6 +5,22 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-congress-s6004-independent-ai-examiner-act-2026-12-16
+  measure: Independent AI Examiner Act, S.6004 (Kelly) (2026-12-16)
+  source: >-
+    [P] [Sen. Kelly](https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/);
+    [P] [Bill text linked by the sponsor (PDF)](https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf);
+    [P] [One-pager (PDF)](https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf);
+    [P] [GovInfo bill status](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6004.xml)
+  check: Added Dec 18
+  notes: >-
+    Number, Dec 16 date, sole sponsor (no cosponsors listed) and Commerce referral from GovInfo bill status;
+    GovInfo text not yet published. Provisions from the sponsor's release, one-pager and the Senate Legislative
+    Counsel draft he links; the draft's line numbers limit quotes from it to short phrases. Introduced
+    with S.5995 (AI Risk Assessment and Safety Act) and S.5996 (Defense AI Accountability Act), which
+    are not yet rows.
+  for:
+  - congress-s6004-independent-ai-examiner-act
 - id: src-congress-hr11406-international-ai-safety-act-2026-12-14
   measure: >-
     International AI Safety Act, H.R.11406 (Liccardo, Kiley, Moran, Ansari) (2026-12-14)

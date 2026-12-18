@@ -1,7 +1,7 @@
 {
- "as_of": "Dec 17, 2026",
+ "as_of": "Dec 18, 2026",
  "lede": "New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what.\n",
- "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 17, 2026) and the pacing levers each group holds:\n",
+ "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 18, 2026) and the pacing levers each group holds:\n",
  "summary": {
   "legend": "● in force or used · ◐ voluntary or partial · ○ proposed only · blank = nothing in the tracker",
   "columns": [
@@ -2804,8 +2804,8 @@
       },
       {
        "id": "labs-industry-wide",
-       "headline": "Six companies sign White House superintelligence accord without pause or penalties",
-       "summary": "The Sept 29 accord commits Anthropic, OpenAI, Google, Meta, xAI and NVIDIA to monitoring and outside auditors; separately, eleven firms committed to shutdown mechanisms in the Paris Call.",
+       "headline": "White House superintelligence accord, without pause or penalties, opens to Amazon and Microsoft",
+       "summary": "The Sept 29 accord commits six companies to monitoring and outside auditors; on Dec 16 Trump said Amazon and Microsoft may also sign. Eleven firms separately committed to shutdown mechanisms.",
        "actions": [
         "evals_audits",
         "halt_pause"
@@ -2814,14 +2814,44 @@
        "date_iso": "2026-09-29",
        "cells": {
         "Lab": "Industry-wide",
-        "Framework and pause commitment": "White House Accord on Super Intelligence (“Joint Commitment on Frontier Responsibilities”) (Sept 29): monitoring, internal verification teams, an “independent external auditor or evaluator”. No pause, no penalties. Signatories: Anthropic, OpenAI, Google, Meta, xAI (now SpaceXSI) and NVIDIA; Microsoft and Amazon attended but did not sign (see §3). Labs' own posts call it the “White House Accord on Super Intelligence.”",
+        "Framework and pause commitment": "White House Accord on Super Intelligence (“Joint Commitment on Frontier Responsibilities”) (Sept 29): monitoring, internal verification teams, an “independent external auditor or evaluator”. No pause, no penalties. Signatories: Anthropic, OpenAI, Google, Meta, xAI (now SpaceXSI) and NVIDIA; Microsoft and Amazon attended but did not sign (see §3). Dec 16: Trump (Truth Social) “agreed to allow” Amazon and Microsoft “to also sign … and make the same Commitments”; Amazon backs it and Microsoft is “committed to implementing the Accord” (Reuters via Fox Business). Labs' own posts call it the “White House Accord on Super Intelligence.”",
         "Embedded or third-party evaluators": "Lab-chosen auditors only.",
         "Pauses and withheld releases (2026)": "Axios (Nov 24, two dozen+ anonymous staff): many at Anthropic and OpenAI think their most capable unreleased models cannot be released safely; some think training should stop. Anthropic: “we may slow down or hold back even when it costs us.”",
         "Stance on coordinated pacing": "No Frontier Model Forum pacing statement found; FMF formed a committee on Dec 4 to turn the accord’s four commitments into common standards (§4). Paris Call (Nov 9): OpenAI, Anthropic, Microsoft, Mistral and seven other firms commit to “fail-safe mechanisms to shut down model operations… including during training and internal use”; no pause; Google, Meta and xAI did not sign."
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-17",
+       "last_checked": "2026-12-18",
+       "sources": [
+        {
+         "url": "https://www.washingtonexaminer.com/news/white-house/4837113/trump-amazon-microsoft-sign-white-house-ai-accord/",
+         "tier": "S",
+         "quote": "I have agreed to allow two great American Technology Companies, Amazon and Microsoft, to also sign the White House Accord and make the same Commitments to the American People that the other Signatories made with me at the White House",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.foxbusiness.com/fox-news-tech/trump-says-amazon-microsoft-sign-white-house-super-intelligence-accord",
+         "tier": "S",
+         "quote": "I have agreed to allow two great American Technology Companies, Amazon and Microsoft, to also sign the White House Accord",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.foxbusiness.com/fox-news-tech/trump-says-amazon-microsoft-sign-white-house-super-intelligence-accord",
+         "tier": "S",
+         "quote": "committed to implementing the Accord",
+         "accessed": "2026-12-18"
+        }
+       ],
        "fn": [
+        {
+         "url": "https://www.washingtonexaminer.com/news/white-house/4837113/trump-amazon-microsoft-sign-white-house-ai-accord/",
+         "tier": "S",
+         "label": "washingtonexaminer.com"
+        },
+        {
+         "url": "https://www.foxbusiness.com/fox-news-tech/trump-says-amazon-microsoft-sign-white-house-super-intelligence-accord",
+         "tier": "S",
+         "label": "foxbusiness.com"
+        },
         {
          "url": "https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence",
          "tier": "P",
@@ -2986,7 +3016,7 @@
       {
        "id": "compute-nvidia-designs-the-chips-behind-over-60-of-globa",
        "headline": "NVIDIA requires chip location checks abroad; Huang says slowing down is wrong",
-       "summary": "From Nov 30, non-US cloud providers must confirm chip identity and location, with start date and enforcement unstated; Huang called slowing down “definitely the wrong strategy.”",
+       "summary": "Non-US cloud providers must confirm chip location (from Nov 30); on Dec 10 Huang said regional clouds will get Vera Rubin only as NVIDIA-owned systems. He calls slowing down wrong.",
        "actions": [
         "chips_data_centers"
        ],
@@ -2995,13 +3025,49 @@
        "cells": {
         "Firm": "NVIDIA",
         "Role in the chain": "Designs the chips behind over 60% of global AI compute (Epoch). Trains open-weight models (Nemotron 3 Ultra, ~550B, Jun 4). Investor in OpenAI (~$30B, round closed Mar 31), Anthropic (up to $10B, Nov 2025) and xAI.",
-        "Commitments and controls": "Signed the WH accord (Sept 29); no chip-specific terms; Fortune: Huang helped gather signatures. “No back doors… No kill switches. No spyware” (Aug 2025). Fleet Intelligence (opt-in fleet software announced Dec 2025; GA reportedly May 2026) required for non-US neocloud providers from Nov 30: signed GPU attestation of identity and location for BIS audits; start date and enforcement not stated. Board National Security and Export Control Oversight Committee (Nov 17). New chief compliance officer, CSO and VP of global intelligence and national security (Nov 30). No frontier safety framework.",
+        "Commitments and controls": "Signed the WH accord (Sept 29); no chip-specific terms; Fortune: Huang helped gather signatures. “No back doors… No kill switches. No spyware” (Aug 2025). Fleet Intelligence (opt-in fleet software announced Dec 2025; GA reportedly May 2026) required for non-US neocloud providers from Nov 30: signed GPU attestation of identity and location for BIS audits; start date and enforcement not stated. Board National Security and Export Control Oversight Committee (Nov 17). New chief compliance officer, CSO and VP of global intelligence and national security (Nov 30). Dec 10 (prepared remarks, House Intelligence): regional cloud providers to get Vera Rubin only as “complete, integrated computer systems” NVIDIA owns “for their entire useful life,” with end-user disclosure and inspections, effective immediately “in coordination with the US government” (NPR; SCMP). No frontier safety framework.",
         "Actions in 2026": "Complies with BIS H200 licensing (Jan 13: case-by-case, 25% take, volume cap). Cut over half of Asian buyers after BIS guidance (May–Jul). Will not support or repair smuggled chips (Jun 24). Q3 lobbying $2.15M, reported against the Chip Security, AI OVERWATCH and MATCH Acts. 10-Q (Jul 26): up to $105B in lease guarantees for an OpenAI affiliate. Halted licensed H200 shipments to China (Kress, Nov 17 earnings call). Reportedly won't sell to operators renting over 50% of their GPUs to Chinese firms (CNBC sources). Huang resigned ~Nov 12–13 amid the Megaspeed probe; reinstated Nov 23 after “input from senior levels of the United States government”; Senate Banking hearing Dec 3. Told Dell, Supermicro and others to halt AI server shipments to Malaysia, Singapore, Thailand and Indonesia after the Nov 19 licence rule (FT, Nov 26; no NVIDIA comment). Megaspeed on the Entity List, Nov 23. Senate Banking, Dec 3: “Regretfully, I do believe that computers are being smuggled with our chips in it”; has “started” imposing Fleet Intelligence on customers' customers, but “Not all of them will accept it.”",
         "Stance on pacing": "Huang: “Slowing down is definitely the wrong strategy… Pausing, pacing, those are all the voluntary things that they could do” (All-In, Sept 14). “We don't need any new laws” (Dreamforce, Sept 15). If labs cannot contain experiments, “we have to shut the labs down” (Ezra Klein, Sept 23). No pacing statement at the House (Dec 1) or Senate (Dec 3) hearings. On export policy: “whatever policy the United States decides, we will comply with it fully” (Dec 3)."
        },
        "added": "2026-11-11",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-18",
+       "sources": [
+        {
+         "url": "https://www.opb.org/article/2026/12/10/nvidia-says-it-will-overhaul-chip-sales-outside-the-u-s/",
+         "tier": "S",
+         "quote": "complete, integrated computer systems and retain ownership of them for their entire useful life.",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.opb.org/article/2026/12/10/nvidia-says-it-will-overhaul-chip-sales-outside-the-u-s/",
+         "tier": "S",
+         "quote": "Huang told the House Intelligence Committee in a closed-door, classified hearing on Thursday, according to prepared remarks shared by Nvidia",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+         "tier": "S",
+         "quote": "Nvidia said would take immediate effect in coordination with the US government",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+         "tier": "S",
+         "quote": "requires regional cloud operators to disclose end users, submit to inspections",
+         "accessed": "2026-12-18"
+        }
+       ],
        "fn": [
+        {
+         "url": "https://www.opb.org/article/2026/12/10/nvidia-says-it-will-overhaul-chip-sales-outside-the-u-s/",
+         "tier": "S",
+         "label": "opb.org"
+        },
+        {
+         "url": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+         "tier": "S",
+         "label": "scmp.com"
+        },
         {
          "url": "https://thenextweb.com/news/jensen-huang-ezra-klein-ai-labs-dont-ship",
          "tier": "S",
@@ -3116,7 +3182,7 @@
         "Actions in 2026": "Plans substantially higher supply in 2027.",
         "Stance on pacing": "Su: “we work together as an ecosystem”; prefers industry cooperation to a regulator (Taipei, Oct 6)."
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-18",
        "fn": [],
        "title": "AMD: Second GPU supplier.",
        "date": "",
@@ -3139,7 +3205,7 @@
         "Stance on pacing": "No pacing statement. Wei: AI demand will outrun supply for years."
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-18",
        "fn": [
         {
          "url": "https://www.thestandard.com.hk/innovation/article/349047/",
@@ -3173,7 +3239,7 @@
         "Stance on pacing": "Fouquet: tighter curbs push China to build its own tools (May 21; single source, Chinese state media)."
        },
        "added": "2026-11-11",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-18",
        "fn": [
         {
          "url": "https://www.implicator.ai/us-presses-asml-over-an-euv-machine-it-says-may-have-reached-china/",
@@ -3187,8 +3253,8 @@
       },
       {
        "id": "compute-amazon-aws-largest-cloud-anthropic-s-main-host",
-       "headline": "Amazon, Anthropic's main cloud host, did not sign the White House accord",
-       "summary": "Amazon revoked Fable 5 and Mythos 5 access in all regions at Anthropic's request, opposed Oregon's data-center permit pause, and declined to call for a slowdown.",
+       "headline": "Amazon, Anthropic's main cloud host, cleared to join the White House accord",
+       "summary": "Trump said on Dec 16 that Amazon may sign the accord; Amazon revoked Fable 5 and Mythos 5 access at Anthropic's request and declined to call for a slowdown.",
        "actions": [
         "deployment_limit"
        ],
@@ -3196,13 +3262,37 @@
        "cells": {
         "Firm": "Amazon / AWS",
         "Role in the chain": "Largest cloud; Anthropic's main host.",
-        "Commitments and controls": "Did not sign the WH accord (attended the lunch). No run-reporting, location or suspension commitment found. Nov 16 BIS rule: licences needed to give China-headquartered firms remote access above 12M TPP.",
+        "Commitments and controls": "Did not sign the WH accord on Sept 29 (attended the lunch). Dec 16: Trump “agreed to allow” Amazon to sign and make “the same Commitments”; Amazon (Zapolsky) says its “focus on strong internal controls, independent assessment, and oversight builds on how we already work” (Reuters via Fox Business). No run-reporting, location or suspension commitment found. Nov 16 BIS rule: licences needed to give China-headquartered firms remote access above 12M TPP.",
         "Actions in 2026": "Reportedly flagged a Mythos jailbreak to officials before the Jun 12 BIS directive; revoked Fable 5 and Mythos 5 access “for all users in all regions” at Anthropic's request. Opposed Oregon's data-center permit pause (“issued abruptly”). $1B host-community commitment (Oct). Claude can run in customers' own data centres via AWS AI Factories (re:Invent, Dec 1); weight-protection terms not found.",
         "Stance on pacing": "“We don't see it as a choice between progress and safety” (Sept 17); declined to call for a slowdown."
        },
        "added": "2026-11-11",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-18",
+       "sources": [
+        {
+         "url": "https://www.washingtonexaminer.com/news/white-house/4837113/trump-amazon-microsoft-sign-white-house-ai-accord/",
+         "tier": "S",
+         "quote": "I have agreed to allow two great American Technology Companies, Amazon and Microsoft, to also sign the White House Accord and make the same Commitments to the American People that the other Signatories made with me at the White House",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.foxbusiness.com/fox-news-tech/trump-says-amazon-microsoft-sign-white-house-super-intelligence-accord",
+         "tier": "S",
+         "quote": "its focus on strong internal controls, independent assessment, and oversight builds on how we already work",
+         "accessed": "2026-12-18"
+        }
+       ],
        "fn": [
+        {
+         "url": "https://www.washingtonexaminer.com/news/white-house/4837113/trump-amazon-microsoft-sign-white-house-ai-accord/",
+         "tier": "S",
+         "label": "washingtonexaminer.com"
+        },
+        {
+         "url": "https://www.foxbusiness.com/fox-news-tech/trump-says-amazon-microsoft-sign-white-house-super-intelligence-accord",
+         "tier": "S",
+         "label": "foxbusiness.com"
+        },
         {
          "url": "https://axios.com/2026/06/13/anthropic-amazon-white-house",
          "tier": "S",
@@ -3221,12 +3311,12 @@
        ],
        "title": "Amazon / AWS: Largest cloud; Anthropic's main host.",
        "date": "",
-       "blurb": "Did not sign the WH accord (attended the lunch). No run-reporting, location or suspension commitment found. Nov 16 BIS rule: licences needed to give China-headquartered firms remote access above 12M…"
+       "blurb": "Did not sign the WH accord on Sept 29 (attended the lunch). Dec 16: Trump “agreed to allow” Amazon to sign and make “the same Commitments”; Amazon (Zapolsky) says its “focus on strong internal…"
       },
       {
        "id": "compute-microsoft-azure",
-       "headline": "Microsoft's Azure cloud hosts major AI models but did not sign accord",
-       "summary": "Computerworld says Azure's Foundry, hosting OpenAI, Anthropic, Meta and xAI models, “appears not to be bound” by Microsoft's AI code; Azure plans 38+ gigawatts by 2032.",
+       "headline": "Microsoft's Azure cloud, host of major AI models, cleared to join accord",
+       "summary": "Trump said on Dec 16 that Microsoft may sign the White House accord; Computerworld says Azure's Foundry “appears not to be bound” by Microsoft's AI code.",
        "actions": [
         "deployment_limit"
        ],
@@ -3234,13 +3324,37 @@
        "cells": {
         "Firm": "Microsoft / Azure",
         "Role in the chain": "Cloud; Foundry hosts OpenAI, Anthropic, Meta and xAI models.",
-        "Commitments and controls": "Did not sign the WH accord (attended). The Humanist AI code covers MAI models only; Foundry “appears not to be bound” (Computerworld).",
+        "Commitments and controls": "Did not sign the WH accord on Sept 29 (attended). Dec 16: Trump “agreed to allow” Microsoft to sign; Brad Smith says Microsoft is “committed to implementing the Accord” (Reuters via Fox Business). The Humanist AI code covers MAI models only; Foundry “appears not to be bound” (Computerworld).",
         "Actions in 2026": "Community-First AI Infrastructure (Jan 13): pays full power costs, water replenishment. Azure to triple capacity to 38+ GW by 2032 (Bloomberg). Foundry access to Fable 5 and Mythos 5 cut in June. Exiting some Oracle-rented compute; declined a 700 MW Nscale option (Bloomberg, Nov 5–6; commercial reasons given).",
         "Stance on pacing": "Nadella (X, Sept 14): superintelligence “has to be grounded in…” (quote truncated; outlets disagree on whether he backed a slowdown)."
        },
        "added": "2026-11-11",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-18",
+       "sources": [
+        {
+         "url": "https://www.washingtonexaminer.com/news/white-house/4837113/trump-amazon-microsoft-sign-white-house-ai-accord/",
+         "tier": "S",
+         "quote": "I have agreed to allow two great American Technology Companies, Amazon and Microsoft, to also sign the White House Accord and make the same Commitments to the American People that the other Signatories made with me at the White House",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.foxbusiness.com/fox-news-tech/trump-says-amazon-microsoft-sign-white-house-super-intelligence-accord",
+         "tier": "S",
+         "quote": "committed to implementing the Accord",
+         "accessed": "2026-12-18"
+        }
+       ],
        "fn": [
+        {
+         "url": "https://www.washingtonexaminer.com/news/white-house/4837113/trump-amazon-microsoft-sign-white-house-ai-accord/",
+         "tier": "S",
+         "label": "washingtonexaminer.com"
+        },
+        {
+         "url": "https://www.foxbusiness.com/fox-news-tech/trump-says-amazon-microsoft-sign-white-house-super-intelligence-accord",
+         "tier": "S",
+         "label": "foxbusiness.com"
+        },
         {
          "url": "https://www.computerworld.com/article/4227873",
          "tier": "P",
@@ -3254,7 +3368,7 @@
        ],
        "title": "Microsoft / Azure: Cloud; Foundry hosts OpenAI, Anthropic, Meta and xAI models.",
        "date": "",
-       "blurb": "Did not sign the WH accord (attended). The Humanist AI code covers MAI models only; Foundry “appears not to be bound” (Computerworld)."
+       "blurb": "Did not sign the WH accord on Sept 29 (attended). Dec 16: Trump “agreed to allow” Microsoft to sign; Brad Smith says Microsoft is “committed to implementing the Accord” (Reuters via Fox Business).…"
       },
       {
        "id": "compute-google-cloud-cloud-designs-tpus",
@@ -3269,7 +3383,7 @@
         "Actions in 2026": "Backed long-term contracts and minimum demand charges in the FERC large-load docket (Jun). Fable 5 and Mythos 5 access cut in June. $1B host-community commitment by 2027.",
         "Stance on pacing": "No statement separate from Google DeepMind found."
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-18",
        "fn": [],
        "title": "Google Cloud: Cloud; designs TPUs.",
        "date": "",
@@ -3291,7 +3405,7 @@
         "Actions in 2026": "Abilene 600 MW expansion dropped for financial reasons (Mar); Oracle called October reports of scrapping Abilene “false.”",
         "Stance on pacing": "Intrator (CoreWeave) on moratoria: “There was no reduction in orders at all” (CNBC, ~Sept 29)."
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-18",
        "fn": [],
        "title": "Oracle; CoreWeave: Stargate host; neocloud.",
        "date": "",
@@ -3312,7 +3426,7 @@
         "evals_audits": "◐",
         "chips_data_centers": "●"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-18"
       },
       {
        "id": "compute-lv-aws-azure-google-cloud",
@@ -3321,7 +3435,7 @@
         "deployment_limit": "●",
         "chips_data_centers": "●"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-18"
       },
       {
        "id": "compute-lv-tsmc",
@@ -5598,6 +5712,127 @@
      ],
      "rows": [
       {
+       "id": "congress-s6004-independent-ai-examiner-act",
+       "headline": "Kelly's S.6004 puts federal examiners inside AI companies with a pause power",
+       "summary": "Commerce Department examiners stationed at the largest AI companies could pause a model's training or internal use for up to 14 days; longer pauses would need a court.",
+       "actions": [
+        "halt_pause",
+        "internal_ai_rd",
+        "evals_audits",
+        "incident_reports",
+        "training_gate"
+       ],
+       "status": "Introduced bill",
+       "date_iso": "2026-12-16",
+       "bill": {
+        "numbers": [
+         "S.6004"
+        ],
+        "title": "Independent Artificial Intelligence Examiner Act",
+        "sponsor": "Sen. Mark Kelly",
+        "party_state": "D-AZ",
+        "cosponsors": 0,
+        "committees": [
+         "Senate Commerce, Science, and Transportation"
+        ],
+        "introduced": "2026-12-16",
+        "text_url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf",
+        "status": "Introduced",
+        "status_date": "2026-12-16"
+       },
+       "cells": {
+        "Bill (sponsors)": "Independent AI Examiner Act, S.6004 (Kelly)",
+        "Date": "Dec 16, 2026",
+        "Pace what?": "Developers of models trained with over 10²⁶ operations (fine-tuning and RL counted) or meeting capability or risk criteria set by BIS; training runs, evaluations and internal deployment, incl. automated AI R&D; public deployment by the Secretary only",
+        "Pace how?": "BIS examination teams with continuous on-site presence and annual full-scope exams; access to staff, facilities, models and weights; 30-day advance notice of covered training runs (no approval needed); incident and vulnerability reports within 24 hours; halt directives, e.g. if automated AI R&D is “outpacing the ability of the covered” developer to oversee it",
+        "Then what?": "Halts lapse after 72 hours unless the Commerce Secretary confirms (up to 14 days); longer only by a court, 90 days at a time; resumption after verified remediation. Daily penalties up to the greater of $10M or 1% of revenue",
+        "Status": "Introduced Dec 16 with S.5995 (risk-assessment framework) and S.5996 (defense AI safety cases); referred to Senate Commerce. GovInfo has the bill status but no text yet"
+       },
+       "added": "2026-12-18",
+       "last_checked": "2026-12-18",
+       "sources": [
+        {
+         "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/",
+         "tier": "P",
+         "quote": "Give examiners an emergency brake to pause the training or internal use of a model that poses an urgent national security threat.",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/",
+         "tier": "P",
+         "quote": "The Commerce Secretary must sign off within 72 hours, and any pause longer than 14 days needs a court’s approval.",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/",
+         "tier": "P",
+         "quote": "Embed federal examiners directly inside companies responsible for developing the most advanced AI models.",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/",
+         "tier": "P",
+         "quote": "Require companies to report national security incidents or security vulnerabilities within 24 hours.",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf",
+         "tier": "P",
+         "quote": "Developers undergo annual on-site examinations and continuous supervision between examinations.",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf",
+         "tier": "P",
+         "quote": "Companies must demonstrate that they addressed the risk before a court will let them resume.",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf",
+         "tier": "P",
+         "quote": "daily civil penalties of up to the greater of $10 million or 1 percent of annual gross revenue",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf",
+         "tier": "P",
+         "quote": "outpacing the ability of the covered",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf",
+         "tier": "P",
+         "quote": "run, evaluation, or internal deployment of a",
+         "accessed": "2026-12-18"
+        }
+       ],
+       "fn": [
+        {
+         "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/",
+         "tier": "P",
+         "label": "kelly.senate.gov"
+        },
+        {
+         "url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf",
+         "tier": "P",
+         "label": "kelly.senate.gov"
+        },
+        {
+         "url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf",
+         "tier": "P",
+         "label": "kelly.senate.gov"
+        },
+        {
+         "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6004.xml",
+         "tier": "P",
+         "label": "GovInfo bill status"
+        }
+       ],
+       "title": "Independent AI Examiner Act, S.6004 (Kelly)",
+       "date": "Dec 16, 2026",
+       "blurb": "Developers of models trained with over 10²⁶ operations (fine-tuning and RL counted) or meeting capability or risk criteria set by BIS; training runs, evaluations and internal deployment, incl.…"
+      },
+      {
        "id": "congress-hr11406-international-ai-safety-act",
        "headline": "Liccardo bill H.R.11406 seeks US–China talks on frontier AI testing standards",
        "summary": "The House bill would direct the State Department to negotiate with China on AI testing, outside audits, incident reporting and compliance checks, and set up an AI emergency hotline.",
@@ -7726,6 +7961,27 @@
      "row_label": "Bill",
      "rows": [
       {
+       "id": "congress-lv-s6004-independent-ai-examiner-act",
+       "name": "Independent AI Examiner Act S.6004",
+       "levers": {
+        "training_gate": "○",
+        "internal_ai_rd": "○",
+        "evals_audits": "○",
+        "incident_reports": "○",
+        "halt_pause": "○"
+       },
+       "added": "2026-12-18",
+       "last_checked": "2026-12-18",
+       "sources": [
+        {
+         "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/",
+         "tier": "P",
+         "quote": "Give examiners an emergency brake to pause the training or internal use of a model that poses an urgent national security threat.",
+         "accessed": "2026-12-18"
+        }
+       ]
+      },
+      {
        "id": "congress-lv-hr11406-international-ai-safety-act",
        "name": "International AI Safety Act H.R.11406 (US–China talks)",
        "levers": {
@@ -8204,6 +8460,92 @@
       "Then what?"
      ],
      "rows": [
+      {
+       "id": "proposals-sam-marks-why-i-like-input-controls",
+       "headline": "Anthropic researcher Sam Marks argues for caps on AI research inputs",
+       "summary": "In a personal post, Marks argues that limits on computing power and waiting periods for AI used in AI research would give safety work time, and backs California's SB 27.",
+       "actions": [
+        "compute_cap",
+        "internal_ai_rd"
+       ],
+       "status": "Proposal",
+       "date_iso": "2026-12-17",
+       "cells": {
+        "Proposal": "Sam Marks (leads Anthropic's Scalable Oversight team; “personal views”), “Why I like input controls for pacing AI development,” LessWrong",
+        "Date": "Dec 17, 2026",
+        "Pace what?": "Inputs to AI R&D inside US AI developers: compute, and the use of new models for AI R&D; aim is to slow AI R&D “while ideally not slowing down safety and security work”",
+        "Pace how?": "Examples: a cap on the share of compute used for AI R&D; a wait of X months before a new model is used internally for AI R&D; capability caps; “pulsing.” Prefers deployment lags if only one; compute caps as “an urgent measure … now.” Skeptical of gating on assessed risk",
+        "Then what?": "Regulator-set “dials” can be “re-jiggered” so US developers keep their lead over China; no trigger or end date. Backs SB 27 (§1). 202 karma (Dec 18)"
+       },
+       "sources": [
+        {
+         "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development",
+         "tier": "P",
+         "quote": "These are my personal views, not those of my employer.",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development",
+         "tier": "P",
+         "quote": "I lead the Scalable Oversight team at Anthropic",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development",
+         "tier": "P",
+         "quote": "The goal of input controls is to slow down the pace of AI R&D (while ideally not slowing down safety and security work).",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development",
+         "tier": "P",
+         "quote": "AI developers must wait X months after training a new model before internally using it for AI R&D.",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development",
+         "tier": "P",
+         "quote": "I generally tend to prefer AI R&D deployment lags over compute caps, if I could only have one or the other.",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development",
+         "tier": "P",
+         "quote": "Compute caps could serve as an urgent measure to slow down AI progress now",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development",
+         "tier": "P",
+         "quote": "I’m just skeptical about gating on assessed risk.",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development",
+         "tier": "P",
+         "quote": "these dials could, in principle, be re-jiggered to ensure that US developers don’t lose their lead",
+         "accessed": "2026-12-18"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development",
+         "tier": "P",
+         "quote": "Nevertheless, I'm excited that they are being explored, particularly by California SB 27.",
+         "accessed": "2026-12-18"
+        }
+       ],
+       "added": "2026-12-18",
+       "last_checked": "2026-12-18",
+       "fn": [
+        {
+         "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development",
+         "tier": "P",
+         "label": "lesswrong.com"
+        }
+       ],
+       "title": "Sam Marks (leads Anthropic's Scalable Oversight team; “personal views”), “Why I like input controls for pacing AI development,”…",
+       "date": "Dec 17, 2026",
+       "blurb": "Inputs to AI R&D inside US AI developers: compute, and the use of new models for AI R&D; aim is to slow AI R&D “while ideally not slowing down safety and security work”"
+      },
       {
        "id": "proposals-iaps-break-glass-plan-halt-secure-frontier",
        "headline": "IAPS lays out a plan for an emergency US halt of frontier AI",
@@ -13641,6 +13983,42 @@
  ],
  "new": [
   {
+   "row": "congress-s6004-independent-ai-examiner-act",
+   "date": "2026-12-18",
+   "change": "Senator Mark Kelly introduced S.6004 on Dec 16; it would station Commerce Department examiners inside the largest AI companies and let them pause a model's training or internal use, with longer pauses needing a court.",
+   "status": "new"
+  },
+  {
+   "row": "proposals-sam-marks-why-i-like-input-controls",
+   "date": "2026-12-18",
+   "change": "Anthropic researcher Sam Marks published a personal post on Dec 17 arguing for limits on computing power for AI research and waiting periods before new models are used to build AI.",
+   "status": "new"
+  },
+  {
+   "row": "labs-industry-wide",
+   "date": "2026-12-18",
+   "change": "President Trump said on Dec 16 that Amazon and Microsoft may also sign the White House accord on superintelligence and make the same commitments as the six original signers.",
+   "status": "updated"
+  },
+  {
+   "row": "compute-amazon-aws-largest-cloud-anthropic-s-main-host",
+   "date": "2026-12-18",
+   "change": "Trump said on Dec 16 that Amazon may sign the White House accord; Amazon said the accord builds on how it already works.",
+   "status": "updated"
+  },
+  {
+   "row": "compute-microsoft-azure",
+   "date": "2026-12-18",
+   "change": "Trump said on Dec 16 that Microsoft may sign the White House accord; Microsoft said it is committed to carrying it out.",
+   "status": "updated"
+  },
+  {
+   "row": "compute-nvidia-designs-the-chips-behind-over-60-of-globa",
+   "date": "2026-12-18",
+   "change": "NVIDIA told a House committee on Dec 10 that cloud providers abroad will get its newest Vera Rubin systems only on lease, with NVIDIA keeping ownership and inspecting sites.",
+   "status": "updated"
+  },
+  {
    "row": "congress-hr11406-international-ai-safety-act",
    "date": "2026-12-17",
    "change": "Representatives Liccardo, Kiley, Moran and Ansari introduced H.R.11406 on Dec 14; it would have the State Department seek talks with China on AI testing, outside audits and incident reporting, plus an AI hotline.",
@@ -13651,45 +14029,9 @@
    "date": "2026-12-17",
    "change": "Google DeepMind released its Gemini Titanium cyber-defense model on Dec 16 only to vetted organizations, such as infrastructure operators and allied governments.",
    "status": "new"
-  },
-  {
-   "row": "states-dec-16-2026-ri-ky-nh-nm-ags-high-risk-ai",
-   "date": "2026-12-17",
-   "change": "Rhode Island, Kentucky, New Hampshire and New Mexico sued major US and Chinese AI companies on Dec 16, asking a federal court to pause training and release of high-risk AI until an independent monitor approves it.",
-   "status": "new"
-  },
-  {
-   "row": "congress-s5953-frontier-model-visibility-act",
-   "date": "2026-12-16",
-   "change": "Senators Banks and Kim introduced S.5953 on Dec 14; it would let the Commerce Department order a risky AI activity, including training, stopped for up to 30 days at a time.",
-   "status": "new"
-  },
-  {
-   "row": "congress-s5889-moratorium-on-ai-data-centers-act",
-   "date": "2026-12-16",
-   "change": "Added Senator Hawley's S.5889, introduced Dec 9, which would pause building or upgrading large AI data centers for a year unless household utility bills are protected.",
-   "status": "new"
-  },
-  {
-   "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
-   "date": "2026-12-16",
-   "change": "On Dec 15 Anthropic urged lawmakers to pass laws in 2027 that place independent evaluators inside AI companies and let governments seek court orders to restrict dangerous models.",
-   "status": "updated"
-  },
-  {
-   "row": "international-g20-us-presidency",
-   "date": "2026-12-16",
-   "change": "G20 leaders meeting in Miami adopted the Doral Declaration on Dec 15, embracing rapid AI development and leaving AI governance to each country, with no new international body.",
-   "status": "new"
-  },
-  {
-   "row": "states-dec-11-2026-gov-newsom-ca-eo-n-16-26",
-   "date": "2026-12-15",
-   "change": "On Dec 11 Governor Newsom ordered California agencies to prepare ways to measure AI-driven AI research and guidance for emergency shutdowns of AI models, ready for bills now before the Legislature.",
-   "status": "new"
   }
  ],
- "new_total": 84,
+ "new_total": 90,
  "picks": [],
  "sources": [
   {
@@ -14203,6 +14545,18 @@
    ],
    "rows": [
     {
+     "id": "src-labs-wh-accord-amazon-microsoft-2026-12-16",
+     "measure": "White House accord: Amazon and Microsoft cleared to sign (2026-12-16)",
+     "source": "[S] [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4837113/trump-amazon-microsoft-sign-white-house-ai-accord/); [S] [Fox Business](https://www.foxbusiness.com/fox-news-tech/trump-says-amazon-microsoft-sign-white-house-super-intelligence-accord)",
+     "check": "Updated Dec 18",
+     "notes": "Both outlets quote Trump's Truth Social post; company statements via Reuters as reported by Fox Business. No White House or company page with the signed text found; whether and when they have signed is not confirmed.",
+     "for": [
+      "labs-industry-wide",
+      "compute-amazon-aws-largest-cloud-anthropic-s-main-host",
+      "compute-microsoft-azure"
+     ]
+    },
+    {
      "id": "src-labs-anthropic-policy-principles-embedded-evaluators-2026-12-15",
      "measure": "Anthropic, “Policy principles for embedding independent evaluators in frontier AI companies” (2026-12-15)",
      "source": "[P] [Anthropic](https://www.anthropic.com/news/policy-principles-embedded-evaluators)",
@@ -14713,6 +15067,16 @@
     "Notes"
    ],
    "rows": [
+    {
+     "id": "src-compute-nvidia-vera-rubin-lease-framework-2026-12-10",
+     "measure": "NVIDIA: Vera Rubin lease-only framework for regional clouds (House Intelligence, Dec 10)",
+     "source": "[S] [NPR via OPB](https://www.opb.org/article/2026/12/10/nvidia-says-it-will-overhaul-chip-sales-outside-the-u-s/); [S] [SCMP](https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china)",
+     "check": "Updated Dec 18",
+     "notes": "From prepared remarks NVIDIA shared with the press for a closed, classified hearing; no NVIDIA page with the remarks found. Pricing and covered markets not stated.",
+     "for": [
+      "compute-nvidia-designs-the-chips-behind-over-60-of-globa"
+     ]
+    },
     {
      "id": "src-compute-nvidia-huang-on-pacing-all-in-sept-14-dreamforce",
      "measure": "NVIDIA: Huang on pacing (All-In, Sept 14; Dreamforce, Sept 15; Ezra Klein, Sept 23)",
@@ -15585,6 +15949,16 @@
    ],
    "rows": [
     {
+     "id": "src-congress-s6004-independent-ai-examiner-act-2026-12-16",
+     "measure": "Independent AI Examiner Act, S.6004 (Kelly) (2026-12-16)",
+     "source": "[P] [Sen. Kelly](https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/); [P] [Bill text linked by the sponsor (PDF)](https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf); [P] [One-pager (PDF)](https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf); [P] [GovInfo bill status](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6004.xml)",
+     "check": "Added Dec 18",
+     "notes": "Number, Dec 16 date, sole sponsor (no cosponsors listed) and Commerce referral from GovInfo bill status; GovInfo text not yet published. Provisions from the sponsor's release, one-pager and the Senate Legislative Counsel draft he links; the draft's line numbers limit quotes from it to short phrases. Introduced with S.5995 (AI Risk Assessment and Safety Act) and S.5996 (Defense AI Accountability Act), which are not yet rows.",
+     "for": [
+      "congress-s6004-independent-ai-examiner-act"
+     ]
+    },
+    {
      "id": "src-congress-hr11406-international-ai-safety-act-2026-12-14",
      "measure": "International AI Safety Act, H.R.11406 (Liccardo, Kiley, Moran, Ansari) (2026-12-14)",
      "source": "[P] [Rep. Liccardo](https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act); [P] [Bill text linked by the sponsor (PDF)](https://liccardo.house.gov/sites/evo-subsites/liccardo.house.gov/files/evo-media-document/international-ai-safety-act.pdf); [P] [GovInfo bill status](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11406.xml)",
@@ -16066,6 +16440,16 @@
     "Notes"
    ],
    "rows": [
+    {
+     "id": "src-proposals-sam-marks-why-i-like-input-controls-2026-12-17",
+     "measure": "Sam Marks, “Why I like input controls for pacing AI development” (LessWrong) (2026-12-17)",
+     "source": "[P] [LessWrong](https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development)",
+     "check": "Added Dec 18",
+     "notes": "Personal post by the lead of Anthropic's Scalable Oversight team, “not those of my employer”; based on a November internal document. Argues for input controls in general and names no numbers of its own; cites AI Futures Project modelling. Not scored: an argument for a class of measures, not a specified proposal. Karma 202 when read (Dec 18).",
+     "for": [
+      "proposals-sam-marks-why-i-like-input-controls"
+     ]
+    },
     {
      "id": "src-proposals-hardwired-pause-working-group-feasibility-2026-10-09",
      "measure": "Working Group on AI Pause Feasibility, “The Feasibility of a Hardwired Pause of Frontier AI Training” (2026-10-09)",
@@ -17821,6 +18205,48 @@
  ],
  "changelog": [
   {
+   "date": "2026-12-18",
+   "row": "congress-s6004-independent-ai-examiner-act",
+   "kind": "news",
+   "change": "Senator Mark Kelly introduced S.6004 on Dec 16; it would station Commerce Department examiners inside the largest AI companies and let them pause a model's training or internal use, with longer pauses needing a court."
+  },
+  {
+   "date": "2026-12-18",
+   "row": "congress-lv-s6004-independent-ai-examiner-act",
+   "kind": "news",
+   "change": "Kelly's Independent AI Examiner Act is added to the Congress control-surface table as a proposed pause, examination, training-notice and incident-reporting measure."
+  },
+  {
+   "date": "2026-12-18",
+   "row": "proposals-sam-marks-why-i-like-input-controls",
+   "kind": "news",
+   "change": "Anthropic researcher Sam Marks published a personal post on Dec 17 arguing for limits on computing power for AI research and waiting periods before new models are used to build AI."
+  },
+  {
+   "date": "2026-12-18",
+   "row": "labs-industry-wide",
+   "kind": "news",
+   "change": "President Trump said on Dec 16 that Amazon and Microsoft may also sign the White House accord on superintelligence and make the same commitments as the six original signers."
+  },
+  {
+   "date": "2026-12-18",
+   "row": "compute-amazon-aws-largest-cloud-anthropic-s-main-host",
+   "kind": "news",
+   "change": "Trump said on Dec 16 that Amazon may sign the White House accord; Amazon said the accord builds on how it already works."
+  },
+  {
+   "date": "2026-12-18",
+   "row": "compute-microsoft-azure",
+   "kind": "news",
+   "change": "Trump said on Dec 16 that Microsoft may sign the White House accord; Microsoft said it is committed to carrying it out."
+  },
+  {
+   "date": "2026-12-18",
+   "row": "compute-nvidia-designs-the-chips-behind-over-60-of-globa",
+   "kind": "news",
+   "change": "NVIDIA told a House committee on Dec 10 that cloud providers abroad will get its newest Vera Rubin systems only on lease, with NVIDIA keeping ownership and inspecting sites."
+  },
+  {
    "date": "2026-12-17",
    "row": "congress-hr11406-international-ai-safety-act",
    "kind": "news",
@@ -18696,6 +19122,117 @@
     "page": "congress.html",
     "design": 18,
     "readiness": 2,
+    "unknown": 0
+   },
+   {
+    "row": "congress-s6004-independent-ai-examiner-act",
+    "primary_url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf",
+    "scores": {
+     "D1": {
+      "score": 1,
+      "quote": "outpacing the ability of the covered",
+      "url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf",
+      "note": "Halts may target automated AI R&D that outpaces the developer's oversight, but only case by case; no standing limit on AI-driven AI research."
+     },
+     "D2": {
+      "score": 2,
+      "quote": "may issue a written halt directive requiring a",
+      "url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf",
+      "note": "The BIS examiner-in-charge or the Under Secretary issues halts, not the company."
+     },
+     "D3": {
+      "score": 2,
+      "quote": "Federal examiners assess model security, dangerous capabilities, and safeguards.",
+      "url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf",
+      "note": "Federal examiners test models themselves, with access to weights and computing resources."
+     },
+     "D4": {
+      "score": 2,
+      "quote": "including if the covered developer or an affiliate",
+      "url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf",
+      "note": "Covers affiliates, internal deployment, fine-tuning and RL compute, capability-based coverage below the compute line, and moving the same weights to another site."
+     },
+     "D5": {
+      "score": 2,
+      "quote": "any halt longer than 14 days needs a court's approval",
+      "url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf",
+      "note": "Halts lapse in 72 hours unless the Secretary confirms; court needed beyond 14 days; no reissue on the same facts; Inspector General audits; notice to Congress."
+     },
+     "D6": {
+      "score": 2,
+      "quote": "Companies must demonstrate that they addressed the risk before a court will let them resume.",
+      "url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf",
+      "note": "Exit is verified remediation; BIS must rescind once the risk is addressed, and the court can dissolve an extended halt."
+     },
+     "D7": {
+      "score": 1,
+      "quote": "Developers undergo annual on-site examinations and continuous supervision between examinations.",
+      "url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf",
+      "note": "Narrow national-security scope and only very large models, but a new on-site examination regime."
+     },
+     "D8": {
+      "score": 0,
+      "quote": "run, evaluation, or internal deployment of a",
+      "url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf",
+      "note": "Halts reach only a specific activity and are temporary; the text bars approval before training. No published estimate."
+     },
+     "D9": {
+      "score": 1,
+      "quote": "Federal examiners assess model security, dangerous capabilities, and safeguards.",
+      "url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf",
+      "note": "Pairs examinations with weight-security and exfiltration review (c); no limit on banked progress or staged relaxation."
+     },
+     "D10": {
+      "score": 2,
+      "quote": "be no broader than necessary to ad",
+      "url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent-AI-Examiner-Act.pdf",
+      "note": "None of the listed problems found in the text."
+     },
+     "D11": {
+      "score": 2,
+      "quote": "daily civil penalties of up to the greater of $10 million or 1 percent of annual gross revenue",
+      "url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf",
+      "note": "Revenue-scaled daily penalties and court enforcement; first full examinations within 12 months of enactment."
+     },
+     "R1": {
+      "score": 1,
+      "quote": "Today, Senator Mark Kelly (D-AZ) introduced three bills",
+      "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/",
+      "note": "Introduced Dec 16, 2026 (S.6004); GovInfo text not yet published."
+     },
+     "R2": {
+      "score": 1,
+      "quote": "Today, Senator Mark Kelly (D-AZ) introduced three bills",
+      "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/",
+      "note": "Sole sponsor, no cosponsors; the 119th Congress ends Jan 3, 2027, so it must be reintroduced."
+     },
+     "R3": {
+      "score": 1,
+      "quote": "Developers undergo annual on-site examinations and continuous supervision between examinations.",
+      "url": "https://www.kelly.senate.gov/wp-content/uploads/2026/12/Independent_AI_Examiner_Act_One_Page.pdf",
+      "note": "Program within 180 days, teams within 6 months of notice, first full examination within 12 months."
+     }
+    },
+    "stack_role": [
+     "gauge",
+     "brake",
+     "referee"
+    ],
+    "flags": {
+     "antitrust_exposure": false,
+     "needs_china_cooperation": false,
+     "us_lead_effect": "unclear"
+    },
+    "scored_by": "Claude",
+    "scored_on": "2026-12-18",
+    "plain_summary": "A federal bill placing Commerce Department examiners inside the largest AI companies, able to pause a model's training or internal use for up to 14 days, longer with a court's approval.",
+    "kind": "Federal bill",
+    "rubric": "2",
+    "title": "Independent AI Examiner Act, S.6004 (Kelly)",
+    "section": "Congress",
+    "page": "congress.html",
+    "design": 17,
+    "readiness": 3,
     "unknown": 0
    },
    {
@@ -22957,21 +23494,23 @@
   "data_center_pauses": 4,
   "state_laws_enacted": 3,
   "state_bills_pending": 11,
-  "congress_items": 39,
-  "proposals": 69,
-  "rows": 317
+  "congress_items": 40,
+  "proposals": 70,
+  "rows": 319
  },
  "analysed": [
   "congress-hr11406-international-ai-safety-act",
   "congress-monitor-act-s-5856-schiff",
   "congress-s5889-moratorium-on-ai-data-centers-act",
   "congress-s5953-frontier-model-visibility-act",
+  "congress-s6004-independent-ai-examiner-act",
   "congress-slotkin-ai-plan-frontier-pause",
   "labs-deepseek-risk-management-framework-dec-3-the-fir",
   "proposals-dean-ball-is-insurance-the-answer",
   "proposals-gould-bostock-a-60-day-waiting-period-would-dela",
   "proposals-hardwired-pause-working-group-feasibility",
   "proposals-iaps-break-glass-plan-halt-secure-frontier",
+  "proposals-sam-marks-why-i-like-input-controls",
   "states-aug-24-2026-alabama-ag-marshall",
   "states-aug-3-nov-13-2026",
   "states-ca-ab-1-assure-act-bauer-kahan",
@@ -23766,6 +24305,28 @@
    "date": "2026-08-06",
    "url": "https://ifp.org/preparing-for-ai-research-automation/",
    "row": "proposals-institute-for-progress-23-recommendations"
+  },
+  {
+   "who": "Sam Marks (Anthropic, personal views)",
+   "type": "writer",
+   "design": "allocation",
+   "stance": "proposes",
+   "specifics": "Caps on the share of compute used for AI R&D, as “an urgent measure” now; backs SB 27's cap",
+   "date": "2026-12-17",
+   "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development",
+   "row": "proposals-sam-marks-why-i-like-input-controls",
+   "work": "“Why I like input controls for pacing AI development”"
+  },
+  {
+   "who": "Sam Marks (Anthropic, personal views)",
+   "type": "writer",
+   "design": "deployment_gap",
+   "stance": "proposes",
+   "specifics": "A wait of X months before a new model is used for AI R&D; preferred over compute caps if only one",
+   "date": "2026-12-17",
+   "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development",
+   "row": "proposals-sam-marks-why-i-like-input-controls",
+   "work": "“Why I like input controls for pacing AI development”"
   }
  ],
  "bill_coverage": [
@@ -25313,6 +25874,60 @@
  "ticker": {
   "news": [
    {
+    "date": "2026-12-18",
+    "text": "Senator Mark Kelly introduced S.6004 on Dec 16; it would station Commerce Department examiners inside the largest AI companies and let them pause a model's training or internal use, with longer pauses needing a court.",
+    "row": "congress-s6004-independent-ai-examiner-act",
+    "page": "congress.html",
+    "headline": "Kelly's S.6004 puts federal examiners inside AI companies with a pause power",
+    "section": "Congress",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-18",
+    "text": "Anthropic researcher Sam Marks published a personal post on Dec 17 arguing for limits on computing power for AI research and waiting periods before new models are used to build AI.",
+    "row": "proposals-sam-marks-why-i-like-input-controls",
+    "page": "proposals.html",
+    "headline": "Anthropic researcher Sam Marks argues for caps on AI research inputs",
+    "section": "Non-governmental proposals",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-18",
+    "text": "President Trump said on Dec 16 that Amazon and Microsoft may also sign the White House accord on superintelligence and make the same commitments as the six original signers.",
+    "row": "labs-industry-wide",
+    "page": "labs.html",
+    "headline": "White House superintelligence accord, without pause or penalties, opens to Amazon and Microsoft",
+    "section": "Frontier AI companies",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-18",
+    "text": "Trump said on Dec 16 that Amazon may sign the White House accord; Amazon said the accord builds on how it already works.",
+    "row": "compute-amazon-aws-largest-cloud-anthropic-s-main-host",
+    "page": "compute.html",
+    "headline": "Amazon, Anthropic's main cloud host, cleared to join the White House accord",
+    "section": "Compute supply chain",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-18",
+    "text": "Trump said on Dec 16 that Microsoft may sign the White House accord; Microsoft said it is committed to carrying it out.",
+    "row": "compute-microsoft-azure",
+    "page": "compute.html",
+    "headline": "Microsoft's Azure cloud, host of major AI models, cleared to join accord",
+    "section": "Compute supply chain",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-18",
+    "text": "NVIDIA told a House committee on Dec 10 that cloud providers abroad will get its newest Vera Rubin systems only on lease, with NVIDIA keeping ownership and inspecting sites.",
+    "row": "compute-nvidia-designs-the-chips-behind-over-60-of-globa",
+    "page": "compute.html",
+    "headline": "NVIDIA requires chip location checks abroad; Huang says slowing down is wrong",
+    "section": "Compute supply chain",
+    "type": "tracker"
+   },
+   {
     "date": "2026-12-17",
     "text": "Representatives Liccardo, Kiley, Moran and Ansari introduced H.R.11406 on Dec 14; it would have the State Department seek talks with China on AI testing, outside audits and incident reporting, plus an AI hotline.",
     "row": "congress-hr11406-international-ai-safety-act",
@@ -25617,60 +26232,6 @@
     "headline": "Young and Cantwell's S.3952 writes the federal AI testing center into law",
     "section": "Congress",
     "type": "tracker"
-   },
-   {
-    "date": "2026-12-11",
-    "text": "California AB 1, the ASSURE Act, was introduced on Dec 7.",
-    "row": "states-ca-ab-1-assure-act-bauer-kahan",
-    "page": "states.html",
-    "headline": "California AB 1, ASSURE Act, would embed state evaluators in AI companies",
-    "section": "US states",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-11",
-    "text": "California SB 27, the Keeping Human Control of AI Act, was introduced on Dec 7.",
-    "row": "states-ca-keeping-human-control-of-ai-act-becker",
-    "page": "states.html",
-    "headline": "California SB 27 would let the state limit AI companies’ computing power",
-    "section": "US states",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-11",
-    "text": "Texas's grid operator reported on Dec 10 that 234 of 252 proposed large data centers qualify to connect; regulators discuss it on Dec 17.",
-    "row": "states-aug-3-nov-13-2026",
-    "page": "states.html",
-    "headline": "Texas Governor Abbott orders data-center grid audit and permit pause, since lifted",
-    "section": "US states",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-03",
-    "text": "National Security Agency: Reportedly asked OpenAI, Anthropic and Google to pause AI cryptography research (reported by the New York Times and Reuters); the agency says it is not slowing technology.",
-    "row": "executive-nsa-late-nov-dec-3-2026",
-    "page": "executive.html",
-    "headline": "National Security Agency",
-    "section": "US executive branch, by agency",
-    "type": "event"
-   },
-   {
-    "date": "2026-11-30",
-    "text": "Anthropic: Delayed training its next model by at least six weeks, to January, and paused general release of new top models.",
-    "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
-    "page": "labs.html",
-    "headline": "Anthropic",
-    "section": "Frontier AI companies",
-    "type": "event"
-   },
-   {
-    "date": "2026-11-09",
-    "text": "Anthropic: Gave its Mythos 5.2 model only to vetted organizations, with its ability to do AI research deliberately limited.",
-    "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
-    "page": "labs.html",
-    "headline": "Anthropic",
-    "section": "Frontier AI companies",
-    "type": "event"
    }
   ],
   "context": [

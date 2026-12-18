@@ -5,6 +5,18 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-compute-nvidia-vera-rubin-lease-framework-2026-12-10
+  measure: >-
+    NVIDIA: Vera Rubin lease-only framework for regional clouds (House Intelligence, Dec 10)
+  source: >-
+    [S] [NPR via OPB](https://www.opb.org/article/2026/12/10/nvidia-says-it-will-overhaul-chip-sales-outside-the-u-s/);
+    [S] [SCMP](https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china)
+  check: Updated Dec 18
+  notes: >-
+    From prepared remarks NVIDIA shared with the press for a closed, classified hearing; no NVIDIA page
+    with the remarks found. Pricing and covered markets not stated.
+  for:
+  - compute-nvidia-designs-the-chips-behind-over-60-of-globa
 - id: src-compute-nvidia-huang-on-pacing-all-in-sept-14-dreamforce
   measure: >-
     NVIDIA: Huang on pacing (All-In, Sept 14; Dreamforce, Sept 15; Ezra Klein, Sept 23)

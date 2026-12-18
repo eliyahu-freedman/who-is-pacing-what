@@ -5,6 +5,20 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-labs-wh-accord-amazon-microsoft-2026-12-16
+  measure: 'White House accord: Amazon and Microsoft cleared to sign (2026-12-16)'
+  source: >-
+    [S] [Washington Examiner](https://www.washingtonexaminer.com/news/white-house/4837113/trump-amazon-microsoft-sign-white-house-ai-accord/);
+    [S] [Fox Business](https://www.foxbusiness.com/fox-news-tech/trump-says-amazon-microsoft-sign-white-house-super-intelligence-accord)
+  check: Updated Dec 18
+  notes: >-
+    Both outlets quote Trump's Truth Social post; company statements via Reuters as reported by Fox Business.
+    No White House or company page with the signed text found; whether and when they have signed is not
+    confirmed.
+  for:
+  - labs-industry-wide
+  - compute-amazon-aws-largest-cloud-anthropic-s-main-host
+  - compute-microsoft-azure
 - id: src-labs-anthropic-policy-principles-embedded-evaluators-2026-12-15
   measure: >-
     Anthropic, “Policy principles for embedding independent evaluators in frontier AI companies” (2026-12-15)
