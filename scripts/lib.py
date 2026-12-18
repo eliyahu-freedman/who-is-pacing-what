@@ -52,6 +52,7 @@ def load_all(root=ROOT):
         "glossary": opt("glossary.yaml") or [],
         "builder": opt("builder.yaml") or {},
         "estimates": opt("estimates.yaml") or [],
+        "how_pacing": opt("how_pacing.yaml") or {},
         "context": opt("context.yaml") or [],
         "scores": opt("scores.yaml") or [],
         "analyses": analyses,

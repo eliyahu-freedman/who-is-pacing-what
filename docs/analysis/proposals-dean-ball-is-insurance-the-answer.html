@@ -349,6 +349,18 @@ tbody th{font-weight:700}
 .sc-pt[aria-pressed=true] span{background:var(--ink);outline:2px solid var(--ink);outline-offset:3px}
 .sc-lbl{position:absolute;font:600 16px/1.25 var(--ui);color:var(--ink);white-space:nowrap;pointer-events:none}
 
+/* ---- how pacing works ---- */
+.hp-side{display:inline-block;font:600 14px/1.4 var(--ui);letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:4px;margin:0 0 8px;border:1px solid currentColor}
+.hp-side.input{color:#2f6b3a}.hp-side.middle{color:#7a5a12}.hp-side.outcome{color:#2c4f86}.hp-side.question{color:var(--ink2)}
+.hp-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin:14px 0}
+.hp-cols>div{border-top:3px solid var(--rule,#ccc);padding-top:10px}
+.hp-cols h3{font-size:22px;margin:0 0 8px}
+.hp-kind{margin:0 0 18px}
+.hp-kind h4{font:600 18px/1.4 var(--sans);margin:0 0 4px;text-transform:none;letter-spacing:0;color:var(--ink)}
+.hp-kind blockquote{margin:4px 0 6px;padding-left:12px;border-left:3px solid var(--link);font-style:italic}
+.hp-kind ul,.hp-list{margin:4px 0 0;padding-left:1.2em}.hp-kind li,.hp-list li{margin:0 0 4px}
+.hp-th{font:400 19px/1.45 var(--mono);color:var(--link);margin:0 0 10px}
+.hp-case>li{margin:0 0 14px}.hp-case blockquote{margin:4px 0 0;padding-left:14px;border-left:3px solid var(--accent);font-style:italic;max-width:38em}
 /* ---- designs ---- */
 .design{scroll-margin-top:16px}
 .design h3{font-size:24px;margin:0 0 6px}
@@ -692,7 +704,7 @@ h3.sub{font-size:22px;margin:30px 0 4px}
 <button type="button" id="b-search" aria-expanded="false" aria-controls="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span class="vh">Search</span></button>
 <button type="button" id="b-menu" aria-expanded="false" aria-controls="nav">Menu</button>
 </div><div class="hdr-tools"><nav class="nav" id="nav" aria-label="Main">
-<a href="index.html" data-p="home">Overview</a><a href="happened.html" data-p="happened">What happened</a><a href="top-proposals.html" data-p="top">Proposals</a><a href="designs.html" data-p="designs">Who supports what</a><a href="tracker.html" data-p="tracker">Full tracker</a>
+<a href="index.html" data-p="home">Overview</a><a href="how-pacing-works.html" data-p="how">How pacing works</a><a href="happened.html" data-p="happened">What happened</a><a href="top-proposals.html" data-p="top">Proposals</a><a href="designs.html" data-p="designs">Who supports what</a><a href="tracker.html" data-p="tracker">Full tracker</a>
 </nav><div class="search" id="search" role="search">
 <label class="vh" for="q">Search the tracker</label>
 <input id="q" type="search" placeholder="Search" autocomplete="off">
@@ -871,7 +883,7 @@ function toggler(btn,panel,focusSel){
 }
 toggler(byId("b-menu"), byId("nav")); toggler(byId("b-search"), byId("search"), "input");
 function setNav(p){ $$("#nav a").forEach(a => { if (a.dataset.p === p) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); }); }
-setNav(["home","happened","top","designs"].includes(PAGE) ? PAGE : PAGE === "builder" ? "top" : PAGE === "latest" ? "" : "tracker");
+setNav(["home","how","happened","top","designs"].includes(PAGE) ? PAGE : PAGE === "builder" ? "top" : PAGE === "latest" ? "" : "tracker");
 /* The Proposals area has two pages; a second row of links shows on both, and on the analysis of a scored proposal. */
 function setSub(p){ const n = byId("subnav"); if (!n) return; n.hidden = false; $$("a", n).forEach(a => { if (a.dataset.s === p) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); }); }
 if (PAGE === "top" || PAGE === "builder") setSub(PAGE);
@@ -1335,6 +1347,66 @@ function mountTop(D, idx, A){
   sc.addEventListener("click", e => { const b = e.target.closest(".sc-pt"); if (b) show(b.dataset.k); });
 }
 
+/* ----- how pacing works ----- */
+const HP_SIDE = {input:"Input control", middle:"In between", outcome:"Outcome-based", question:"Open question"};
+const hpTag = k => '<span class="hp-side ' + esc(k) + '">' + esc(HP_SIDE[k] || k) + "</span>";
+function hpRows(idx, ids){
+  const ok = (ids||[]).filter(r => idx[r]);
+  return ok.length ? "<ul>" + ok.map(r => '<li><a href="' + rowHref(idx,r) + '">' + esc(plainTitle(idx[r].r.headline || r)) + "</a></li>").join("") + "</ul>" : "<p>None in the tracker yet.</p>";
+}
+function hpQuote(q, src){
+  const w = q.by ? q : src;
+  return "<blockquote><p>“" + esc(rmQ(q.text)) + "”</p>" + (w ? '<cite>— <a href="' + esc(q.url || w.url) + '" target="_blank" rel="noopener">' + esc(w.by + (w.work ? ", " + w.work : w.title ? ", " + w.title : "")) + "</a>" + (w.date ? " (" + esc(fd(String(w.date))) + ")" : "") + "</cite>" : "") + "</blockquote>";
+}
+function renderHow(D, idx){
+  const H = D.how_pacing || {}, DS = D.designs || [], E = D.endorsements || [], L = H.levers || {}, T = H.threats || {}, B = H.debate || {};
+  const dz = k => DS.find(d => d.key === k);
+  const side = {}; (B.kinds || []).forEach(k => { if (k.design) side[k.design] = k.side; (k.designs_also||[]).forEach(x => { side[x] = k.side; }); });
+  const thName = {}; (T.items || []).forEach(t => { thName[t.key] = t.name; });
+  let h = '<section class="lead"><p class="kicker">How pacing works · ' + esc(D.as_of) + "</p><h1>How pacing works</h1>" + (H.intro ? '<p class="rest">' + esc(H.intro) + "</p>" : "") +
+    '<ol class="hp-list"><li><a href="#h-levers">The levers</a></li><li><a href="#h-threat">The threat each lever acts on</a></li><li><a href="#h-debate">Pacing inputs or outcomes?</a></li></ol></section>';
+  /* 1. levers */
+  const card = (k, n) => { const d = dz(k); if (!d) return "";
+    const ex = []; E.filter(e => e.design === k && e.stance === "proposes" && e.row && idx[e.row]).forEach(e => { if (!ex.includes(e.row)) ex.push(e.row); });
+    (d.bills || []).filter(b => ["statute","notice","power_only"].includes(b.status) && b.row && idx[b.row]).forEach(b => { if (!ex.includes(b.row)) ex.push(b.row); });
+    const acts = Object.keys(d.theories || {}).filter(t => d.theories[t] === "yes").map(t => thName[t] || t);
+    return '<article class="design" id="lever-' + esc(k) + '"><h3>' + n + ". " + esc(dName(d)) + "</h3>" + (side[k] ? hpTag(side[k]) : "") + akaLine(d) +
+      '<p class="rule">' + esc(d.rule || "") + "</p>" + quotesHTML(d) +
+      (acts.length ? "<h4>Acts on</h4><p>" + acts.map(esc).join(", ") + ' <span class="note">(the tracker’s judgment)</span></p>' : "") +
+      "<h4>In the tracker</h4>" + hpRows(idx, ex.slice(0,4)) +
+      '<p class="more"><a href="designs.html#' + esc(k) + '">Everyone who supports it, and what the bills do →</a></p>' +
+      ((d.reading||[]).length ? "<details><summary>Read more</summary>" + readingHTML(d) + "</details>" : "") + "</article>"; };
+  let n = 0;
+  h += '<section class="sec" aria-labelledby="h-levers"><h2 id="h-levers">1. The levers</h2>' +
+    (L.five_source ? '<p class="intro">Levers 1–5 are the five in <a href="' + esc(L.five_source.url) + '" target="_blank" rel="noopener">' + esc(L.five_source.label) + "</a>. The tracker added 6 and 7.</p>" : "") +
+    (L.five || []).map(k => card(k, ++n)).join("") + (L.added || []).map(k => card(k, ++n)).join("") +
+    ((L.outside||[]).length ? '<h3>Outside the seven</h3><ul class="hp-list">' + L.outside.map(o => "<li><strong>" + esc(o.name) + ".</strong> " + o.reading.map(r => '<a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(r.title) + "</a>, " + esc(r.by) + " (" + esc(String(r.date)) + ")").join("; ") + (o.section ? ' · <a href="' + esc(o.section) + '">Tracker section</a>' : "") + "</li>").join("") + "</ul>" : "") + "</section>";
+  /* 2. threat */
+  h += '<section class="sec" aria-labelledby="h-threat"><h2 id="h-threat">2. The threat each lever acts on</h2>' + (T.lead ? '<p class="intro">' + esc(T.lead) + "</p>" : "") +
+    (T.items || []).map(t => { const ls = DS.filter(d => (d.theories||{})[t.key] === "yes");
+      return '<article class="design" id="threat-' + esc(t.key) + '"><h3>' + esc(t.name) + '</h3><p class="hp-th">' + esc(t.name.replace(/ \(.*\)$/,"")) + " → " + esc(t.arrow) + "</p>" + (t.quotes||[]).map(q => hpQuote(q)).join("") +
+        (ls.length ? "<h4>Levers that act on it</h4><p>" + ls.map(d => '<a href="#lever-' + esc(d.key) + '">' + esc(dName(d)) + "</a>").join(", ") + ' <span class="note">(the tracker’s judgment)</span></p>' : "") +
+        ((t.rows||[]).length ? "<h4>" + esc(t.rows_label || "In the tracker") + "</h4>" + hpRows(idx, t.rows) : "") +
+        ((t.reading||[]).length ? '<h4>Read more</h4><ul class="reading">' + t.reading.map(r => '<li><a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(r.title) + "</a>, " + esc(r.by) + " (" + esc(String(r.date)) + ")</li>").join("") + "</ul>" : "") + "</article>"; }).join("") +
+    '<p class="more"><a href="designs.html#h-th">Every lever against every worry, in one table →</a></p></section>';
+  /* 3. debate */
+  const S = B.source || {};
+  const srcLink = S.url ? '<a href="' + esc(S.url) + '" target="_blank" rel="noopener">' + esc(S.by) + ", “" + esc(S.title) + "”</a> (" + esc(fd(String(S.date))) + ")" : "";
+  const sides = ["input","middle","outcome"];
+  h += '<section class="sec" aria-labelledby="h-debate"><h2 id="h-debate">3. Pacing inputs or outcomes?</h2><p class="intro">Definitions, examples and arguments below are quoted from ' + srcLink + ", unless marked.</p>" +
+    '<div class="hp-cols">' + sides.map(sd => { const df = (B.definitions||[]).find(x => x.side === sd);
+      return "<div>" + hpTag(sd) + "<h3>" + esc(df ? df.name : HP_SIDE[sd]) + "</h3>" + (df ? "<blockquote><p>“" + esc(df.text) + "”</p></blockquote>" : "") +
+        (B.kinds||[]).filter(k => k.side === sd).map(k => '<div class="hp-kind"><h4>' + esc(k.name) + "</h4>" + (k.example ? "<blockquote>“" + esc(k.example) + "”</blockquote>" : k.not_marks ? '<p class="note">Not in Marks’s list; the tracker’s addition.</p>' : "") +
+          (k.design && dz(k.design) ? '<p>Lever: <a href="#lever-' + esc(k.design) + '">' + esc(dName(dz(k.design))) + "</a>" + (k.designs_also||[]).filter(dz).map(x => ', <a href="#lever-' + esc(x) + '">' + esc(dName(dz(x))) + "</a>").join("") + "</p>" : "") +
+          "<p>In the tracker:</p>" + hpRows(idx, k.rows) + "</div>").join("") + "</div>"; }).join("") + "</div>" +
+    "<h3>Marks’s case for input controls</h3><ol class=\"hp-case\">" + (B.case_for_input||[]).map(c => "<li><strong>" + esc(c.head) + "</strong><blockquote>“" + esc(c.text) + "”</blockquote></li>").join("") + "</ol>" +
+    "<h3>What Marks concedes</h3>" + (B.concessions||[]).map(c => hpQuote(c, S)).join("") +
+    "<h3>Waiting periods versus compute caps</h3>" + (B.lags_vs_caps||[]).map(c => hpQuote(c, S)).join("") +
+    "<h3>Other voices</h3>" + ["input","outcome","question"].map(sd => { const os = (B.others||[]).filter(o => o.side === sd); if (!os.length) return "";
+      return '<div class="hp-kind">' + hpTag(sd) + os.map(o => (o.text ? hpQuote(o) : '<p><a href="' + esc(o.url) + '" target="_blank" rel="noopener">“' + esc(o.work) + "”</a>, " + esc(o.by) + " (" + esc(fd(String(o.date))) + ")</p>") +
+        (o.row && idx[o.row] ? '<p class="note"><a href="' + rowHref(idx,o.row) + '">See the entry in the tracker</a></p>' : "")).join("") + "</div>"; }).join("") + "</section>";
+  return h;
+}
 /* ----- designs ----- */
 const dName = d => (d && (d.plain_name || d.name)) || "";
 function relTypes(D, d){
@@ -2225,6 +2297,7 @@ Promise.all(need).then(res => {
   else if (PAGE === "happened") h = renderHappened(D, idx);
   else if (PAGE === "top") h = renderTop(D, idx, A);
   else if (PAGE === "designs") h = renderDesigns(D, idx);
+  else if (PAGE === "how") h = renderHow(D, idx);
   else if (PAGE === "builder") h = renderBuilder(D);
   else if (PAGE === "tracker") h = renderTracker(D);
   else if (PAGE === "sources") h = renderSources(D);

@@ -25735,6 +25735,370 @@
    "model_note": "Based on algorithmic-progress evidence and Anthropic training-run sizes; illustrative AI Futures Model trajectories"
   }
  ],
+ "how_pacing": {
+  "intro": "This page sets out the tracker's taxonomy of pacing: the levers, the risk each one is meant to act on, and the debate over controlling inputs versus outcomes. Quotations are verbatim. Groupings and labels are the tracker's.",
+  "levers": {
+   "five_source": {
+    "label": "Paradigm 3, “Humans on AI",
+    "url": "https://p3humansonai.substack.com/p/humans-on-ai-75-december-1-2026"
+   },
+   "five": [
+    "compute_cap",
+    "allocation",
+    "deployment_gap",
+    "loss_floor",
+    "capability_ceiling"
+   ],
+   "added": [
+    "growth_rate",
+    "oversight_floor"
+   ],
+   "outside": [
+    {
+     "name": "Verification and monitoring",
+     "reading": [
+      {
+       "title": "What Does It Take to Catch a Chinchilla?",
+       "by": "Yonadav Shavit",
+       "date": "2023",
+       "url": "https://arxiv.org/abs/2303.11341"
+      },
+      {
+       "title": "Hardware-Enabled Governance Mechanisms",
+       "by": "Kulp et al. (RAND)",
+       "date": "2024",
+       "url": "https://www.rand.org/pubs/working_papers/WRA3056-1.html"
+      },
+      {
+       "title": "Mechanisms to Verify International Agreements About AI Development",
+       "by": "Scher and Thiergart (MIRI)",
+       "date": "2025",
+       "url": "https://arxiv.org/abs/2506.15867"
+      },
+      {
+       "title": "Verification for International AI Governance",
+       "by": "Harack, Trager et al. (Oxford AIGI)",
+       "date": "2025",
+       "url": "https://www.oxfordmartin.ox.ac.uk/publications/verification-for-international-ai-governance"
+      }
+     ],
+     "section": "verification.html"
+    },
+    {
+     "name": "Deterrence",
+     "reading": [
+      {
+       "title": "Superintelligence Strategy",
+       "by": "Hendrycks, Schmidt and Wang",
+       "date": "2025",
+       "url": "https://arxiv.org/abs/2503.05628"
+      }
+     ]
+    }
+   ]
+  },
+  "threats": {
+   "lead": "The field can't agree what causes the risk, so it can't agree what to regulate.",
+   "items": [
+    {
+     "key": "pretraining",
+     "name": "Pretraining",
+     "arrow": "general capability",
+     "quotes": [
+      {
+       "text": "So far, the (exponentially) more compute and data you put in, the more intelligence you get out.",
+       "by": "Dwarkesh Patel and Gavin Leech",
+       "work": "The Scaling Era, ch. 1 “Scaling”",
+       "date": "2025",
+       "url": "https://press.stripe.com/scaling"
+      }
+     ]
+    },
+    {
+     "key": "rl",
+     "name": "Reinforcement learning (RL)",
+     "arrow": "persistence and coherence",
+     "quotes": [
+      {
+       "text": "Pretraining is alignment neutral in the sense that it has good representations as well as representations of doing bad things, but it’s not scheming against you. Misalignment can arise once you’re doing more long-horizon training.",
+       "by": "Leopold Aschenbrenner",
+       "work": "The Scaling Era, ch. 4 “Safety”",
+       "date": "2025",
+       "url": "https://press.stripe.com/scaling"
+      }
+     ]
+    },
+    {
+     "key": "rsi",
+     "name": "Recursive self-improvement (RSI)",
+     "arrow": "multiplier plus loss of oversight",
+     "quotes": [
+      {
+       "text": "as time goes on, AI labor becomes a more important driver of AI progress. This is why recursive self-improvement (RSI) would be so fast and concerning.",
+       "by": "Sam Marks",
+       "work": "Why I like input controls for pacing AI development",
+       "date": "2026-12-17",
+       "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"
+      },
+      {
+       "text": "Our attempts to do alignment have to take place in a very short time window, because if a [capability required to automate AI] safety emerges only when an AI has near-human-level intelligence, that’s potentially deep into an intelligence explosion.",
+       "by": "Carl Shulman",
+       "work": "The Scaling Era, ch. 7 “Explosion”",
+       "date": "2025",
+       "url": "https://press.stripe.com/scaling"
+      }
+     ],
+     "reading": [
+      {
+       "title": "Will AI R&D Automation Cause a Software Intelligence Explosion?",
+       "by": "Daniel Eth and Tom Davidson (Forethought)",
+       "date": "2025",
+       "url": "https://www.forethought.org/research/will-ai-r-and-d-automation-cause-a-software-intelligence-explosion"
+      },
+      {
+       "title": "How Quick and Big Would a Software Intelligence Explosion Be?",
+       "by": "Davidson and Houlden (Forethought)",
+       "date": "2025",
+       "url": "https://www.forethought.org/research/how-quick-and-big-would-a-software-intelligence-explosion-be.pdf"
+      }
+     ]
+    },
+    {
+     "key": "power",
+     "name": "Power concentration",
+     "arrow": "a small group seizes power",
+     "quotes": [
+      {
+       "text": "An AI-enabled coup could be staged by a very small group, or just a single person, and could occur even in established democracies.",
+       "by": "Tom Davidson, Lukas Finnveden and Rose Hadshar (Forethought)",
+       "work": "AI-Enabled Coups: How a Small Group Could Use AI to Seize Power",
+       "date": "2025",
+       "url": "https://www.forethought.org/research/ai-enabled-coups-how-a-small-group-could-use-ai-to-seize-power"
+      }
+     ],
+     "rows": [
+      "states-ca-ab-1-assure-act-bauer-kahan",
+      "congress-safe-ai-act-discussion-draft-beyer-jacobs-maloy"
+     ],
+     "rows_label": "Bills that test models for secret loyalties"
+    }
+   ]
+  },
+  "debate": {
+   "source": {
+    "by": "Sam Marks",
+    "title": "Why I like input controls for pacing AI development",
+    "date": "2026-12-17",
+    "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"
+   },
+   "definitions": [
+    {
+     "side": "input",
+     "name": "Input controls",
+     "text": "Input controls on AI development are policies that place limits on the factors of production for AI progress, such as compute, human labor, and AI itself."
+    },
+    {
+     "side": "outcome",
+     "name": "Outcome-based policies (“output” controls)",
+     "text": "I’ll call policies like these outcome-based policies, because they attempt to tie restrictions on AI developers directly to safety outcomes we care about."
+    },
+    {
+     "side": "middle",
+     "name": "In between",
+     "text": "A type of policy that’s somewhere in the middle between outcome-based policies and input controls is capabilities caps: rules that say that maximum capabilities of frontier models cannot exceed some threshold (which might increase over time)."
+    }
+   ],
+   "kinds": [
+    {
+     "side": "input",
+     "name": "Compute caps",
+     "example": "AI developers cannot use more than X% of their compute for AI R&D.",
+     "design": "allocation",
+     "rows": [
+      "states-ca-keeping-human-control-of-ai-act-becker",
+      "proposals-ai-futures-project-larsen-dean-pacing-ai-via-com",
+      "proposals-secure-ai-project-how-california-can-pace-the-fr",
+      "congress-compute-cap-bill-reps-elect-wiener-rutinel"
+     ]
+    },
+    {
+     "side": "input",
+     "name": "AI R&D deployment lags",
+     "example": "AI developers must wait X months after training a new model before internally using it for AI R&D.",
+     "design": "deployment_gap",
+     "rows": [
+      "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
+      "proposals-dwarkesh-patel-anthropic-openai-should-release-t",
+      "proposals-ai-futures-project-lifland-reacting-to-dario-s-w",
+      "states-ca-keeping-human-control-of-ai-act-becker"
+     ]
+    },
+    {
+     "side": "input",
+     "name": "AI R&D capabilities caps",
+     "example": "AI developers cannot use models with an ECI > X for AI R&D.",
+     "rows": [
+      "proposals-westover-sheffield-safety-case-based-pacing-is-n"
+     ]
+    },
+    {
+     "side": "input",
+     "name": "“Pulsing”",
+     "example": "Designating certain time periods as “off” periods for AI R&D.",
+     "rows": []
+    },
+    {
+     "side": "input",
+     "name": "Chips and data centers",
+     "not_marks": true,
+     "rows": [
+      "congress-ai-data-center-moratorium-act-s-4214-h-r-9442-sa",
+      "executive-commerce-bis",
+      "proposals-hardwired-pause-working-group-feasibility"
+     ]
+    },
+    {
+     "side": "middle",
+     "name": "Capabilities caps",
+     "example": "OpenAI has suggested using perplexity (one measure of how capable an AI is) to set capabilities boundaries that developers cannot cross until they cross certain safety milestones.",
+     "design": "loss_floor",
+     "designs_also": [
+      "growth_rate"
+     ],
+     "rows": [
+      "labs-openai-preparedness-framework-no-v3-found-restru",
+      "labs-microsoft-humanist-ai-code-sept-14-human-control"
+     ]
+    },
+    {
+     "side": "outcome",
+     "name": "Gating on assessed risk",
+     "example": "AI developers need to embed independent auditors to assess risk from AI. Developers cannot release new models if the assessed risk exceeds some threshold.",
+     "design": "capability_ceiling",
+     "rows": [
+      "states-ca-ab-1-assure-act-bauer-kahan",
+      "congress-monitor-act-s-5856-schiff",
+      "proposals-wheeler-brookings-why-ai-safety-requires-more-th"
+     ]
+    },
+    {
+     "side": "outcome",
+     "name": "Safety standards",
+     "example": "Require compliance with shared industry standards related to security, monitoring, misuse, and alignment.",
+     "rows": [
+      "executive-white-house-sept-29-2026",
+      "executive-frontier-model-forum-industry-implements-wh-acco",
+      "proposals-hsu-hudson-why-the-us-should-pace-the-risk-but-n"
+     ]
+    }
+   ],
+   "case_for_input": [
+    {
+     "head": "Slowing down AI progress would make safety work inside AI developers go better.",
+     "text": "Of these resources, I currently feel most bottlenecked on time."
+    },
+    {
+     "head": "Outcome-based policies incentivize algorithmic stockpiles",
+     "text": "When the developer starts training models again, there could be an abnormally large jump in model capabilities, potentially too large for safety systems to handle."
+    },
+    {
+     "head": "AI risk assessment is noisy and subjective",
+     "text": "reasonable experts disagree wildly about risk assessment even when they agree on underlying empirical observations."
+    },
+    {
+     "head": "Slamming on the brakes at the right moment will be difficult to coordinate",
+     "text": "Instead of racing up to a stop sign and then only pausing for a tiny interval for fear that others will blow through, everyone would be driving more slowly."
+    },
+    {
+     "head": "Outcome-based policies can distort prioritization of safety work",
+     "text": "I worry about worlds where AI developers simply shuffle researchers between safety efforts, moving them off of basic science work and onto hot-path work."
+    },
+    {
+     "head": "Outcome-based policies might lead to unexpectedly long pauses that allow Chinese developers to catch up",
+     "text": "They’re like having a “speed” dial that can be continuously adjusted."
+    }
+   ],
+   "concessions": [
+    {
+     "text": "While I find outcome-based policies more intuitively appealing"
+    },
+    {
+     "text": "To be clear, outcome-based policies and input controls are not mutually exclusive—we can have both, and I think many outcome-based policies are worthwhile!"
+    },
+    {
+     "text": "I’m very supportive of rules that require AI developers to do internal risk assessment or embed independent risk assessors—I’m just skeptical about gating on assessed risk."
+    },
+    {
+     "text": "compute caps would free up compute for serving customers, which, beyond slowing down AI development, also diffuses AI capabilities faster"
+    },
+    {
+     "text": "To be clear, I don’t view my analysis here as being decisive."
+    }
+   ],
+   "lags_vs_caps": [
+    {
+     "text": "The most important difference is: compute caps lead to a larger slowdown in the near term, whereas deployment lags smooth out rapid progress later on."
+    },
+    {
+     "text": "The extreme case of an “infinite-duration” deployment lag—i.e. developers can’t use AI for AI R&D—basically amounts to a ban on RSI."
+    }
+   ],
+   "others": [
+    {
+     "side": "input",
+     "by": "Westover and Sheffield (AI Futures Project)",
+     "work": "Safety-case-based pacing is not the right way to pace right now",
+     "date": "2026-11-30",
+     "text": "safetywashing or regulatory capture",
+     "url": "https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the",
+     "row": "proposals-westover-sheffield-safety-case-based-pacing-is-n"
+    },
+    {
+     "side": "outcome",
+     "by": "Hsu (Hudson Institute)",
+     "work": "Why the US Should Pace the Risk but Not the Speed of the AI Race with China",
+     "date": "2026-09-23",
+     "url": "https://www.hudson.org/technology/why-us-should-pace-risk-not-speed-ai-race-china-jason-hsu",
+     "row": "proposals-hsu-hudson-why-the-us-should-pace-the-risk-but-n"
+    },
+    {
+     "side": "outcome",
+     "by": "dprkay (comment on Marks)",
+     "date": "2026-12-18",
+     "text": "Noisy and subjective doesn't seem necessarily bad! If it's precise and objective then you can game it and/or do the bare minimum.",
+     "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development?commentId=hAoCJDnbuYf5ggujF"
+    },
+    {
+     "side": "outcome",
+     "by": "dprkay (comment on Marks)",
+     "date": "2026-12-18",
+     "text": "If anything input controls might be more absolute in practice (SB 27's deployment gap being fixed, for example)",
+     "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development?commentId=hAoCJDnbuYf5ggujF"
+    },
+    {
+     "side": "outcome",
+     "by": "WillPetillo (comment on Marks)",
+     "date": "2026-12-18",
+     "text": "outcome-based policies hurt company revenue, whereas input controls force a shift in focus from money-burning R&D to revenue-generating applications development",
+     "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development?commentId=zBRk49RgnLj63SC5g"
+    },
+    {
+     "side": "input",
+     "by": "dprkay (comment on Marks)",
+     "date": "2026-12-18",
+     "text": "A problem for outcome-based policies I don't think you quite touched on directly is that models are rapidly getting harder to evaluate.",
+     "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development?commentId=WwTuEwXgJgChRLRLj"
+    },
+    {
+     "side": "question",
+     "by": "Pranjal Garg (comment on Marks)",
+     "date": "2026-12-18",
+     "text": "If safety compute doesn't count against the cap, wouldn't labs have an incentive to label dual-use work as safety in the compute reports?",
+     "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development?commentId=FEkdNQLxPFYHuapP9"
+    }
+   ]
+  }
+ },
  "ticker": {
   "news": [
    {
