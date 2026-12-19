@@ -238,7 +238,7 @@ tables:
       Lever: Evaluation (accord implementation)
       Binding?: Voluntary; no penalties
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-19'
   - id: executive-white-house-sif
     headline: White House Super Intelligence Force sets deadlines for accord signers
     summary: >-
@@ -281,7 +281,7 @@ tables:
       Lever: Enforcement (prosecutorial credit)
       Binding?: Binding on prosecutors; guidance for companies
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-19'
   - id: executive-oncd-nsa-cisa
     headline: Federal cyber agencies say AI companies found flaws in some encryption
     summary: >-
@@ -302,7 +302,7 @@ tables:
       Lever: Incident disclosure; defensive cyber
       Binding?: Statement; advisory binding on national security systems
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-19'
   - id: executive-nist-caissi
     headline: >-
       Federal standards agency drafts guidance for testing how much AI boosts capabilities
@@ -322,7 +322,7 @@ tables:
       Lever: Evaluation methods
       Binding?: Voluntary draft
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-19'
   - id: executive-white-house-nov-20-2026
     headline: Trump threatens “tremendous penalties” for US company data centers abroad
     summary: >-
@@ -363,7 +363,7 @@ tables:
       Lever: Statement against
       Binding?: —
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-19'
   - id: executive-oncd-nov-19-23-2026
     headline: >-
       National cyber director Cairncross leaves; office reportedly froze model testing work
@@ -410,7 +410,7 @@ tables:
       Lever: Diplomacy
       Binding?: No limits
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-19'
   - id: executive-commerce-bis
     headline: Commerce Department requires licences for remote chip access by Chinese firms
     summary: >-
@@ -433,7 +433,7 @@ tables:
       Lever: Export control (chips)
       Binding?: Binding
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-19'
   - id: executive-commerce-bis-doj
     headline: Commerce and Justice departments target Singapore chip firm Megaspeed
     summary: >-

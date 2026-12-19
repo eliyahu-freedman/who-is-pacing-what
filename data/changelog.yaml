@@ -1,6 +1,30 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
+- date: '2026-12-19'
+  row: congress-hr11497-federal-ai-regulator-act
+  kind: news
+  change: >-
+    Representative Greg Landsman introduced H.R.11497 on Dec 16; it would create a federal AI commission
+    that licenses the riskiest AI models before public release and can revoke those licenses.
+- date: '2026-12-19'
+  row: congress-lv-hr11497-federal-ai-regulator-act
+  kind: news
+  change: >-
+    Landsman's Federal AI Regulator Act is added to the Congress control-surface table as a proposed release
+    license, model review and incident-reporting measure.
+- date: '2026-12-19'
+  row: labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
+  kind: news
+  change: >-
+    Anthropic said on Dec 18 that its next Opus model will block work on building large AI models for
+    all users, and that its released models are trained to improve more slowly at AI research.
+- date: '2026-12-19'
+  row: states-dec-16-2026-ri-ky-nh-nm-ags-high-risk-ai
+  kind: correction
+  change: >-
+    The four-state lawsuit row now cites the complaint itself, which also asks that AI companies spend
+    no more than 10% of their computing power on making AI more capable.
 - date: '2026-12-18'
   row: congress-s6004-independent-ai-examiner-act
   kind: news

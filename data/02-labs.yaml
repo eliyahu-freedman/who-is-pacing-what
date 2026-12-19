@@ -14,10 +14,10 @@ tables:
   - Stance on coordinated pacing
   rows:
   - id: labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
-    headline: Anthropic delays its next model's training and asks Congress for blocking powers
+    headline: Anthropic's next public model will block help with building large AI models
     summary: >-
-      Anthropic delayed training its next model until January, asked Congress for blocking powers and,
-      on Dec 15, urged 2027 laws requiring outside evaluators inside AI companies.
+      Anthropic said on Dec 18 its next Opus model will block work on building large AI models; it has
+      also delayed training its next model and asked Congress for blocking powers.
     actions:
     - halt_pause
     - training_gate
@@ -26,7 +26,7 @@ tables:
     - evals_audits
     - chips_data_centers
     status: Voluntary commitment
-    date_iso: '2026-12-15'
+    date_iso: '2026-12-18'
     cells:
       Lab: Anthropic
       Framework and pause commitment: >-
@@ -61,7 +61,11 @@ tables:
         incidents”; will extend “if we are not satisfied with our safety and security progress by January.”
         Paused general release of new frontier models until misuse classifiers improve; “delayed full
         internal deployment of a frontier model.” No model named. Dec 10: pretraining delayed “until January”
-        while weight security and alignment improve; smaller-scale R&D and post-training not paused.
+        while weight security and alignment improve; smaller-scale R&D and post-training not paused. Dec
+        18 (McCandlish): “Starting with our next Opus model, we will block research on pretraining” (data,
+        tokenizers, architectures, optimizers, scaling; visible fallback to an earlier model); since Fable
+        5.2, training changes “slow how quickly each new model improves at LLM research and development.”
+        Internal research models exempt.
       Stance on coordinated pacing: >-
         Amodei, “We Must Pace the Frontier” (Sept 12): regulation of all US frontier companies is “the
         most effective method.” Leaked AEGIS Act draft (Oct 16). Signed the WH accord. Signed the Paris
@@ -70,9 +74,39 @@ tables:
         risk assessments; power to “block both commercial model releases and internal frontier training/deployments”;
         mandatory embedded evaluators; a statutory wait before full RSI “set at perhaps 60 to 90 days
         initially,” extendable by “a qualified agency (such as CAISSI)”; agency-set thresholds. Urges
-        MATCH, AI OVERWATCH and Chip Security in the NDAA. Welcomes OpenAI's perplexity measure.
-    last_checked: '2026-12-16'
+        MATCH, AI OVERWATCH and Chip Security in the NDAA. Welcomes OpenAI's perplexity measure. Dec 18:
+        supports laws with “waiting periods of perhaps 60–90 days and government power to block training
+        runs or model releases.”
+    last_checked: '2026-12-19'
     sources:
+    - url: https://www.anthropic.com/news/expanding-safeguards-ai-research
+      tier: P
+      quote: >-
+        Starting with our next Opus model, we will block research on pretraining, the first stage of building
+        large language models (LLMs).
+      accessed: '2026-12-19'
+    - url: https://www.anthropic.com/news/expanding-safeguards-ai-research
+      tier: P
+      quote: >-
+        we’ve also made targeted changes to how we train publicly released models, in order to slow how
+        quickly each new model improves at LLM research and development
+      accessed: '2026-12-19'
+    - url: https://www.anthropic.com/news/expanding-safeguards-ai-research
+      tier: P
+      quote: >-
+        we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling,
+        at all model sizes
+      accessed: '2026-12-19'
+    - url: https://www.anthropic.com/news/expanding-safeguards-ai-research
+      tier: P
+      quote: Our internal research models do not have these limits
+      accessed: '2026-12-19'
+    - url: https://www.anthropic.com/news/expanding-safeguards-ai-research
+      tier: P
+      quote: >-
+        we support laws that would apply to every frontier developer, including us, with waiting periods
+        of perhaps 60–90 days and government power to block training runs or model releases
+      accessed: '2026-12-19'
     - url: https://www.anthropic.com/news/policy-principles-embedded-evaluators
       tier: P
       quote: >-
@@ -517,7 +551,7 @@ tables:
       evals_audits: ●
       incident_reports: ◐
       halt_pause: ●
-    last_checked: '2026-12-17'
+    last_checked: '2026-12-19'
   - id: labs-lv-openai
     name: OpenAI
     levers:

@@ -27,6 +27,123 @@ tables:
   - Then what?
   - Status
   rows:
+  - id: congress-hr11497-federal-ai-regulator-act
+    headline: Landsman's H.R.11497 would require a federal license to release top AI models
+    summary: >-
+      A new five-member federal AI commission would license the riskiest AI models before public release,
+      investigate AI incidents and could revoke licenses, with fines up to $10 million.
+    actions:
+    - deployment_limit
+    - evals_audits
+    - incident_reports
+    status: Introduced bill
+    date_iso: '2026-12-16'
+    bill:
+      numbers:
+      - H.R.11497
+      title: Federal AI Regulator Act
+      sponsor: Rep. Greg Landsman
+      party_state: D-OH
+      cosponsors: 0
+      committees:
+      - House Energy and Commerce
+      introduced: '2026-12-16'
+      text_url: >-
+        https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf
+      status: Introduced
+      status_date: '2026-12-16'
+    cells:
+      Bill (sponsors): Federal AI Regulator Act, H.R.11497 (Landsman)
+      Date: Dec 16, 2026
+      Pace what?: >-
+        Public release of general-purpose AI models; a license only for models with “systemic risk” (e.g.
+        CBRN uplift, offensive cyber, “permitting the evasion of human con[trol]”). Models used only for
+        research and development before release are excluded; no limit on training or internal use
+      Pace how?: >-
+        New five-member Federal AI Commission; registration at least 30 days before release; license from
+        a new licensing office, which “shall grant” it (except some foreign-owned developers); incident
+        reports within 30 days; Commission reviews models and investigates incidents
+      Then what?: >-
+        Revocation on petition if a model poses “an unacceptable risk,” taking effect 1 year after the
+        decision or judicial review; a revoked model may not be offered to the public. Civil penalties
+        $100,000–$10M; false compliance certification up to 5 years in prison
+      Status: >-
+        Introduced Dec 16; referred to House Energy and Commerce. No cosponsors. GovInfo has the bill
+        status but no text yet; the 119th Congress ends Jan 3, 2027
+    added: '2026-12-19'
+    last_checked: '2026-12-19'
+    sources:
+    - url: >-
+        https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency
+      tier: P
+      quote: Review and license new frontier AI models
+      accessed: '2026-12-19'
+    - url: >-
+        https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency
+      tier: P
+      quote: >-
+        Require all general purpose AI models to be registered with the commission within 30 days of creation
+      accessed: '2026-12-19'
+    - url: >-
+        https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency
+      tier: P
+      quote: Revoke licenses from dangerous AI models if necessary
+      accessed: '2026-12-19'
+    - url: >-
+        https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf
+      tier: P
+      quote: from the Director a license with respect to such
+      accessed: '2026-12-19'
+    - url: >-
+        https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf
+      tier: P
+      quote: under paragraph (3), the Director shall grant a li
+      accessed: '2026-12-19'
+    - url: >-
+        https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf
+      tier: P
+      quote: not later than 30 days before making such model available
+      accessed: '2026-12-19'
+    - url: >-
+        https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf
+      tier: P
+      quote: AI model poses an unacceptable risk of
+      accessed: '2026-12-19'
+    - url: >-
+        https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf
+      tier: P
+      quote: that developer on the date that is 1 year after the
+      accessed: '2026-12-19'
+    - url: >-
+        https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf
+      tier: P
+      quote: license is revoked under this paragraph may not
+      accessed: '2026-12-19'
+    - url: >-
+        https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf
+      tier: P
+      quote: later than 30 days after such incident.
+      accessed: '2026-12-19'
+    - url: >-
+        https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf
+      tier: P
+      quote: (C) permitting the evasion of human con
+      accessed: '2026-12-19'
+    - url: >-
+        https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf
+      tier: P
+      quote: research, development or prototyping activities
+      accessed: '2026-12-19'
+    - url: >-
+        https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf
+      tier: P
+      quote: than $100,000 and not greater than $10,000,000.
+      accessed: '2026-12-19'
+    - url: >-
+        https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf
+      tier: P
+      quote: than $10,000,000, imprisoned for not more
+      accessed: '2026-12-19'
   - id: congress-s6004-independent-ai-examiner-act
     headline: Kelly's S.6004 puts federal examiners inside AI companies with a pause power
     summary: >-
@@ -1653,6 +1770,20 @@ tables:
   kind: levers
   row_label: Bill
   rows:
+  - id: congress-lv-hr11497-federal-ai-regulator-act
+    name: Federal AI Regulator Act H.R.11497
+    levers:
+      deployment_limit: ○
+      evals_audits: ○
+      incident_reports: ○
+    added: '2026-12-19'
+    last_checked: '2026-12-19'
+    sources:
+    - url: >-
+        https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency
+      tier: P
+      quote: Review and license new frontier AI models
+      accessed: '2026-12-19'
   - id: congress-lv-s6004-independent-ai-examiner-act
     name: Independent AI Examiner Act S.6004
     levers:

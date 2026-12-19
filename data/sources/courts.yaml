@@ -12,12 +12,14 @@ rows:
   source: >-
     [S] [The Record](https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models);
     [S] [Ocean State Media](https://www.oceanstatemedia.org/technology/2026-12-16/they-cant-control-it-rhode-island-ag-takes-aim-at-ai-giants);
-    [S] [AP via NBC 10](https://turnto10.com/news/instagram/rhode-island-among-4-states-suing-ai-companies-over-safety-measures)
-  check: Added Dec 17
+    [S] [AP via NBC 10](https://turnto10.com/news/instagram/rhode-island-among-4-states-suing-ai-companies-over-safety-measures);
+    [P] [Complaint, D.R.I. 1:26-cv-00944, via CourtListener (PDF)](https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.1.0.pdf)
+  check: Updated Dec 19
   notes: >-
     Filed Wed Dec 16, 2026 in the US District Court for the District of Rhode Island; PI motion covers
-    the five US companies only. Primary AG pages (riag.ri.gov/ai, other AGs) returned 403; complaint text
-    not read, so relief terms rest on three press reports.
+    the five US companies only. Relief terms now checked against the complaint (para. 13 and the Prayer
+    for Relief): the 10% safety-research floor is paired with a cap of 10% of computing power on capability
+    R&D. No ruling or hearing date found as of Dec 19.
   for:
   - states-dec-16-2026-ri-ky-nh-nm-ags-high-risk-ai
 - id: src-courts-texas-ag-texas-v-openai-altman-injunction-barrin

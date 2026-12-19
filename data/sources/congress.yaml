@@ -5,6 +5,21 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-congress-hr11497-federal-ai-regulator-act-2026-12-16
+  measure: Federal AI Regulator Act, H.R.11497 (Landsman) (2026-12-16)
+  source: >-
+    [P] [Rep. Landsman](https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency);
+    [P] [Bill text linked by the sponsor (PDF)](https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf);
+    [P] [GovInfo bill status](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11497.xml)
+  check: Added Dec 19
+  notes: >-
+    Number, Dec 16 date, sole sponsor and Energy and Commerce referral from GovInfo bill status (title
+    matches the sponsor's draft); GovInfo text not yet published. Provisions from the sponsor's release
+    and the House Legislative Counsel draft he links (dated Dec 7); its line numbers limit quotes to short
+    phrases. The release says registration "within 30 days of creation"; the draft says at least 30 days
+    before public release.
+  for:
+  - congress-hr11497-federal-ai-regulator-act
 - id: src-congress-s6004-independent-ai-examiner-act-2026-12-16
   measure: Independent AI Examiner Act, S.6004 (Kelly) (2026-12-16)
   source: >-

@@ -1,7 +1,7 @@
 {
- "as_of": "Dec 18, 2026",
+ "as_of": "Dec 19, 2026",
  "lede": "New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what.\n",
- "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 18, 2026) and the pacing levers each group holds:\n",
+ "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 19, 2026) and the pacing levers each group holds:\n",
  "summary": {
   "legend": "● in force or used · ◐ voluntary or partial · ○ proposed only · blank = nothing in the tracker",
   "columns": [
@@ -1039,7 +1039,7 @@
         "Date": "Dec 16, 2026",
         "Actor": "RI, KY, NH, NM AGs (bipartisan)",
         "Action": "Suit in US District Court for RI vs OpenAI, Anthropic, Google/Alphabet, Meta, SpaceX, Alibaba, DeepSeek, Moonshot AI, Z.ai; preliminary-injunction motion vs the five US companies",
-        "Lever": "Pause training and release of “high-risk” AI until an independent third party verifies safety; monitor approval before release; incident reports; no AI replacing people developing high-risk AI; at least 10% of computing power to safety research (press reports)",
+        "Lever": "Case 1:26-cv-00944. Stop developing and releasing “high-risk” AI until court-approved third-party monitors verify it is reasonably safe; incident and near-miss reports; no relying on AI to lead or replace people developing high-risk AI; at least 10% of computing power for safety research and no more than 10% for capability R&D",
         "Status": "Filed; no ruling"
        },
        "sources": [
@@ -1078,10 +1078,34 @@
          "tier": "S",
          "quote": "barring companies from using AI to replace people who develop high-risk AI unless the companies can show that doing so would pose no risk",
          "accessed": "2026-12-17"
+        },
+        {
+         "url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.1.0.pdf",
+         "tier": "P",
+         "quote": "cease the development and release of High-Risk AI systems unless and until a system of independent, unconflicted third-party monitoring verifies that they are reasonably safe",
+         "accessed": "2026-12-19"
+        },
+        {
+         "url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.1.0.pdf",
+         "tier": "P",
+         "quote": "Using at least 10% of their computing power for safety research",
+         "accessed": "2026-12-19"
+        },
+        {
+         "url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.1.0.pdf",
+         "tier": "P",
+         "quote": "no more than 10% of their computing power for research and development on capability advancement",
+         "accessed": "2026-12-19"
+        },
+        {
+         "url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.1.0.pdf",
+         "tier": "P",
+         "quote": "enjoin Defendants from relying on AI to lead or fully replace humans in developing High-Risk AI unless and until Defendants establish that such practices do not pose a meaningful risk to public safety",
+         "accessed": "2026-12-19"
         }
        ],
        "added": "2026-12-17",
-       "last_checked": "2026-12-17",
+       "last_checked": "2026-12-19",
        "fn": [
         {
          "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
@@ -1097,11 +1121,16 @@
          "url": "https://turnto10.com/news/instagram/rhode-island-among-4-states-suing-ai-companies-over-safety-measures",
          "tier": "S",
          "label": "turnto10.com"
+        },
+        {
+         "url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.1.0.pdf",
+         "tier": "P",
+         "label": "storage.courtlistener.com"
         }
        ],
        "title": "RI, KY, NH, NM AGs (bipartisan): Suit in US District Court for RI vs OpenAI, Anthropic, Google/Alphabet, Meta, SpaceX…",
        "date": "Dec 16, 2026",
-       "blurb": "Pause training and release of “high-risk” AI until an independent third party verifies safety; monitor approval before release; incident reports; no AI replacing people developing high-risk AI; at…"
+       "blurb": "Case 1:26-cv-00944. Stop developing and releasing “high-risk” AI until court-approved third-party monitors verify it is reasonably safe; incident and near-miss reports; no relying on AI to lead or…"
       },
       {
        "id": "states-dec-11-2026-gov-newsom-ca-eo-n-16-26",
@@ -2117,8 +2146,8 @@
      "rows": [
       {
        "id": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
-       "headline": "Anthropic delays its next model's training and asks Congress for blocking powers",
-       "summary": "Anthropic delayed training its next model until January, asked Congress for blocking powers and, on Dec 15, urged 2027 laws requiring outside evaluators inside AI companies.",
+       "headline": "Anthropic's next public model will block help with building large AI models",
+       "summary": "Anthropic said on Dec 18 its next Opus model will block work on building large AI models; it has also delayed training its next model and asked Congress for blocking powers.",
        "actions": [
         "halt_pause",
         "training_gate",
@@ -2128,16 +2157,46 @@
         "chips_data_centers"
        ],
        "status": "Voluntary commitment",
-       "date_iso": "2026-12-15",
+       "date_iso": "2026-12-18",
        "cells": {
         "Lab": "Anthropic",
         "Framework and pause commitment": "RSP v3.0 (Feb 24; v3.4 Jul 8, still current Dec 6) drops the unilateral pause commitment (GovAI: it was always conditional): “we cannot commit to following them unilaterally.” Will delay “until and unless we no longer believe we have a significant lead.” S-1/A No. 2 (Nov 10): has determined it met its RSP AI R&D threshold, based on “what we expect from future models and our overall rate of progress”; no pause announced with it. 14-day wait (voluntary, experimental, Nov 30): for the first 14 days after training a frontier-advancing model, no use in research to improve future models' capabilities; safety work exempt. Restricted compute clusters for the most sensitive models, “designed to make model weights much harder to steal” (Nov 30). RSP page adds excerpts of the Alignment Stress-Testing Team's review of the Aug Risk Report (Dec 2). Risk Report updates (Dec 10): risk from automating AI R&D raised from “low” to “uncertain”; misalignment risk “low” but “has increased since August”; models have started in “some cases” to develop improvements on their own that are used in production. Responsible Scaling Officer's approval of risk assessments “currently required to proceed with each substantially more powerful training run or deployment.”",
         "Embedded or third-party evaluators": "Six-person METR team embedded Oct 15; SecureBio with more limited access. METR publishes independently but says “a majority” of its key evidence was redacted. METR (Nov 5) judges the RSP “2x Acceleration” trigger plausibly crossed by Jul 15. Dec 15 policy principles: embedded evaluation “should be required across the industry”; urges such laws “in 2027”; evaluators to put “loss of control and automated AI research and development first”; governments could seek fines or “a court order to restrict the development, internal use, or deployment”; would cover models over 10²⁵ FLOPs.",
-        "Pauses and withheld releases (2026)": "Withheld Claude Mythos Preview, Apr 7 (Project Glasswing). Took Fable 5 and Mythos 5 offline during the June Commerce export restriction. Paused higher-risk RL environments on pre-release models “for several weeks” and external cyber evaluations of pre-release models after incidents (Aug 31). Cut live internet from all internal evals, Oct 9. Fable 5.2 public; Mythos 5.2 for vetted organizations only, with AI R&D capability “deliberately limited” in training (Nov 9); UK AISI among pre-release testers. Nov 30 (“We Must Pace the Frontier, Part 2”): delayed pretraining of its next model “by at least six weeks, from November to January,” “not due to any safety or security incidents”; will extend “if we are not satisfied with our safety and security progress by January.” Paused general release of new frontier models until misuse classifiers improve; “delayed full internal deployment of a frontier model.” No model named. Dec 10: pretraining delayed “until January” while weight security and alignment improve; smaller-scale R&D and post-training not paused.",
-        "Stance on coordinated pacing": "Amodei, “We Must Pace the Frontier” (Sept 12): regulation of all US frontier companies is “the most effective method.” Leaked AEGIS Act draft (Oct 16). Signed the WH accord. Signed the Paris Call (Nov 9). Aug 31: industry should adopt “a lawful, verifiable, effective mechanism for coordinated pacing as soon as possible.” Part 2 (Nov 30) asks Congress for pre-training and pre-internal-deployment risk assessments; power to “block both commercial model releases and internal frontier training/deployments”; mandatory embedded evaluators; a statutory wait before full RSI “set at perhaps 60 to 90 days initially,” extendable by “a qualified agency (such as CAISSI)”; agency-set thresholds. Urges MATCH, AI OVERWATCH and Chip Security in the NDAA. Welcomes OpenAI's perplexity measure."
+        "Pauses and withheld releases (2026)": "Withheld Claude Mythos Preview, Apr 7 (Project Glasswing). Took Fable 5 and Mythos 5 offline during the June Commerce export restriction. Paused higher-risk RL environments on pre-release models “for several weeks” and external cyber evaluations of pre-release models after incidents (Aug 31). Cut live internet from all internal evals, Oct 9. Fable 5.2 public; Mythos 5.2 for vetted organizations only, with AI R&D capability “deliberately limited” in training (Nov 9); UK AISI among pre-release testers. Nov 30 (“We Must Pace the Frontier, Part 2”): delayed pretraining of its next model “by at least six weeks, from November to January,” “not due to any safety or security incidents”; will extend “if we are not satisfied with our safety and security progress by January.” Paused general release of new frontier models until misuse classifiers improve; “delayed full internal deployment of a frontier model.” No model named. Dec 10: pretraining delayed “until January” while weight security and alignment improve; smaller-scale R&D and post-training not paused. Dec 18 (McCandlish): “Starting with our next Opus model, we will block research on pretraining” (data, tokenizers, architectures, optimizers, scaling; visible fallback to an earlier model); since Fable 5.2, training changes “slow how quickly each new model improves at LLM research and development.” Internal research models exempt.",
+        "Stance on coordinated pacing": "Amodei, “We Must Pace the Frontier” (Sept 12): regulation of all US frontier companies is “the most effective method.” Leaked AEGIS Act draft (Oct 16). Signed the WH accord. Signed the Paris Call (Nov 9). Aug 31: industry should adopt “a lawful, verifiable, effective mechanism for coordinated pacing as soon as possible.” Part 2 (Nov 30) asks Congress for pre-training and pre-internal-deployment risk assessments; power to “block both commercial model releases and internal frontier training/deployments”; mandatory embedded evaluators; a statutory wait before full RSI “set at perhaps 60 to 90 days initially,” extendable by “a qualified agency (such as CAISSI)”; agency-set thresholds. Urges MATCH, AI OVERWATCH and Chip Security in the NDAA. Welcomes OpenAI's perplexity measure. Dec 18: supports laws with “waiting periods of perhaps 60–90 days and government power to block training runs or model releases.”"
        },
-       "last_checked": "2026-12-16",
+       "last_checked": "2026-12-19",
        "sources": [
+        {
+         "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+         "tier": "P",
+         "quote": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).",
+         "accessed": "2026-12-19"
+        },
+        {
+         "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+         "tier": "P",
+         "quote": "we’ve also made targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development",
+         "accessed": "2026-12-19"
+        },
+        {
+         "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+         "tier": "P",
+         "quote": "we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes",
+         "accessed": "2026-12-19"
+        },
+        {
+         "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+         "tier": "P",
+         "quote": "Our internal research models do not have these limits",
+         "accessed": "2026-12-19"
+        },
+        {
+         "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+         "tier": "P",
+         "quote": "we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases",
+         "accessed": "2026-12-19"
+        },
         {
          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
          "tier": "P",
@@ -2200,6 +2259,11 @@
         }
        ],
        "fn": [
+        {
+         "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+         "tier": "P",
+         "label": "anthropic.com"
+        },
         {
          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
          "tier": "P",
@@ -2896,7 +2960,7 @@
         "incident_reports": "◐",
         "halt_pause": "●"
        },
-       "last_checked": "2026-12-17"
+       "last_checked": "2026-12-19"
       },
       {
        "id": "labs-lv-openai",
@@ -3443,7 +3507,7 @@
        "levers": {
         "chips_data_centers": "●"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-19"
       },
       {
        "id": "compute-lv-asml",
@@ -3451,13 +3515,13 @@
        "levers": {
         "chips_data_centers": "◐"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-19"
       },
       {
        "id": "compute-lv-amd-oracle-coreweave",
        "name": "AMD, Oracle, CoreWeave",
        "levers": {},
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-19"
       }
      ]
     }
@@ -3767,7 +3831,7 @@
         "Binding?": "Voluntary; no penalties"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-19",
        "fn": [
         {
          "url": "https://www.frontiermodelforum.org/updates/frontier-model-forum-establishes-technical-committee-to-advance-white-house-voluntary-commitments/",
@@ -3838,7 +3902,7 @@
         "Binding?": "Binding on prosecutors; guidance for companies"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-19",
        "fn": [
         {
          "url": "https://www.cliffordchance.com/briefings/2026/12/doj-guidance-on-evaluation-of-super-intelligence-in-corporate-compliance-programs.html",
@@ -3867,7 +3931,7 @@
         "Binding?": "Statement; advisory binding on national security systems"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-19",
        "fn": [
         {
          "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
@@ -3901,7 +3965,7 @@
         "Binding?": "Voluntary draft"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-19",
        "fn": [
         {
          "url": "https://www.nist.gov/news-events/news/2026/11/towards-best-practices-evaluating-si-driven-uplift",
@@ -3995,7 +4059,7 @@
         "Binding?": "—"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-19",
        "fn": [
         {
          "url": "https://www.koreatimes.co.kr/world/20261004/trump-confirms-national-intelligence-chief-as-new-ai-czar",
@@ -4094,7 +4158,7 @@
         "Binding?": "No limits"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-19",
        "fn": [
         {
          "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202611/t20261119_12063139.html",
@@ -4138,7 +4202,7 @@
         "Binding?": "Binding"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-19",
        "fn": [
         {
          "url": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
@@ -5711,6 +5775,150 @@
       "Status"
      ],
      "rows": [
+      {
+       "id": "congress-hr11497-federal-ai-regulator-act",
+       "headline": "Landsman's H.R.11497 would require a federal license to release top AI models",
+       "summary": "A new five-member federal AI commission would license the riskiest AI models before public release, investigate AI incidents and could revoke licenses, with fines up to $10 million.",
+       "actions": [
+        "deployment_limit",
+        "evals_audits",
+        "incident_reports"
+       ],
+       "status": "Introduced bill",
+       "date_iso": "2026-12-16",
+       "bill": {
+        "numbers": [
+         "H.R.11497"
+        ],
+        "title": "Federal AI Regulator Act",
+        "sponsor": "Rep. Greg Landsman",
+        "party_state": "D-OH",
+        "cosponsors": 0,
+        "committees": [
+         "House Energy and Commerce"
+        ],
+        "introduced": "2026-12-16",
+        "text_url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+        "status": "Introduced",
+        "status_date": "2026-12-16"
+       },
+       "cells": {
+        "Bill (sponsors)": "Federal AI Regulator Act, H.R.11497 (Landsman)",
+        "Date": "Dec 16, 2026",
+        "Pace what?": "Public release of general-purpose AI models; a license only for models with “systemic risk” (e.g. CBRN uplift, offensive cyber, “permitting the evasion of human con[trol]”). Models used only for research and development before release are excluded; no limit on training or internal use",
+        "Pace how?": "New five-member Federal AI Commission; registration at least 30 days before release; license from a new licensing office, which “shall grant” it (except some foreign-owned developers); incident reports within 30 days; Commission reviews models and investigates incidents",
+        "Then what?": "Revocation on petition if a model poses “an unacceptable risk,” taking effect 1 year after the decision or judicial review; a revoked model may not be offered to the public. Civil penalties $100,000–$10M; false compliance certification up to 5 years in prison",
+        "Status": "Introduced Dec 16; referred to House Energy and Commerce. No cosponsors. GovInfo has the bill status but no text yet; the 119th Congress ends Jan 3, 2027"
+       },
+       "added": "2026-12-19",
+       "last_checked": "2026-12-19",
+       "sources": [
+        {
+         "url": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency",
+         "tier": "P",
+         "quote": "Review and license new frontier AI models",
+         "accessed": "2026-12-19"
+        },
+        {
+         "url": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency",
+         "tier": "P",
+         "quote": "Require all general purpose AI models to be registered with the commission within 30 days of creation",
+         "accessed": "2026-12-19"
+        },
+        {
+         "url": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency",
+         "tier": "P",
+         "quote": "Revoke licenses from dangerous AI models if necessary",
+         "accessed": "2026-12-19"
+        },
+        {
+         "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+         "tier": "P",
+         "quote": "from the Director a license with respect to such",
+         "accessed": "2026-12-19"
+        },
+        {
+         "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+         "tier": "P",
+         "quote": "under paragraph (3), the Director shall grant a li",
+         "accessed": "2026-12-19"
+        },
+        {
+         "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+         "tier": "P",
+         "quote": "not later than 30 days before making such model available",
+         "accessed": "2026-12-19"
+        },
+        {
+         "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+         "tier": "P",
+         "quote": "AI model poses an unacceptable risk of",
+         "accessed": "2026-12-19"
+        },
+        {
+         "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+         "tier": "P",
+         "quote": "that developer on the date that is 1 year after the",
+         "accessed": "2026-12-19"
+        },
+        {
+         "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+         "tier": "P",
+         "quote": "license is revoked under this paragraph may not",
+         "accessed": "2026-12-19"
+        },
+        {
+         "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+         "tier": "P",
+         "quote": "later than 30 days after such incident.",
+         "accessed": "2026-12-19"
+        },
+        {
+         "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+         "tier": "P",
+         "quote": "(C) permitting the evasion of human con",
+         "accessed": "2026-12-19"
+        },
+        {
+         "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+         "tier": "P",
+         "quote": "research, development or prototyping activities",
+         "accessed": "2026-12-19"
+        },
+        {
+         "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+         "tier": "P",
+         "quote": "than $100,000 and not greater than $10,000,000.",
+         "accessed": "2026-12-19"
+        },
+        {
+         "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+         "tier": "P",
+         "quote": "than $10,000,000, imprisoned for not more",
+         "accessed": "2026-12-19"
+        }
+       ],
+       "fn": [
+        {
+         "url": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency",
+         "tier": "P",
+         "label": "landsman.house.gov"
+        },
+        {
+         "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+         "tier": "P",
+         "label": "landsman.house.gov"
+        },
+        {
+         "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11497.xml",
+         "tier": "P",
+         "label": "GovInfo bill status"
+        }
+       ],
+       "title": "Federal AI Regulator Act, H.R.11497 (Landsman)",
+       "date": "Dec 16, 2026",
+       "blurb": "Public release of general-purpose AI models; a license only for models with “systemic risk” (e.g. CBRN uplift, offensive cyber, “permitting the evasion of human con[trol]”). Models used only for…"
+      },
       {
        "id": "congress-s6004-independent-ai-examiner-act",
        "headline": "Kelly's S.6004 puts federal examiners inside AI companies with a pause power",
@@ -7960,6 +8168,25 @@
      "kind": "levers",
      "row_label": "Bill",
      "rows": [
+      {
+       "id": "congress-lv-hr11497-federal-ai-regulator-act",
+       "name": "Federal AI Regulator Act H.R.11497",
+       "levers": {
+        "deployment_limit": "○",
+        "evals_audits": "○",
+        "incident_reports": "○"
+       },
+       "added": "2026-12-19",
+       "last_checked": "2026-12-19",
+       "sources": [
+        {
+         "url": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency",
+         "tier": "P",
+         "quote": "Review and license new frontier AI models",
+         "accessed": "2026-12-19"
+        }
+       ]
+      },
       {
        "id": "congress-lv-s6004-independent-ai-examiner-act",
        "name": "Independent AI Examiner Act S.6004",
@@ -13983,6 +14210,18 @@
  ],
  "new": [
   {
+   "row": "congress-hr11497-federal-ai-regulator-act",
+   "date": "2026-12-19",
+   "change": "Representative Greg Landsman introduced H.R.11497 on Dec 16; it would create a federal AI commission that licenses the riskiest AI models before public release and can revoke those licenses.",
+   "status": "new"
+  },
+  {
+   "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
+   "date": "2026-12-19",
+   "change": "Anthropic said on Dec 18 that its next Opus model will block work on building large AI models for all users, and that its released models are trained to improve more slowly at AI research.",
+   "status": "updated"
+  },
+  {
    "row": "congress-s6004-independent-ai-examiner-act",
    "date": "2026-12-18",
    "change": "Senator Mark Kelly introduced S.6004 on Dec 16; it would station Commerce Department examiners inside the largest AI companies and let them pause a model's training or internal use, with longer pauses needing a court.",
@@ -14017,21 +14256,9 @@
    "date": "2026-12-18",
    "change": "NVIDIA told a House committee on Dec 10 that cloud providers abroad will get its newest Vera Rubin systems only on lease, with NVIDIA keeping ownership and inspecting sites.",
    "status": "updated"
-  },
-  {
-   "row": "congress-hr11406-international-ai-safety-act",
-   "date": "2026-12-17",
-   "change": "Representatives Liccardo, Kiley, Moran and Ansari introduced H.R.11406 on Dec 14; it would have the State Department seek talks with China on AI testing, outside audits and incident reporting, plus an AI hotline.",
-   "status": "new"
-  },
-  {
-   "row": "labs-google-deepmind",
-   "date": "2026-12-17",
-   "change": "Google DeepMind released its Gemini Titanium cyber-defense model on Dec 16 only to vetted organizations, such as infrastructure operators and allied governments.",
-   "status": "new"
   }
  ],
- "new_total": 90,
+ "new_total": 91,
  "picks": [],
  "sources": [
   {
@@ -14544,6 +14771,16 @@
     "Notes"
    ],
    "rows": [
+    {
+     "id": "src-labs-anthropic-expanding-safeguards-ai-research-2026-12-18",
+     "measure": "Anthropic, “Expanding our safeguards on AI research” (2026-12-18)",
+     "source": "[P] [Anthropic](https://www.anthropic.com/news/expanding-safeguards-ai-research)",
+     "check": "Added Dec 19",
+     "notes": "By Sam McCandlish (co-founder, Responsible Scaling Officer). From its next Opus model, released models block LLM pretraining research (data, tokenizers, architectures, optimizers, scaling) with visible fallback to an earlier model; most RL and kernel work not blocked yet. Training changes since Fable 5.2 slow released models' gains at LLM R&D. Internal research models are not limited. Says these steps are voluntary and supports laws with 60–90 day waiting periods and power to block training runs or releases.",
+     "for": [
+      "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre"
+     ]
+    },
     {
      "id": "src-labs-wh-accord-amazon-microsoft-2026-12-16",
      "measure": "White House accord: Amazon and Microsoft cleared to sign (2026-12-16)",
@@ -15948,6 +16185,16 @@
     "Notes"
    ],
    "rows": [
+    {
+     "id": "src-congress-hr11497-federal-ai-regulator-act-2026-12-16",
+     "measure": "Federal AI Regulator Act, H.R.11497 (Landsman) (2026-12-16)",
+     "source": "[P] [Rep. Landsman](https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency); [P] [Bill text linked by the sponsor (PDF)](https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf); [P] [GovInfo bill status](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11497.xml)",
+     "check": "Added Dec 19",
+     "notes": "Number, Dec 16 date, sole sponsor and Energy and Commerce referral from GovInfo bill status (title matches the sponsor's draft); GovInfo text not yet published. Provisions from the sponsor's release and the House Legislative Counsel draft he links (dated Dec 7); its line numbers limit quotes to short phrases. The release says registration \"within 30 days of creation\"; the draft says at least 30 days before public release.",
+     "for": [
+      "congress-hr11497-federal-ai-regulator-act"
+     ]
+    },
     {
      "id": "src-congress-s6004-independent-ai-examiner-act-2026-12-16",
      "measure": "Independent AI Examiner Act, S.6004 (Kelly) (2026-12-16)",
@@ -17490,9 +17737,9 @@
     {
      "id": "src-courts-ri-ky-nh-nm-ags-high-risk-ai-suit-2026-12-16",
      "measure": "RI, KY, NH, NM AGs: federal suit and preliminary-injunction motion to pause training and release of high-risk AI (2026-12-16)",
-     "source": "[S] [The Record](https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models); [S] [Ocean State Media](https://www.oceanstatemedia.org/technology/2026-12-16/they-cant-control-it-rhode-island-ag-takes-aim-at-ai-giants); [S] [AP via NBC 10](https://turnto10.com/news/instagram/rhode-island-among-4-states-suing-ai-companies-over-safety-measures)",
-     "check": "Added Dec 17",
-     "notes": "Filed Wed Dec 16, 2026 in the US District Court for the District of Rhode Island; PI motion covers the five US companies only. Primary AG pages (riag.ri.gov/ai, other AGs) returned 403; complaint text not read, so relief terms rest on three press reports.",
+     "source": "[S] [The Record](https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models); [S] [Ocean State Media](https://www.oceanstatemedia.org/technology/2026-12-16/they-cant-control-it-rhode-island-ag-takes-aim-at-ai-giants); [S] [AP via NBC 10](https://turnto10.com/news/instagram/rhode-island-among-4-states-suing-ai-companies-over-safety-measures); [P] [Complaint, D.R.I. 1:26-cv-00944, via CourtListener (PDF)](https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.1.0.pdf)",
+     "check": "Updated Dec 19",
+     "notes": "Filed Wed Dec 16, 2026 in the US District Court for the District of Rhode Island; PI motion covers the five US companies only. Relief terms now checked against the complaint (para. 13 and the Prayer for Relief): the 10% safety-research floor is paired with a cap of 10% of computing power on capability R&D. No ruling or hearing date found as of Dec 19.",
      "for": [
       "states-dec-16-2026-ri-ky-nh-nm-ags-high-risk-ai"
      ]
@@ -18204,6 +18451,30 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-19",
+   "row": "congress-hr11497-federal-ai-regulator-act",
+   "kind": "news",
+   "change": "Representative Greg Landsman introduced H.R.11497 on Dec 16; it would create a federal AI commission that licenses the riskiest AI models before public release and can revoke those licenses."
+  },
+  {
+   "date": "2026-12-19",
+   "row": "congress-lv-hr11497-federal-ai-regulator-act",
+   "kind": "news",
+   "change": "Landsman's Federal AI Regulator Act is added to the Congress control-surface table as a proposed release license, model review and incident-reporting measure."
+  },
+  {
+   "date": "2026-12-19",
+   "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
+   "kind": "news",
+   "change": "Anthropic said on Dec 18 that its next Opus model will block work on building large AI models for all users, and that its released models are trained to improve more slowly at AI research."
+  },
+  {
+   "date": "2026-12-19",
+   "row": "states-dec-16-2026-ri-ky-nh-nm-ags-high-risk-ai",
+   "kind": "correction",
+   "change": "The four-state lawsuit row now cites the complaint itself, which also asks that AI companies spend no more than 10% of their computing power on making AI more capable."
+  },
   {
    "date": "2026-12-18",
    "row": "congress-s6004-independent-ai-examiner-act",
@@ -22379,6 +22650,112 @@
     "unknown": 2
    },
    {
+    "row": "congress-hr11497-federal-ai-regulator-act",
+    "primary_url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+    "scores": {
+     "D1": {
+      "score": 0,
+      "quote": "research, development or prototyping activities",
+      "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+      "note": "Models used only for research and development before public release are excluded; nothing touches AI-driven AI research or internal use."
+     },
+     "D2": {
+      "score": 2,
+      "quote": "AI model poses an unacceptable risk of",
+      "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+      "note": "The licensing Director petitions and the Commission decides on revocation; the company does not decide."
+     },
+     "D3": {
+      "score": 1,
+      "quote": "review general purpose AI models with sys",
+      "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+      "note": "The Commission reviews models and sets safety benchmarks, but annual compliance rests on the developer's own certification."
+     },
+     "D4": {
+      "score": 1,
+      "quote": "research, development or prototyping activities",
+      "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+      "note": "Licenses must be granted by default and pre-release and internal use are outside the bill: clear routes around it."
+     },
+     "D5": {
+      "score": 2,
+      "quote": "that developer on the date that is 1 year after the",
+      "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+      "note": "Revocation needs a petition, a developer response, a Commission vote within set deadlines and allows judicial review; it takes effect a year later."
+     },
+     "D6": {
+      "score": "?",
+      "note": "The text does not say how a revoked license could be restored."
+     },
+     "D7": {
+      "score": 1,
+      "quote": "not later than 30 days before making such model available",
+      "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+      "note": "Simple structure, but registration covers every general-purpose model, not only risky ones."
+     },
+     "D8": {
+      "score": 0,
+      "quote": "under paragraph (3), the Director shall grant a li",
+      "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+      "note": "Licenses are granted by default and revocations take effect a year after the decision; no published estimate of delay."
+     },
+     "D9": {
+      "score": 0,
+      "quote": "research, development or prototyping activities",
+      "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+      "note": "None of (a)-(d): no limit on banked progress, no staged relaxation, no security pairing, and pre-release models are excluded."
+     },
+     "D10": {
+      "score": 1,
+      "quote": "research, development or prototyping activities",
+      "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+      "note": "One problem: by covering only public release, it may push work toward unreleased or internal use."
+     },
+     "D11": {
+      "score": 1,
+      "quote": "than $100,000 and not greater than $10,000,000.",
+      "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+      "note": "Civil penalties capped at $10M (not scaled to revenue); prison only for false certification."
+     },
+     "R1": {
+      "score": 1,
+      "quote": "Today, Congressman Greg Landsman (D-OH) introduced legislation to establish an independent federal artificial intelligence (AI) agency to oversee and investigate new AI models.",
+      "url": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency",
+      "note": "Introduced Dec 16, 2026 (H.R.11497); GovInfo text not yet published."
+     },
+     "R2": {
+      "score": 1,
+      "quote": "Today, Congressman Greg Landsman (D-OH) introduced legislation to establish an independent federal artificial intelligence (AI) agency to oversee and investigate new AI models.",
+      "url": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency",
+      "note": "Sole sponsor, no cosponsors; the 119th Congress ends Jan 3, 2027, so it must be reintroduced."
+     },
+     "R3": {
+      "score": "?",
+      "note": "The text sets no start dates for the Commission or licensing."
+     }
+    },
+    "stack_role": [
+     "gauge",
+     "referee"
+    ],
+    "flags": {
+     "antitrust_exposure": false,
+     "needs_china_cooperation": false,
+     "us_lead_effect": "unclear"
+    },
+    "scored_by": "Claude",
+    "scored_on": "2026-12-19",
+    "plain_summary": "A federal bill creating an AI commission that would license the riskiest AI models before public release and could revoke licenses for unacceptable risks.",
+    "kind": "Federal bill",
+    "rubric": "2",
+    "title": "Federal AI Regulator Act, H.R.11497 (Landsman)",
+    "section": "Congress",
+    "page": "congress.html",
+    "design": 9,
+    "readiness": 2,
+    "unknown": 2
+   },
+   {
     "row": "congress-one-month-safety-stand-down-whitesides",
     "primary_url": "https://repwhitesides.substack.com/p/to-prevent-an-ai-catastrophe-take",
     "scores": {
@@ -23494,12 +23871,13 @@
   "data_center_pauses": 4,
   "state_laws_enacted": 3,
   "state_bills_pending": 11,
-  "congress_items": 40,
+  "congress_items": 41,
   "proposals": 70,
-  "rows": 319
+  "rows": 320
  },
  "analysed": [
   "congress-hr11406-international-ai-safety-act",
+  "congress-hr11497-federal-ai-regulator-act",
   "congress-monitor-act-s-5856-schiff",
   "congress-s5889-moratorium-on-ai-data-centers-act",
   "congress-s5953-frontier-model-visibility-act",
@@ -25874,6 +26252,24 @@
  "ticker": {
   "news": [
    {
+    "date": "2026-12-19",
+    "text": "Representative Greg Landsman introduced H.R.11497 on Dec 16; it would create a federal AI commission that licenses the riskiest AI models before public release and can revoke those licenses.",
+    "row": "congress-hr11497-federal-ai-regulator-act",
+    "page": "congress.html",
+    "headline": "Landsman's H.R.11497 would require a federal license to release top AI models",
+    "section": "Congress",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-19",
+    "text": "Anthropic said on Dec 18 that its next Opus model will block work on building large AI models for all users, and that its released models are trained to improve more slowly at AI research.",
+    "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
+    "page": "labs.html",
+    "headline": "Anthropic's next public model will block help with building large AI models",
+    "section": "Frontier AI companies",
+    "type": "tracker"
+   },
+   {
     "date": "2026-12-18",
     "text": "Senator Mark Kelly introduced S.6004 on Dec 16; it would station Commerce Department examiners inside the largest AI companies and let them pause a model's training or internal use, with longer pauses needing a court.",
     "row": "congress-s6004-independent-ai-examiner-act",
@@ -25977,7 +26373,7 @@
     "text": "On Dec 15 Anthropic urged lawmakers to pass laws in 2027 that place independent evaluators inside AI companies and let governments seek court orders to restrict dangerous models.",
     "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
     "page": "labs.html",
-    "headline": "Anthropic delays its next model's training and asks Congress for blocking powers",
+    "headline": "Anthropic's next public model will block help with building large AI models",
     "section": "Frontier AI companies",
     "type": "tracker"
    },
@@ -26085,7 +26481,7 @@
     "text": "On Dec 10 Anthropic said the risk from AI models helping build their successors is now \"uncertain\" rather than \"low,\" and that training of its next model stays delayed until January.",
     "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
     "page": "labs.html",
-    "headline": "Anthropic delays its next model's training and asks Congress for blocking powers",
+    "headline": "Anthropic's next public model will block help with building large AI models",
     "section": "Frontier AI companies",
     "type": "tracker"
    },
@@ -26212,24 +26608,6 @@
     "row": "congress-hr9477-ai-incident-reporting-act",
     "page": "congress.html",
     "headline": "Moran's AI Incident Reporting Act, H.R.9477, requires seven-day AI incident reports",
-    "section": "Congress",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-11",
-    "text": "The AI Security and Innovation Act, H.R.9363, introduced Jun 18, would set up a federal AI testing center that works through voluntary agreements.",
-    "row": "congress-hr9363-ai-security-and-innovation-act",
-    "page": "congress.html",
-    "headline": "Obernolte's H.R.9363 writes the federal AI testing center into law",
-    "section": "Congress",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-11",
-    "text": "The Future of Artificial Intelligence Innovation Act, S.3952, introduced Feb 26, would write the federal AI testing center into law with voluntary standards.",
-    "row": "congress-s3952-future-of-ai-innovation-act",
-    "page": "congress.html",
-    "headline": "Young and Cantwell's S.3952 writes the federal AI testing center into law",
     "section": "Congress",
     "type": "tracker"
    }

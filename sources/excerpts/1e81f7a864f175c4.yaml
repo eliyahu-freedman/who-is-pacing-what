@@ -1,0 +1,51 @@
+url: https://www.anthropic.com/news/expanding-safeguards-ai-research
+quotes:
+  ? >-
+    Starting with our next Opus model, we will block research on pretraining, the first stage of building
+    large language models (LLMs).
+  : >-
+    els view more by sam mccandlish, co-founder and responsible scaling officer overview we're expanding
+    safeguards on the use of claude for ai research. starting with our next opus model, we will block
+    research on pretraining, the first stage of building large language models (llms). since launching
+    claude fable 5.2, we've also made targeted changes to how we train publicly released models, in order
+    to slow how quickly each new mo
+  ? >-
+    we’ve also made targeted changes to how we train publicly released models, in order to slow how quickly
+    each new model improves at LLM research and development
+  : >-
+    r next opus model, we will block research on pretraining, the first stage of building large language
+    models (llms). since launching claude fable 5.2, we've also made targeted changes to how we train
+    publicly released models, in order to slow how quickly each new model improves at llm research and
+    development. both measures are designed to keep these models from advancing substantially beyond the
+    capabilities of claude opus 5.5 in this area. we aren't bloc
+  "we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes": " especially\
+    \ across labs and governments with different priorities and laws. what we're doing blocks with fallback.\
+    \ starting with our next opus model, we'll block work on llm pretraining data, tokenizers, model architectures,\
+    \ optimizers, and scaling, at all model sizes. we're starting here because we think these are the\
+    \ areas of greatest risk. most reinforcement learning (rl) and kernel work won't be blocked on our "
+  Our internal research models do not have these limits: >-
+    d some of our customers. but we think it's the right thing to do for safety, and an important way
+    to reduce the risks of accelerating ai development. our internal research models do not have these
+    limits, for reasons i explain below. why we're limiting claude's ai research capabilities one way
+    to boost an ai model's capabilities is to give it more com
+  ? >-
+    we support laws that would apply to every frontier developer, including us, with waiting periods of
+    perhaps 60–90 days and government power to block training runs or model releases
+  : >-
+    ators employee-like access to our systems, so they can check our safety and security work. these steps
+    are voluntary. we would prefer them not to be: we support laws that would apply to every frontier
+    developer, including us, with waiting periods of perhaps 60-90 days and government power to block
+    training runs or model releases. although we can't stop every advance from spreading, the risks of
+    accelerating ai development will be much lower if each developer tackles these con
+  ? >-
+    Every frontier developer should disclose how its released models could speed up AI research, and what
+    it’s doing about these risks.
+  : >-
+    an't stop every advance from spreading, the risks of accelerating ai development will be much lower
+    if each developer tackles these concerns head-on. every frontier developer should disclose how its
+    released models could speed up ai research, and what it's doing about these risks. research policy
+    commitments company products models solutions help and security terms and policies our mission anthropic
+    is a public benefit corporat
+fetched: '2026-12-19'
+fetched_by: script
+page_sha256: 0b2a196f2e1fff6947c5083d73fc2754db10099b6251b617dfd66a0efec705f4
