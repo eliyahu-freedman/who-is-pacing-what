@@ -289,16 +289,16 @@ tables:
     name: TSMC
     levers:
       chips_data_centers: ●
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-19'
   - id: compute-lv-asml
     name: ASML
     levers:
       chips_data_centers: ◐
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-19'
   - id: compute-lv-amd-oracle-coreweave
     name: AMD, Oracle, CoreWeave
     levers: {}
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-19'
 lever_legend: >-
   ● binding or used · ◐ voluntary, partial, or single-source · ○ proposed · ✕ removed · blank = nothing
   in the tracker

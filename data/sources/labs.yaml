@@ -5,6 +5,19 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-labs-anthropic-expanding-safeguards-ai-research-2026-12-18
+  measure: Anthropic, “Expanding our safeguards on AI research” (2026-12-18)
+  source: '[P] [Anthropic](https://www.anthropic.com/news/expanding-safeguards-ai-research)'
+  check: Added Dec 19
+  notes: >-
+    By Sam McCandlish (co-founder, Responsible Scaling Officer). From its next Opus model, released models
+    block LLM pretraining research (data, tokenizers, architectures, optimizers, scaling) with visible
+    fallback to an earlier model; most RL and kernel work not blocked yet. Training changes since Fable
+    5.2 slow released models' gains at LLM R&D. Internal research models are not limited. Says these steps
+    are voluntary and supports laws with 60–90 day waiting periods and power to block training runs or
+    releases.
+  for:
+  - labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
 - id: src-labs-wh-accord-amazon-microsoft-2026-12-16
   measure: 'White House accord: Amazon and Microsoft cleared to sign (2026-12-16)'
   source: >-
