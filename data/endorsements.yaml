@@ -478,3 +478,14 @@
     https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development
   row: proposals-sam-marks-why-i-like-input-controls
   work: “Why I like input controls for pacing AI development”
+- who: Anthropic Institute (C. Jones, Hermle, B. Jones, Korinek, Tonetti, McCrory)
+  type: research
+  design: deployment_gap
+  stance: models
+  specifics: >-
+    Waits of 1, 2 and 3 months before using new models for AI research delay an AECI of 300 by a median
+    of about 3, 6 and 9 months
+  date: '2026-12-10'
+  url: >-
+    https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf
+  row: proposals-anthropic-institute-jones-et-al-rsi-pace-of-ai-progress

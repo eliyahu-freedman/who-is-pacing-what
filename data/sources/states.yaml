@@ -550,3 +550,15 @@ rows:
     Aug 3 hold on new energizations of 75 MW+ loads has ended.
   for:
   - states-aug-3-nov-13-2026
+- id: src-states-tx-ercot-batch-zero-puc-2026-12-17
+  measure: >-
+    TX: ERCOT Batch Zero results and study schedule at the PUCT open meeting (2026-12-17)
+  source: >-
+    [P] [ERCOT](https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf)
+  check: Updated Dec 20
+  notes: >-
+    ERCOT slide deck (Seely, Switzer). Slide 7, “Starting now”: approval to energize resumes for Base
+    Load that meets Planning Guide 9.6 conditions; withdrawals and reductions allowed until Jan 29, 2027.
+    Batch Zero studies Apr–Oct 2027; PUC decisions on contested cases anticipated Mar 31, 2027.
+  for:
+  - states-aug-3-nov-13-2026

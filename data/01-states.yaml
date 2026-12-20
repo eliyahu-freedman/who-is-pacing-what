@@ -1173,8 +1173,8 @@ tables:
     headline: >-
       Texas Governor Abbott orders data-center grid audit and permit pause, since lifted
     summary: >-
-      From Aug 3, power hookups for large data centers awaited a grid audit; a Sept 21 permit pause was
-      lifted Nov 13; Dec 10, 234 of 252 qualified.
+      From Aug 3, large data-center power hookups awaited a grid audit; a Sept 21 permit pause ended Nov
+      13; on Dec 17, the grid operator resumed hookups for some qualified projects.
     actions:
     - chips_data_centers
     status: In force
@@ -1188,10 +1188,11 @@ tables:
       Lever: Data-center build-out
       Status: >-
         TCEQ pause lifted Nov 13; permits resumed Nov 16. ERCOT published the Batch Zero eligibility report
-        Dec 10: 234 of 252 large loads qualified; PUCT to discuss Dec 17; Batch Zero study resumes in
-        January
+        Dec 10: 234 of 252 large loads qualified. At the PUCT meeting Dec 17, ERCOT said energization
+        resumes for qualified “Base Load” projects that meet its conditions; Batch Zero studies Apr–Oct
+        2027, report Oct 8, 2027
     added: '2026-12-06'
-    last_checked: '2026-12-11'
+    last_checked: '2026-12-20'
     sources:
     - url: https://www.ercot.com/news/release/12102026-ercot-publishes-data
       tier: P
@@ -1205,6 +1206,23 @@ tables:
         ERCOT will discuss the reports with the PUCT at its December 17 open meeting. ERCOT will resume
         work on the Batch Zero study in January
       accessed: '2026-12-11'
+    - url: >-
+        https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf
+      tier: P
+      quote: >-
+        The energization process resumes for Large Loads classified as Base Load, have met the energization
+        conditions described in Planning Guide Section 9.6, and have completed the energization checklist.
+      accessed: '2026-12-20'
+    - url: >-
+        https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf
+      tier: P
+      quote: Apr.-Oct. 2027 ERCOT performs Batch Zero studies
+      accessed: '2026-12-20'
+    - url: >-
+        https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf
+      tier: P
+      quote: Oct. 8, 2027 Batch Zero study report posted
+      accessed: '2026-12-20'
   - id: states-jul-14-2026-gov-hochul-ny
     headline: Governor Hochul pauses permits for New York data centers of 50+ megawatts
     summary: >-
