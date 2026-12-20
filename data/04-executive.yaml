@@ -494,7 +494,7 @@ tables:
       Lever: Incident reporting
       Binding?: Recommendation
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-20'
   - id: executive-state-nov-9-10-2026
     headline: Rubio backs industry-led protection of advanced AI models at G7
     summary: >-
@@ -512,7 +512,7 @@ tables:
       Lever: Diplomacy
       Binding?: —
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-20'
   - id: executive-nist-caissi-2
     headline: Federal AI testing center reportedly told to report informally to White House
     summary: >-
@@ -530,7 +530,7 @@ tables:
         reports; no permanent director
       Lever: Capacity
       Binding?: Informal
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-20'
   - id: executive-doj-nov-5-2026
     headline: >-
       Justice Department creates Super Intelligence Task Force for criminal and civil enforcement
@@ -549,7 +549,7 @@ tables:
       Lever: Enforcement
       Binding?: Binding inside DOJ
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-20'
   - id: executive-white-house-sif-3
     headline: >-
       White House promised an inventory of laws covering AI companies, still unpublished
@@ -634,7 +634,7 @@ tables:
       Lever: Threat (export control)
       Binding?: —
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-20'
   - id: executive-white-house-sif-4
     headline: White House says AI companies must report and fix agent incidents
     summary: >-
@@ -653,7 +653,7 @@ tables:
       Lever: Incident reporting
       Binding?: Stated as mandatory; no mechanism
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-20'
   - id: executive-doe-oct-8-2026
     headline: Energy Department awards $159M for AI-driven science through Genesis Mission
     summary: >-
@@ -669,7 +669,7 @@ tables:
         Genesis Mission awards, $159M, for AI-driven science. No 2026 classified frontier evaluation announced
       Lever: R&D (acceleration)
       Binding?: —
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-20'
   - id: executive-white-house-oct-4-15-2026
     headline: >-
       White House creates Super Intelligence Force chaired by intelligence director Clayton
@@ -689,7 +689,7 @@ tables:
       Lever: Coordination
       Binding?: No statute or new rules
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-20'
   - id: executive-white-house-oct-2-7-2026
     headline: Intelligence director Clayton argues against an AI pause
     summary: In early October 2026, Clayton said “The risk of not being first is high.”
@@ -704,7 +704,7 @@ tables:
       Lever: Statement against
       Binding?: —
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-20'
   - id: executive-ftc-sept-30-oct-26-2026
     headline: Federal Trade Commission investigates OpenAI and Anthropic over safety incidents
     summary: >-
@@ -722,7 +722,7 @@ tables:
       Lever: Investigation
       Binding?: Compulsory process
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-20'
   - id: executive-white-house-sept-29-2026
     headline: White House accord commits six AI and chip companies to outside auditors
     summary: >-

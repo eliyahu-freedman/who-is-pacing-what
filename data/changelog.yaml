@@ -1,6 +1,19 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
+- date: '2026-12-20'
+  row: proposals-anthropic-institute-jones-et-al-rsi-pace-of-ai-progress
+  kind: news
+  change: >-
+    A Dec 10 Anthropic Institute working paper estimates that freezing AI research computing and staff
+    would delay a benchmark capability level by about a year at the median, and 1–3 month waits before
+    using new models for AI research by about 3–9 months.
+- date: '2026-12-20'
+  row: states-aug-3-nov-13-2026
+  kind: news
+  change: >-
+    Texas's grid operator said on Dec 17 that large data centers that passed its review and meet its conditions
+    can again be connected to the grid; its Batch Zero grid studies run April to October 2027.
 - date: '2026-12-19'
   row: congress-hr11497-federal-ai-regulator-act
   kind: news

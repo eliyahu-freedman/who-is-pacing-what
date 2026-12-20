@@ -14,6 +14,79 @@ tables:
   - Pace how?
   - Then what?
   rows:
+  - id: proposals-anthropic-institute-jones-et-al-rsi-pace-of-ai-progress
+    headline: Anthropic Institute paper models how much freezes and waits slow AI
+    summary: >-
+      An economics working paper finds freezing AI research inputs delays a benchmark capability level
+      about a year at the median; waits of 1 to 3 months, 3 to 9 months.
+    actions:
+    - compute_cap
+    - internal_ai_rd
+    status: Research
+    date_iso: '2026-12-10'
+    cells:
+      Proposal: >-
+        C. Jones, Hermle, B. Jones, Korinek, Tonetti, McCrory, “Recursive Self-Improvement and the Pace
+        of AI Progress,” Anthropic Institute Working Paper 2026-04 (authors' views)
+      Date: Dec 10, 2026
+      Pace what?: >-
+        AI research inputs (research compute and researchers) and the use of new models for AI research
+      Pace how?: >-
+        Economic model of RSI fitted to Anthropic's capability index (AECI ~186). A freeze of inputs from
+        2027 delays an AECI of 300 by a median ~1 year (~3 months in explosive cases); waits of 1, 2,
+        3 months, ~3, 6, 9 months
+      Then what?: >-
+        A freeze “can postpone an explosion but cannot prevent one”; freeze and wait “may be useful together.”
+        No trigger or exit
+    added: '2026-12-20'
+    last_checked: '2026-12-20'
+    sources:
+    - url: >-
+        https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf
+      tier: P
+      quote: The Anthropic Institute Working Paper 2026-04
+      accessed: '2026-12-20'
+    - url: >-
+        https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf
+      tier: P
+      quote: December 10, 2026
+      accessed: '2026-12-20'
+    - url: >-
+        https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf
+      tier: P
+      quote: >-
+        Absent efforts to pace AI's progress, we find that the AECI, around 186 today, exceeds 300 by
+        the end of 2028 in 69 percent of the cases we examine
+      accessed: '2026-12-20'
+    - url: >-
+        https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf
+      tier: P
+      quote: >-
+        a freeze of inputs postpones an AECI of 300 by a median of about one year, but by only about 3
+        months in the explosive cases
+      accessed: '2026-12-20'
+    - url: >-
+        https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf
+      tier: P
+      quote: >-
+        waits of 1, 2, and 3 months postpone an AECI of 300 by a median of about 3, 6, and 9 months
+      accessed: '2026-12-20'
+    - url: >-
+        https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf
+      tier: P
+      quote: So a freeze can postpone an explosion but cannot prevent one.
+      accessed: '2026-12-20'
+    - url: >-
+        https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf
+      tier: P
+      quote: >-
+        Because we do not know which case we are in, the two policies may be useful together.
+      accessed: '2026-12-20'
+    - url: >-
+        https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf
+      tier: P
+      quote: do not necessarily represent the views of Anthropic or The Anthropic Institute
+      accessed: '2026-12-20'
   - id: proposals-sam-marks-why-i-like-input-controls
     headline: Anthropic researcher Sam Marks argues for caps on AI research inputs
     summary: >-

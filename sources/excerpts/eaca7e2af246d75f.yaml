@@ -1,0 +1,53 @@
+url: >-
+  https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf
+quotes:
+  ? >-
+    a freeze of inputs postpones an AECI of 300 by a median of about one year, but by only about 3 months
+    in the explosive cases
+  : >-
+    choose differently. what happens if frontier labs pace the frontier by freezing the level of their
+    research inputs? section 6 shows that in our model a freeze of inputs postpones an aeci of 300 by
+    a median of about one year, but by only about 3 months in the explosive cases. stopping an intelligence
+    explosion in the model by limiting research inputs requires those inputs (research compute and human
+    researchers) to shrink
+  "waits of 1, 2, and 3 months postpone an AECI of 300 by a median of about 3, 6, and 9 months": >-
+    ion. one-time proportional cuts may not be enough. another approach is to wait before using new models
+    for ai research (amodei, 2026b). in our model, waits of 1, 2, and 3 months postpone an aeci of 300
+    by a median of about 3, 6, and 9 months. in the explosive cases, a 1-month wait produces the same
+    median delay as a permanent input freeze. 3 an aeci of 300 is 114 points above today's fron
+  So a freeze can postpone an explosion but cannot prevent one.: >-
+    om inputs. the freeze does not change the sign of λsk - β at a constant elasticity, or the condition
+    λ > β in equation (12) with a rising elasticity. so a freeze can postpone an explosion but cannot
+    prevent one. figure 13 plots the delay in reaching an aeci 100 points above its level on the freeze
+    date, or 6.5 years of 2025 progress, for various parameter val
+  The Anthropic Institute Working Paper 2026-04: >-
+    self-improvement and the pace of ai progress charles i. jones, johannes hermle, benjamin f. jones,
+    anton korinek, christopher tonetti, peter mccrory∗ the anthropic institute working paper 2026-04 december
+    10, 2026 this paper uses an economic model of recursive self-improvement (rsi) to interpret the recent
+    acceleration in anthropic's version o
+  December 10, 2026: >-
+    harles i. jones, johannes hermle, benjamin f. jones, anton korinek, christopher tonetti, peter mccrory∗
+    the anthropic institute working paper 2026-04 december 10, 2026 this paper uses an economic model
+    of recursive self-improvement (rsi) to interpret the recent acceleration in anthropic's version of
+    the epoch capabi
+  do not necessarily represent the views of Anthropic or The Anthropic Institute: >-
+    cussions and comments. we used claude extensively as a research and writing assistant. the views expressed
+    in this paper are those of the authors and do not necessarily represent the views of anthropic or
+    the anthropic institute. any remaining errors are ours. figure 1: the aeci frontier aeci (points)
+    200 190 180 170 160 32.3 points per year 150 15.3 points per year 140 130 1
+  "Because we do not know which case we are in, the two policies may be useful together.": "n the transition\
+    \ cases, progress depends on input growth, so the freeze postpones reaching 300 by 5.6 years, compared\
+    \ to 9 months for a 3-month wait. because we do not know which case we are in, the two policies may\
+    \ be useful together. with a freeze and a 3-month wait, 20 percent 13 as long as ideas get harder\
+    \ to find (β > 0), any waiting period eliminates the singularity. research "
+  ? >-
+    Absent efforts to pace AI's progress, we find that the AECI, around 186 today, exceeds 300 by the
+    end of 2028 in 69 percent of the cases we examine
+  : "l, capabilities accelerate when growing research inputs and the feedback from ai automating research\
+    \ outweigh the fact that ideas get harder to find. absent efforts to pace ai's progress, we find that\
+    \ the aeci, around 186 today, exceeds 300 by the end of 2028 in 69 percent of the cases we examine.\
+    \ for comparison, this is at least as far above today's frontier as today's frontier is above gpt-2,\
+    \ a 2019 model that could barely string together a "
+fetched: '2026-12-20'
+fetched_by: script
+page_sha256: b7e910ec048aeec1092b4479836e05d38a12edbab671248f30bd78ac0073902a

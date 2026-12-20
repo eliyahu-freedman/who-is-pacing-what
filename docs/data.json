@@ -1,7 +1,7 @@
 {
- "as_of": "Dec 19, 2026",
+ "as_of": "Dec 20, 2026",
  "lede": "New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what.\n",
- "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 19, 2026) and the pacing levers each group holds:\n",
+ "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 20, 2026) and the pacing levers each group holds:\n",
  "summary": {
   "legend": "● in force or used · ◐ voluntary or partial · ○ proposed only · blank = nothing in the tracker",
   "columns": [
@@ -1957,7 +1957,7 @@
       {
        "id": "states-aug-3-nov-13-2026",
        "headline": "Texas Governor Abbott orders data-center grid audit and permit pause, since lifted",
-       "summary": "From Aug 3, power hookups for large data centers awaited a grid audit; a Sept 21 permit pause was lifted Nov 13; Dec 10, 234 of 252 qualified.",
+       "summary": "From Aug 3, large data-center power hookups awaited a grid audit; a Sept 21 permit pause ended Nov 13; on Dec 17, the grid operator resumed hookups for some qualified projects.",
        "actions": [
         "chips_data_centers"
        ],
@@ -1968,10 +1968,10 @@
         "Actor": "Gov. Abbott, TX",
         "Action": "ERCOT/PUCT audit of data centers in the interconnection queue; large-load energization paused pending “Batch Zero” verification (Aug 3); TCEQ told to pause data-center permits (Sept 21)",
         "Lever": "Data-center build-out",
-        "Status": "TCEQ pause lifted Nov 13; permits resumed Nov 16. ERCOT published the Batch Zero eligibility report Dec 10: 234 of 252 large loads qualified; PUCT to discuss Dec 17; Batch Zero study resumes in January"
+        "Status": "TCEQ pause lifted Nov 13; permits resumed Nov 16. ERCOT published the Batch Zero eligibility report Dec 10: 234 of 252 large loads qualified. At the PUCT meeting Dec 17, ERCOT said energization resumes for qualified “Base Load” projects that meet its conditions; Batch Zero studies Apr–Oct 2027, report Oct 8, 2027"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-11",
+       "last_checked": "2026-12-20",
        "sources": [
         {
          "url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data",
@@ -1984,11 +1984,34 @@
          "tier": "P",
          "quote": "ERCOT will discuss the reports with the PUCT at its December 17 open meeting. ERCOT will resume work on the Batch Zero study in January",
          "accessed": "2026-12-11"
+        },
+        {
+         "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf",
+         "tier": "P",
+         "quote": "The energization process resumes for Large Loads classified as Base Load, have met the energization conditions described in Planning Guide Section 9.6, and have completed the energization checklist.",
+         "accessed": "2026-12-20"
+        },
+        {
+         "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf",
+         "tier": "P",
+         "quote": "Apr.-Oct. 2027 ERCOT performs Batch Zero studies",
+         "accessed": "2026-12-20"
+        },
+        {
+         "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf",
+         "tier": "P",
+         "quote": "Oct. 8, 2027 Batch Zero study report posted",
+         "accessed": "2026-12-20"
         }
        ],
        "fn": [
         {
          "url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data",
+         "tier": "P",
+         "label": "ercot.com"
+        },
+        {
+         "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf",
          "tier": "P",
          "label": "ercot.com"
         },
@@ -2010,7 +2033,7 @@
        ],
        "title": "Gov. Abbott, TX: ERCOT/PUCT audit of data centers in the interconnection queue; large-load energization…",
        "date": "Aug 3 – Nov 13, 2026",
-       "blurb": "TCEQ pause lifted Nov 13; permits resumed Nov 16. ERCOT published the Batch Zero eligibility report Dec 10: 234 of 252 large loads qualified; PUCT to discuss Dec 17; Batch Zero study resumes in…"
+       "blurb": "TCEQ pause lifted Nov 13; permits resumed Nov 16. ERCOT published the Batch Zero eligibility report Dec 10: 234 of 252 large loads qualified. At the PUCT meeting Dec 17, ERCOT said energization…"
       },
       {
        "id": "states-jul-14-2026-gov-hochul-ny",
@@ -4330,7 +4353,7 @@
         "Binding?": "Recommendation"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-20",
        "fn": [
         {
          "url": "https://www.inquirer.com/news/philadelphia/anthropic-ai-philadelphia-police-department-state-department-20261010.html",
@@ -4362,7 +4385,7 @@
         "Binding?": "—"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-20",
        "fn": [
         {
          "url": null,
@@ -4390,7 +4413,7 @@
         "Lever": "Capacity",
         "Binding?": "Informal"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-20",
        "fn": [
         {
          "url": "https://www.nist.gov/news-events/news/2026/09/caisis-assessment-zais-glm-53-cyber-capabilities",
@@ -4427,7 +4450,7 @@
         "Binding?": "Binding inside DOJ"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-20",
        "fn": [
         {
          "url": "https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force",
@@ -4574,7 +4597,7 @@
         "Binding?": "—"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-20",
        "fn": [
         {
          "url": "https://thenextweb.com/news/emil-michael-export-controls-ai-labs-anthropic-the-information",
@@ -4603,7 +4626,7 @@
         "Binding?": "Stated as mandatory; no mechanism"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-20",
        "fn": [
         {
          "url": "https://www.inquirer.com/news/philadelphia/anthropic-ai-philadelphia-police-department-state-department-20261010.html",
@@ -4634,7 +4657,7 @@
         "Lever": "R&D (acceleration)",
         "Binding?": "—"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-20",
        "fn": [
         {
          "url": "https://www.energy.gov/articles/energy-department-announces-new-genesis-mission-awards-advance-super-intelligence-science",
@@ -4661,7 +4684,7 @@
         "Binding?": "No statute or new rules"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-20",
        "fn": [
         {
          "url": "https://techcrunch.com/2026/10/04/trump-unveils-his-new-super-intelligence-force/",
@@ -4700,7 +4723,7 @@
         "Binding?": "—"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-20",
        "fn": [
         {
          "url": "https://www.koreatimes.co.kr/world/20261004/trump-confirms-national-intelligence-chief-as-new-ai-czar",
@@ -4742,7 +4765,7 @@
         "Binding?": "Compulsory process"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-20",
        "fn": [
         {
          "url": "https://www.axios.com/2026/10/15/ftc-openai-anthropic-ai-safety-investigation",
@@ -8687,6 +8710,86 @@
       "Then what?"
      ],
      "rows": [
+      {
+       "id": "proposals-anthropic-institute-jones-et-al-rsi-pace-of-ai-progress",
+       "headline": "Anthropic Institute paper models how much freezes and waits slow AI",
+       "summary": "An economics working paper finds freezing AI research inputs delays a benchmark capability level about a year at the median; waits of 1 to 3 months, 3 to 9 months.",
+       "actions": [
+        "compute_cap",
+        "internal_ai_rd"
+       ],
+       "status": "Research",
+       "date_iso": "2026-12-10",
+       "cells": {
+        "Proposal": "C. Jones, Hermle, B. Jones, Korinek, Tonetti, McCrory, “Recursive Self-Improvement and the Pace of AI Progress,” Anthropic Institute Working Paper 2026-04 (authors' views)",
+        "Date": "Dec 10, 2026",
+        "Pace what?": "AI research inputs (research compute and researchers) and the use of new models for AI research",
+        "Pace how?": "Economic model of RSI fitted to Anthropic's capability index (AECI ~186). A freeze of inputs from 2027 delays an AECI of 300 by a median ~1 year (~3 months in explosive cases); waits of 1, 2, 3 months, ~3, 6, 9 months",
+        "Then what?": "A freeze “can postpone an explosion but cannot prevent one”; freeze and wait “may be useful together.” No trigger or exit"
+       },
+       "added": "2026-12-20",
+       "last_checked": "2026-12-20",
+       "sources": [
+        {
+         "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+         "tier": "P",
+         "quote": "The Anthropic Institute Working Paper 2026-04",
+         "accessed": "2026-12-20"
+        },
+        {
+         "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+         "tier": "P",
+         "quote": "December 10, 2026",
+         "accessed": "2026-12-20"
+        },
+        {
+         "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+         "tier": "P",
+         "quote": "Absent efforts to pace AI's progress, we find that the AECI, around 186 today, exceeds 300 by the end of 2028 in 69 percent of the cases we examine",
+         "accessed": "2026-12-20"
+        },
+        {
+         "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+         "tier": "P",
+         "quote": "a freeze of inputs postpones an AECI of 300 by a median of about one year, but by only about 3 months in the explosive cases",
+         "accessed": "2026-12-20"
+        },
+        {
+         "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+         "tier": "P",
+         "quote": "waits of 1, 2, and 3 months postpone an AECI of 300 by a median of about 3, 6, and 9 months",
+         "accessed": "2026-12-20"
+        },
+        {
+         "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+         "tier": "P",
+         "quote": "So a freeze can postpone an explosion but cannot prevent one.",
+         "accessed": "2026-12-20"
+        },
+        {
+         "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+         "tier": "P",
+         "quote": "Because we do not know which case we are in, the two policies may be useful together.",
+         "accessed": "2026-12-20"
+        },
+        {
+         "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+         "tier": "P",
+         "quote": "do not necessarily represent the views of Anthropic or The Anthropic Institute",
+         "accessed": "2026-12-20"
+        }
+       ],
+       "fn": [
+        {
+         "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+         "tier": "P",
+         "label": "anthropic.com"
+        }
+       ],
+       "title": "C. Jones, Hermle, B. Jones, Korinek, Tonetti, McCrory, “Recursive Self-Improvement and the Pace of AI Progress,” Anthropic…",
+       "date": "Dec 10, 2026",
+       "blurb": "AI research inputs (research compute and researchers) and the use of new models for AI research"
+      },
       {
        "id": "proposals-sam-marks-why-i-like-input-controls",
        "headline": "Anthropic researcher Sam Marks argues for caps on AI research inputs",
@@ -14210,6 +14313,18 @@
  ],
  "new": [
   {
+   "row": "proposals-anthropic-institute-jones-et-al-rsi-pace-of-ai-progress",
+   "date": "2026-12-20",
+   "change": "A Dec 10 Anthropic Institute working paper estimates that freezing AI research computing and staff would delay a benchmark capability level by about a year at the median, and 1–3 month waits before using new models for AI research by about 3–9 months.",
+   "status": "new"
+  },
+  {
+   "row": "states-aug-3-nov-13-2026",
+   "date": "2026-12-20",
+   "change": "Texas's grid operator said on Dec 17 that large data centers that passed its review and meet its conditions can again be connected to the grid; its Batch Zero grid studies run April to October 2027.",
+   "status": "updated"
+  },
+  {
    "row": "congress-hr11497-federal-ai-regulator-act",
    "date": "2026-12-19",
    "change": "Representative Greg Landsman introduced H.R.11497 on Dec 16; it would create a federal AI commission that licenses the riskiest AI models before public release and can revoke those licenses.",
@@ -14244,21 +14359,9 @@
    "date": "2026-12-18",
    "change": "Trump said on Dec 16 that Amazon may sign the White House accord; Amazon said the accord builds on how it already works.",
    "status": "updated"
-  },
-  {
-   "row": "compute-microsoft-azure",
-   "date": "2026-12-18",
-   "change": "Trump said on Dec 16 that Microsoft may sign the White House accord; Microsoft said it is committed to carrying it out.",
-   "status": "updated"
-  },
-  {
-   "row": "compute-nvidia-designs-the-chips-behind-over-60-of-globa",
-   "date": "2026-12-18",
-   "change": "NVIDIA told a House committee on Dec 10 that cloud providers abroad will get its newest Vera Rubin systems only on lease, with NVIDIA keeping ownership and inspecting sites.",
-   "status": "updated"
   }
  ],
- "new_total": 91,
+ "new_total": 92,
  "picks": [],
  "sources": [
   {
@@ -14756,6 +14859,16 @@
      "source": "[P] [ERCOT](https://www.ercot.com/news/release/12102026-ercot-publishes-data)",
      "check": "Updated Dec 11",
      "notes": "Also published the Data Center State and Community Impact Report. Release does not say whether the Aug 3 hold on new energizations of 75 MW+ loads has ended.",
+     "for": [
+      "states-aug-3-nov-13-2026"
+     ]
+    },
+    {
+     "id": "src-states-tx-ercot-batch-zero-puc-2026-12-17",
+     "measure": "TX: ERCOT Batch Zero results and study schedule at the PUCT open meeting (2026-12-17)",
+     "source": "[P] [ERCOT](https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf)",
+     "check": "Updated Dec 20",
+     "notes": "ERCOT slide deck (Seely, Switzer). Slide 7, “Starting now”: approval to energize resumes for Base Load that meets Planning Guide 9.6 conditions; withdrawals and reductions allowed until Jan 29, 2027. Batch Zero studies Apr–Oct 2027; PUC decisions on contested cases anticipated Mar 31, 2027.",
      "for": [
       "states-aug-3-nov-13-2026"
      ]
@@ -16688,6 +16801,16 @@
    ],
    "rows": [
     {
+     "id": "src-proposals-anthropic-institute-rsi-pace-2026-12-10",
+     "measure": "Anthropic Institute Working Paper 2026-04, “Recursive Self-Improvement and the Pace of AI Progress” (2026-12-10)",
+     "source": "[P] [Anthropic](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf)",
+     "check": "Added Dec 20",
+     "notes": "Authors: C. Jones, Hermle, B. Jones, Korinek, McCrory (Anthropic) and Tonetti (Stanford GSB); views are the authors', not Anthropic's. Found via Zvi, “Trying to Avoid RSI and Misalignment” (Dec 19). Section 6, “Pacing the Frontier”: input freeze from Jan 1, 2027 and waiting periods for new models.",
+     "for": [
+      "proposals-anthropic-institute-jones-et-al-rsi-pace-of-ai-progress"
+     ]
+    },
+    {
      "id": "src-proposals-sam-marks-why-i-like-input-controls-2026-12-17",
      "measure": "Sam Marks, “Why I like input controls for pacing AI development” (LessWrong) (2026-12-17)",
      "source": "[P] [LessWrong](https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development)",
@@ -18451,6 +18574,18 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-20",
+   "row": "proposals-anthropic-institute-jones-et-al-rsi-pace-of-ai-progress",
+   "kind": "news",
+   "change": "A Dec 10 Anthropic Institute working paper estimates that freezing AI research computing and staff would delay a benchmark capability level by about a year at the median, and 1–3 month waits before using new models for AI research by about 3–9 months."
+  },
+  {
+   "date": "2026-12-20",
+   "row": "states-aug-3-nov-13-2026",
+   "kind": "news",
+   "change": "Texas's grid operator said on Dec 17 that large data centers that passed its review and meet its conditions can again be connected to the grid; its Batch Zero grid studies run April to October 2027."
+  },
   {
    "date": "2026-12-19",
    "row": "congress-hr11497-federal-ai-regulator-act",
@@ -23872,8 +24007,8 @@
   "state_laws_enacted": 3,
   "state_bills_pending": 11,
   "congress_items": 41,
-  "proposals": 70,
-  "rows": 320
+  "proposals": 71,
+  "rows": 321
  },
  "analysed": [
   "congress-hr11406-international-ai-safety-act",
@@ -23884,6 +24019,7 @@
   "congress-s6004-independent-ai-examiner-act",
   "congress-slotkin-ai-plan-frontier-pause",
   "labs-deepseek-risk-management-framework-dec-3-the-fir",
+  "proposals-anthropic-institute-jones-et-al-rsi-pace-of-ai-progress",
   "proposals-dean-ball-is-insurance-the-answer",
   "proposals-gould-bostock-a-60-day-waiting-period-would-dela",
   "proposals-hardwired-pause-working-group-feasibility",
@@ -24705,6 +24841,16 @@
    "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development",
    "row": "proposals-sam-marks-why-i-like-input-controls",
    "work": "“Why I like input controls for pacing AI development”"
+  },
+  {
+   "who": "Anthropic Institute (C. Jones, Hermle, B. Jones, Korinek, Tonetti, McCrory)",
+   "type": "research",
+   "design": "deployment_gap",
+   "stance": "models",
+   "specifics": "Waits of 1, 2 and 3 months before using new models for AI research delay an AECI of 300 by a median of about 3, 6 and 9 months",
+   "date": "2026-12-10",
+   "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+   "row": "proposals-anthropic-institute-jones-et-al-rsi-pace-of-ai-progress"
   }
  ],
  "bill_coverage": [
@@ -26252,6 +26398,24 @@
  "ticker": {
   "news": [
    {
+    "date": "2026-12-20",
+    "text": "A Dec 10 Anthropic Institute working paper estimates that freezing AI research computing and staff would delay a benchmark capability level by about a year at the median, and 1–3 month waits before using new models for AI research by about 3–9 months.",
+    "row": "proposals-anthropic-institute-jones-et-al-rsi-pace-of-ai-progress",
+    "page": "proposals.html",
+    "headline": "Anthropic Institute paper models how much freezes and waits slow AI",
+    "section": "Non-governmental proposals",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Texas's grid operator said on Dec 17 that large data centers that passed its review and meet its conditions can again be connected to the grid; its Batch Zero grid studies run April to October 2027.",
+    "row": "states-aug-3-nov-13-2026",
+    "page": "states.html",
+    "headline": "Texas Governor Abbott orders data-center grid audit and permit pause, since lifted",
+    "section": "US states",
+    "type": "tracker"
+   },
+   {
     "date": "2026-12-19",
     "text": "Representative Greg Landsman introduced H.R.11497 on Dec 16; it would create a federal AI commission that licenses the riskiest AI models before public release and can revoke those licenses.",
     "row": "congress-hr11497-federal-ai-regulator-act",
@@ -26590,24 +26754,6 @@
     "row": "congress-hr10981-american-ai-security-act",
     "page": "congress.html",
     "headline": "Gottheimer and Lawler's H.R.10981 requires NSA testing before AI releases",
-    "section": "Congress",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-11",
-    "text": "H.R.9965, introduced Jul 27, would require the largest AI companies to take part in Energy Department testing for nuclear and loss-of-control risks.",
-    "row": "congress-hr9965-ai-threat-output-monitoring-incident-containment-act",
-    "page": "congress.html",
-    "headline": "Maloy and Jacobs's H.R.9965 requires AI companies to join nuclear-risk testing",
-    "section": "Congress",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-11",
-    "text": "The AI Incident Reporting Act, H.R.9477, introduced Jun 25, would require AI companies to report serious AI incidents to the Commerce Department within seven days.",
-    "row": "congress-hr9477-ai-incident-reporting-act",
-    "page": "congress.html",
-    "headline": "Moran's AI Incident Reporting Act, H.R.9477, requires seven-day AI incident reports",
     "section": "Congress",
     "type": "tracker"
    }
