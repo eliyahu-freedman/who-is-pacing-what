@@ -1,7 +1,7 @@
 {
- "as_of": "Dec 20, 2026",
+ "as_of": "Dec 21, 2026",
  "lede": "New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what.\n",
- "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 20, 2026) and the pacing levers each group holds:\n",
+ "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 21, 2026) and the pacing levers each group holds:\n",
  "summary": {
   "legend": "● in force or used · ◐ voluntary or partial · ○ proposed only · blank = nothing in the tracker",
   "columns": [
@@ -4507,7 +4507,7 @@
       {
        "id": "executive-nsa-late-nov-dec-3-2026",
        "headline": "NSA reportedly asked OpenAI, Anthropic and Google to pause cryptography research",
-       "summary": "The New York Times and Reuters report the NSA asked OpenAI, Anthropic and Google to pause cryptography research; the NSA says it is not slowing technology.",
+       "summary": "The New York Times and Reuters report the NSA asked OpenAI, Anthropic and Google to pause cryptography research; the NSA denies slowing technology, and Anthropic and OpenAI describe restrictions, not a pause.",
        "actions": [
         "internal_ai_rd",
         "halt_pause"
@@ -4517,13 +4517,31 @@
        "cells": {
         "Agency": "NSA",
         "Date": "~late Nov – Dec 8, 2026",
-        "Action": "NYT (Dec 3): asked OpenAI and Anthropic to pause “open AI cryptography research” and “limit further work to a small team that coordinates closely with the agency.” Reuters (Dec 6): Google, OpenAI and Anthropic paused such research “at the request of the NSA” (Google since Nov, Anthropic since Oct, per sources); NSA “weighing sweeping restrictions” (clearances, first look at findings), formal status unclear. NSA statement (Dec 7–8): “not slowing down advances in technology”; silent on pauses",
+        "Action": "NYT (Dec 3): asked OpenAI and Anthropic to pause “open AI cryptography research” and “limit further work to a small team that coordinates closely with the agency.” Reuters (Dec 6): Google, OpenAI and Anthropic paused such research “at the request of the NSA” (Google since Nov, Anthropic since Oct, per sources); NSA “weighing sweeping restrictions” (clearances, first look at findings), formal status unclear. NSA statement (Dec 7–8): “not slowing down advances in technology”; silent on pauses. Anthropic–OpenAI joint statement (Dec 5): reported the weaknesses to the US government; “restricted access to these findings”; increasing safeguards on commercial and internal models against help with attacks on cryptography; quotes Goldwasser that “slowing legitimate research will not prevent adversaries”; silent on any pause",
         "Lever": "Internal AI R&D (research-line restriction)",
         "Binding?": "Informal request (reported by two outlets); formal rules under consideration"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-12",
+       "last_checked": "2026-12-21",
        "sources": [
+        {
+         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+         "tier": "P",
+         "quote": "We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines",
+         "accessed": "2026-12-21"
+        },
+        {
+         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+         "tier": "P",
+         "quote": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography",
+         "accessed": "2026-12-21"
+        },
+        {
+         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+         "tier": "P",
+         "quote": "slowing legitimate research will not prevent adversaries from making similar discoveries",
+         "accessed": "2026-12-21"
+        },
         {
          "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
          "tier": "S",
@@ -4550,6 +4568,11 @@
         }
        ],
        "fn": [
+        {
+         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+         "tier": "P",
+         "label": "anthropic.com"
+        },
         {
          "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
          "tier": "S",
@@ -4808,7 +4831,7 @@
         "Lever": "Evaluation",
         "Binding?": "Voluntary; no pause, no penalties"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-21",
        "fn": [
         {
          "url": "https://www.aljazeera.com/news/2026/9/29/trump-top-tech-firms-sign-accord-to-self-police-ai-development",
@@ -4906,7 +4929,7 @@
         "Lever": "Deployment sequencing",
         "Binding?": "Informal request"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-21",
        "fn": [
         {
          "url": "https://thenextweb.com/news/white-house-openai-anthropic-uk-ai-security-institute-models",
@@ -4934,7 +4957,7 @@
         "Lever": "Testing",
         "Binding?": "—"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-21",
        "fn": [
         {
          "url": "https://www.washingtonsun.com/technology/classified-estimates-nsa-paying-billions-to-test-ai-models",
@@ -4962,7 +4985,7 @@
         "Lever": "Statement",
         "Binding?": "—"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-21",
        "fn": [
         {
          "url": "https://thenextweb.com/news/us-rejects-global-ai-governance",
@@ -4988,7 +5011,7 @@
         "Lever": "Statement against",
         "Binding?": "—"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-21",
        "fn": [
         {
          "url": "https://fortune.com/2026/09/22/bessent-ai-labs-responsibility-government-liability-shield/",
@@ -5018,7 +5041,7 @@
         "Binding?": "Voluntary"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-21",
        "fn": [
         {
          "url": "https://www.nist.gov/news-events/news/2026/09/caisis-assessment-zais-glm-53-cyber-capabilities",
@@ -5057,7 +5080,7 @@
         "Binding?": "—"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-21",
        "fn": [
         {
          "url": "https://www.koreatimes.co.kr/world/20261004/trump-confirms-national-intelligence-chief-as-new-ai-czar",
@@ -5098,7 +5121,7 @@
         "Lever": "Statement against",
         "Binding?": "—"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-21",
        "fn": [
         {
          "url": "https://www.breitbart.com/clips/2026/09/15/pentagon-its-silly-to-make-deal-with-china-to-slow-down-on-ai-we-wont-have-a-big-deal/",
@@ -5124,7 +5147,7 @@
         "Lever": "Statement",
         "Binding?": "—"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-21",
        "fn": [
         {
          "url": "https://fortune.com/2026/09/14/trump-ai-data-centers-golden-goose-iq/",
@@ -5150,7 +5173,7 @@
         "Lever": "Procurement",
         "Binding?": "—"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-21",
        "fn": [
         {
          "url": "https://defensescoop.com/2026/09/11/dod-poised-to-move-all-classified-ai-workloads-off-anthropic-by-october/",
@@ -14313,6 +14336,12 @@
  ],
  "new": [
   {
+   "row": "executive-nsa-late-nov-dec-3-2026",
+   "date": "2026-12-21",
+   "change": "In a Dec 5 joint statement, Anthropic and OpenAI said they restricted access to cryptography weaknesses their models found and tightened safeguards; the statement does not mention pausing that research.",
+   "status": "updated"
+  },
+  {
    "row": "proposals-anthropic-institute-jones-et-al-rsi-pace-of-ai-progress",
    "date": "2026-12-20",
    "change": "A Dec 10 Anthropic Institute working paper estimates that freezing AI research computing and staff would delay a benchmark capability level by about a year at the median, and 1–3 month waits before using new models for AI research by about 3–9 months.",
@@ -14352,12 +14381,6 @@
    "row": "labs-industry-wide",
    "date": "2026-12-18",
    "change": "President Trump said on Dec 16 that Amazon and Microsoft may also sign the White House accord on superintelligence and make the same commitments as the six original signers.",
-   "status": "updated"
-  },
-  {
-   "row": "compute-amazon-aws-largest-cloud-anthropic-s-main-host",
-   "date": "2026-12-18",
-   "change": "Trump said on Dec 16 that Amazon may sign the White House accord; Amazon said the accord builds on how it already works.",
    "status": "updated"
   }
  ],
@@ -16263,6 +16286,16 @@
      "source": "[S] [CNBC (Reuters)](https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html); [S] [Scripps News](https://www.scrippsnews.com/science-and-tech/artificial-intelligence/nsa-says-it-isnt-slowing-ai-after-reports-it-asked-labs-to-pause-code-breaking-research); [S] [Al Jazeera](https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors)",
      "check": "Updated Dec 12",
      "notes": "Now two outlets (NYT Dec 3, Reuters Dec 6), both anonymous sources. Reuters adds Google and possible formal rules (clearances, NSA first look). NSA statement (reported Dec 7–8) denies slowing technology, does not address pauses. Labs say they restricted their models.",
+     "for": [
+      "executive-nsa-late-nov-dec-3-2026"
+     ]
+    },
+    {
+     "id": "src-executive-anthropic-openai-joint-cryptography-statement-2026-12-05",
+     "measure": "Anthropic and OpenAI: joint statement on cryptography findings (2026-12-05)",
+     "source": "[P] [Anthropic](https://www.anthropic.com/news/joint-statement-cryptography)",
+     "check": "Updated Dec 21",
+     "notes": "The companies' own statement: weaknesses reported to the US government; access to findings restricted; safeguards on commercial and internal models increased; methods not published. It does not mention a pause of cryptography research or an NSA request to pause.",
      "for": [
       "executive-nsa-late-nov-dec-3-2026"
      ]
@@ -18574,6 +18607,12 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-21",
+   "row": "executive-nsa-late-nov-dec-3-2026",
+   "kind": "news",
+   "change": "In a Dec 5 joint statement, Anthropic and OpenAI said they restricted access to cryptography weaknesses their models found and tightened safeguards; the statement does not mention pausing that research."
+  },
   {
    "date": "2026-12-20",
    "row": "proposals-anthropic-institute-jones-et-al-rsi-pace-of-ai-progress",
@@ -26398,6 +26437,15 @@
  "ticker": {
   "news": [
    {
+    "date": "2026-12-21",
+    "text": "In a Dec 5 joint statement, Anthropic and OpenAI said they restricted access to cryptography weaknesses their models found and tightened safeguards; the statement does not mention pausing that research.",
+    "row": "executive-nsa-late-nov-dec-3-2026",
+    "page": "executive.html",
+    "headline": "NSA reportedly asked OpenAI, Anthropic and Google to pause cryptography research",
+    "section": "US executive branch, by agency",
+    "type": "tracker"
+   },
+   {
     "date": "2026-12-20",
     "text": "A Dec 10 Anthropic Institute working paper estimates that freezing AI research computing and staff would delay a benchmark capability level by about a year at the median, and 1–3 month waits before using new models for AI research by about 3–9 months.",
     "row": "proposals-anthropic-institute-jones-et-al-rsi-pace-of-ai-progress",
@@ -26745,15 +26793,6 @@
     "row": "congress-hr11157-rsi-safety-act",
     "page": "congress.html",
     "headline": "Gottheimer and Moran's RSI Safety Act requires reports on AI-automated research",
-    "section": "Congress",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-11",
-    "text": "The American AI Security Act, H.R.10981, introduced Nov 10, would bar release of covered AI models until the National Security Agency has tested them.",
-    "row": "congress-hr10981-american-ai-security-act",
-    "page": "congress.html",
-    "headline": "Gottheimer and Lawler's H.R.10981 requires NSA testing before AI releases",
     "section": "Congress",
     "type": "tracker"
    }

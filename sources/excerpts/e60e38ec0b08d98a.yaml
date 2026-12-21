@@ -1,0 +1,33 @@
+url: https://www.anthropic.com/news/joint-statement-cryptography
+quotes:
+  ? >-
+    We have restricted access to these findings, tightened security around our most capable models, and
+    are not publishing our methods or exact discovery timelines
+  : >-
+    rd-winning cryptographer shafi goldwasser wrote this week , slowing legitimate research will not prevent
+    adversaries from making similar discoveries. we have restricted access to these findings, tightened
+    security around our most capable models, and are not publishing our methods or exact discovery timelines.
+    both companies are also increasing safeguards around our commercial and internal models to prevent
+    them from helping to develop new attacks on widel
+  ? >-
+    Both companies are also increasing safeguards around our commercial and internal models to prevent
+    them from helping to develop new attacks on widely used cryptography
+  : >-
+    tricted access to these findings, tightened security around our most capable models, and are not publishing
+    our methods or exact discovery timelines. both companies are also increasing safeguards around our
+    commercial and internal models to prevent them from helping to develop new attacks on widely used
+    cryptography. research policy commitments company products models solutions help and security terms
+    and policies our mission anthropic is a public benefit corpora
+  "slowing legitimate research will not prevent adversaries from making similar discoveries": >-
+    graphy: systems earn trust by surviving repeated attempts to break them. as the turing award-winning
+    cryptographer shafi goldwasser wrote this week , slowing legitimate research will not prevent adversaries
+    from making similar discoveries. we have restricted access to these findings, tightened security around
+    our most capable models, and are not publishing our methods or exact discover
+  We promptly reported these weaknesses to the US government: >-
+    ng mathematics and have always existed. these findings do not affect nist's post-quantum standards
+    and they aren't an immediate threat to the public. we promptly reported these weaknesses to the us
+    government and have been working closely with them since then, including close consultation on what
+    to disclose and when, while emphasizing the need to move res
+fetched: '2026-12-21'
+fetched_by: script
+page_sha256: 2d576b2b39474a8f1378dc269998943955c4257604700e583f2fec75cfe168de

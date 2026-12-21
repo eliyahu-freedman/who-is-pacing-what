@@ -1,6 +1,12 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
+- date: '2026-12-21'
+  row: executive-nsa-late-nov-dec-3-2026
+  kind: news
+  change: >-
+    In a Dec 5 joint statement, Anthropic and OpenAI said they restricted access to cryptography weaknesses
+    their models found and tightened safeguards; the statement does not mention pausing that research.
 - date: '2026-12-20'
   row: proposals-anthropic-institute-jones-et-al-rsi-pace-of-ai-progress
   kind: news
