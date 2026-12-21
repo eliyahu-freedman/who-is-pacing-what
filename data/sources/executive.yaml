@@ -698,6 +698,16 @@ rows:
     does not address pauses. Labs say they restricted their models.
   for:
   - executive-nsa-late-nov-dec-3-2026
+- id: src-executive-anthropic-openai-joint-cryptography-statement-2026-12-05
+  measure: 'Anthropic and OpenAI: joint statement on cryptography findings (2026-12-05)'
+  source: '[P] [Anthropic](https://www.anthropic.com/news/joint-statement-cryptography)'
+  check: Updated Dec 21
+  notes: >-
+    The companies' own statement: weaknesses reported to the US government; access to findings restricted;
+    safeguards on commercial and internal models increased; methods not published. It does not mention
+    a pause of cryptography research or an NSA request to pause.
+  for:
+  - executive-nsa-late-nov-dec-3-2026
 - id: src-executive-white-house-nov-25-cyber-release
   measure: >-
     White House: critical-infrastructure release; ONCD to be reorganized (2026-11-25)

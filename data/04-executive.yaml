@@ -573,7 +573,8 @@ tables:
     headline: NSA reportedly asked OpenAI, Anthropic and Google to pause cryptography research
     summary: >-
       The New York Times and Reuters report the NSA asked OpenAI, Anthropic and Google to pause cryptography
-      research; the NSA says it is not slowing technology.
+      research; the NSA denies slowing technology, and Anthropic and OpenAI describe restrictions, not
+      a pause.
     actions:
     - internal_ai_rd
     - halt_pause
@@ -588,12 +589,32 @@ tables:
         and Anthropic paused such research “at the request of the NSA” (Google since Nov, Anthropic since
         Oct, per sources); NSA “weighing sweeping restrictions” (clearances, first look at findings),
         formal status unclear. NSA statement (Dec 7–8): “not slowing down advances in technology”; silent
-        on pauses
+        on pauses. Anthropic–OpenAI joint statement (Dec 5): reported the weaknesses to the US government;
+        “restricted access to these findings”; increasing safeguards on commercial and internal models
+        against help with attacks on cryptography; quotes Goldwasser that “slowing legitimate research
+        will not prevent adversaries”; silent on any pause
       Lever: Internal AI R&D (research-line restriction)
       Binding?: Informal request (reported by two outlets); formal rules under consideration
     added: '2026-12-06'
-    last_checked: '2026-12-12'
+    last_checked: '2026-12-21'
     sources:
+    - url: https://www.anthropic.com/news/joint-statement-cryptography
+      tier: P
+      quote: >-
+        We have restricted access to these findings, tightened security around our most capable models,
+        and are not publishing our methods or exact discovery timelines
+      accessed: '2026-12-21'
+    - url: https://www.anthropic.com/news/joint-statement-cryptography
+      tier: P
+      quote: >-
+        Both companies are also increasing safeguards around our commercial and internal models to prevent
+        them from helping to develop new attacks on widely used cryptography
+      accessed: '2026-12-21'
+    - url: https://www.anthropic.com/news/joint-statement-cryptography
+      tier: P
+      quote: >-
+        slowing legitimate research will not prevent adversaries from making similar discoveries
+      accessed: '2026-12-21'
     - url: https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html
       tier: S
       quote: >-
@@ -741,7 +762,7 @@ tables:
         external auditor, independent board committee); dated targets set Dec 3
       Lever: Evaluation
       Binding?: Voluntary; no pause, no penalties
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-21'
   - id: executive-white-house-sept-29-2026-2
     headline: Executive order renames AI as “superintelligence” across federal agencies
     summary: >-
@@ -795,7 +816,7 @@ tables:
         Asked OpenAI and Anthropic to withhold new models from UK AISI until US testing was done
       Lever: Deployment sequencing
       Binding?: Informal request
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-21'
   - id: executive-nsa-sept-24-2026
     headline: NSA reportedly tells lawmakers it spends “billions” testing frontier models
     summary: >-
@@ -812,7 +833,7 @@ tables:
         Reportedly told lawmakers it is spending “billions” this year testing frontier models
       Lever: Testing
       Binding?: —
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-21'
   - id: executive-ostp-sept-23-2026
     headline: Kratsios tells UN Security Council there is no justification to pause AI
     summary: >-
@@ -828,7 +849,7 @@ tables:
       Action: 'Kratsios at the UN Security Council: no justification “to pause development”'
       Lever: Statement
       Binding?: —
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-21'
   - id: executive-treasury-sept-22-oct-3-2026
     headline: Treasury Secretary Bessent rejects a legal liability shield for AI companies
     summary: >-
@@ -845,7 +866,7 @@ tables:
         22); later, “then they should slow down” and “alarmism without solutions” (Oct 3)
       Lever: Statement against
       Binding?: —
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-21'
   - id: executive-nist-caissi-3
     headline: Federal AI testing center assesses Z.ai's GLM-5.3 and issues incident guidance
     summary: >-
@@ -864,7 +885,7 @@ tables:
       Lever: Testing; guidance
       Binding?: Voluntary
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-21'
   - id: executive-white-house-sept-15-16-2026
     headline: Vance says AI companies “building Frankenstein” should stop, not seek regulation
     summary: >-
@@ -883,7 +904,7 @@ tables:
       Lever: Statement against
       Binding?: —
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-21'
   - id: executive-dod-sept-14-2026
     headline: Pentagon's Emil Michael calls a treaty to slow AI “extreme naivete”
     summary: >-
@@ -899,7 +920,7 @@ tables:
         Under Secretary Emil Michael calls a treaty to slow AI “extreme naivete… particularly Anthropic”
       Lever: Statement against
       Binding?: —
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-21'
   - id: executive-white-house-sept-13-14-2026
     headline: 'Sacks says companies can slow voluntarily; Trump: “Don''t kill the Golden Goose!”'
     summary: >-
@@ -916,7 +937,7 @@ tables:
         Trump (Sept 14): “Don't kill the Golden Goose!”
       Lever: Statement
       Binding?: —
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-21'
   - id: executive-dod-sept-11-2026
     headline: Pentagon moves about 90% of classified AI work off Anthropic
     summary: >-
@@ -933,7 +954,7 @@ tables:
         took them)
       Lever: Procurement
       Binding?: —
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-21'
   - id: executive-ftc-sept-2026
     headline: >-
       Federal Trade Commission chair skeptical of antitrust exemptions for AI slowdown agreements
