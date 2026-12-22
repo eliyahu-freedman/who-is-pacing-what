@@ -5,6 +5,19 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-congress-hr11453-ai-safety-commission-act-2026-12-15
+  measure: AI Safety Commission Act, H.R.11453 (Menendez) (2026-12-15)
+  source: >-
+    [P] [GovInfo (bill text)](https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm);
+    [P] [GovInfo bill status](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11453.xml);
+    [P] [Rep. Menendez](https://menendez.house.gov/media/press-releases/congressman-rob-menendez-introduces-legislation-to-create-first-of-its-kind-independent-ai-safety-commission)
+  check: Added Dec 22
+  notes: >-
+    Introduced Dec 15, 2026; sole sponsor; referred to Energy and Commerce, Oversight and Government Reform,
+    and Science. Provisions from the introduced text on GovInfo. Emergency orders (sec. 302); systemic-risk
+    duties (sec. 204) start 24 months after enactment.
+  for:
+  - congress-hr11453-ai-safety-commission-act
 - id: src-congress-hr11497-federal-ai-regulator-act-2026-12-16
   measure: Federal AI Regulator Act, H.R.11497 (Landsman) (2026-12-16)
   source: >-

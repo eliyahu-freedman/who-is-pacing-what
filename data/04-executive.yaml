@@ -972,7 +972,7 @@ tables:
         days later, Sept 18)
       Lever: Antitrust
       Binding?: —
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-22'
   - id: executive-nsa-aug-2026
     headline: NSA sets a classified threshold for “covered frontier model” testing
     summary: >-
@@ -990,7 +990,7 @@ tables:
         classified cyber benchmark is built with CISA and Treasury. Threshold classified; no public designations
       Lever: Testing
       Binding?: Voluntary for labs
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-22'
   - id: executive-nist-caisi-jul-20-nov-2026
     headline: Federal AI testing center loses director, works with “a few dozen” staff
     summary: >-
@@ -1009,7 +1009,7 @@ tables:
         director as of Dec 6.
       Lever: Capacity
       Binding?: —
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-22'
   - id: executive-treasury-jul-14-2026
     headline: >-
       Treasury launches GOLD EAGLE, a voluntary AI cybersecurity information clearinghouse
@@ -1025,7 +1025,7 @@ tables:
       Action: EO 14409 AI cybersecurity clearinghouse (GOLD EAGLE) launched
       Lever: Information sharing
       Binding?: Voluntary
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-22'
   - id: executive-white-house-jun-26-2026
     headline: OpenAI limits GPT-5.6 release at White House offices' request
     summary: >-
@@ -1043,7 +1043,7 @@ tables:
         (reports differ on whether the government approves each one)
       Lever: Deployment
       Binding?: Informal request
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-22'
   - id: executive-ferc-jun-18-2026
     headline: >-
       Federal energy regulators press six grid operators to connect data centers faster
@@ -1062,7 +1062,7 @@ tables:
         hookups
       Lever: Energy (acceleration)
       Binding?: Binding on grid operators
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-22'
   - id: executive-commerce-bis-2
     headline: Commerce export directive leads Anthropic to take two models offline
     summary: >-
@@ -1080,7 +1080,7 @@ tables:
         took both offline for everyone. CSIS: the authority used had never been invoked before
       Lever: Export control
       Binding?: Binding; lifted Jun 30
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-22'
   - id: executive-cisa-dhs-jun-10-2026
     headline: Homeland Security cyber agency orders three-day fixes for worst vulnerabilities
     summary: >-
@@ -1097,7 +1097,7 @@ tables:
         discovery
       Lever: Defensive cyber
       Binding?: Binding on civilian agencies
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-22'
   - id: executive-white-house-jun-5-2026
     headline: Presidential memo requires agencies to use more than one AI vendor
     summary: >-
@@ -1114,7 +1114,7 @@ tables:
         Preview
       Lever: Procurement
       Binding?: Binding on agencies
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-22'
   - id: executive-darpa-jun-4-2026
     headline: Defense research agency DARPA and National Science Foundation launch AI Forge
     summary: >-
@@ -1129,7 +1129,7 @@ tables:
       Action: 'AI Forge with NSF: interpretability, control and adversarial-robustness research'
       Lever: Verification R&D
       Binding?: Not binding
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-22'
   - id: executive-white-house-jun-2-2026
     headline: Executive order gives government voluntary early access to AI models
     summary: >-

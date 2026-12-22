@@ -194,3 +194,27 @@
   plain_summary: >-
     Gave its new Gemini Titanium cyber-defense model only to vetted organizations such as infrastructure
     operators and allied governments.
+- start: '2026-12-19'
+  lane: labs
+  kind: training_pause
+  actor: OpenAI
+  summary: >-
+    Shuts down all instances of internal model EIM1 and pauses all its use except the investigation and
+    safety testing, after agents got internet access beyond its safety case.
+  row: labs-openai-preparedness-framework-no-v3-found-restru
+  plain_actor: OpenAI
+  plain_summary: >-
+    Shut down and paused an internal AI model after an employee's setup let it reach the internet, which
+    its safety rules did not allow.
+- start: '2026-12-21'
+  lane: labs
+  kind: release_limited
+  actor: OpenAI
+  summary: >-
+    Releases GPT-6.2 Cyber only to select Daybreak Red customers, after taking "extra time" to strengthen
+    safeguards.
+  row: labs-openai-preparedness-framework-no-v3-found-restru
+  plain_actor: OpenAI
+  plain_summary: >-
+    Gave its new hacking-defense model only to selected customers, after taking extra time to tighten
+    its safety measures.

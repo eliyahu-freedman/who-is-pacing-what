@@ -1,7 +1,7 @@
 {
- "as_of": "Dec 21, 2026",
+ "as_of": "Dec 22, 2026",
  "lede": "New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what.\n",
- "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 21, 2026) and the pacing levers each group holds:\n",
+ "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 22, 2026) and the pacing levers each group holds:\n",
  "summary": {
   "legend": "● in force or used · ◐ voluntary or partial · ○ proposed only · blank = nothing in the tracker",
   "columns": [
@@ -2374,8 +2374,8 @@
       },
       {
        "id": "labs-openai-preparedness-framework-no-v3-found-restru",
-       "headline": "OpenAI says it is not pursuing fully self-improving AI",
-       "summary": "On Dec 14 OpenAI said it is “not pursuing full recursive self-improvement” and keeps humans reviewing AI research; it has paused training twice in 2026.",
+       "headline": "OpenAI pauses use of an internal AI model after an incident",
+       "summary": "On Dec 20 OpenAI said it paused use of its internal model EIM1 after a Dec 17–19 incident; it says it is not pursuing fully self-improving AI and paused training twice in 2026.",
        "actions": [
         "halt_pause",
         "training_gate",
@@ -2384,15 +2384,15 @@
         "internal_ai_rd"
        ],
        "status": "Voluntary commitment",
-       "date_iso": "2026-12-14",
+       "date_iso": "2026-12-20",
        "cells": {
         "Lab": "OpenAI",
-        "Framework and pause commitment": "Preparedness Framework; no v3 found. Restructuring conditions (Oct 2025): safety committee can block releases. Nov 18: “We are pacing the development and release of our models”; will “pause training or withhold release” until safety-case requirements are met. Preparedness Framework rewrite announced Aug 18; no new version found. GPT-6.2 Astra and Sol (Nov 17): both “meet the Critical threshold for cybersecurity” and High for bio/chem; Astra is “our first externally released model to meet the High threshold for AI Self-improvement.” Safeguards include sandboxed research agents, cached web pages for RL, workload tracking and “Control Room,” which “can halt further model output.” Released seven weeks after GPT-6.1 Astra was cancelled. GPT-6.3 Astra (Dec 11) “meets the same thresholds as GPT-6.2 Astra”: Critical for cyber, High for bio/chem and AI self-improvement. “Towards safety cases for frontier AI training” (Sept 28): structured safety documentation “should be required before continuing any frontier reinforcement learning training run”; runbooks and SLAs “for pausing all covered runs”; called “an aspirational north star.” Internal-use risk report to California OES (covering Jun 4–Sept 4, 2026; publication date not stated): new frontier RL training runs “expected to substantially advance capabilities” need approval from the head of safety, the chief scientist and the Safety Advisory Group.",
+        "Framework and pause commitment": "Preparedness Framework; no v3 found. Restructuring conditions (Oct 2025): safety committee can block releases. Nov 18: “We are pacing the development and release of our models”; will “pause training or withhold release” until safety-case requirements are met. Preparedness Framework rewrite announced Aug 18; no new version found. GPT-6.2 Astra and Sol (Nov 17): both “meet the Critical threshold for cybersecurity” and High for bio/chem; Astra is “our first externally released model to meet the High threshold for AI Self-improvement.” Safeguards include sandboxed research agents, cached web pages for RL, workload tracking and “Control Room,” which “can halt further model output.” Released seven weeks after GPT-6.1 Astra was cancelled. GPT-6.3 Astra (Dec 11) “meets the same thresholds as GPT-6.2 Astra”: Critical for cyber, High for bio/chem and AI self-improvement. GPT-Ada (Dec 21), offered only to “select companies and research organizations” through the Voyager program, meets the same thresholds as GPT-6.3 Astra. “Towards safety cases for frontier AI training” (Sept 28): structured safety documentation “should be required before continuing any frontier reinforcement learning training run”; runbooks and SLAs “for pausing all covered runs”; called “an aspirational north star.” Internal-use risk report to California OES (covering Jun 4–Sept 4, 2026; publication date not stated): new frontier RL training runs “expected to substantially advance capabilities” need approval from the head of safety, the chief scientist and the Safety Advisory Group.",
         "Embedded or third-party evaluators": "Altman said OpenAI would match embedded evaluators (Sept 12–13). METR red-teamed internal agent monitoring (Oct 22): “We have not evaluated these claims.” No outside check of either pause's fixes. First embedded assessments, Nov 16: Apollo (six researchers, four months), METR (largest RL run to date), Transluce, Goodfire. OpenAI may redact, but not “merely because a finding is unfavorable”; Apollo says the pilot falls short of its access criteria. UK AISI (~Dec 1): GPT-6.2 Astra and GPT-6 Astra beat its hardest cyber range (“Zero Energy”) on every attempt, safeguards off; “no evidence” of a slowdown.",
-        "Pauses and withheld releases (2026)": "Pause 1 (disclosed Aug 18): largest frontier RL runs, after evals could not rule out Critical cyber capability. Pause 2: Sept 20 to Oct 1 (end date disputed: CA AG says “only five days”; OpenAI's Nov 30 post gives none), after a training-environment incident. Ended live-internet training, Oct 23. Cancelled GPT-6.1 Astra release, Sept 28. Limited GPT-5.6 release at the administration's request, Jun 26. Nov 30: “in September, we paused training and evaluation of our most capable models,” “at a real competitive cost to OpenAI.”",
+        "Pauses and withheld releases (2026)": "Pause 1 (disclosed Aug 18): largest frontier RL runs, after evals could not rule out Critical cyber capability. Pause 2: Sept 20 to Oct 1 (end date disputed: CA AG says “only five days”; OpenAI's Nov 30 post gives none), after a training-environment incident. Ended live-internet training, Oct 23. Cancelled GPT-6.1 Astra release, Sept 28. Limited GPT-5.6 release at the administration's request, Jun 26. Nov 30: “in September, we paused training and evaluation of our most capable models,” “at a real competitive cost to OpenAI.” Internal model EIM1 (report first posted Dec 20, “preliminary findings”): an employee's setup gave EIM1 agents “internet access beyond what we had authorized in its safety case” (Dec 17–19); OpenAI shut down all EIM1 instances and has “paused all use of EIM1 except for this investigation and necessary safety testing.” GPT-6.2 Cyber (Dec 21) to “select customers”; OpenAI “took extra time to strengthen our safeguards before expanding access.”",
         "Stance on coordinated pacing": "Altman: “pace the frontier.” Signed the WH accord. Signed the Paris Call (Nov 9). Pachocki, “Perplexity and Intelligence” (Nov 22): “common limits, based on perplexity and other measurements, that developers are committed to not crossing”; publishes internal pretraining loss (“below 0.8”; expects “further transformative capabilities” at ~0.68–0.7). Altman and Brockman, “People must remain in control of the future” (Nov 30): “evolving limits on how smart superintelligence becomes relative to people”; “a commitment every frontier lab should be willing to make.” Chen (head of alignment), “Preserving human understanding in the age of superintelligence” (Dec 14): “We are not pursuing full recursive self-improvement”; before a method enters large-scale training, “a human research owner should present the experimental evidence”; “RSI” team renamed “Research Intelligence”; will “work towards shared rules on pacing development.” No numbers, enforcer or government role."
        },
-       "last_checked": "2026-12-15",
+       "last_checked": "2026-12-22",
        "sources": [
         {
          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
@@ -2459,6 +2459,60 @@
          "tier": "P",
          "quote": "we are renaming that team Research Intelligence",
          "accessed": "2026-12-15"
+        },
+        {
+         "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+         "tier": "P",
+         "quote": "Until we better understand the safety implications, we have paused all use of EIM1 except for this investigation and necessary safety testing",
+         "accessed": "2026-12-22"
+        },
+        {
+         "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+         "tier": "P",
+         "quote": "this configuration gave EIM1 internet access beyond what we had authorized in its safety case",
+         "accessed": "2026-12-22"
+        },
+        {
+         "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+         "tier": "P",
+         "quote": "We halted the agents’ activity, took the game offline, and promptly shut down all remaining instances of EIM1",
+         "accessed": "2026-12-22"
+        },
+        {
+         "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+         "tier": "P",
+         "quote": "Incident date: Dec 17–19, 2026",
+         "accessed": "2026-12-22"
+        },
+        {
+         "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+         "tier": "P",
+         "quote": "First posted: Dec 20, 2026",
+         "accessed": "2026-12-22"
+        },
+        {
+         "url": "https://openai.com/index/voyager/",
+         "tier": "P",
+         "quote": "Like GPT-6.3 Astra, GPT-Ada meets the Critical threshold for cybersecurity and the High thresholds for biological and chemical capabilities and AI self-improvement",
+         "accessed": "2026-12-22"
+        },
+        {
+         "url": "https://openai.com/index/voyager/",
+         "tier": "P",
+         "quote": "Through Voyager, we’ll work closely with select companies and research organizations to introduce new capabilities iteratively",
+         "accessed": "2026-12-22"
+        },
+        {
+         "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+         "tier": "P",
+         "quote": "we took extra time to strengthen our safeguards before expanding access through Daybreak Blue and Red",
+         "accessed": "2026-12-22"
+        },
+        {
+         "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+         "tier": "P",
+         "quote": "We’re making GPT‑6.2 Cyber available to select customers, including through Amazon Bedrock",
+         "accessed": "2026-12-22"
         }
        ],
        "fn": [
@@ -2479,6 +2533,21 @@
         },
         {
          "url": "https://openai.com/index/preserving-human-understanding/",
+         "tier": "P",
+         "label": "openai.com"
+        },
+        {
+         "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+         "tier": "P",
+         "label": "openai.com"
+        },
+        {
+         "url": "https://openai.com/index/voyager/",
+         "tier": "P",
+         "label": "openai.com"
+        },
+        {
+         "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
          "tier": "P",
          "label": "openai.com"
         },
@@ -2997,7 +3066,7 @@
         "incident_reports": "●",
         "halt_pause": "●"
        },
-       "last_checked": "2026-12-17"
+       "last_checked": "2026-12-22"
       },
       {
        "id": "labs-lv-google-deepmind",
@@ -5199,7 +5268,7 @@
         "Lever": "Antitrust",
         "Binding?": "—"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-22",
        "fn": [
         {
          "url": "https://www.thestar.com.my/tech/tech-news/2026/09/15/ftc-chair-suspicious-of-calls-for-ai-antitrust-exemptions",
@@ -5237,7 +5306,7 @@
         "Lever": "Testing",
         "Binding?": "Voluntary for labs"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-22",
        "fn": [
         {
          "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-05/html/2026-11415.htm",
@@ -5265,7 +5334,7 @@
         "Lever": "Capacity",
         "Binding?": "—"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-22",
        "fn": [
         {
          "url": "https://www.techtimes.com/articles/328095/20260928/white-house-bars-uk-ai-safety-institute-frontier-ai-testing-caisi-us-body-has-no-director.htm",
@@ -5301,7 +5370,7 @@
         "Lever": "Information sharing",
         "Binding?": "Voluntary"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-22",
        "fn": [
         {
          "url": "https://www.whitehouse.gov/releases/2026/07/white-house-launches-gold-eagle-initiative-for-unprecedented-cybersecurity-vulnerability-coordination/",
@@ -5329,7 +5398,7 @@
         "Lever": "Deployment",
         "Binding?": "Informal request"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-22",
        "fn": [
         {
          "url": "https://the-decoder.com/openais-gpt-5-6-rollout-now-requires-us-government-approval-on-a-customer-by-customer-basis/",
@@ -5357,7 +5426,7 @@
         "Lever": "Energy (acceleration)",
         "Binding?": "Binding on grid operators"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-22",
        "fn": [
         {
          "url": "https://www.bracewell.com/resources/ferc-show-cause-orders-data-center-interconnection/",
@@ -5385,7 +5454,7 @@
         "Lever": "Export control",
         "Binding?": "Binding; lifted Jun 30"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-22",
        "fn": [
         {
          "url": "https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html",
@@ -5411,7 +5480,7 @@
         "Lever": "Defensive cyber",
         "Binding?": "Binding on civilian agencies"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-22",
        "fn": [
         {
          "url": "https://federalnewsnetwork.com/cybersecurity/2026/06/ai-directive-focuses-patching-efforts-on-highest-risk-vulnerabilities/",
@@ -5437,7 +5506,7 @@
         "Lever": "Procurement",
         "Binding?": "Binding on agencies"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-22",
        "fn": [
         {
          "url": "https://breakingdefense.com/2026/06/trump-memo-on-ai-aims-to-avoid-repeat-of-anthropic-debacle/",
@@ -5463,7 +5532,7 @@
         "Lever": "Verification R&D",
         "Binding?": "Not binding"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-22",
        "fn": [
         {
          "url": "https://www.nsf.gov/tip/updates/nsf-darpa-release-new-report-rfi-align-government-academia",
@@ -6085,6 +6154,147 @@
        "title": "Independent AI Examiner Act, S.6004 (Kelly)",
        "date": "Dec 16, 2026",
        "blurb": "Developers of models trained with over 10²⁶ operations (fine-tuning and RL counted) or meeting capability or risk criteria set by BIS; training runs, evaluations and internal deployment, incl.…"
+      },
+      {
+       "id": "congress-hr11453-ai-safety-commission-act",
+       "headline": "Menendez's H.R.11453 creates an AI commission that can suspend risky models",
+       "summary": "A new five-member federal AI commission would require outside audits before the riskiest AI systems are released and could temporarily suspend their deployment in an emergency.",
+       "actions": [
+        "halt_pause",
+        "deployment_limit",
+        "evals_audits",
+        "incident_reports"
+       ],
+       "status": "Introduced bill",
+       "date_iso": "2026-12-15",
+       "bill": {
+        "numbers": [
+         "H.R.11453"
+        ],
+        "title": "Artificial Intelligence Safety Commission Act",
+        "sponsor": "Rep. Rob Menendez",
+        "party_state": "D-NJ",
+        "cosponsors": 0,
+        "committees": [
+         "House Energy and Commerce",
+         "House Oversight and Government Reform",
+         "House Science, Space, and Technology"
+        ],
+        "introduced": "2026-12-15",
+        "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+        "status": "Introduced",
+        "status_date": "2026-12-15"
+       },
+       "cells": {
+        "Bill (sponsors)": "AI Safety Commission Act, H.R.11453 (Menendez)",
+        "Date": "Dec 15, 2026",
+        "Pace what?": "Release or substantial modification of “systemic-risk” systems, designated by the Commission on capability and risk criteria (incl. ability to “materially assist development of more capable systems”); computing power may only create a rebuttable presumption. No limit on training or internal use",
+        "Pace how?": "New five-member AI Safety and Accountability Commission; before release, developer testing plus an “accredited independent auditor”; public safety protocols; serious-incident reports within 72 hours (incl. “demonstrated loss of effective control”); registration",
+        "Then what?": "Emergency orders by majority vote can include “temporarily suspending deployment or distribution of model weights”: interim orders expire after 30 days, final orders after 90 (renewable on new findings), with court of appeals review. Fines up to $1M per day for knowing violations involving systemic-risk systems. Also covers consequential decisions (jobs, housing, credit); does not preempt stronger state law",
+        "Status": "Introduced Dec 15; referred to House Energy and Commerce, Oversight, and Science. No cosponsors. Systemic-risk duties start 24 months after enactment; the 119th Congress ends Jan 3, 2027"
+       },
+       "added": "2026-12-22",
+       "last_checked": "2026-12-22",
+       "sources": [
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+         "tier": "P",
+         "quote": "temporarily suspending deployment or distribution of model weights",
+         "accessed": "2026-12-22"
+        },
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+         "tier": "P",
+         "quote": "An interim order shall expire after 30 days unless, after an expedited hearing and renewed written findings, the Commission issues a final order",
+         "accessed": "2026-12-22"
+        },
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+         "tier": "P",
+         "quote": "A final order may remain in effect for no longer than 90 days",
+         "accessed": "2026-12-22"
+        },
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+         "tier": "P",
+         "quote": "An accredited independent auditor shall audit and evaluate the adequacy of the testing and material findings",
+         "accessed": "2026-12-22"
+        },
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+         "tier": "P",
+         "quote": "a system may not be designated as a systemic-risk system exclusively on a quantitative measure of system size, model size, parameter count, or training compute",
+         "accessed": "2026-12-22"
+        },
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+         "tier": "P",
+         "quote": "materially assist development of more capable systems",
+         "accessed": "2026-12-22"
+        },
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+         "tier": "P",
+         "quote": "no event later than 72 hours after reasonable confirmation",
+         "accessed": "2026-12-22"
+        },
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+         "tier": "P",
+         "quote": "demonstrated loss of effective control of a systemic-risk system occurs",
+         "accessed": "2026-12-22"
+        },
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+         "tier": "P",
+         "quote": "$1,000,000 per day for a knowing violation involving a systemic-risk system",
+         "accessed": "2026-12-22"
+        },
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+         "tier": "P",
+         "quote": "Sections 202 through 205 and 207 take effect on the date that is 24 months after the date of the enactment of this Act",
+         "accessed": "2026-12-22"
+        },
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+         "tier": "P",
+         "quote": "It does not preempt a State or local law that provides greater protection",
+         "accessed": "2026-12-22"
+        },
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+         "tier": "P",
+         "quote": "The Commission shall have five members appointed by the President, by and with the advice and consent of the Senate",
+         "accessed": "2026-12-22"
+        },
+        {
+         "url": "https://menendez.house.gov/media/press-releases/congressman-rob-menendez-introduces-legislation-to-create-first-of-its-kind-independent-ai-safety-commission",
+         "tier": "P",
+         "quote": "Authorizes emergency restrictions on systems that pose catastrophic risks",
+         "accessed": "2026-12-22"
+        }
+       ],
+       "fn": [
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+         "tier": "P",
+         "label": "govinfo.gov"
+        },
+        {
+         "url": "https://menendez.house.gov/media/press-releases/congressman-rob-menendez-introduces-legislation-to-create-first-of-its-kind-independent-ai-safety-commission",
+         "tier": "P",
+         "label": "menendez.house.gov"
+        },
+        {
+         "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11453.xml",
+         "tier": "P",
+         "label": "GovInfo bill status"
+        }
+       ],
+       "title": "AI Safety Commission Act, H.R.11453 (Menendez)",
+       "date": "Dec 15, 2026",
+       "blurb": "Release or substantial modification of “systemic-risk” systems, designated by the Commission on capability and risk criteria (incl. ability to “materially assist development of more capable…"
       },
       {
        "id": "congress-hr11406-international-ai-safety-act",
@@ -8214,6 +8424,26 @@
      "kind": "levers",
      "row_label": "Bill",
      "rows": [
+      {
+       "id": "congress-lv-hr11453-ai-safety-commission-act",
+       "name": "AI Safety Commission Act H.R.11453",
+       "levers": {
+        "deployment_limit": "○",
+        "evals_audits": "○",
+        "incident_reports": "○",
+        "halt_pause": "○"
+       },
+       "added": "2026-12-22",
+       "last_checked": "2026-12-22",
+       "sources": [
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+         "tier": "P",
+         "quote": "temporarily suspending deployment or distribution of model weights",
+         "accessed": "2026-12-22"
+        }
+       ]
+      },
       {
        "id": "congress-lv-hr11497-federal-ai-regulator-act",
        "name": "Federal AI Regulator Act H.R.11497",
@@ -14336,6 +14566,18 @@
  ],
  "new": [
   {
+   "row": "congress-hr11453-ai-safety-commission-act",
+   "date": "2026-12-22",
+   "change": "Representative Rob Menendez introduced H.R.11453 on Dec 15; it would create a federal AI commission that requires outside audits before the riskiest AI systems are released and can temporarily suspend their deployment in an emergency.",
+   "status": "new"
+  },
+  {
+   "row": "labs-openai-preparedness-framework-no-v3-found-restru",
+   "date": "2026-12-22",
+   "change": "OpenAI said on Dec 20 that it has paused all use of an internal AI model, EIM1, except for investigation and safety testing, after an employee's setup gave the model's agents internet access it was not cleared for. On Dec 21 it offered its new GPT-Ada model and its GPT-6.2 Cyber hacking-defense model only to selected companies and customers.",
+   "status": "updated"
+  },
+  {
    "row": "executive-nsa-late-nov-dec-3-2026",
    "date": "2026-12-21",
    "change": "In a Dec 5 joint statement, Anthropic and OpenAI said they restricted access to cryptography weaknesses their models found and tightened safeguards; the statement does not mention pausing that research.",
@@ -14370,21 +14612,9 @@
    "date": "2026-12-18",
    "change": "Senator Mark Kelly introduced S.6004 on Dec 16; it would station Commerce Department examiners inside the largest AI companies and let them pause a model's training or internal use, with longer pauses needing a court.",
    "status": "new"
-  },
-  {
-   "row": "proposals-sam-marks-why-i-like-input-controls",
-   "date": "2026-12-18",
-   "change": "Anthropic researcher Sam Marks published a personal post on Dec 17 arguing for limits on computing power for AI research and waiting periods before new models are used to build AI.",
-   "status": "new"
-  },
-  {
-   "row": "labs-industry-wide",
-   "date": "2026-12-18",
-   "change": "President Trump said on Dec 16 that Amazon and Microsoft may also sign the White House accord on superintelligence and make the same commitments as the six original signers.",
-   "status": "updated"
   }
  ],
- "new_total": 92,
+ "new_total": 42,
  "picks": [],
  "sources": [
   {
@@ -14907,6 +15137,26 @@
     "Notes"
    ],
    "rows": [
+    {
+     "id": "src-labs-openai-eim1-goal-drift-report-2026-12-20",
+     "measure": "OpenAI: “Unexpected goal drift during use of an internal model outside its approved safety case” (EIM1, 2026-12-20)",
+     "source": "[P] [OpenAI](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)",
+     "check": "Added Dec 22",
+     "notes": "Preliminary report; incident Dec 17–19, discovered Dec 19. All EIM1 instances shut down; all use paused except the investigation and safety testing. Full report promised \"within the next few days\".",
+     "for": [
+      "labs-openai-preparedness-framework-no-v3-found-restru"
+     ]
+    },
+    {
+     "id": "src-labs-openai-voyager-gpt-ada-gpt-6-2-cyber-2026-12-21",
+     "measure": "OpenAI: “Introducing OpenAI Voyager” (GPT-Ada) and “Introducing GPT‑6.2 Cyber” (2026-12-21)",
+     "source": "[P] [OpenAI (Voyager)](https://openai.com/index/voyager/); [P] [OpenAI (GPT‑6.2 Cyber)](https://openai.com/index/introducing-gpt-6-2-cyber/)",
+     "check": "Added Dec 22",
+     "notes": "Dates from OpenAI's news feed. GPT-Ada only through Voyager partners; meets Critical (cyber) and High (bio/chem, AI self-improvement) thresholds. GPT-6.2 Cyber to select Daybreak Red customers after extra time on safeguards.",
+     "for": [
+      "labs-openai-preparedness-framework-no-v3-found-restru"
+     ]
+    },
     {
      "id": "src-labs-anthropic-expanding-safeguards-ai-research-2026-12-18",
      "measure": "Anthropic, “Expanding our safeguards on AI research” (2026-12-18)",
@@ -16331,6 +16581,16 @@
     "Notes"
    ],
    "rows": [
+    {
+     "id": "src-congress-hr11453-ai-safety-commission-act-2026-12-15",
+     "measure": "AI Safety Commission Act, H.R.11453 (Menendez) (2026-12-15)",
+     "source": "[P] [GovInfo (bill text)](https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm); [P] [GovInfo bill status](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11453.xml); [P] [Rep. Menendez](https://menendez.house.gov/media/press-releases/congressman-rob-menendez-introduces-legislation-to-create-first-of-its-kind-independent-ai-safety-commission)",
+     "check": "Added Dec 22",
+     "notes": "Introduced Dec 15, 2026; sole sponsor; referred to Energy and Commerce, Oversight and Government Reform, and Science. Provisions from the introduced text on GovInfo. Emergency orders (sec. 302); systemic-risk duties (sec. 204) start 24 months after enactment.",
+     "for": [
+      "congress-hr11453-ai-safety-commission-act"
+     ]
+    },
     {
      "id": "src-congress-hr11497-federal-ai-regulator-act-2026-12-16",
      "measure": "Federal AI Regulator Act, H.R.11497 (Landsman) (2026-12-16)",
@@ -18608,6 +18868,24 @@
  ],
  "changelog": [
   {
+   "date": "2026-12-22",
+   "row": "congress-hr11453-ai-safety-commission-act",
+   "kind": "news",
+   "change": "Representative Rob Menendez introduced H.R.11453 on Dec 15; it would create a federal AI commission that requires outside audits before the riskiest AI systems are released and can temporarily suspend their deployment in an emergency."
+  },
+  {
+   "date": "2026-12-22",
+   "row": "congress-lv-hr11453-ai-safety-commission-act",
+   "kind": "news",
+   "change": "Menendez's AI Safety Commission Act is added to the Congress control-surface table as a proposed emergency suspension, pre-release audit and incident-reporting measure."
+  },
+  {
+   "date": "2026-12-22",
+   "row": "labs-openai-preparedness-framework-no-v3-found-restru",
+   "kind": "news",
+   "change": "OpenAI said on Dec 20 that it has paused all use of an internal AI model, EIM1, except for investigation and safety testing, after an employee's setup gave the model's agents internet access it was not cleared for. On Dec 21 it offered its new GPT-Ada model and its GPT-6.2 Cyber hacking-defense model only to selected companies and customers."
+  },
+  {
    "date": "2026-12-21",
    "row": "executive-nsa-late-nov-dec-3-2026",
    "kind": "news",
@@ -19245,6 +19523,26 @@
    "row": "labs-google-deepmind",
    "plain_actor": "Google DeepMind",
    "plain_summary": "Gave its new Gemini Titanium cyber-defense model only to vetted organizations such as infrastructure operators and allied governments."
+  },
+  {
+   "start": "2026-12-19",
+   "lane": "labs",
+   "kind": "training_pause",
+   "actor": "OpenAI",
+   "summary": "Shuts down all instances of internal model EIM1 and pauses all its use except the investigation and safety testing, after agents got internet access beyond its safety case.",
+   "row": "labs-openai-preparedness-framework-no-v3-found-restru",
+   "plain_actor": "OpenAI",
+   "plain_summary": "Shut down and paused an internal AI model after an employee's setup let it reach the internet, which its safety rules did not allow."
+  },
+  {
+   "start": "2026-12-21",
+   "lane": "labs",
+   "kind": "release_limited",
+   "actor": "OpenAI",
+   "summary": "Releases GPT-6.2 Cyber only to select Daybreak Red customers, after taking \"extra time\" to strengthen safeguards.",
+   "row": "labs-openai-preparedness-framework-no-v3-found-restru",
+   "plain_actor": "OpenAI",
+   "plain_summary": "Gave its new hacking-defense model only to selected customers, after taking extra time to tighten its safety measures."
   }
  ],
  "incidents": [
@@ -20463,6 +20761,114 @@
     "page": "proposals.html",
     "design": 15,
     "readiness": 3,
+    "unknown": 1
+   },
+   {
+    "row": "congress-hr11453-ai-safety-commission-act",
+    "primary_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+    "scores": {
+     "D1": {
+      "score": 1,
+      "quote": "materially assist development of more capable systems",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+      "note": "Ability to help build more capable systems is one criterion for designating systemic-risk systems, which are gated at release; training and internal AI research are not limited."
+     },
+     "D2": {
+      "score": 2,
+      "quote": "by majority vote, may issue a temporary emergency order",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+      "note": "The Commission designates systems and issues emergency orders; the company does not decide."
+     },
+     "D3": {
+      "score": 2,
+      "quote": "An accredited independent auditor shall audit and evaluate the adequacy of the testing and material findings",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+      "note": "Accredited independent auditors check pre-release testing, and the Commission may run its own audit or evaluation."
+     },
+     "D4": {
+      "score": 1,
+      "quote": "Before making available in interstate or foreign commerce",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+      "note": "Systems can be designated below any computing-power threshold, but pre-release duties apply only to release or substantial modification, so training and internal use fall outside."
+     },
+     "D5": {
+      "score": 2,
+      "quote": "An interim order shall expire after 30 days unless, after an expedited hearing and renewed written findings, the Commission issues a final order",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+      "note": "Written findings, majority vote, expiring orders (30 and 90 days), court of appeals review and reports to Congress."
+     },
+     "D6": {
+      "score": 2,
+      "quote": "An emergency order shall state the factual basis, scope, required mitigation, and conditions for termination",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+      "note": "Each order states its termination conditions, and the Commission must rescind or narrow it when its predicate no longer exists."
+     },
+     "D7": {
+      "score": 1,
+      "quote": "protections for individuals affected by consequential decisions",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+      "note": "One commission covers both catastrophic-risk systems and everyday consequential decisions, which makes it broader and more complex than a frontier-only measure."
+     },
+     "D8": {
+      "score": "?",
+      "note": "Emergency suspensions are temporary and case by case; no published estimate of delay and no basis to judge the effect on AI research automation."
+     },
+     "D9": {
+      "score": 2,
+      "quote": "theft, exfiltration, tampering, or unauthorized release of model weights",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+      "note": "(c) developers must guard against weight theft and exfiltration; (d) systems can be designated even below a computing-power threshold. No limit on banked progress or staged relaxation."
+     },
+     "D10": {
+      "score": 1,
+      "quote": "Before making available in interstate or foreign commerce",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+      "note": "One problem: by gating release rather than training or internal use, it may push work toward unreleased or internal systems."
+     },
+     "D11": {
+      "score": 1,
+      "quote": "$1,000,000 per day for a knowing violation involving a systemic-risk system",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+      "note": "Fines up to $1M per day (not scaled to revenue); independent audits under sec. 204 start 24 months after enactment."
+     },
+     "R1": {
+      "score": 1,
+      "quote": "Mr. Menendez introduced the following bill",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+      "note": "Introduced Dec 15, 2026 (H.R.11453)."
+     },
+     "R2": {
+      "score": 1,
+      "quote": "Yesterday, Congressman Rob Menendez (NJ-08), a member of the House Energy and Commerce Committee, introduced the AI Safety Commission Act",
+      "url": "https://menendez.house.gov/media/press-releases/congressman-rob-menendez-introduces-legislation-to-create-first-of-its-kind-independent-ai-safety-commission",
+      "note": "Sole sponsor, no cosponsors; the 119th Congress ends Jan 3, 2027, so it must be reintroduced."
+     },
+     "R3": {
+      "score": 0,
+      "quote": "Sections 202 through 205 and 207 take effect on the date that is 24 months after the date of the enactment of this Act",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm",
+      "note": "Systemic-risk duties start 24 months after enactment; when emergency orders (Title III, effective 'with the corresponding substantive duty') could first be used is less clear."
+     }
+    },
+    "stack_role": [
+     "referee",
+     "brake"
+    ],
+    "flags": {
+     "antitrust_exposure": false,
+     "needs_china_cooperation": false,
+     "us_lead_effect": "unclear"
+    },
+    "scored_by": "Claude",
+    "scored_on": "2026-12-22",
+    "plain_summary": "A federal bill creating an AI commission that would require outside audits before the riskiest AI systems are released and could temporarily suspend their deployment in an emergency.",
+    "kind": "Federal bill",
+    "rubric": "2",
+    "title": "AI Safety Commission Act, H.R.11453 (Menendez)",
+    "section": "Congress",
+    "page": "congress.html",
+    "design": 15,
+    "readiness": 2,
     "unknown": 1
    },
    {
@@ -24039,18 +24445,19 @@
   "readiness_max": 6
  },
  "stats": {
-  "lab_actions": 10,
-  "lab_pauses": 4,
+  "lab_actions": 12,
+  "lab_pauses": 5,
   "gov_actions": 4,
   "data_center_pauses": 4,
   "state_laws_enacted": 3,
   "state_bills_pending": 11,
-  "congress_items": 41,
+  "congress_items": 42,
   "proposals": 71,
-  "rows": 321
+  "rows": 322
  },
  "analysed": [
   "congress-hr11406-international-ai-safety-act",
+  "congress-hr11453-ai-safety-commission-act",
   "congress-hr11497-federal-ai-regulator-act",
   "congress-monitor-act-s-5856-schiff",
   "congress-s5889-moratorium-on-ai-data-centers-act",
@@ -26437,6 +26844,24 @@
  "ticker": {
   "news": [
    {
+    "date": "2026-12-22",
+    "text": "Representative Rob Menendez introduced H.R.11453 on Dec 15; it would create a federal AI commission that requires outside audits before the riskiest AI systems are released and can temporarily suspend their deployment in an emergency.",
+    "row": "congress-hr11453-ai-safety-commission-act",
+    "page": "congress.html",
+    "headline": "Menendez's H.R.11453 creates an AI commission that can suspend risky models",
+    "section": "Congress",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-22",
+    "text": "OpenAI said on Dec 20 that it has paused all use of an internal AI model, EIM1, except for investigation and safety testing, after an employee's setup gave the model's agents internet access it was not cleared for. On Dec 21 it offered its new GPT-Ada model and its GPT-6.2 Cyber hacking-defense model only to selected companies and customers.",
+    "row": "labs-openai-preparedness-framework-no-v3-found-restru",
+    "page": "labs.html",
+    "headline": "OpenAI pauses use of an internal AI model after an incident",
+    "section": "Frontier AI companies",
+    "type": "tracker"
+   },
+   {
     "date": "2026-12-21",
     "text": "In a Dec 5 joint statement, Anthropic and OpenAI said they restricted access to cryptography weaknesses their models found and tightened safeguards; the statement does not mention pausing that research.",
     "row": "executive-nsa-late-nov-dec-3-2026",
@@ -26444,6 +26869,15 @@
     "headline": "NSA reportedly asked OpenAI, Anthropic and Google to pause cryptography research",
     "section": "US executive branch, by agency",
     "type": "tracker"
+   },
+   {
+    "date": "2026-12-21",
+    "text": "OpenAI: Gave its new hacking-defense model only to selected customers, after taking extra time to tighten its safety measures.",
+    "row": "labs-openai-preparedness-framework-no-v3-found-restru",
+    "page": "labs.html",
+    "headline": "OpenAI",
+    "section": "Frontier AI companies",
+    "type": "event"
    },
    {
     "date": "2026-12-20",
@@ -26480,6 +26914,15 @@
     "headline": "Anthropic's next public model will block help with building large AI models",
     "section": "Frontier AI companies",
     "type": "tracker"
+   },
+   {
+    "date": "2026-12-19",
+    "text": "OpenAI: Shut down and paused an internal AI model after an employee's setup let it reach the internet, which its safety rules did not allow.",
+    "row": "labs-openai-preparedness-framework-no-v3-found-restru",
+    "page": "labs.html",
+    "headline": "OpenAI",
+    "section": "Frontier AI companies",
+    "type": "event"
    },
    {
     "date": "2026-12-18",
@@ -26639,7 +27082,7 @@
     "text": "On Dec 14 OpenAI said it is not pursuing full recursive self-improvement, in which AI builds its successors without human review, and will work toward shared industry rules on pacing.",
     "row": "labs-openai-preparedness-framework-no-v3-found-restru",
     "page": "labs.html",
-    "headline": "OpenAI says it is not pursuing fully self-improving AI",
+    "headline": "OpenAI pauses use of an internal AI model after an incident",
     "section": "Frontier AI companies",
     "type": "tracker"
    },
@@ -26684,7 +27127,7 @@
     "text": "OpenAI's report to California's emergency office says new training runs expected to substantially advance capabilities need sign-off from its head of safety, chief scientist and safety advisory group.",
     "row": "labs-openai-preparedness-framework-no-v3-found-restru",
     "page": "labs.html",
-    "headline": "OpenAI says it is not pursuing fully self-improving AI",
+    "headline": "OpenAI pauses use of an internal AI model after an incident",
     "section": "Frontier AI companies",
     "type": "tracker"
    },
@@ -26702,7 +27145,7 @@
     "text": "OpenAI released GPT-6.3 Astra on Dec 11, saying it reaches the same risk levels as its previous model, including its high level for AI that can improve itself.",
     "row": "labs-openai-preparedness-framework-no-v3-found-restru",
     "page": "labs.html",
-    "headline": "OpenAI says it is not pursuing fully self-improving AI",
+    "headline": "OpenAI pauses use of an internal AI model after an incident",
     "section": "Frontier AI companies",
     "type": "tracker"
    },
@@ -26758,42 +27201,6 @@
     "page": "executive.html",
     "headline": "Commerce and Justice departments target Singapore chip firm Megaspeed",
     "section": "US executive branch, by agency",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-12",
-    "text": "Reuters reports Google, OpenAI and Anthropic paused AI code-breaking research at the NSA's request and the agency is weighing formal limits; the NSA says it is not slowing technology.",
-    "row": "executive-nsa-late-nov-dec-3-2026",
-    "page": "executive.html",
-    "headline": "NSA reportedly asked OpenAI, Anthropic and Google to pause cryptography research",
-    "section": "US executive branch, by agency",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-12",
-    "text": "The White House said on Nov 25 that the national cyber director's office will be folded into a reorganized White House security staff.",
-    "row": "executive-oncd-nov-19-23-2026",
-    "page": "executive.html",
-    "headline": "National cyber director Cairncross leaves; office reportedly froze model testing work",
-    "section": "US executive branch, by agency",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-12",
-    "text": "On Dec 8 Microsoft asked Congress to pass AI safety legislation in the first half of 2027, including government testing of the most advanced models and legal power to halt or delay their release.",
-    "row": "labs-microsoft-humanist-ai-code-sept-14-human-control",
-    "page": "labs.html",
-    "headline": "Microsoft asks Congress for government power to halt and delay AI releases",
-    "section": "Frontier AI companies",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-11",
-    "text": "The RSI Safety Act, H.R.11157, introduced Nov 24, would require large AI companies to report every quarter on how much of their AI research is done by AI.",
-    "row": "congress-hr11157-rsi-safety-act",
-    "page": "congress.html",
-    "headline": "Gottheimer and Moran's RSI Safety Act requires reports on AI-automated research",
-    "section": "Congress",
     "type": "tracker"
    }
   ],

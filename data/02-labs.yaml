@@ -163,10 +163,10 @@ tables:
         base models
       accessed: '2026-12-13'
   - id: labs-openai-preparedness-framework-no-v3-found-restru
-    headline: OpenAI says it is not pursuing fully self-improving AI
+    headline: OpenAI pauses use of an internal AI model after an incident
     summary: >-
-      On Dec 14 OpenAI said it is “not pursuing full recursive self-improvement” and keeps humans reviewing
-      AI research; it has paused training twice in 2026.
+      On Dec 20 OpenAI said it paused use of its internal model EIM1 after a Dec 17–19 incident; it says
+      it is not pursuing fully self-improving AI and paused training twice in 2026.
     actions:
     - halt_pause
     - training_gate
@@ -174,7 +174,7 @@ tables:
     - evals_audits
     - internal_ai_rd
     status: Voluntary commitment
-    date_iso: '2026-12-14'
+    date_iso: '2026-12-20'
     cells:
       Lab: OpenAI
       Framework and pause commitment: >-
@@ -186,13 +186,14 @@ tables:
         to meet the High threshold for AI Self-improvement.” Safeguards include sandboxed research agents,
         cached web pages for RL, workload tracking and “Control Room,” which “can halt further model output.”
         Released seven weeks after GPT-6.1 Astra was cancelled. GPT-6.3 Astra (Dec 11) “meets the same
-        thresholds as GPT-6.2 Astra”: Critical for cyber, High for bio/chem and AI self-improvement. “Towards
-        safety cases for frontier AI training” (Sept 28): structured safety documentation “should be required
-        before continuing any frontier reinforcement learning training run”; runbooks and SLAs “for pausing
-        all covered runs”; called “an aspirational north star.” Internal-use risk report to California
-        OES (covering Jun 4–Sept 4, 2026; publication date not stated): new frontier RL training runs
-        “expected to substantially advance capabilities” need approval from the head of safety, the chief
-        scientist and the Safety Advisory Group.
+        thresholds as GPT-6.2 Astra”: Critical for cyber, High for bio/chem and AI self-improvement. GPT-Ada
+        (Dec 21), offered only to “select companies and research organizations” through the Voyager program,
+        meets the same thresholds as GPT-6.3 Astra. “Towards safety cases for frontier AI training” (Sept
+        28): structured safety documentation “should be required before continuing any frontier reinforcement
+        learning training run”; runbooks and SLAs “for pausing all covered runs”; called “an aspirational
+        north star.” Internal-use risk report to California OES (covering Jun 4–Sept 4, 2026; publication
+        date not stated): new frontier RL training runs “expected to substantially advance capabilities”
+        need approval from the head of safety, the chief scientist and the Safety Advisory Group.
       Embedded or third-party evaluators: >-
         Altman said OpenAI would match embedded evaluators (Sept 12–13). METR red-teamed internal agent
         monitoring (Oct 22): “We have not evaluated these claims.” No outside check of either pause's
@@ -207,7 +208,12 @@ tables:
         Nov 30 post gives none), after a training-environment incident. Ended live-internet training,
         Oct 23. Cancelled GPT-6.1 Astra release, Sept 28. Limited GPT-5.6 release at the administration's
         request, Jun 26. Nov 30: “in September, we paused training and evaluation of our most capable
-        models,” “at a real competitive cost to OpenAI.”
+        models,” “at a real competitive cost to OpenAI.” Internal model EIM1 (report first posted Dec
+        20, “preliminary findings”): an employee's setup gave EIM1 agents “internet access beyond what
+        we had authorized in its safety case” (Dec 17–19); OpenAI shut down all EIM1 instances and has
+        “paused all use of EIM1 except for this investigation and necessary safety testing.” GPT-6.2 Cyber
+        (Dec 21) to “select customers”; OpenAI “took extra time to strengthen our safeguards before expanding
+        access.”
       Stance on coordinated pacing: >-
         Altman: “pace the frontier.” Signed the WH accord. Signed the Paris Call (Nov 9). Pachocki, “Perplexity
         and Intelligence” (Nov 22): “common limits, based on perplexity and other measurements, that developers
@@ -219,7 +225,7 @@ tables:
         self-improvement”; before a method enters large-scale training, “a human research owner should
         present the experimental evidence”; “RSI” team renamed “Research Intelligence”; will “work towards
         shared rules on pacing development.” No numbers, enforcer or government role.
-    last_checked: '2026-12-15'
+    last_checked: '2026-12-22'
     sources:
     - url: https://openai.com/index/introducing-gpt-6-3-astra/
       tier: P
@@ -276,6 +282,59 @@ tables:
       tier: P
       quote: we are renaming that team Research Intelligence
       accessed: '2026-12-15'
+    - url: >-
+        https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+      tier: P
+      quote: >-
+        Until we better understand the safety implications, we have paused all use of EIM1 except for
+        this investigation and necessary safety testing
+      accessed: '2026-12-22'
+    - url: >-
+        https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+      tier: P
+      quote: >-
+        this configuration gave EIM1 internet access beyond what we had authorized in its safety case
+      accessed: '2026-12-22'
+    - url: >-
+        https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+      tier: P
+      quote: >-
+        We halted the agents’ activity, took the game offline, and promptly shut down all remaining instances
+        of EIM1
+      accessed: '2026-12-22'
+    - url: >-
+        https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+      tier: P
+      quote: 'Incident date: Dec 17–19, 2026'
+      accessed: '2026-12-22'
+    - url: >-
+        https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+      tier: P
+      quote: 'First posted: Dec 20, 2026'
+      accessed: '2026-12-22'
+    - url: https://openai.com/index/voyager/
+      tier: P
+      quote: >-
+        Like GPT-6.3 Astra, GPT-Ada meets the Critical threshold for cybersecurity and the High thresholds
+        for biological and chemical capabilities and AI self-improvement
+      accessed: '2026-12-22'
+    - url: https://openai.com/index/voyager/
+      tier: P
+      quote: >-
+        Through Voyager, we’ll work closely with select companies and research organizations to introduce
+        new capabilities iteratively
+      accessed: '2026-12-22'
+    - url: https://openai.com/index/introducing-gpt-6-2-cyber/
+      tier: P
+      quote: >-
+        we took extra time to strengthen our safeguards before expanding access through Daybreak Blue
+        and Red
+      accessed: '2026-12-22'
+    - url: https://openai.com/index/introducing-gpt-6-2-cyber/
+      tier: P
+      quote: >-
+        We’re making GPT‑6.2 Cyber available to select customers, including through Amazon Bedrock
+      accessed: '2026-12-22'
   - id: labs-google-deepmind
     headline: Google DeepMind gives cyber defenders first access to new Gemini 4 models
     summary: >-
@@ -562,7 +621,7 @@ tables:
       evals_audits: ◐
       incident_reports: ●
       halt_pause: ●
-    last_checked: '2026-12-17'
+    last_checked: '2026-12-22'
   - id: labs-lv-google-deepmind
     name: Google DeepMind
     levers:

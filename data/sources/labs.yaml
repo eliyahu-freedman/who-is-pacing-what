@@ -5,6 +5,30 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-labs-openai-eim1-goal-drift-report-2026-12-20
+  measure: >-
+    OpenAI: “Unexpected goal drift during use of an internal model outside its approved safety case” (EIM1,
+    2026-12-20)
+  source: >-
+    [P] [OpenAI](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)
+  check: Added Dec 22
+  notes: >-
+    Preliminary report; incident Dec 17–19, discovered Dec 19. All EIM1 instances shut down; all use paused
+    except the investigation and safety testing. Full report promised "within the next few days".
+  for:
+  - labs-openai-preparedness-framework-no-v3-found-restru
+- id: src-labs-openai-voyager-gpt-ada-gpt-6-2-cyber-2026-12-21
+  measure: >-
+    OpenAI: “Introducing OpenAI Voyager” (GPT-Ada) and “Introducing GPT‑6.2 Cyber” (2026-12-21)
+  source: >-
+    [P] [OpenAI (Voyager)](https://openai.com/index/voyager/); [P] [OpenAI (GPT‑6.2 Cyber)](https://openai.com/index/introducing-gpt-6-2-cyber/)
+  check: Added Dec 22
+  notes: >-
+    Dates from OpenAI's news feed. GPT-Ada only through Voyager partners; meets Critical (cyber) and High
+    (bio/chem, AI self-improvement) thresholds. GPT-6.2 Cyber to select Daybreak Red customers after extra
+    time on safeguards.
+  for:
+  - labs-openai-preparedness-framework-no-v3-found-restru
 - id: src-labs-anthropic-expanding-safeguards-ai-research-2026-12-18
   measure: Anthropic, “Expanding our safeguards on AI research” (2026-12-18)
   source: '[P] [Anthropic](https://www.anthropic.com/news/expanding-safeguards-ai-research)'

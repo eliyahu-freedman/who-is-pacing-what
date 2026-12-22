@@ -1,4 +1,137 @@
 # Scores on RUBRIC.md version 2 (D1-D11, R1-R3). Scored by Claude; single scorer; not peer-reviewed. Every numeric score has a verified quote.
+- row: congress-hr11453-ai-safety-commission-act
+  primary_url: >-
+    https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+  scores:
+    D1:
+      score: 1
+      quote: materially assist development of more capable systems
+      url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      note: >-
+        Ability to help build more capable systems is one criterion for designating systemic-risk systems,
+        which are gated at release; training and internal AI research are not limited.
+    D2:
+      score: 2
+      quote: by majority vote, may issue a temporary emergency order
+      url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      note: >-
+        The Commission designates systems and issues emergency orders; the company does not decide.
+    D3:
+      score: 2
+      quote: >-
+        An accredited independent auditor shall audit and evaluate the adequacy of the testing and material
+        findings
+      url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      note: >-
+        Accredited independent auditors check pre-release testing, and the Commission may run its own
+        audit or evaluation.
+    D4:
+      score: 1
+      quote: Before making available in interstate or foreign commerce
+      url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      note: >-
+        Systems can be designated below any computing-power threshold, but pre-release duties apply only
+        to release or substantial modification, so training and internal use fall outside.
+    D5:
+      score: 2
+      quote: >-
+        An interim order shall expire after 30 days unless, after an expedited hearing and renewed written
+        findings, the Commission issues a final order
+      url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      note: >-
+        Written findings, majority vote, expiring orders (30 and 90 days), court of appeals review and
+        reports to Congress.
+    D6:
+      score: 2
+      quote: >-
+        An emergency order shall state the factual basis, scope, required mitigation, and conditions for
+        termination
+      url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      note: >-
+        Each order states its termination conditions, and the Commission must rescind or narrow it when
+        its predicate no longer exists.
+    D7:
+      score: 1
+      quote: protections for individuals affected by consequential decisions
+      url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      note: >-
+        One commission covers both catastrophic-risk systems and everyday consequential decisions, which
+        makes it broader and more complex than a frontier-only measure.
+    D8:
+      score: '?'
+      note: >-
+        Emergency suspensions are temporary and case by case; no published estimate of delay and no basis
+        to judge the effect on AI research automation.
+    D9:
+      score: 2
+      quote: theft, exfiltration, tampering, or unauthorized release of model weights
+      url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      note: >-
+        (c) developers must guard against weight theft and exfiltration; (d) systems can be designated
+        even below a computing-power threshold. No limit on banked progress or staged relaxation.
+    D10:
+      score: 1
+      quote: Before making available in interstate or foreign commerce
+      url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      note: >-
+        One problem: by gating release rather than training or internal use, it may push work toward unreleased
+        or internal systems.
+    D11:
+      score: 1
+      quote: $1,000,000 per day for a knowing violation involving a systemic-risk system
+      url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      note: >-
+        Fines up to $1M per day (not scaled to revenue); independent audits under sec. 204 start 24 months
+        after enactment.
+    R1:
+      score: 1
+      quote: Mr. Menendez introduced the following bill
+      url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      note: Introduced Dec 15, 2026 (H.R.11453).
+    R2:
+      score: 1
+      quote: >-
+        Yesterday, Congressman Rob Menendez (NJ-08), a member of the House Energy and Commerce Committee,
+        introduced the AI Safety Commission Act
+      url: >-
+        https://menendez.house.gov/media/press-releases/congressman-rob-menendez-introduces-legislation-to-create-first-of-its-kind-independent-ai-safety-commission
+      note: >-
+        Sole sponsor, no cosponsors; the 119th Congress ends Jan 3, 2027, so it must be reintroduced.
+    R3:
+      score: 0
+      quote: >-
+        Sections 202 through 205 and 207 take effect on the date that is 24 months after the date of the
+        enactment of this Act
+      url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      note: >-
+        Systemic-risk duties start 24 months after enactment; when emergency orders (Title III, effective
+        'with the corresponding substantive duty') could first be used is less clear.
+  stack_role:
+  - referee
+  - brake
+  flags:
+    antitrust_exposure: false
+    needs_china_cooperation: false
+    us_lead_effect: unclear
+  scored_by: Claude
+  scored_on: '2026-12-22'
+  plain_summary: >-
+    A federal bill creating an AI commission that would require outside audits before the riskiest AI
+    systems are released and could temporarily suspend their deployment in an emergency.
+  kind: Federal bill
+  rubric: '2'
 - row: congress-hr11497-federal-ai-regulator-act
   primary_url: >-
     https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf
