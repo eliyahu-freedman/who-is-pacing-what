@@ -1,0 +1,167 @@
+url: >-
+  https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+quotes:
+  temporarily suspending deployment or distribution of model weights: >-
+    isk. such measures may include requiring specified testing or mitigation, temporarily restricting
+    specified capabilities or deployment conditions, or temporarily suspending deployment or distribution
+    of model weights. an order may not prohibit research, development, deployment, or distribution more
+    broadly than necessary to address the identified risk. (b) content
+  ? >-
+    An interim order shall expire after 30 days unless, after an expedited hearing and renewed written
+    findings, the Commission issues a final order
+  : >-
+    ew; rescission; reporting to congress.--an emergency order shall state the factual basis, scope, required
+    mitigation, and conditions for termination. an interim order shall expire after 30 days unless, after
+    an expedited hearing and renewed written findings, the commission issues a final order. a final order
+    may remain in effect for no longer than 90 days and may be renewed only upon new or continuing findings
+    supported by substantial evide
+  A final order may remain in effect for no longer than 90 days: >-
+    on. an interim order shall expire after 30 days unless, after an expedited hearing and renewed written
+    findings, the commission issues a final order. a final order may remain in effect for no longer than
+    90 days and may be renewed only upon new or continuing findings supported by substantial evidence.
+    an affected person may obtain immediate review in a united
+  "An accredited independent auditor shall audit and evaluate the adequacy of the testing and material findings": >-
+    le access conditions. (2) the testing required by paragraph (1) shall include reasonably foreseeable
+    attempts to defeat or circumvent safeguards. (3) an accredited independent auditor shall audit and
+    evaluate the adequacy of the testing and material findings. (4) the commission may direct additional
+    testing or conduct or commission its own audit or evaluation using secure access reasonably necessary
+    to as
+  ? >-
+    a system may not be designated as a systemic-risk system exclusively on a quantitative measure of
+    system size, model size, parameter count, or training compute
+  : >-
+    itative measure, such as training or inference compute, to create a rebuttable presumption that a
+    system is designated as a systemic-risk system, but a system may not be designated as a systemic-risk
+    system exclusively on a quantitative measure of system size, model size, parameter count, or training
+    compute. a system may be designated as a systemic-risk system based on demonstrated capabilities or
+    equivalent systemic effects even if it falls below a quan
+  no event later than 72 hours after reasonable confirmation: >-
+    oper or deployer with knowledge of a serious incident involving a system within its control shall
+    notify the commission as soon as practicable and in no event later than 72 hours after reasonable
+    confirmation. if the serious incident presents an imminent risk of death or serious injury, the developer
+    or deployer shall notify the commission within 24 hours.
+  $1,000,000 per day for a knowing violation involving a systemic-risk system: >-
+    th remediation, and whether the conduct was knowing or reckless. (b) civil penalties.--the maximum
+    civil penalty is $50,000 per violation per day, or $1,000,000 per day for a knowing violation involving
+    a systemic-risk system, adjusted for inflation. a continuing failure affecting multiple individuals
+    is not automatically a separate violation for each individual. the attor
+  ? >-
+    An order may not prohibit research, development, deployment, or distribution more broadly than necessary
+    to address the identified risk
+  : >-
+    tion, temporarily restricting specified capabilities or deployment conditions, or temporarily suspending
+    deployment or distribution of model weights. an order may not prohibit research, development, deployment,
+    or distribution more broadly than necessary to address the identified risk. (b) contents; final orders;
+    judicial review; rescission; reporting to congress.--an emergency order shall state the factual basis,
+    scope, required m
+  demonstrated loss of effective control of a systemic-risk system occurs: >-
+    l of consequential opportunities; (b) that causes a comparable harm of comparable seriousness, as
+    the commission may specify by rule; or (c) in which demonstrated loss of effective control of a systemic-risk
+    system occurs, without regard to whether injury or other harm occurs. (12) state.--the term ``state''
+    includes the district of columbia, puerto rico, and any terri
+  "Sections 202 through 205 and 207 take effect on the date that is 24 months after the date of the enactment of this Act": " date\
+    \ of the enactment of this act. sections 201, 206, and 306 take effect on the date that is 18 months\
+    \ after the date of the enactment of this act. sections 202 through 205 and 207 take effect on the\
+    \ date that is 24 months after the date of the enactment of this act. titles iii and iv take effect\
+    \ with the corresponding substantive duty. the commission may provide a transition period of up to\
+    \ 12 additional months "
+  "Sections 201, 206, and 306 take effect on the date that is 18 months after the date of the enactment of this Act": >-
+    y out this act. sec. 504. effective dates and transition. (a) in general.--title i of this act takes
+    effect on the date of the enactment of this act. sections 201, 206, and 306 take effect on the date
+    that is 18 months after the date of the enactment of this act. sections 202 through 205 and 207 take
+    effect on the date that is 24 months after the date of the enactment of this act. titles iii and iv
+    take effec
+  materially assist development of more capable systems: >-
+    n and access to tools; (c) potential for loss of effective control; (d) scale and context of deployment;
+    (e) ability to replicate, self-propagate, or materially assist development of more capable systems;
+    and (f) the effectiveness and durability of safeguards. (2) limitations.--the regulations under paragraph
+    (1) may use a quantitative measure, such a
+  ? >-
+    There is established an independent agency of the United States to be known as the Artificial Intelligence
+    Safety and Accountability Commission
+  : >-
+    united states code. title i--artificial intelligence safety and accountability commission sec. 101.
+    establishment and membership. (a) establishment.--there is established an independent agency of the
+    united states to be known as the artificial intelligence safety and accountability commission. (b)
+    members.--the commission shall have five members appointed by the president, by and with the advice
+    and consent of the senate. members shall hav
+  "The Commission shall have five members appointed by the President, by and with the advice and consent of the Senate": >-
+    established an independent agency of the united states to be known as the artificial intelligence
+    safety and accountability commission. (b) members.--the commission shall have five members appointed
+    by the president, by and with the advice and consent of the senate. members shall have demonstrated
+    expertise collectively spanning artificial intelligence, computer science, cybersecurity, civil rights,
+    consumer pro
+  It does not preempt a State or local law that provides greater protection: >-
+    nclassified version of the report. title v--general provisions sec. 501. relationship to state law.
+    this act establishes minimum federal protections. it does not preempt a state or local law that provides
+    greater protection for safety, privacy, civil rights, consumers, workers, children, or persons harmed
+    by artificial intelligence, a generally applicable law, or a commo
+  "the Commission may designate the system as a systemic-risk system by order without notice and an opportunity to respond": >-
+    a particular system as a systemic-risk system by order after notice and opportunity to respond. in
+    a case in which the system poses an imminent risk, the commission may designate the system as a systemic-risk
+    system by order without notice and an opportunity to respond, but shall provide an opportunity for
+    a hearing promptly thereafter. (b) actions required before making available in commerce or substantially
+    modify
+  "An affected person may obtain immediate review in a United States court of appeals": >-
+    inal order may remain in effect for no longer than 90 days and may be renewed only upon new or continuing
+    findings supported by substantial evidence. an affected person may obtain immediate review in a united
+    states court of appeals. the commission shall rescind or narrow an order when its predicate no longer
+    exists, and shall promptly report each order, renewal, material modific
+  Title I of this Act takes effect on the date of the enactment of this Act: >-
+    ere are authorized to be appropriated such sums as may be necessary to carry out this act. sec. 504.
+    effective dates and transition. (a) in general.--title i of this act takes effect on the date of the
+    enactment of this act. sections 201, 206, and 306 take effect on the date that is 18 months after
+    the date of the enactment of this act. sections 202 through 205 and 207 t
+  "The Commission shall not issue a categorical ban of open-weight models under this section": >-
+    material gap or emerging capability. open distribution of model weights shall be evaluated in light
+    of the reasonably foreseeable loss of safeguards. the commission shall not issue a categorical ban
+    of open-weight models under this section. sec. 205. public protocols and independent auditors. (a)
+    public protocols.--a developer of a systemic-risk system, or a developer designated as larg
+  by majority vote, may issue a temporary emergency order: >-
+    al injury, material disruption of critical infrastructure, or another comparably severe threat to
+    public safety or national security, the commission, by majority vote, may issue a temporary emergency
+    order limited to measures reasonably necessary to address that risk. such measures may include requiring
+    specified testing or mitigation, temporarily restr
+  Before making available in interstate or foreign commerce: >-
+    shall provide an opportunity for a hearing promptly thereafter. (b) actions required before making
+    available in commerce or substantially modifying.--before making available in interstate or foreign
+    commerce, or making a substantial modification of, a systemic- risk system, the following shall apply:
+    (1) the developer shall conduct documented capability a
+  "An emergency order shall state the factual basis, scope, required mitigation, and conditions for termination": "ribution\
+    \ more broadly than necessary to address the identified risk. (b) contents; final orders; judicial\
+    \ review; rescission; reporting to congress.--an emergency order shall state the factual basis, scope,\
+    \ required mitigation, and conditions for termination. an interim order shall expire after 30 days\
+    \ unless, after an expedited hearing and renewed written findings, the commission issues a final order.\
+    \ a "
+  protections for individuals affected by consequential decisions: >-
+    (ih)] <doc> 119th congress 2d session h. r. 11453 to establish independent oversight of artificial
+    intelligence, duties for developers and deployers, protections for individuals affected by consequential
+    decisions, and remedies for violations, and for other purposes. _______________________________________________________________________
+    in the house of represe
+  theft, exfiltration, tampering, or unauthorized release of model weights: "e commission may require\
+    \ by rule. (2) controls.--the program required by paragraph (1)(a) shall include controls reasonably\
+    \ designed to prevent-- (a) theft, exfiltration, tampering, or unauthorized release of model weights;\
+    \ (b) compromise of training or inference clusters; (c) credential abuse; and (d) insider threats.\
+    \ (3) by commission.--the commission may require the "
+  ? >-
+    A system may be designated as a systemic-risk system based on demonstrated capabilities or equivalent
+    systemic effects even if it falls below a quantitative measure
+  : >-
+    y not be designated as a systemic-risk system exclusively on a quantitative measure of system size,
+    model size, parameter count, or training compute. a system may be designated as a systemic-risk system
+    based on demonstrated capabilities or equivalent systemic effects even if it falls below a quantitative
+    measure. (3) individual designation.--in addition to designating systems under paragraph (1), the
+    commission may designate a particular system as a systemic-
+  Titles III and IV take effect with the corresponding substantive duty: "of the enactment of this act.\
+    \ sections 202 through 205 and 207 take effect on the date that is 24 months after the date of the\
+    \ enactment of this act. titles iii and iv take effect with the corresponding substantive duty. the\
+    \ commission may provide a transition period of up to 12 additional months for a narrowly identified\
+    \ class of small entities by rule supported by "
+  Mr. Menendez introduced the following bill: >-
+    ns, and for other purposes. _______________________________________________________________________
+    in the house of representatives december 15, 2026 mr. menendez introduced the following bill; which
+    was referred to the committee on energy and commerce, and in addition to the committees on oversight
+    and government reform, and science, space
+fetched: '2026-12-22'
+fetched_by: script
+page_sha256: 479495f01bf0e0900c5ee02b87b0ce8a8e7d9c7cd766c51fc5d63cab693245c1

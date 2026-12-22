@@ -249,6 +249,133 @@ tables:
       tier: P
       quote: run, evaluation, or internal deployment of a
       accessed: '2026-12-18'
+  - id: congress-hr11453-ai-safety-commission-act
+    headline: Menendez's H.R.11453 creates an AI commission that can suspend risky models
+    summary: >-
+      A new five-member federal AI commission would require outside audits before the riskiest AI systems
+      are released and could temporarily suspend their deployment in an emergency.
+    actions:
+    - halt_pause
+    - deployment_limit
+    - evals_audits
+    - incident_reports
+    status: Introduced bill
+    date_iso: '2026-12-15'
+    bill:
+      numbers:
+      - H.R.11453
+      title: Artificial Intelligence Safety Commission Act
+      sponsor: Rep. Rob Menendez
+      party_state: D-NJ
+      cosponsors: 0
+      committees:
+      - House Energy and Commerce
+      - House Oversight and Government Reform
+      - House Science, Space, and Technology
+      introduced: '2026-12-15'
+      text_url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      status: Introduced
+      status_date: '2026-12-15'
+    cells:
+      Bill (sponsors): AI Safety Commission Act, H.R.11453 (Menendez)
+      Date: Dec 15, 2026
+      Pace what?: >-
+        Release or substantial modification of “systemic-risk” systems, designated by the Commission on
+        capability and risk criteria (incl. ability to “materially assist development of more capable
+        systems”); computing power may only create a rebuttable presumption. No limit on training or internal
+        use
+      Pace how?: >-
+        New five-member AI Safety and Accountability Commission; before release, developer testing plus
+        an “accredited independent auditor”; public safety protocols; serious-incident reports within
+        72 hours (incl. “demonstrated loss of effective control”); registration
+      Then what?: >-
+        Emergency orders by majority vote can include “temporarily suspending deployment or distribution
+        of model weights”: interim orders expire after 30 days, final orders after 90 (renewable on new
+        findings), with court of appeals review. Fines up to $1M per day for knowing violations involving
+        systemic-risk systems. Also covers consequential decisions (jobs, housing, credit); does not preempt
+        stronger state law
+      Status: >-
+        Introduced Dec 15; referred to House Energy and Commerce, Oversight, and Science. No cosponsors.
+        Systemic-risk duties start 24 months after enactment; the 119th Congress ends Jan 3, 2027
+    added: '2026-12-22'
+    last_checked: '2026-12-22'
+    sources:
+    - url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      tier: P
+      quote: temporarily suspending deployment or distribution of model weights
+      accessed: '2026-12-22'
+    - url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      tier: P
+      quote: >-
+        An interim order shall expire after 30 days unless, after an expedited hearing and renewed written
+        findings, the Commission issues a final order
+      accessed: '2026-12-22'
+    - url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      tier: P
+      quote: A final order may remain in effect for no longer than 90 days
+      accessed: '2026-12-22'
+    - url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      tier: P
+      quote: >-
+        An accredited independent auditor shall audit and evaluate the adequacy of the testing and material
+        findings
+      accessed: '2026-12-22'
+    - url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      tier: P
+      quote: >-
+        a system may not be designated as a systemic-risk system exclusively on a quantitative measure
+        of system size, model size, parameter count, or training compute
+      accessed: '2026-12-22'
+    - url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      tier: P
+      quote: materially assist development of more capable systems
+      accessed: '2026-12-22'
+    - url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      tier: P
+      quote: no event later than 72 hours after reasonable confirmation
+      accessed: '2026-12-22'
+    - url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      tier: P
+      quote: demonstrated loss of effective control of a systemic-risk system occurs
+      accessed: '2026-12-22'
+    - url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      tier: P
+      quote: $1,000,000 per day for a knowing violation involving a systemic-risk system
+      accessed: '2026-12-22'
+    - url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      tier: P
+      quote: >-
+        Sections 202 through 205 and 207 take effect on the date that is 24 months after the date of the
+        enactment of this Act
+      accessed: '2026-12-22'
+    - url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      tier: P
+      quote: It does not preempt a State or local law that provides greater protection
+      accessed: '2026-12-22'
+    - url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      tier: P
+      quote: >-
+        The Commission shall have five members appointed by the President, by and with the advice and
+        consent of the Senate
+      accessed: '2026-12-22'
+    - url: >-
+        https://menendez.house.gov/media/press-releases/congressman-rob-menendez-introduces-legislation-to-create-first-of-its-kind-independent-ai-safety-commission
+      tier: P
+      quote: Authorizes emergency restrictions on systems that pose catastrophic risks
+      accessed: '2026-12-22'
   - id: congress-hr11406-international-ai-safety-act
     headline: Liccardo bill H.R.11406 seeks US–China talks on frontier AI testing standards
     summary: >-
@@ -1770,6 +1897,21 @@ tables:
   kind: levers
   row_label: Bill
   rows:
+  - id: congress-lv-hr11453-ai-safety-commission-act
+    name: AI Safety Commission Act H.R.11453
+    levers:
+      deployment_limit: ○
+      evals_audits: ○
+      incident_reports: ○
+      halt_pause: ○
+    added: '2026-12-22'
+    last_checked: '2026-12-22'
+    sources:
+    - url: >-
+        https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+      tier: P
+      quote: temporarily suspending deployment or distribution of model weights
+      accessed: '2026-12-22'
   - id: congress-lv-hr11497-federal-ai-regulator-act
     name: Federal AI Regulator Act H.R.11497
     levers:

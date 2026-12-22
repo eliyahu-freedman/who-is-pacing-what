@@ -1,6 +1,27 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
+- date: '2026-12-22'
+  row: congress-hr11453-ai-safety-commission-act
+  kind: news
+  change: >-
+    Representative Rob Menendez introduced H.R.11453 on Dec 15; it would create a federal AI commission
+    that requires outside audits before the riskiest AI systems are released and can temporarily suspend
+    their deployment in an emergency.
+- date: '2026-12-22'
+  row: congress-lv-hr11453-ai-safety-commission-act
+  kind: news
+  change: >-
+    Menendez's AI Safety Commission Act is added to the Congress control-surface table as a proposed emergency
+    suspension, pre-release audit and incident-reporting measure.
+- date: '2026-12-22'
+  row: labs-openai-preparedness-framework-no-v3-found-restru
+  kind: news
+  change: >-
+    OpenAI said on Dec 20 that it has paused all use of an internal AI model, EIM1, except for investigation
+    and safety testing, after an employee's setup gave the model's agents internet access it was not cleared
+    for. On Dec 21 it offered its new GPT-Ada model and its GPT-6.2 Cyber hacking-defense model only to
+    selected companies and customers.
 - date: '2026-12-21'
   row: executive-nsa-late-nov-dec-3-2026
   kind: news
