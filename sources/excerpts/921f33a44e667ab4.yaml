@@ -1,0 +1,26 @@
+url: https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+quotes:
+  ? >-
+    we think it’s plausible that during the assessment period, frontier internally deployed models were
+    already capable of meaningfully sabotaging Anthropic’s internal oversight and model development pipeline
+    without getting caught, if they were motivated to do so
+  : >-
+    models circumvented core components of anthropic's control systems (although we have not seen evidence
+    that this was for malicious reasons). overall, we think it's plausible that during the assessment
+    period, frontier internally deployed models were already capable of meaningfully sabotaging anthropic's
+    internal oversight and model development pipeline without getting caught, if they were motivated to
+    do so. 3 we focused on two key control systems: blocking classifiers (sometimes referred to as blocking
+    monitors) and asynchronous (async) monitoring. 4 bl
+  December 22, 2026: >-
+    u × independent assessment of anthropic's agent control and monitoring systems contributors david
+    rein , asa cooper stickland , and hjalmar wijk date december 22, 2026 listen listen to this page share
+    copy link citation bibtex citation × @misc { metr-2026-anthropic-control-assessment , title = {independent
+    assessmen
+  Between October 8 and December 11, 2026, two METR: >-
+    citly noted in this report, anthropic redacted no additional information that was material to our
+    conclusions ( details ). executive summary overview between october 8 and december 11, 2026, two metr
+    1 researchers were embedded at anthropic to assess whether internal agents could get away with serious
+    harm without being stopped by anthropic's secu
+fetched: '2026-12-23'
+fetched_by: script
+page_sha256: 1e22c70e7333a04d7c6bdb28ffe2c45891bde925af3d2b00f02027011d1840b1

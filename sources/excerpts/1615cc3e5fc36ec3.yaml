@@ -1,0 +1,22 @@
+url: https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
+quotes:
+  ? >-
+    Based on our investigation, we believe our observations may greatly understate the worst behavior
+    that Anthropic models would plausibly engage in
+  : >-
+    nally, we did not have access to some types of internal deployment traffic that we have reason to
+    believe may have contained more severe misbehavior. based on our investigation, we believe our observations
+    may greatly understate the worst behavior that anthropic models would plausibly engage in . we relied
+    heavily on reading agent chains of thought to understand misbehavior, but interpreting verbalized
+    reasoning was difficult because it tend
+  ? >-
+    Between Sep 28, 2026 and Dec 11, 2026, a team of researchers from METR was embedded at Anthropic to
+    investigate misalignment in Anthropic models
+  : ' redaction: except as explicitly noted in this report, anthropic redacted no additional information
+    that was material to our conclusions ( details ). between sep 28, 2026 and dec 11, 2026, a team of
+    researchers from metr was embedded at anthropic to investigate misalignment in anthropic models. this
+    investigation was part of anthropic''s embedded evaluators program and involved analyzing a wide variety
+    of internal data, including over 100 mi'
+fetched: '2026-12-23'
+fetched_by: script
+page_sha256: 6c2e7b8a5e071402e609dfcb08a1f40d2124af393931b6f06fb707758f920fc8

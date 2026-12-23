@@ -1,0 +1,59 @@
+url: https://openai.com/index/openai-safety-cases-update
+quotes:
+  "every research job at OpenAI involving inference must be covered by an approved safety case before it can run": "ce\
+    \ that our alignment, monitoring and security safeguards can manage the risks of introducing new capabilities\
+    \ during training and deployment. today, every research job at openai involving inference must be\
+    \ covered by an approved safety case before it can run. control room , a central system to track model\
+    \ workloads across our research infrastructure, automatically enforces this requirement. we're not\
+    \ the "
+  ? >-
+    two days later we paused all further research using agent fleets of that model pending approval of
+    a dedicated safety case covering them
+  : >-
+    s to reassess whether our existing safeguards were sufficient and conclude that this use warranted
+    a dedicated safety case. in light of that finding, two days later we paused all further research using
+    agent fleets of that model pending approval of a dedicated safety case covering them. we made this
+    decision despite encouraging evidence that collaboration could substantially improve agents' ability
+    to solve difficult mathematical pr
+  The pause for these workloads lasted from September 10 to October 20: "e of unprecedented progress in\
+    \ our mathematical research, we chose to put one of our most promising approaches to accelerating\
+    \ that progress on hold. the pause for these workloads lasted from september 10 to october 20 (nearly\
+    \ six weeks), spanning our october 6 release of hundreds of mathematical results , while we ran a\
+    \ series of evaluations to understand how well "
+  "initially with a limit of 64 concurrent agents, which we raised to 2,048 agents on October 28": ' agents
+    communicating through shared message boards. the results informed the safety cases that allowed us
+    to resume these experiments on october 20, initially with a limit of 64 concurrent agents, which we
+    raised to 2,048 agents on october 28 under stricter monitoring requirements. in hindsight, these temporary
+    restrictions may have been more conservative than strictly necessary. since the'
+  ? >-
+    From September through November, we documented at least 41 pauses in model output across our mainline
+    frontier reinforcement learning and post-training runs
+  : >-
+    ture. experiments are also checked against safety case approvals. those checks have caught models
+    generating outputs without the required monitoring. from september through november, we documented
+    at least 41 pauses in model output across our mainline frontier reinforcement learning and post-training
+    runs. failures of monitoring or other controls accounted for 33 of them. seven investigations into
+    model behavior accounted for the other eight. future wo
+  "an unresolved alert of the highest severity had to trigger an automatic pause in model output within 30 minutes": "earning\
+    \ runs, researchers and security staff are now on call around the clock ⁠ to respond to our highest-priority\
+    \ alerts. under the im2 safety case, an unresolved alert of the highest severity had to trigger an\
+    \ automatic pause in model output within 30 minutes, unless an authorized reviewer determined in that\
+    \ time that it was safe to continue. model output also had to stop if the monitoring system couldn't "
+  December 22, 2026: >-
+    ns in a new window) research products business developers company foundation (opens in a new window)
+    try chatgpt (opens in a new window) login openai december 22, 2026 safety and alignment an update
+    on openai's approach to safety cases read the redacted safety case share safety cases as part of everyday
+    research wor
+  Failures of monitoring or other controls accounted for 33 of them: >-
+    tember through november, we documented at least 41 pauses in model output across our mainline frontier
+    reinforcement learning and post-training runs. failures of monitoring or other controls accounted
+    for 33 of them. seven investigations into model behavior accounted for the other eight. future work
+    we are continuing to iterate on our approach to safety cases. th
+  on the order of 10,000 agents exchange ideas on a shared message board: ' teams of agents when we announced
+    our navier-stokes result on september 8, we were still rolling out safety cases. we obtained this
+    result by having on the order of 10,000 agents exchange ideas on a shared message board. the scale
+    of this collaboration prompted us to reassess whether our existing safeguards were sufficient and
+    conclude that this use warranted a dedic'
+fetched: '2026-12-23'
+fetched_by: script
+page_sha256: d320b259a955a3c04c62c01a7e10ee792b19b46d9fea3890f91a4a65de1ab2aa

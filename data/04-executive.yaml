@@ -14,6 +14,61 @@ tables:
   - Lever
   - Binding?
   rows:
+  - id: executive-commerce-bis-dec-22-2026-entity-list
+    headline: Commerce Department blacklists 47 firms over AI chip diversion
+    summary: >-
+      A rule effective Dec 18, 2026 adds 47 entities to the Entity List, some for diverting advanced chips
+      for superintelligence work or renting computing power to buyers of concern.
+    actions:
+    - chips_data_centers
+    status: In force
+    date_iso: '2026-12-18'
+    cells:
+      Agency: Commerce / BIS
+      Date: Dec 18–22, 2026
+      Action: >-
+        Adds 47 entities (Brazil, China, France, Indonesia, Japan, Malaysia, Pakistan, Singapore, South
+        Korea, Taiwan, Thailand, UAE) to the Entity List; licences reviewed under a presumption of denial.
+        Grounds include diversion of advanced chips and servers “used to develop cutting edge super intelligence
+        (SI) technology” and “provision of a significant volume of compute to remote end users of concern.”
+        Adds Pt Megaspeed International Indonesia; renames the Malaysian Megaspeed entry. Effective Dec
+        18; published Dec 22
+      Lever: Export control (chips)
+      Binding?: Binding
+    added: '2026-12-23'
+    last_checked: '2026-12-23'
+    sources:
+    - url: https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm
+      tier: P
+      quote: adding 47 entities to the Entity List
+      accessed: '2026-12-23'
+    - url: https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm
+      tier: P
+      quote: >-
+        involved in the diversion to unauthorized end users of advanced semiconductors and servers used
+        to develop cutting edge super intelligence (SI) technology
+      accessed: '2026-12-23'
+    - url: https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm
+      tier: P
+      quote: >-
+        including the provision of a significant volume of compute to remote end users of concern
+      accessed: '2026-12-23'
+    - url: https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm
+      tier: P
+      quote: This rule is effective December 18, 2026.
+      accessed: '2026-12-23'
+    - url: https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm
+      tier: P
+      quote: licenses will be reviewed under a presumption of denial
+      accessed: '2026-12-23'
+    - url: https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm
+      tier: P
+      quote: The ERC determined to add Pt Megaspeed International Indonesia
+      accessed: '2026-12-23'
+    - url: https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm
+      tier: P
+      quote: the entry for PT Megaspeed International is being revised to read as
+      accessed: '2026-12-23'
   - id: executive-defense-production-act-statute
     headline: Defense Production Act powers extended to Sept 30, 2027
     summary: >-
@@ -1147,7 +1202,7 @@ tables:
         or preclearance. A broader draft, a voluntary 90-day vetting regime, was pulled May 21
       Lever: Testing
       Binding?: Voluntary for labs
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-23'
   - id: executive-courts-legion-v-commerce-d-d-c
     headline: Anthropic customer Legion LegalTech sues to overturn Commerce model directive
     summary: >-
@@ -1167,7 +1222,7 @@ tables:
       Lever: Export control on a model (challenge)
       Binding?: Pending
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-23'
   - id: executive-nist-caisi-may-5-2026
     headline: >-
       Federal AI testing center signs testing deals with Google DeepMind, Microsoft, xAI
@@ -1186,7 +1241,7 @@ tables:
         OpenAI and Anthropic agreements; 40+ evaluations; reports disagree on whether any are classified
       Lever: Testing
       Binding?: Voluntary
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-23'
   - id: executive-dod-may-1-2026
     headline: Pentagon signs classified-network AI deals with seven firms, excluding Anthropic
     summary: >-
@@ -1203,7 +1258,7 @@ tables:
         settings at the government's request
       Lever: Procurement
       Binding?: Binding contracts
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-23'
   - id: executive-odni-mar-18-2026
     headline: Intelligence community threat assessment calls AI “rapidly advancing”
     summary: >-
@@ -1220,7 +1275,7 @@ tables:
         (confirmed Jul 28), who chairs the SIF
       Lever: Statement
       Binding?: —
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-23'
   - id: executive-dod-feb-24-mar-5-2026
     headline: >-
       Hegseth designates Anthropic a supply-chain risk after Defense Production Act threat
@@ -1240,7 +1295,7 @@ tables:
         (final judgment Aug 27). DPA authorities lapse Dec 11 unless extended
       Lever: DPA; procurement
       Binding?: Designation binding; DPA a threat only
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-23'
   - id: executive-dod-jan-9-2026
     headline: Defense Department strategy speeds military adoption of AI models
     summary: >-
@@ -1257,7 +1312,7 @@ tables:
         30 days of public release
       Lever: Procurement (acceleration)
       Binding?: Binding inside DoD
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-23'
   - id: executive-army-navy-air-force-cdao
     headline: No slowing actions found from military branches or Pentagon AI office
     summary: >-
@@ -1272,7 +1327,7 @@ tables:
       Action: No pacing actions found. Army leadership pushed faster adoption
       Lever: —
       Binding?: —
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-23'
 - id: executive-t2
   title: Control surfaces
   kind: levers
@@ -1283,7 +1338,7 @@ tables:
     levers:
       deployment_limit: ●
       chips_data_centers: ●
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-23'
   - id: executive-lv-white-house
     name: White House
     levers:
@@ -1291,7 +1346,7 @@ tables:
       evals_audits: ◐
       incident_reports: ◐
       chips_data_centers: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-23'
   - id: executive-lv-oncd
     name: ONCD
     levers:

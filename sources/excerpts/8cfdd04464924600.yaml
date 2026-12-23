@@ -1,0 +1,41 @@
+url: https://www.anthropic.com/news/claude-opus-5-6
+quotes:
+  "we held back the general release of Opus 5.6 to strengthen some of these protections in light of its capabilities": ' details.
+    we have implemented a series of strong safeguards for opus 5.6 and sonnet 5.6 to prevent misuse in
+    areas that present the highest risk (and we held back the general release of opus 5.6 to strengthen
+    some of these protections in light of its capabilities). these safeguards cover biology, cybersecurity,
+    a narrow slice of ai research (llm pretraining, not everyday coding or machine learning), and crypto'
+  "we delayed the model’s public deployment until these protections met a higher bar": >-
+    l research. this fall, we concluded that the coverage of these safeguards needed to improve even further
+    before we could release claude opus 5.6, and we delayed the model's public deployment until these
+    protections met a higher bar. our responsible scaling policy calls for additional safeguards once
+    our models reach certain thresholds of capability. one of them, cb-2, applies wh
+  We have now determined that, without safeguards, Opus 5.6 meets this threshold.: >-
+    s when a model without safeguards could provide the scarce expertise a well-resourced team would need
+    to build a novel chemical or biological weapon. we have now determined that, without safeguards, opus
+    5.6 meets this threshold. we're comfortable releasing it due to our improved biological safeguards,
+    as well as other protections like ongoing red-teaming. biology requests blo
+  "We’re launching Opus 5.6 with a new classifier that blocks research on pretraining large language models": >-
+    kly to reduce false positives in our new classifiers and, when our full framework is in place, narrow
+    the classifier policy. llm pretraining research we're launching opus 5.6 with a new classifier that
+    blocks research on pretraining large language models. we don't want to hold back capabilities from
+    our users without good reason, and we want to explain clearly why we're implementing this safeguard.
+    ai
+  reroute the request to Opus 5.5 instead: >-
+    s, architectures, optimizers, and scaling (we estimate this is fewer than 0.1% of sessions, and we
+    continue to work on reducing false positives), and reroute the request to opus 5.5 instead. when opus
+    5.5 takes over in the conversation, users will see a notice. the classifier is not intended to block
+    general coding work, traditional mach
+  Dec 21, 2026: >-
+    claude sonnet 5.6 skip intro scroll down 01 introduction 01 introduction 02 benchmarks 03 working
+    with the models 04 safety 05 availability published dec 21, 2026 category announcements topics claude
+    opus claude sonnet we're launching opus 5.6 and sonnet 5.6: two much more intelligent models for coding,
+    analysi
+  "One of them, CB-2, applies when a model without safeguards could provide the scarce expertise": ' protections
+    met a higher bar. our responsible scaling policy calls for additional safeguards once our models reach
+    certain thresholds of capability. one of them, cb-2, applies when a model without safeguards could
+    provide the scarce expertise a well-resourced team would need to build a novel chemical or biological
+    weapon. we have now determined that, without safeguards, opus 5.6 meets this'
+fetched: '2026-12-23'
+fetched_by: script
+page_sha256: dde620a2de63adc9cc63afd9fc06a205cc6cd6f5da771490c5cb42e3924564c0
