@@ -107,6 +107,19 @@
   plain_summary: >-
     The governor paused new data-center deals on state land and, from Oct 9, their air and water permits,
     until July 2027.
+- start: '2026-09-10'
+  end: '2026-10-20'
+  lane: labs
+  kind: training_pause
+  actor: OpenAI
+  summary: >-
+    Pauses all research using large agent fleets of its model pending a dedicated safety case; resumes
+    Oct 20 at 64 concurrent agents (disclosed Dec 22).
+  row: labs-openai-preparedness-framework-no-v3-found-restru
+  plain_actor: OpenAI
+  plain_summary: >-
+    Stopped research that used thousands of AI agents working together for about six weeks until it had
+    approved safety rules for it.
 - start: '2026-09-20'
   end: '2026-10-01'
   lane: labs
@@ -218,3 +231,15 @@
   plain_summary: >-
     Gave its new hacking-defense model only to selected customers, after taking extra time to tighten
     its safety measures.
+- start: '2026-12-21'
+  lane: labs
+  kind: release_limited
+  actor: Anthropic
+  summary: >-
+    Releases Claude Opus 5.6 after delaying public deployment for stronger biology safeguards, with a
+    classifier that reroutes LLM pretraining research to Opus 5.5.
+  row: labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
+  plain_actor: Anthropic
+  plain_summary: >-
+    Released its new top model later than planned to tighten biology safety measures, and set it to hand
+    requests about building large AI models to an older model.

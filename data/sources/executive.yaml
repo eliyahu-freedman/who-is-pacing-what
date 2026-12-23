@@ -5,6 +5,17 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-executive-commerce-bis-entity-list-2026-12-22
+  measure: 'Commerce / BIS: Entity List additions, 47 entities (2026-12-18, published 12-22)'
+  source: >-
+    [P] [Federal Register via GovInfo](https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm)
+  check: Added Dec 23
+  notes: >-
+    FR doc. 2026-26009. Found via the Federal Register API ("advanced computing", "super intelligence").
+    Groups include SI chip diversion, remote compute to end users of concern, and evasive end-use checks.
+    No BIS press release found.
+  for:
+  - executive-commerce-bis-dec-22-2026-entity-list
 - id: src-executive-white-house-white-house-accord-on-super-intellig
   measure: >-
     White House: “White House Accord on Super Intelligence” (heading “Joint Commitment on Frontier Responsibilities”)

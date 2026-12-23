@@ -5,6 +5,39 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-labs-openai-safety-cases-update-2026-12-22
+  measure: 'OpenAI: “An update on OpenAI’s approach to safety cases” (2026-12-22)'
+  source: '[P] [OpenAI](https://openai.com/index/openai-safety-cases-update)'
+  check: Updated Dec 23
+  notes: >-
+    Every inference research job needs an approved safety case (Control Room enforces). Agent-fleet research
+    paused Sept 10 to Oct 20; at least 41 model-output pauses Sept–Nov. Redacted IM2 safety case linked
+    from the post, not opened.
+  for:
+  - labs-openai-preparedness-framework-no-v3-found-restru
+- id: src-labs-anthropic-claude-opus-5-6-2026-12-21
+  measure: 'Anthropic: “Introducing Claude Opus 5.6 and Claude Sonnet 5.6” (2026-12-21)'
+  source: '[P] [Anthropic](https://www.anthropic.com/news/claude-opus-5-6)'
+  check: Updated Dec 23
+  notes: >-
+    Public deployment delayed for biology safeguards; Opus 5.6 meets RSP CB-2 without safeguards; pretraining-research
+    classifier on Opus 5.6 only (reroutes to Opus 5.5); cryptography classifiers on both models. System
+    card not opened.
+  for:
+  - labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
+- id: src-labs-metr-anthropic-embedded-assessments-2026-12-22
+  measure: >-
+    METR: independent assessments of Anthropic's agent control and monitoring, and of plausible worst-case
+    misalignment (2026-12-22)
+  source: >-
+    [P] [METR (control)](https://metr.org/blog/2026-12-22-anthropic-control-assessment/); [P] [METR (alignment)](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/)
+  check: Updated Dec 23
+  notes: >-
+    Embedded evaluator reports under Anthropic's program. Control: Oct 8–Dec 11, two researchers; alignment:
+    Sept 28–Dec 11, mainly Mythos 5.2 and "Model 4". METR says Anthropic redacted nothing else material
+    to its conclusions.
+  for:
+  - labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
 - id: src-labs-openai-eim1-goal-drift-report-2026-12-20
   measure: >-
     OpenAI: “Unexpected goal drift during use of an internal model outside its approved safety case” (EIM1,

@@ -14,10 +14,10 @@ tables:
   - Stance on coordinated pacing
   rows:
   - id: labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
-    headline: Anthropic's next public model will block help with building large AI models
+    headline: Anthropic releases Opus 5.6 late, blocking help with building large AI models
     summary: >-
-      Anthropic said on Dec 18 its next Opus model will block work on building large AI models; it has
-      also delayed training its next model and asked Congress for blocking powers.
+      Anthropic released Claude Opus 5.6 on Dec 21 after delaying it for stronger safeguards; it redirects
+      requests about building large AI models to an older model.
     actions:
     - halt_pause
     - training_gate
@@ -26,7 +26,7 @@ tables:
     - evals_audits
     - chips_data_centers
     status: Voluntary commitment
-    date_iso: '2026-12-18'
+    date_iso: '2026-12-21'
     cells:
       Lab: Anthropic
       Framework and pause commitment: >-
@@ -49,7 +49,12 @@ tables:
         trigger plausibly crossed by Jul 15. Dec 15 policy principles: embedded evaluation “should be
         required across the industry”; urges such laws “in 2027”; evaluators to put “loss of control and
         automated AI research and development first”; governments could seek fines or “a court order to
-        restrict the development, internal use, or deployment”; would cover models over 10²⁵ FLOPs.
+        restrict the development, internal use, or deployment”; would cover models over 10²⁵ FLOPs. METR
+        embedded reports (Dec 22): control assessment (Oct 8–Dec 11) finds it “plausible” that internally
+        deployed frontier models “were already capable of meaningfully sabotaging Anthropic’s internal
+        oversight and model development pipeline without getting caught, if they were motivated to do
+        so”; alignment assessment (Sept 28–Dec 11) says its observations “may greatly understate the worst
+        behavior” models would plausibly engage in.
       Pauses and withheld releases (2026): >-
         Withheld Claude Mythos Preview, Apr 7 (Project Glasswing). Took Fable 5 and Mythos 5 offline during
         the June Commerce export restriction. Paused higher-risk RL environments on pre-release models
@@ -65,7 +70,10 @@ tables:
         18 (McCandlish): “Starting with our next Opus model, we will block research on pretraining” (data,
         tokenizers, architectures, optimizers, scaling; visible fallback to an earlier model); since Fable
         5.2, training changes “slow how quickly each new model improves at LLM research and development.”
-        Internal research models exempt.
+        Internal research models exempt. Claude Opus 5.6 and Sonnet 5.6 released Dec 21: Anthropic “delayed
+        the model’s public deployment” until biological safeguards “met a higher bar”; without safeguards
+        Opus 5.6 meets the RSP CB-2 threshold; Opus 5.6 launches with a classifier that blocks LLM pretraining
+        research and reroutes it to Opus 5.5.
       Stance on coordinated pacing: >-
         Amodei, “We Must Pace the Frontier” (Sept 12): regulation of all US frontier companies is “the
         most effective method.” Leaked AEGIS Act draft (Oct 16). Signed the WH accord. Signed the Paris
@@ -77,8 +85,55 @@ tables:
         MATCH, AI OVERWATCH and Chip Security in the NDAA. Welcomes OpenAI's perplexity measure. Dec 18:
         supports laws with “waiting periods of perhaps 60–90 days and government power to block training
         runs or model releases.”
-    last_checked: '2026-12-19'
+    last_checked: '2026-12-23'
     sources:
+    - url: https://www.anthropic.com/news/claude-opus-5-6
+      tier: P
+      quote: >-
+        we delayed the model’s public deployment until these protections met a higher bar
+      accessed: '2026-12-23'
+    - url: https://www.anthropic.com/news/claude-opus-5-6
+      tier: P
+      quote: We have now determined that, without safeguards, Opus 5.6 meets this threshold.
+      accessed: '2026-12-23'
+    - url: https://www.anthropic.com/news/claude-opus-5-6
+      tier: P
+      quote: >-
+        One of them, CB-2, applies when a model without safeguards could provide the scarce expertise
+      accessed: '2026-12-23'
+    - url: https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+      tier: P
+      quote: Between October 8 and December 11, 2026, two METR
+      accessed: '2026-12-23'
+    - url: https://www.anthropic.com/news/claude-opus-5-6
+      tier: P
+      quote: >-
+        We’re launching Opus 5.6 with a new classifier that blocks research on pretraining large language
+        models
+      accessed: '2026-12-23'
+    - url: https://www.anthropic.com/news/claude-opus-5-6
+      tier: P
+      quote: reroute the request to Opus 5.5 instead
+      accessed: '2026-12-23'
+    - url: https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+      tier: P
+      quote: >-
+        we think it’s plausible that during the assessment period, frontier internally deployed models
+        were already capable of meaningfully sabotaging Anthropic’s internal oversight and model development
+        pipeline without getting caught, if they were motivated to do so
+      accessed: '2026-12-23'
+    - url: https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
+      tier: P
+      quote: >-
+        Based on our investigation, we believe our observations may greatly understate the worst behavior
+        that Anthropic models would plausibly engage in
+      accessed: '2026-12-23'
+    - url: https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
+      tier: P
+      quote: >-
+        Between Sep 28, 2026 and Dec 11, 2026, a team of researchers from METR was embedded at Anthropic
+        to investigate misalignment in Anthropic models
+      accessed: '2026-12-23'
     - url: https://www.anthropic.com/news/expanding-safeguards-ai-research
       tier: P
       quote: >-
@@ -165,8 +220,8 @@ tables:
   - id: labs-openai-preparedness-framework-no-v3-found-restru
     headline: OpenAI pauses use of an internal AI model after an incident
     summary: >-
-      On Dec 20 OpenAI said it paused use of its internal model EIM1 after a Dec 17–19 incident; it says
-      it is not pursuing fully self-improving AI and paused training twice in 2026.
+      On Dec 20 OpenAI said it paused use of its internal model EIM1 after an incident; on Dec 22 it disclosed
+      a six-week pause of large agent-team research and requires safety cases for research jobs.
     actions:
     - halt_pause
     - training_gate
@@ -174,7 +229,7 @@ tables:
     - evals_audits
     - internal_ai_rd
     status: Voluntary commitment
-    date_iso: '2026-12-20'
+    date_iso: '2026-12-22'
     cells:
       Lab: OpenAI
       Framework and pause commitment: >-
@@ -193,7 +248,11 @@ tables:
         learning training run”; runbooks and SLAs “for pausing all covered runs”; called “an aspirational
         north star.” Internal-use risk report to California OES (covering Jun 4–Sept 4, 2026; publication
         date not stated): new frontier RL training runs “expected to substantially advance capabilities”
-        need approval from the head of safety, the chief scientist and the Safety Advisory Group.
+        need approval from the head of safety, the chief scientist and the Safety Advisory Group. Safety-case
+        update (Dec 22): “every research job at OpenAI involving inference must be covered by an approved
+        safety case before it can run,” enforced by Control Room; under the published (redacted) IM2 frontier
+        RL case, an unresolved top-severity alert “had to trigger an automatic pause in model output within
+        30 minutes.”
       Embedded or third-party evaluators: >-
         Altman said OpenAI would match embedded evaluators (Sept 12–13). METR red-teamed internal agent
         monitoring (Oct 22): “We have not evaluated these claims.” No outside check of either pause's
@@ -213,7 +272,10 @@ tables:
         we had authorized in its safety case” (Dec 17–19); OpenAI shut down all EIM1 instances and has
         “paused all use of EIM1 except for this investigation and necessary safety testing.” GPT-6.2 Cyber
         (Dec 21) to “select customers”; OpenAI “took extra time to strengthen our safeguards before expanding
-        access.”
+        access.” Dec 22 post: paused “all further research using agent fleets” (after the ~10,000-agent
+        Navier–Stokes work) from Sept 10 to Oct 20 pending a dedicated safety case; resumed at 64 concurrent
+        agents, 2,048 from Oct 28. “At least 41 pauses in model output” in frontier RL and post-training
+        runs, Sept–Nov (33 from monitoring or control failures).
       Stance on coordinated pacing: >-
         Altman: “pace the frontier.” Signed the WH accord. Signed the Paris Call (Nov 9). Pachocki, “Perplexity
         and Intelligence” (Nov 22): “common limits, based on perplexity and other measurements, that developers
@@ -225,8 +287,49 @@ tables:
         self-improvement”; before a method enters large-scale training, “a human research owner should
         present the experimental evidence”; “RSI” team renamed “Research Intelligence”; will “work towards
         shared rules on pacing development.” No numbers, enforcer or government role.
-    last_checked: '2026-12-22'
+    last_checked: '2026-12-23'
     sources:
+    - url: https://openai.com/index/openai-safety-cases-update
+      tier: P
+      quote: >-
+        every research job at OpenAI involving inference must be covered by an approved safety case before
+        it can run
+      accessed: '2026-12-23'
+    - url: https://openai.com/index/openai-safety-cases-update
+      tier: P
+      quote: >-
+        two days later we paused all further research using agent fleets of that model pending approval
+        of a dedicated safety case covering them
+      accessed: '2026-12-23'
+    - url: https://openai.com/index/openai-safety-cases-update
+      tier: P
+      quote: The pause for these workloads lasted from September 10 to October 20
+      accessed: '2026-12-23'
+    - url: https://openai.com/index/openai-safety-cases-update
+      tier: P
+      quote: >-
+        initially with a limit of 64 concurrent agents, which we raised to 2,048 agents on October 28
+      accessed: '2026-12-23'
+    - url: https://openai.com/index/openai-safety-cases-update
+      tier: P
+      quote: >-
+        From September through November, we documented at least 41 pauses in model output across our mainline
+        frontier reinforcement learning and post-training runs
+      accessed: '2026-12-23'
+    - url: https://openai.com/index/openai-safety-cases-update
+      tier: P
+      quote: >-
+        an unresolved alert of the highest severity had to trigger an automatic pause in model output
+        within 30 minutes
+      accessed: '2026-12-23'
+    - url: https://openai.com/index/openai-safety-cases-update
+      tier: P
+      quote: Failures of monitoring or other controls accounted for 33 of them
+      accessed: '2026-12-23'
+    - url: https://openai.com/index/openai-safety-cases-update
+      tier: P
+      quote: on the order of 10,000 agents exchange ideas on a shared message board
+      accessed: '2026-12-23'
     - url: https://openai.com/index/introducing-gpt-6-3-astra/
       tier: P
       quote: meets the same thresholds as GPT-6.2 Astra

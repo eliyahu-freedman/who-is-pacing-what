@@ -1,6 +1,26 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
+- date: '2026-12-23'
+  row: executive-commerce-bis-dec-22-2026-entity-list
+  kind: news
+  change: >-
+    The Commerce Department added 47 companies and people to its export blacklist, effective Dec 18, some
+    for diverting advanced AI chips to develop superintelligence or for renting large amounts of computing
+    power to buyers of concern.
+- date: '2026-12-23'
+  row: labs-openai-preparedness-framework-no-v3-found-restru
+  kind: news
+  change: >-
+    OpenAI disclosed on Dec 22 that it paused research using large teams of AI agents from Sept 10 to
+    Oct 20, and that every research job using its models now needs an approved safety case before it runs.
+- date: '2026-12-23'
+  row: labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
+  kind: news
+  change: >-
+    Anthropic released Claude Opus 5.6 on Dec 21 after delaying it for stronger biology safeguards, with
+    a filter that hands requests about building large AI models to an older model; outside evaluator METR
+    published its first reports on Anthropic's controls and model behavior on Dec 22.
 - date: '2026-12-22'
   row: congress-hr11453-ai-safety-commission-act
   kind: news
