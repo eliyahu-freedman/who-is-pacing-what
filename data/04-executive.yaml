@@ -1351,34 +1351,34 @@ tables:
     name: ONCD
     levers:
       deployment_limit: ◐
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-24'
   - id: executive-lv-nist-caisi
     name: NIST / CAISI
     levers:
       evals_audits: ◐
       incident_reports: ◐
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-24'
   - id: executive-lv-nsa
     name: NSA
     levers:
       internal_ai_rd: ◐
       evals_audits: ◐
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-24'
   - id: executive-lv-ftc-cids-on-safety-incidents
     name: FTC (CIDs on safety incidents)
     levers:
       incident_reports: ◐
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-24'
   - id: executive-lv-doj-si-task-force
     name: DOJ SI Task Force
     levers:
       evals_audits: ◐
       incident_reports: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-24'
   - id: executive-lv-dod-treasury-ferc-doe-none-all-push-acceleration
     name: DoD, Treasury, FERC, DOE (none; all push acceleration)
     levers: {}
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-24'
 lever_legend: >-
   ● binding or used · ◐ voluntary, partial, or single-source · ○ proposed · ✕ removed · blank = nothing
   in the tracker

@@ -14,6 +14,79 @@ tables:
   - Pace how?
   - Then what?
   rows:
+  - id: proposals-kokotajlo-brake-before-reaching-the-cliff
+    headline: AI Futures Project's Kokotajlo urges braking AI research now
+    summary: >-
+      He favors a full pause of AI research, ideally international but possibly US-first, or else waits,
+      freezes or computing caps on AI research, and calls safety-case pacing insufficient.
+    actions:
+    - halt_pause
+    - compute_cap
+    - internal_ai_rd
+    status: Proposal
+    date_iso: '2026-12-23'
+    cells:
+      Proposal: AI Futures Project (Kokotajlo), “Brake before reaching the cliff”
+      Date: Dec 23, 2026
+      Pace what?: All AI R&D, before AI can do the whole AI R&D process
+      Pace how?: >-
+        “Brake now.” Favored: full AI R&D pause (international, or US-first); R&D deployment lags and/or
+        compute caps; R&D use only of models from before a fixed date or below a capability threshold;
+        ban on AI for AI R&D; periodic R&D pauses; destroy compute to avoid an overhang. Safety-case pacing:
+        pause now, pause later, or “safetywashing”
+      Then what?: 'Restart plan can “be figured out later.” Trigger: start now; exit: none set'
+    added: '2026-12-24'
+    last_checked: '2026-12-24'
+    sources:
+    - url: https://blog.aifutures.org/p/brake-before-reaching-the-cliff
+      tier: P
+      quote: Dec 23, 2026
+      accessed: '2026-12-24'
+    - url: https://blog.aifutures.org/p/brake-before-reaching-the-cliff
+      tier: P
+      quote: What I think we should do is brake now.
+      accessed: '2026-12-24'
+    - url: https://blog.aifutures.org/p/brake-before-reaching-the-cliff
+      tier: P
+      quote: >-
+        Ideally: Full AI R&D pause (ideally adopted internationally, but can be first adopted unilaterally
+        by the US)
+      accessed: '2026-12-24'
+    - url: https://blog.aifutures.org/p/brake-before-reaching-the-cliff
+      tier: P
+      quote: Strong R&D deployment lags and/or compute caps
+      accessed: '2026-12-24'
+    - url: https://blog.aifutures.org/p/brake-before-reaching-the-cliff
+      tier: P
+      quote: >-
+        R&D deployment freezes: companies can only use models for R&D that were developed before a fixed
+        date, or are below a fixed capability threshold.
+      accessed: '2026-12-24'
+    - url: https://blog.aifutures.org/p/brake-before-reaching-the-cliff
+      tier: P
+      quote: Ban using AI for AI R&D (an extreme version of lags/freezes).
+      accessed: '2026-12-24'
+    - url: https://blog.aifutures.org/p/brake-before-reaching-the-cliff
+      tier: P
+      quote: 'Periodic R&D pauses: companies do R&D only X days per week/month.'
+      accessed: '2026-12-24'
+    - url: https://blog.aifutures.org/p/brake-before-reaching-the-cliff
+      tier: P
+      quote: >-
+        Destroy compute (to avoid an “overhang” that leads to fast progress upon the policy being lifted)
+      accessed: '2026-12-24'
+    - url: https://blog.aifutures.org/p/brake-before-reaching-the-cliff
+      tier: P
+      quote: >-
+        So safety-case-based pacing proposals, depending on how they are implemented, will end up being
+        one of (a) pausing/slowing now, (b) pausing/slowing later, or (c) safetywashing while we race
+        at close to max speed.
+      accessed: '2026-12-24'
+    - url: https://blog.aifutures.org/p/brake-before-reaching-the-cliff
+      tier: P
+      quote: >-
+        We don’t need to have a plan for how to restart the bus before we slam on the brakes.
+      accessed: '2026-12-24'
   - id: proposals-anthropic-institute-jones-et-al-rsi-pace-of-ai-progress
     headline: Anthropic Institute paper models how much freezes and waits slow AI
     summary: >-

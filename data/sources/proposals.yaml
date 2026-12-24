@@ -5,6 +5,17 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-proposals-kokotajlo-brake-before-reaching-the-cliff-2026-12-23
+  measure: >-
+    Daniel Kokotajlo (AI Futures Project), “Brake before reaching the cliff” (2026-12-23)
+  source: >-
+    [P] [AI Futures Project blog](https://blog.aifutures.org/p/brake-before-reaching-the-cliff)
+  check: Added Dec 24
+  notes: >-
+    Blog post, "high-level thoughts on AI policy priorities." Lists favored policies without thresholds,
+    numbers or an enforcer. Found by the collector (AI Futures Project feed).
+  for:
+  - proposals-kokotajlo-brake-before-reaching-the-cliff
 - id: src-proposals-anthropic-institute-rsi-pace-2026-12-10
   measure: >-
     Anthropic Institute Working Paper 2026-04, “Recursive Self-Improvement and the Pace of AI Progress”

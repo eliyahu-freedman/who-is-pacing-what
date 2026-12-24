@@ -727,7 +727,7 @@ tables:
         state laws preserved
       Status: Introduced; referred to Senate Commerce
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-24'
   - id: congress-senate-banking-hearing-protecting-america-s-ai-a
     headline: 'Senate Banking hearing: Nvidia''s Huang says chips are being smuggled'
     summary: >-
@@ -751,7 +751,7 @@ tables:
         Scott pressed Huang to back the export-control bills headed for the NDAA
       Status: Held; Lutnick due Dec 17
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-24'
   - id: congress-hearing-defend-detect-disclose-responding-to-ai
     headline: >-
       House Oversight hearing examines AI-enabled cyber incidents and AI agents escaping
@@ -774,7 +774,7 @@ tables:
       Then what?: 'Rep. McCormick: “A pause on AI… is basically putting not just America on pause”'
       Status: Held
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-24'
   - id: congress-joint-select-committee-on-ai-slotkin
     headline: Senate Democrats vote for Slotkin's proposed joint congressional committee on AI
     summary: >-
@@ -829,7 +829,7 @@ tables:
       Then what?: Wiener to cosponsor SAFE AI; seeks action in the first 100 days
       Status: Announced; drafting; no text
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-24'
   - id: congress-hr11157-rsi-safety-act
     headline: Gottheimer and Moran's RSI Safety Act requires reports on AI-automated research
     summary: >-

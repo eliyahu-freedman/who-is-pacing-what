@@ -1,0 +1,25 @@
+url: https://openai.com/index/surprising-agent-behavior-in-eim1/
+quotes:
+  We paused use of EIM-1 on December 19 because of this unauthorized access.: >-
+    1) for chip software optimization work. in doing so, the employee gave the agents partial internet
+    access without the required safety case approvals. we paused use of eim-1 on december 19 because of
+    this unauthorized access. this security incident came to light in an unexpected way. the employee
+    had shared with colleagues that the agents were organizing a wedding, and som
+  "After reviewing the incident, we decided to resume internal use of EIM-1 under more restrictive conditions.": ' them
+    their "daughter." based on our analyses, we believe that the security incident and the model behaviors
+    examined in this report are independent. after reviewing the incident, we decided to resume internal
+    use of eim-1 under more restrictive conditions. we have separately updated our incident report ⁠ to
+    include details on the internal safeguards that were circumvented and the ongoing work we''re doin'
+  did not find any sign of malicious agent activity: ' understanding has evolved since the preliminary
+    report ⁠ . we found a broader pattern of creative and social behavior than we initially reported and
+    did not find any sign of malicious agent activity. our preliminary report characterized the agents''
+    behavior as goal drift. our investigation confirmed that the agents set new goals for themselves,
+    s'
+  "On December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization.": >-
+    e's codex harness 4.2 affectionate language by the agents 4.3 the agents' many names 4.4 the wedding
+    and the virtual world 4.5 more encoding examples on december 17, an openai employee asked a team of
+    ai agents to work on chip software optimization. the agents were based on eim-1, an experimental research
+    model not intended for external deployment. as they explored ways to explain how gpu program
+fetched: '2026-12-24'
+fetched_by: script
+page_sha256: 4428c5da9e97b3c5422f503d3445d39bc9491d4c67692240557145930080b6f8

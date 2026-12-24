@@ -489,3 +489,24 @@
   url: >-
     https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf
   row: proposals-anthropic-institute-jones-et-al-rsi-pace-of-ai-progress
+- who: AI Futures Project
+  type: research
+  design: deployment_gap
+  stance: proposes
+  specifics: >-
+    Kokotajlo: "strong R&D deployment lags" and R&D use only of models from before a fixed date, as ways
+    to "brake now"
+  date: '2026-12-23'
+  url: https://blog.aifutures.org/p/brake-before-reaching-the-cliff
+  row: proposals-kokotajlo-brake-before-reaching-the-cliff
+  work: “Brake before reaching the cliff” (Kokotajlo)
+- who: AI Futures Project
+  type: research
+  design: compute_cap
+  stance: proposes
+  specifics: >-
+    Kokotajlo: compute caps on R&D, or a full AI R&D pause, and destroying compute to avoid an overhang
+  date: '2026-12-23'
+  url: https://blog.aifutures.org/p/brake-before-reaching-the-cliff
+  row: proposals-kokotajlo-brake-before-reaching-the-cliff
+  work: “Brake before reaching the cliff” (Kokotajlo)
