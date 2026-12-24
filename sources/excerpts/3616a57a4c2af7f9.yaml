@@ -1,0 +1,64 @@
+url: https://blog.aifutures.org/p/brake-before-reaching-the-cliff
+quotes:
+  What I think we should do is brake now.: >-
+    ne to sit next to the bus driver with authority to command him to brake. how good this is depends
+    on how likely it is that they'll say "brake!" soon. what i think we should do is brake now. either
+    a complete pause, or at least a significant slowdown that makes us feel confident that we'll be able
+    to slow down even more as the cliff appro
+  "Ideally: Full AI R&D pause (ideally adopted internationally, but can be first adopted unilaterally by the US)": >-
+    hat we'll be able to slow down even more as the cliff approaches and avoid barrelling off the edge.
+    our favorite plans to slam on the brakes include: ideally: full ai r&d pause (ideally adopted internationally,
+    but can be first adopted unilaterally by the us) strong r&d deployment lags and/or compute caps, as
+    discussed here . r&d deployment freezes: companies can only use models for r&d that were developed
+  ? >-
+    R&D deployment freezes: companies can only use models for R&D that were developed before a fixed date,
+    or are below a fixed capability threshold.
+  : >-
+    ideally adopted internationally, but can be first adopted unilaterally by the us) strong r&d deployment
+    lags and/or compute caps, as discussed here . r&d deployment freezes: companies can only use models
+    for r&d that were developed before a fixed date, or are below a fixed capability threshold. ban using
+    ai for ai r&d (an extreme version of lags/freezes). periodic r&d pauses: companies do r&d only x days
+    per week/month. destroy compute (to a
+  'Periodic R&D pauses: companies do R&D only X days per week/month.': >-
+    r&d that were developed before a fixed date, or are below a fixed capability threshold. ban using
+    ai for ai r&d (an extreme version of lags/freezes). periodic r&d pauses: companies do r&d only x days
+    per week/month. destroy compute (to avoid an "overhang" that leads to fast progress upon the policy
+    being lifted) we think it's incredibly urgent to get these implem
+  "Destroy compute (to avoid an “overhang” that leads to fast progress upon the policy being lifted)": >-
+    capability threshold. ban using ai for ai r&d (an extreme version of lags/freezes). periodic r&d pauses:
+    companies do r&d only x days per week/month. destroy compute (to avoid an "overhang" that leads to
+    fast progress upon the policy being lifted) we think it's incredibly urgent to get these implemented
+    soon. (we don't need to have a plan for how to restart the bus before we slam on the brakes.
+  "We don’t need to have a plan for how to restart the bus before we slam on the brakes.": >-
+    ute (to avoid an "overhang" that leads to fast progress upon the policy being lifted) we think it's
+    incredibly urgent to get these implemented soon. (we don't need to have a plan for how to restart
+    the bus before we slam on the brakes. that is nice, but it can be figured out later and it would be
+    a terrible mistake to wait until we have agreed on such a plan.) here's a figure with o
+  Dec 23, 2026: >-
+    by daniel kokotajlo ai futures project subscribe sign in brake before reaching the cliff high-level
+    thoughts on ai policy priorities daniel kokotajlo dec 23, 2026 100 26 20 share anthropic, openai,
+    and several other big ai companies are racing to recursive self-improvement (rsi) - racing to train
+    ais that can d
+  Strong R&D deployment lags and/or compute caps: >-
+    te plans to slam on the brakes include: ideally: full ai r&d pause (ideally adopted internationally,
+    but can be first adopted unilaterally by the us) strong r&d deployment lags and/or compute caps, as
+    discussed here . r&d deployment freezes: companies can only use models for r&d that were developed
+    before a fixed date, or are below a fixed capa
+  ? >-
+    So safety-case-based pacing proposals, depending on how they are implemented, will end up being one
+    of (a) pausing/slowing now, (b) pausing/slowing later, or (c) safetywashing while we race at close
+    to max speed.
+  : " practices are unsafe, that'll come at a cost - the company will need to slow down somewhat, or pause\
+    \ for some time to resolve whatever the issue is. so safety-case-based pacing proposals, depending\
+    \ on how they are implemented, will end up being one of (a) pausing/slowing now, (b) pausing/slowing\
+    \ later, or (c) safetywashing while we race at close to max speed. b and c run into the problems described\
+    \ above. continuing the analogy, i'd say that safety case proposals are like appointing someone to\
+    \ sit next to "
+  Ban using AI for AI R&D (an extreme version of lags/freezes).: >-
+    e . r&d deployment freezes: companies can only use models for r&d that were developed before a fixed
+    date, or are below a fixed capability threshold. ban using ai for ai r&d (an extreme version of lags/freezes).
+    periodic r&d pauses: companies do r&d only x days per week/month. destroy compute (to avoid an "overhang"
+    that leads to fast progress upon the policy
+fetched: '2026-12-24'
+fetched_by: script
+page_sha256: ce1ef6476cc2dffbf8181467ab6a49632a332cbdd7c20074fba2d0ec8bd20eeb

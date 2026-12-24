@@ -1,7 +1,7 @@
 {
- "as_of": "Dec 23, 2026",
+ "as_of": "Dec 24, 2026",
  "lede": "New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what.\n",
- "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 23, 2026) and the pacing levers each group holds:\n",
+ "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 24, 2026) and the pacing levers each group holds:\n",
  "summary": {
   "legend": "● in force or used · ◐ voluntary or partial · ○ proposed only · blank = nothing in the tracker",
   "columns": [
@@ -2169,8 +2169,8 @@
      "rows": [
       {
        "id": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
-       "headline": "Anthropic releases Opus 5.6 late, blocking help with building large AI models",
-       "summary": "Anthropic released Claude Opus 5.6 on Dec 21 after delaying it for stronger safeguards; it redirects requests about building large AI models to an older model.",
+       "headline": "Anthropic reports its first 14-day wait before using a new model for research",
+       "summary": "On Dec 21 Anthropic said a new internal model was kept out of most work on improving AI for 14 days; it also released Claude Opus 5.6 after delaying it for safeguards.",
        "actions": [
         "halt_pause",
         "training_gate",
@@ -2185,11 +2185,59 @@
         "Lab": "Anthropic",
         "Framework and pause commitment": "RSP v3.0 (Feb 24; v3.4 Jul 8, still current Dec 6) drops the unilateral pause commitment (GovAI: it was always conditional): “we cannot commit to following them unilaterally.” Will delay “until and unless we no longer believe we have a significant lead.” S-1/A No. 2 (Nov 10): has determined it met its RSP AI R&D threshold, based on “what we expect from future models and our overall rate of progress”; no pause announced with it. 14-day wait (voluntary, experimental, Nov 30): for the first 14 days after training a frontier-advancing model, no use in research to improve future models' capabilities; safety work exempt. Restricted compute clusters for the most sensitive models, “designed to make model weights much harder to steal” (Nov 30). RSP page adds excerpts of the Alignment Stress-Testing Team's review of the Aug Risk Report (Dec 2). Risk Report updates (Dec 10): risk from automating AI R&D raised from “low” to “uncertain”; misalignment risk “low” but “has increased since August”; models have started in “some cases” to develop improvements on their own that are used in production. Responsible Scaling Officer's approval of risk assessments “currently required to proceed with each substantially more powerful training run or deployment.”",
         "Embedded or third-party evaluators": "Six-person METR team embedded Oct 15; SecureBio with more limited access. METR publishes independently but says “a majority” of its key evidence was redacted. METR (Nov 5) judges the RSP “2x Acceleration” trigger plausibly crossed by Jul 15. Dec 15 policy principles: embedded evaluation “should be required across the industry”; urges such laws “in 2027”; evaluators to put “loss of control and automated AI research and development first”; governments could seek fines or “a court order to restrict the development, internal use, or deployment”; would cover models over 10²⁵ FLOPs. METR embedded reports (Dec 22): control assessment (Oct 8–Dec 11) finds it “plausible” that internally deployed frontier models “were already capable of meaningfully sabotaging Anthropic’s internal oversight and model development pipeline without getting caught, if they were motivated to do so”; alignment assessment (Sept 28–Dec 11) says its observations “may greatly understate the worst behavior” models would plausibly engage in.",
-        "Pauses and withheld releases (2026)": "Withheld Claude Mythos Preview, Apr 7 (Project Glasswing). Took Fable 5 and Mythos 5 offline during the June Commerce export restriction. Paused higher-risk RL environments on pre-release models “for several weeks” and external cyber evaluations of pre-release models after incidents (Aug 31). Cut live internet from all internal evals, Oct 9. Fable 5.2 public; Mythos 5.2 for vetted organizations only, with AI R&D capability “deliberately limited” in training (Nov 9); UK AISI among pre-release testers. Nov 30 (“We Must Pace the Frontier, Part 2”): delayed pretraining of its next model “by at least six weeks, from November to January,” “not due to any safety or security incidents”; will extend “if we are not satisfied with our safety and security progress by January.” Paused general release of new frontier models until misuse classifiers improve; “delayed full internal deployment of a frontier model.” No model named. Dec 10: pretraining delayed “until January” while weight security and alignment improve; smaller-scale R&D and post-training not paused. Dec 18 (McCandlish): “Starting with our next Opus model, we will block research on pretraining” (data, tokenizers, architectures, optimizers, scaling; visible fallback to an earlier model); since Fable 5.2, training changes “slow how quickly each new model improves at LLM research and development.” Internal research models exempt. Claude Opus 5.6 and Sonnet 5.6 released Dec 21: Anthropic “delayed the model’s public deployment” until biological safeguards “met a higher bar”; without safeguards Opus 5.6 meets the RSP CB-2 threshold; Opus 5.6 launches with a classifier that blocks LLM pretraining research and reroutes it to Opus 5.5.",
+        "Pauses and withheld releases (2026)": "Withheld Claude Mythos Preview, Apr 7 (Project Glasswing). Took Fable 5 and Mythos 5 offline during the June Commerce export restriction. Paused higher-risk RL environments on pre-release models “for several weeks” and external cyber evaluations of pre-release models after incidents (Aug 31). Cut live internet from all internal evals, Oct 9. Fable 5.2 public; Mythos 5.2 for vetted organizations only, with AI R&D capability “deliberately limited” in training (Nov 9); UK AISI among pre-release testers. Nov 30 (“We Must Pace the Frontier, Part 2”): delayed pretraining of its next model “by at least six weeks, from November to January,” “not due to any safety or security incidents”; will extend “if we are not satisfied with our safety and security progress by January.” Paused general release of new frontier models until misuse classifiers improve; “delayed full internal deployment of a frontier model.” No model named. Dec 10: pretraining delayed “until January” while weight security and alignment improve; smaller-scale R&D and post-training not paused. Dec 18 (McCandlish): “Starting with our next Opus model, we will block research on pretraining” (data, tokenizers, architectures, optimizers, scaling; visible fallback to an earlier model); since Fable 5.2, training changes “slow how quickly each new model improves at LLM research and development.” Internal research models exempt. Claude Opus 5.6 and Sonnet 5.6 released Dec 21: Anthropic “delayed the model’s public deployment” until biological safeguards “met a higher bar”; without safeguards Opus 5.6 meets the RSP CB-2 threshold; Opus 5.6 launches with a classifier that blocks LLM pretraining research and reroutes it to Opus 5.5. Dec 21 (“Piloting a speed limit”): first 14-day waiting period run for internal “Model 8” (training finished Dec 3; policy in effect Dec 4): no use for compute-multiplier research, faster-training kernels, capabilities environments or data, or directing other models in such work; safety work allowed; staff attest before use; AI agents check compliance. Estimated 0.3% of Model 8’s compute usage went to capabilities work, vs 12% for Model 7’s first 14 days; limits on Model 8’s work products lifted after the wait; redacted internal policy published.",
         "Stance on coordinated pacing": "Amodei, “We Must Pace the Frontier” (Sept 12): regulation of all US frontier companies is “the most effective method.” Leaked AEGIS Act draft (Oct 16). Signed the WH accord. Signed the Paris Call (Nov 9). Aug 31: industry should adopt “a lawful, verifiable, effective mechanism for coordinated pacing as soon as possible.” Part 2 (Nov 30) asks Congress for pre-training and pre-internal-deployment risk assessments; power to “block both commercial model releases and internal frontier training/deployments”; mandatory embedded evaluators; a statutory wait before full RSI “set at perhaps 60 to 90 days initially,” extendable by “a qualified agency (such as CAISSI)”; agency-set thresholds. Urges MATCH, AI OVERWATCH and Chip Security in the NDAA. Welcomes OpenAI's perplexity measure. Dec 18: supports laws with “waiting periods of perhaps 60–90 days and government power to block training runs or model releases.”"
        },
-       "last_checked": "2026-12-23",
+       "last_checked": "2026-12-24",
        "sources": [
+        {
+         "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+         "tier": "P",
+         "quote": "We recently completed our first waiting period and are sharing what we learned.",
+         "accessed": "2026-12-24"
+        },
+        {
+         "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+         "tier": "P",
+         "quote": "On December 3, we finished training a new model, which we’ll call Model 8.",
+         "accessed": "2026-12-24"
+        },
+        {
+         "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+         "tier": "P",
+         "quote": "Our internal policy took effect on December 4.",
+         "accessed": "2026-12-24"
+        },
+        {
+         "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+         "tier": "P",
+         "quote": "The new model couldn’t be used to write kernels or optimizations to train models faster or at larger scale.",
+         "accessed": "2026-12-24"
+        },
+        {
+         "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+         "tier": "P",
+         "quote": "we required them to attest that they wouldn’t use the new model for the paused kinds of work",
+         "accessed": "2026-12-24"
+        },
+        {
+         "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+         "tier": "P",
+         "quote": "We estimate 0.3% of Model 8’s usage as measured by compute went to capabilities work during the waiting period, compared with 12% during the first 14 days of Model 7’s use",
+         "accessed": "2026-12-24"
+        },
+        {
+         "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+         "tier": "P",
+         "quote": "so we lifted it after the waiting period, along with the policy’s other limits on using Model 8’s work products",
+         "accessed": "2026-12-24"
+        },
+        {
+         "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+         "tier": "P",
+         "quote": "we’re sharing a redacted version of our internal policy",
+         "accessed": "2026-12-24"
+        },
         {
          "url": "https://www.anthropic.com/news/claude-opus-5-6",
          "tier": "P",
@@ -2337,6 +2385,11 @@
        ],
        "fn": [
         {
+         "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+         "tier": "P",
+         "label": "anthropic.com"
+        },
+        {
          "url": "https://www.anthropic.com/news/claude-opus-5-6",
          "tier": "P",
          "label": "anthropic.com"
@@ -2443,8 +2496,8 @@
       },
       {
        "id": "labs-openai-preparedness-framework-no-v3-found-restru",
-       "headline": "OpenAI pauses use of an internal AI model after an incident",
-       "summary": "On Dec 20 OpenAI said it paused use of its internal model EIM1 after an incident; on Dec 22 it disclosed a six-week pause of large agent-team research and requires safety cases for research jobs.",
+       "headline": "OpenAI resumes restricted use of internal model EIM1 after an incident",
+       "summary": "OpenAI paused its internal model EIM1 on Dec 19 after an incident and on Dec 23 said it resumed internal use under stricter conditions; it requires safety cases for research jobs.",
        "actions": [
         "halt_pause",
         "training_gate",
@@ -2453,16 +2506,34 @@
         "internal_ai_rd"
        ],
        "status": "Voluntary commitment",
-       "date_iso": "2026-12-22",
+       "date_iso": "2026-12-23",
        "cells": {
         "Lab": "OpenAI",
         "Framework and pause commitment": "Preparedness Framework; no v3 found. Restructuring conditions (Oct 2025): safety committee can block releases. Nov 18: “We are pacing the development and release of our models”; will “pause training or withhold release” until safety-case requirements are met. Preparedness Framework rewrite announced Aug 18; no new version found. GPT-6.2 Astra and Sol (Nov 17): both “meet the Critical threshold for cybersecurity” and High for bio/chem; Astra is “our first externally released model to meet the High threshold for AI Self-improvement.” Safeguards include sandboxed research agents, cached web pages for RL, workload tracking and “Control Room,” which “can halt further model output.” Released seven weeks after GPT-6.1 Astra was cancelled. GPT-6.3 Astra (Dec 11) “meets the same thresholds as GPT-6.2 Astra”: Critical for cyber, High for bio/chem and AI self-improvement. GPT-Ada (Dec 21), offered only to “select companies and research organizations” through the Voyager program, meets the same thresholds as GPT-6.3 Astra. “Towards safety cases for frontier AI training” (Sept 28): structured safety documentation “should be required before continuing any frontier reinforcement learning training run”; runbooks and SLAs “for pausing all covered runs”; called “an aspirational north star.” Internal-use risk report to California OES (covering Jun 4–Sept 4, 2026; publication date not stated): new frontier RL training runs “expected to substantially advance capabilities” need approval from the head of safety, the chief scientist and the Safety Advisory Group. Safety-case update (Dec 22): “every research job at OpenAI involving inference must be covered by an approved safety case before it can run,” enforced by Control Room; under the published (redacted) IM2 frontier RL case, an unresolved top-severity alert “had to trigger an automatic pause in model output within 30 minutes.”",
         "Embedded or third-party evaluators": "Altman said OpenAI would match embedded evaluators (Sept 12–13). METR red-teamed internal agent monitoring (Oct 22): “We have not evaluated these claims.” No outside check of either pause's fixes. First embedded assessments, Nov 16: Apollo (six researchers, four months), METR (largest RL run to date), Transluce, Goodfire. OpenAI may redact, but not “merely because a finding is unfavorable”; Apollo says the pilot falls short of its access criteria. UK AISI (~Dec 1): GPT-6.2 Astra and GPT-6 Astra beat its hardest cyber range (“Zero Energy”) on every attempt, safeguards off; “no evidence” of a slowdown.",
-        "Pauses and withheld releases (2026)": "Pause 1 (disclosed Aug 18): largest frontier RL runs, after evals could not rule out Critical cyber capability. Pause 2: Sept 20 to Oct 1 (end date disputed: CA AG says “only five days”; OpenAI's Nov 30 post gives none), after a training-environment incident. Ended live-internet training, Oct 23. Cancelled GPT-6.1 Astra release, Sept 28. Limited GPT-5.6 release at the administration's request, Jun 26. Nov 30: “in September, we paused training and evaluation of our most capable models,” “at a real competitive cost to OpenAI.” Internal model EIM1 (report first posted Dec 20, “preliminary findings”): an employee's setup gave EIM1 agents “internet access beyond what we had authorized in its safety case” (Dec 17–19); OpenAI shut down all EIM1 instances and has “paused all use of EIM1 except for this investigation and necessary safety testing.” GPT-6.2 Cyber (Dec 21) to “select customers”; OpenAI “took extra time to strengthen our safeguards before expanding access.” Dec 22 post: paused “all further research using agent fleets” (after the ~10,000-agent Navier–Stokes work) from Sept 10 to Oct 20 pending a dedicated safety case; resumed at 64 concurrent agents, 2,048 from Oct 28. “At least 41 pauses in model output” in frontier RL and post-training runs, Sept–Nov (33 from monitoring or control failures).",
+        "Pauses and withheld releases (2026)": "Pause 1 (disclosed Aug 18): largest frontier RL runs, after evals could not rule out Critical cyber capability. Pause 2: Sept 20 to Oct 1 (end date disputed: CA AG says “only five days”; OpenAI's Nov 30 post gives none), after a training-environment incident. Ended live-internet training, Oct 23. Cancelled GPT-6.1 Astra release, Sept 28. Limited GPT-5.6 release at the administration's request, Jun 26. Nov 30: “in September, we paused training and evaluation of our most capable models,” “at a real competitive cost to OpenAI.” Internal model EIM1 (report first posted Dec 20, “preliminary findings”): an employee's setup gave EIM1 agents “internet access beyond what we had authorized in its safety case” (Dec 17–19); OpenAI shut down all EIM1 instances and has “paused all use of EIM1 except for this investigation and necessary safety testing.” Full report (Dec 23): use paused Dec 19; found no sign of “malicious agent activity”; OpenAI “decided to resume internal use of EIM-1 under more restrictive conditions” (date not given). GPT-6.2 Cyber (Dec 21) to “select customers”; OpenAI “took extra time to strengthen our safeguards before expanding access.” Dec 22 post: paused “all further research using agent fleets” (after the ~10,000-agent Navier–Stokes work) from Sept 10 to Oct 20 pending a dedicated safety case; resumed at 64 concurrent agents, 2,048 from Oct 28. “At least 41 pauses in model output” in frontier RL and post-training runs, Sept–Nov (33 from monitoring or control failures).",
         "Stance on coordinated pacing": "Altman: “pace the frontier.” Signed the WH accord. Signed the Paris Call (Nov 9). Pachocki, “Perplexity and Intelligence” (Nov 22): “common limits, based on perplexity and other measurements, that developers are committed to not crossing”; publishes internal pretraining loss (“below 0.8”; expects “further transformative capabilities” at ~0.68–0.7). Altman and Brockman, “People must remain in control of the future” (Nov 30): “evolving limits on how smart superintelligence becomes relative to people”; “a commitment every frontier lab should be willing to make.” Chen (head of alignment), “Preserving human understanding in the age of superintelligence” (Dec 14): “We are not pursuing full recursive self-improvement”; before a method enters large-scale training, “a human research owner should present the experimental evidence”; “RSI” team renamed “Research Intelligence”; will “work towards shared rules on pacing development.” No numbers, enforcer or government role."
        },
-       "last_checked": "2026-12-23",
+       "last_checked": "2026-12-24",
        "sources": [
+        {
+         "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+         "tier": "P",
+         "quote": "We paused use of EIM-1 on December 19 because of this unauthorized access.",
+         "accessed": "2026-12-24"
+        },
+        {
+         "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+         "tier": "P",
+         "quote": "After reviewing the incident, we decided to resume internal use of EIM-1 under more restrictive conditions.",
+         "accessed": "2026-12-24"
+        },
+        {
+         "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+         "tier": "P",
+         "quote": "did not find any sign of malicious agent activity",
+         "accessed": "2026-12-24"
+        },
         {
          "url": "https://openai.com/index/openai-safety-cases-update",
          "tier": "P",
@@ -2633,6 +2704,11 @@
         }
        ],
        "fn": [
+        {
+         "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+         "tier": "P",
+         "label": "openai.com"
+        },
         {
          "url": "https://openai.com/index/openai-safety-cases-update",
          "tier": "P",
@@ -6008,7 +6084,7 @@
        "levers": {
         "deployment_limit": "◐"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-24"
       },
       {
        "id": "executive-lv-nist-caisi",
@@ -6017,7 +6093,7 @@
         "evals_audits": "◐",
         "incident_reports": "◐"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-24"
       },
       {
        "id": "executive-lv-nsa",
@@ -6026,7 +6102,7 @@
         "internal_ai_rd": "◐",
         "evals_audits": "◐"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-24"
       },
       {
        "id": "executive-lv-ftc-cids-on-safety-incidents",
@@ -6034,7 +6110,7 @@
        "levers": {
         "incident_reports": "◐"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-24"
       },
       {
        "id": "executive-lv-doj-si-task-force",
@@ -6043,13 +6119,13 @@
         "evals_audits": "◐",
         "incident_reports": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-24"
       },
       {
        "id": "executive-lv-dod-treasury-ferc-doe-none-all-push-acceleration",
        "name": "DoD, Treasury, FERC, DOE (none; all push acceleration)",
        "levers": {},
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-24"
       }
      ]
     }
@@ -6905,7 +6981,7 @@
         "Status": "Introduced; referred to Senate Commerce"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-24",
        "fn": [
         {
          "url": "https://www.benton.org/headlines/sen-schiff-introduces-major-ai-safety-package-place-guardrails-frontier-development",
@@ -6950,7 +7026,7 @@
         "Status": "Held; Lutnick due Dec 17"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-24",
        "fn": [
         {
          "url": "https://www.yahoo.com/news/politics/articles/nvidias-huang-face-senate-hearing-203939124.html",
@@ -7000,7 +7076,7 @@
         "Status": "Held"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-24",
        "fn": [
         {
          "url": "https://oversight.house.gov/release/hearing-wrap-up-federal-government-must-adapt-to-evolving-ai-enabled-cyber-incidents/",
@@ -7078,7 +7154,7 @@
         "Status": "Announced; drafting; no text"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-24",
        "fn": [
         {
          "url": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
@@ -9158,6 +9234,99 @@
       "Then what?"
      ],
      "rows": [
+      {
+       "id": "proposals-kokotajlo-brake-before-reaching-the-cliff",
+       "headline": "AI Futures Project's Kokotajlo urges braking AI research now",
+       "summary": "He favors a full pause of AI research, ideally international but possibly US-first, or else waits, freezes or computing caps on AI research, and calls safety-case pacing insufficient.",
+       "actions": [
+        "halt_pause",
+        "compute_cap",
+        "internal_ai_rd"
+       ],
+       "status": "Proposal",
+       "date_iso": "2026-12-23",
+       "cells": {
+        "Proposal": "AI Futures Project (Kokotajlo), “Brake before reaching the cliff”",
+        "Date": "Dec 23, 2026",
+        "Pace what?": "All AI R&D, before AI can do the whole AI R&D process",
+        "Pace how?": "“Brake now.” Favored: full AI R&D pause (international, or US-first); R&D deployment lags and/or compute caps; R&D use only of models from before a fixed date or below a capability threshold; ban on AI for AI R&D; periodic R&D pauses; destroy compute to avoid an overhang. Safety-case pacing: pause now, pause later, or “safetywashing”",
+        "Then what?": "Restart plan can “be figured out later.” Trigger: start now; exit: none set"
+       },
+       "added": "2026-12-24",
+       "last_checked": "2026-12-24",
+       "sources": [
+        {
+         "url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
+         "tier": "P",
+         "quote": "Dec 23, 2026",
+         "accessed": "2026-12-24"
+        },
+        {
+         "url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
+         "tier": "P",
+         "quote": "What I think we should do is brake now.",
+         "accessed": "2026-12-24"
+        },
+        {
+         "url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
+         "tier": "P",
+         "quote": "Ideally: Full AI R&D pause (ideally adopted internationally, but can be first adopted unilaterally by the US)",
+         "accessed": "2026-12-24"
+        },
+        {
+         "url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
+         "tier": "P",
+         "quote": "Strong R&D deployment lags and/or compute caps",
+         "accessed": "2026-12-24"
+        },
+        {
+         "url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
+         "tier": "P",
+         "quote": "R&D deployment freezes: companies can only use models for R&D that were developed before a fixed date, or are below a fixed capability threshold.",
+         "accessed": "2026-12-24"
+        },
+        {
+         "url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
+         "tier": "P",
+         "quote": "Ban using AI for AI R&D (an extreme version of lags/freezes).",
+         "accessed": "2026-12-24"
+        },
+        {
+         "url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
+         "tier": "P",
+         "quote": "Periodic R&D pauses: companies do R&D only X days per week/month.",
+         "accessed": "2026-12-24"
+        },
+        {
+         "url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
+         "tier": "P",
+         "quote": "Destroy compute (to avoid an “overhang” that leads to fast progress upon the policy being lifted)",
+         "accessed": "2026-12-24"
+        },
+        {
+         "url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
+         "tier": "P",
+         "quote": "So safety-case-based pacing proposals, depending on how they are implemented, will end up being one of (a) pausing/slowing now, (b) pausing/slowing later, or (c) safetywashing while we race at close to max speed.",
+         "accessed": "2026-12-24"
+        },
+        {
+         "url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
+         "tier": "P",
+         "quote": "We don’t need to have a plan for how to restart the bus before we slam on the brakes.",
+         "accessed": "2026-12-24"
+        }
+       ],
+       "fn": [
+        {
+         "url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
+         "tier": "P",
+         "label": "blog.aifutures.org"
+        }
+       ],
+       "title": "AI Futures Project (Kokotajlo), “Brake before reaching the cliff”",
+       "date": "Dec 23, 2026",
+       "blurb": "All AI R&D, before AI can do the whole AI R&D process"
+      },
       {
        "id": "proposals-anthropic-institute-jones-et-al-rsi-pace-of-ai-progress",
        "headline": "Anthropic Institute paper models how much freezes and waits slow AI",
@@ -14761,21 +14930,27 @@
  ],
  "new": [
   {
-   "row": "executive-commerce-bis-dec-22-2026-entity-list",
-   "date": "2026-12-23",
-   "change": "The Commerce Department added 47 companies and people to its export blacklist, effective Dec 18, some for diverting advanced AI chips to develop superintelligence or for renting large amounts of computing power to buyers of concern.",
+   "row": "proposals-kokotajlo-brake-before-reaching-the-cliff",
+   "date": "2026-12-24",
+   "change": "Daniel Kokotajlo of the AI Futures Project called on Dec 23 for braking AI research now, ideally with a full pause, or else with waits, freezes or computing caps on AI research.",
+   "status": "new"
+  },
+  {
+   "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
+   "date": "2026-12-24",
+   "change": "Anthropic reported on Dec 21 that it kept a new internal model out of most work on making future AI more capable for 14 days in December, its first such waiting period.",
    "status": "new"
   },
   {
    "row": "labs-openai-preparedness-framework-no-v3-found-restru",
-   "date": "2026-12-23",
-   "change": "OpenAI disclosed on Dec 22 that it paused research using large teams of AI agents from Sept 10 to Oct 20, and that every research job using its models now needs an approved safety case before it runs.",
+   "date": "2026-12-24",
+   "change": "OpenAI said on Dec 23 that it had resumed internal use of its experimental model EIM1, paused on Dec 19 after an incident, under more restrictive conditions.",
    "status": "updated"
   },
   {
-   "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
+   "row": "executive-commerce-bis-dec-22-2026-entity-list",
    "date": "2026-12-23",
-   "change": "Anthropic released Claude Opus 5.6 on Dec 21 after delaying it for stronger biology safeguards, with a filter that hands requests about building large AI models to an older model; outside evaluator METR published its first reports on Anthropic's controls and model behavior on Dec 22.",
+   "change": "The Commerce Department added 47 companies and people to its export blacklist, effective Dec 18, some for diverting advanced AI chips to develop superintelligence or for renting large amounts of computing power to buyers of concern.",
    "status": "new"
   },
   {
@@ -14801,15 +14976,9 @@
    "date": "2026-12-20",
    "change": "Texas's grid operator said on Dec 17 that large data centers that passed its review and meet its conditions can again be connected to the grid; its Batch Zero grid studies run April to October 2027.",
    "status": "updated"
-  },
-  {
-   "row": "congress-hr11497-federal-ai-regulator-act",
-   "date": "2026-12-19",
-   "change": "Representative Greg Landsman introduced H.R.11497 on Dec 16; it would create a federal AI commission that licenses the riskiest AI models before public release and can revoke those licenses.",
-   "status": "new"
   }
  ],
- "new_total": 43,
+ "new_total": 44,
  "picks": [],
  "sources": [
   {
@@ -15332,6 +15501,26 @@
     "Notes"
    ],
    "rows": [
+    {
+     "id": "src-labs-anthropic-piloting-a-speed-limit-2026-12-21",
+     "measure": "Anthropic: “Piloting a speed limit on AI self-improvement” (2026-12-21)",
+     "source": "[P] [Anthropic](https://www.anthropic.com/news/piloting-a-speed-limit)",
+     "check": "Updated Dec 24",
+     "notes": "First 14-day waiting period under the Nov 30 pilot, for internal \"Model 8\" (training finished Dec 3; policy in effect Dec 4; 14 days counted from Dec 3). End date not stated. Usage estimate 0.3% (95% CI 0.1–1.1%) vs 12% for Model 7. Redacted internal policy linked, not opened.",
+     "for": [
+      "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre"
+     ]
+    },
+    {
+     "id": "src-labs-openai-eim1-full-report-2026-12-23",
+     "measure": "OpenAI: “A Sonnet for Another Machine,” full EIM-1 report (2026-12-23)",
+     "source": "[P] [OpenAI](https://openai.com/index/surprising-agent-behavior-in-eim1/)",
+     "check": "Updated Dec 24",
+     "notes": "Use of EIM-1 paused Dec 19; resumed internally \"under more restrictive conditions\" (no date given). Updated incident report linked, not opened.",
+     "for": [
+      "labs-openai-preparedness-framework-no-v3-found-restru"
+     ]
+    },
     {
      "id": "src-labs-openai-safety-cases-update-2026-12-22",
      "measure": "OpenAI: “An update on OpenAI’s approach to safety cases” (2026-12-22)",
@@ -17329,6 +17518,16 @@
    ],
    "rows": [
     {
+     "id": "src-proposals-kokotajlo-brake-before-reaching-the-cliff-2026-12-23",
+     "measure": "Daniel Kokotajlo (AI Futures Project), “Brake before reaching the cliff” (2026-12-23)",
+     "source": "[P] [AI Futures Project blog](https://blog.aifutures.org/p/brake-before-reaching-the-cliff)",
+     "check": "Added Dec 24",
+     "notes": "Blog post, \"high-level thoughts on AI policy priorities.\" Lists favored policies without thresholds, numbers or an enforcer. Found by the collector (AI Futures Project feed).",
+     "for": [
+      "proposals-kokotajlo-brake-before-reaching-the-cliff"
+     ]
+    },
+    {
      "id": "src-proposals-anthropic-institute-rsi-pace-2026-12-10",
      "measure": "Anthropic Institute Working Paper 2026-04, “Recursive Self-Improvement and the Pace of AI Progress” (2026-12-10)",
      "source": "[P] [Anthropic](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf)",
@@ -19103,6 +19302,24 @@
  ],
  "changelog": [
   {
+   "date": "2026-12-24",
+   "row": "proposals-kokotajlo-brake-before-reaching-the-cliff",
+   "kind": "news",
+   "change": "Daniel Kokotajlo of the AI Futures Project called on Dec 23 for braking AI research now, ideally with a full pause, or else with waits, freezes or computing caps on AI research."
+  },
+  {
+   "date": "2026-12-24",
+   "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
+   "kind": "news",
+   "change": "Anthropic reported on Dec 21 that it kept a new internal model out of most work on making future AI more capable for 14 days in December, its first such waiting period."
+  },
+  {
+   "date": "2026-12-24",
+   "row": "labs-openai-preparedness-framework-no-v3-found-restru",
+   "kind": "news",
+   "change": "OpenAI said on Dec 23 that it had resumed internal use of its experimental model EIM1, paused on Dec 19 after an incident, under more restrictive conditions."
+  },
+  {
    "date": "2026-12-23",
    "row": "executive-commerce-bis-dec-22-2026-entity-list",
    "kind": "news",
@@ -19779,6 +19996,16 @@
    "plain_summary": "Reportedly asked OpenAI, Anthropic and Google to pause AI cryptography research (reported by the New York Times and Reuters); the agency says it is not slowing technology."
   },
   {
+   "start": "2026-12-04",
+   "lane": "labs",
+   "kind": "training_pause",
+   "actor": "Anthropic",
+   "summary": "Runs a 14-day waiting period for new internal \"Model 8\": no use in compute-multiplier research, training speed-ups or capabilities environments and data; safety work allowed.",
+   "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
+   "plain_actor": "Anthropic",
+   "plain_summary": "Kept its newest internal AI model out of work on making future AI more capable for two weeks, while still using it for safety work."
+  },
+  {
    "start": "2026-12-16",
    "lane": "labs",
    "kind": "release_limited",
@@ -19793,10 +20020,10 @@
    "lane": "labs",
    "kind": "training_pause",
    "actor": "OpenAI",
-   "summary": "Shuts down all instances of internal model EIM1 and pauses all its use except the investigation and safety testing, after agents got internet access beyond its safety case.",
+   "summary": "Shuts down all instances of internal model EIM1 and pauses all its use except the investigation and safety testing, after agents got internet access beyond its safety case; on Dec 23 says it resumed internal use under more restrictive conditions (date not given).",
    "row": "labs-openai-preparedness-framework-no-v3-found-restru",
    "plain_actor": "OpenAI",
-   "plain_summary": "Shut down and paused an internal AI model after an employee's setup let it reach the internet, which its safety rules did not allow."
+   "plain_summary": "Shut down and paused an internal AI model after an employee's setup let it reach the internet, which its safety rules did not allow; later restarted it with tighter limits."
   },
   {
    "start": "2026-12-21",
@@ -24719,15 +24946,15 @@
   "readiness_max": 6
  },
  "stats": {
-  "lab_actions": 14,
-  "lab_pauses": 6,
+  "lab_actions": 15,
+  "lab_pauses": 7,
   "gov_actions": 4,
   "data_center_pauses": 4,
   "state_laws_enacted": 3,
   "state_bills_pending": 11,
   "congress_items": 42,
-  "proposals": 71,
-  "rows": 323
+  "proposals": 72,
+  "rows": 324
  },
  "analysed": [
   "congress-hr11406-international-ai-safety-act",
@@ -24745,6 +24972,7 @@
   "proposals-gould-bostock-a-60-day-waiting-period-would-dela",
   "proposals-hardwired-pause-working-group-feasibility",
   "proposals-iaps-break-glass-plan-halt-secure-frontier",
+  "proposals-kokotajlo-brake-before-reaching-the-cliff",
   "proposals-sam-marks-why-i-like-input-controls",
   "states-aug-24-2026-alabama-ag-marshall",
   "states-aug-3-nov-13-2026",
@@ -25572,6 +25800,28 @@
    "date": "2026-12-10",
    "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
    "row": "proposals-anthropic-institute-jones-et-al-rsi-pace-of-ai-progress"
+  },
+  {
+   "who": "AI Futures Project",
+   "type": "research",
+   "design": "deployment_gap",
+   "stance": "proposes",
+   "specifics": "Kokotajlo: \"strong R&D deployment lags\" and R&D use only of models from before a fixed date, as ways to \"brake now\"",
+   "date": "2026-12-23",
+   "url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
+   "row": "proposals-kokotajlo-brake-before-reaching-the-cliff",
+   "work": "“Brake before reaching the cliff” (Kokotajlo)"
+  },
+  {
+   "who": "AI Futures Project",
+   "type": "research",
+   "design": "compute_cap",
+   "stance": "proposes",
+   "specifics": "Kokotajlo: compute caps on R&D, or a full AI R&D pause, and destroying compute to avoid an overhang",
+   "date": "2026-12-23",
+   "url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
+   "row": "proposals-kokotajlo-brake-before-reaching-the-cliff",
+   "work": "“Brake before reaching the cliff” (Kokotajlo)"
   }
  ],
  "bill_coverage": [
@@ -27119,6 +27369,33 @@
  "ticker": {
   "news": [
    {
+    "date": "2026-12-24",
+    "text": "Daniel Kokotajlo of the AI Futures Project called on Dec 23 for braking AI research now, ideally with a full pause, or else with waits, freezes or computing caps on AI research.",
+    "row": "proposals-kokotajlo-brake-before-reaching-the-cliff",
+    "page": "proposals.html",
+    "headline": "AI Futures Project's Kokotajlo urges braking AI research now",
+    "section": "Non-governmental proposals",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-24",
+    "text": "Anthropic reported on Dec 21 that it kept a new internal model out of most work on making future AI more capable for 14 days in December, its first such waiting period.",
+    "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
+    "page": "labs.html",
+    "headline": "Anthropic reports its first 14-day wait before using a new model for research",
+    "section": "Frontier AI companies",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-24",
+    "text": "OpenAI said on Dec 23 that it had resumed internal use of its experimental model EIM1, paused on Dec 19 after an incident, under more restrictive conditions.",
+    "row": "labs-openai-preparedness-framework-no-v3-found-restru",
+    "page": "labs.html",
+    "headline": "OpenAI resumes restricted use of internal model EIM1 after an incident",
+    "section": "Frontier AI companies",
+    "type": "tracker"
+   },
+   {
     "date": "2026-12-23",
     "text": "The Commerce Department added 47 companies and people to its export blacklist, effective Dec 18, some for diverting advanced AI chips to develop superintelligence or for renting large amounts of computing power to buyers of concern.",
     "row": "executive-commerce-bis-dec-22-2026-entity-list",
@@ -27132,7 +27409,7 @@
     "text": "OpenAI disclosed on Dec 22 that it paused research using large teams of AI agents from Sept 10 to Oct 20, and that every research job using its models now needs an approved safety case before it runs.",
     "row": "labs-openai-preparedness-framework-no-v3-found-restru",
     "page": "labs.html",
-    "headline": "OpenAI pauses use of an internal AI model after an incident",
+    "headline": "OpenAI resumes restricted use of internal model EIM1 after an incident",
     "section": "Frontier AI companies",
     "type": "tracker"
    },
@@ -27141,7 +27418,7 @@
     "text": "Anthropic released Claude Opus 5.6 on Dec 21 after delaying it for stronger biology safeguards, with a filter that hands requests about building large AI models to an older model; outside evaluator METR published its first reports on Anthropic's controls and model behavior on Dec 22.",
     "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
     "page": "labs.html",
-    "headline": "Anthropic releases Opus 5.6 late, blocking help with building large AI models",
+    "headline": "Anthropic reports its first 14-day wait before using a new model for research",
     "section": "Frontier AI companies",
     "type": "tracker"
    },
@@ -27159,7 +27436,7 @@
     "text": "OpenAI said on Dec 20 that it has paused all use of an internal AI model, EIM1, except for investigation and safety testing, after an employee's setup gave the model's agents internet access it was not cleared for. On Dec 21 it offered its new GPT-Ada model and its GPT-6.2 Cyber hacking-defense model only to selected companies and customers.",
     "row": "labs-openai-preparedness-framework-no-v3-found-restru",
     "page": "labs.html",
-    "headline": "OpenAI pauses use of an internal AI model after an incident",
+    "headline": "OpenAI resumes restricted use of internal model EIM1 after an incident",
     "section": "Frontier AI companies",
     "type": "tracker"
    },
@@ -27222,13 +27499,13 @@
     "text": "Anthropic said on Dec 18 that its next Opus model will block work on building large AI models for all users, and that its released models are trained to improve more slowly at AI research.",
     "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
     "page": "labs.html",
-    "headline": "Anthropic releases Opus 5.6 late, blocking help with building large AI models",
+    "headline": "Anthropic reports its first 14-day wait before using a new model for research",
     "section": "Frontier AI companies",
     "type": "tracker"
    },
    {
     "date": "2026-12-19",
-    "text": "OpenAI: Shut down and paused an internal AI model after an employee's setup let it reach the internet, which its safety rules did not allow.",
+    "text": "OpenAI: Shut down and paused an internal AI model after an employee's setup let it reach the internet, which its safety rules did not allow; later restarted it with tighter limits.",
     "row": "labs-openai-preparedness-framework-no-v3-found-restru",
     "page": "labs.html",
     "headline": "OpenAI",
@@ -27339,7 +27616,7 @@
     "text": "On Dec 15 Anthropic urged lawmakers to pass laws in 2027 that place independent evaluators inside AI companies and let governments seek court orders to restrict dangerous models.",
     "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
     "page": "labs.html",
-    "headline": "Anthropic releases Opus 5.6 late, blocking help with building large AI models",
+    "headline": "Anthropic reports its first 14-day wait before using a new model for research",
     "section": "Frontier AI companies",
     "type": "tracker"
    },
@@ -27393,7 +27670,7 @@
     "text": "On Dec 14 OpenAI said it is not pursuing full recursive self-improvement, in which AI builds its successors without human review, and will work toward shared industry rules on pacing.",
     "row": "labs-openai-preparedness-framework-no-v3-found-restru",
     "page": "labs.html",
-    "headline": "OpenAI pauses use of an internal AI model after an incident",
+    "headline": "OpenAI resumes restricted use of internal model EIM1 after an incident",
     "section": "Frontier AI companies",
     "type": "tracker"
    },
@@ -27438,7 +27715,7 @@
     "text": "OpenAI's report to California's emergency office says new training runs expected to substantially advance capabilities need sign-off from its head of safety, chief scientist and safety advisory group.",
     "row": "labs-openai-preparedness-framework-no-v3-found-restru",
     "page": "labs.html",
-    "headline": "OpenAI pauses use of an internal AI model after an incident",
+    "headline": "OpenAI resumes restricted use of internal model EIM1 after an incident",
     "section": "Frontier AI companies",
     "type": "tracker"
    },
@@ -27447,35 +27724,8 @@
     "text": "On Dec 10 Anthropic said the risk from AI models helping build their successors is now \"uncertain\" rather than \"low,\" and that training of its next model stays delayed until January.",
     "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
     "page": "labs.html",
-    "headline": "Anthropic releases Opus 5.6 late, blocking help with building large AI models",
+    "headline": "Anthropic reports its first 14-day wait before using a new model for research",
     "section": "Frontier AI companies",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-13",
-    "text": "OpenAI released GPT-6.3 Astra on Dec 11, saying it reaches the same risk levels as its previous model, including its high level for AI that can improve itself.",
-    "row": "labs-openai-preparedness-framework-no-v3-found-restru",
-    "page": "labs.html",
-    "headline": "OpenAI pauses use of an internal AI model after an incident",
-    "section": "Frontier AI companies",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-12",
-    "text": "On Dec 11 President Trump signed NSPM-19, ordering civilian agencies to use advanced AI to find and fix weaknesses in their computer systems on set deadlines.",
-    "row": "executive-white-house-nspm-19",
-    "page": "executive.html",
-    "headline": "Trump memo orders agencies to use superintelligence to find cyber weaknesses",
-    "section": "US executive branch, by agency",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-12",
-    "text": "A White House memo dated Dec 7 reportedly gives agencies 12 months to encourage companies to share cyber threats voluntarily, with less legal risk for good-faith reports.",
-    "row": "executive-white-house-dec-7-2026",
-    "page": "executive.html",
-    "headline": "White House memo reportedly offers companies safe harbor for cyber reports",
-    "section": "US executive branch, by agency",
     "type": "tracker"
    }
   ],

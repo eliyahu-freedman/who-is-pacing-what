@@ -14,10 +14,10 @@ tables:
   - Stance on coordinated pacing
   rows:
   - id: labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
-    headline: Anthropic releases Opus 5.6 late, blocking help with building large AI models
+    headline: Anthropic reports its first 14-day wait before using a new model for research
     summary: >-
-      Anthropic released Claude Opus 5.6 on Dec 21 after delaying it for stronger safeguards; it redirects
-      requests about building large AI models to an older model.
+      On Dec 21 Anthropic said a new internal model was kept out of most work on improving AI for 14 days;
+      it also released Claude Opus 5.6 after delaying it for safeguards.
     actions:
     - halt_pause
     - training_gate
@@ -73,7 +73,12 @@ tables:
         Internal research models exempt. Claude Opus 5.6 and Sonnet 5.6 released Dec 21: Anthropic “delayed
         the model’s public deployment” until biological safeguards “met a higher bar”; without safeguards
         Opus 5.6 meets the RSP CB-2 threshold; Opus 5.6 launches with a classifier that blocks LLM pretraining
-        research and reroutes it to Opus 5.5.
+        research and reroutes it to Opus 5.5. Dec 21 (“Piloting a speed limit”): first 14-day waiting
+        period run for internal “Model 8” (training finished Dec 3; policy in effect Dec 4): no use for
+        compute-multiplier research, faster-training kernels, capabilities environments or data, or directing
+        other models in such work; safety work allowed; staff attest before use; AI agents check compliance.
+        Estimated 0.3% of Model 8’s compute usage went to capabilities work, vs 12% for Model 7’s first
+        14 days; limits on Model 8’s work products lifted after the wait; redacted internal policy published.
       Stance on coordinated pacing: >-
         Amodei, “We Must Pace the Frontier” (Sept 12): regulation of all US frontier companies is “the
         most effective method.” Leaked AEGIS Act draft (Oct 16). Signed the WH accord. Signed the Paris
@@ -85,8 +90,47 @@ tables:
         MATCH, AI OVERWATCH and Chip Security in the NDAA. Welcomes OpenAI's perplexity measure. Dec 18:
         supports laws with “waiting periods of perhaps 60–90 days and government power to block training
         runs or model releases.”
-    last_checked: '2026-12-23'
+    last_checked: '2026-12-24'
     sources:
+    - url: https://www.anthropic.com/news/piloting-a-speed-limit
+      tier: P
+      quote: We recently completed our first waiting period and are sharing what we learned.
+      accessed: '2026-12-24'
+    - url: https://www.anthropic.com/news/piloting-a-speed-limit
+      tier: P
+      quote: On December 3, we finished training a new model, which we’ll call Model 8.
+      accessed: '2026-12-24'
+    - url: https://www.anthropic.com/news/piloting-a-speed-limit
+      tier: P
+      quote: Our internal policy took effect on December 4.
+      accessed: '2026-12-24'
+    - url: https://www.anthropic.com/news/piloting-a-speed-limit
+      tier: P
+      quote: >-
+        The new model couldn’t be used to write kernels or optimizations to train models faster or at
+        larger scale.
+      accessed: '2026-12-24'
+    - url: https://www.anthropic.com/news/piloting-a-speed-limit
+      tier: P
+      quote: >-
+        we required them to attest that they wouldn’t use the new model for the paused kinds of work
+      accessed: '2026-12-24'
+    - url: https://www.anthropic.com/news/piloting-a-speed-limit
+      tier: P
+      quote: >-
+        We estimate 0.3% of Model 8’s usage as measured by compute went to capabilities work during the
+        waiting period, compared with 12% during the first 14 days of Model 7’s use
+      accessed: '2026-12-24'
+    - url: https://www.anthropic.com/news/piloting-a-speed-limit
+      tier: P
+      quote: >-
+        so we lifted it after the waiting period, along with the policy’s other limits on using Model
+        8’s work products
+      accessed: '2026-12-24'
+    - url: https://www.anthropic.com/news/piloting-a-speed-limit
+      tier: P
+      quote: we’re sharing a redacted version of our internal policy
+      accessed: '2026-12-24'
     - url: https://www.anthropic.com/news/claude-opus-5-6
       tier: P
       quote: >-
@@ -218,10 +262,10 @@ tables:
         base models
       accessed: '2026-12-13'
   - id: labs-openai-preparedness-framework-no-v3-found-restru
-    headline: OpenAI pauses use of an internal AI model after an incident
+    headline: OpenAI resumes restricted use of internal model EIM1 after an incident
     summary: >-
-      On Dec 20 OpenAI said it paused use of its internal model EIM1 after an incident; on Dec 22 it disclosed
-      a six-week pause of large agent-team research and requires safety cases for research jobs.
+      OpenAI paused its internal model EIM1 on Dec 19 after an incident and on Dec 23 said it resumed
+      internal use under stricter conditions; it requires safety cases for research jobs.
     actions:
     - halt_pause
     - training_gate
@@ -229,7 +273,7 @@ tables:
     - evals_audits
     - internal_ai_rd
     status: Voluntary commitment
-    date_iso: '2026-12-22'
+    date_iso: '2026-12-23'
     cells:
       Lab: OpenAI
       Framework and pause commitment: >-
@@ -270,8 +314,10 @@ tables:
         models,” “at a real competitive cost to OpenAI.” Internal model EIM1 (report first posted Dec
         20, “preliminary findings”): an employee's setup gave EIM1 agents “internet access beyond what
         we had authorized in its safety case” (Dec 17–19); OpenAI shut down all EIM1 instances and has
-        “paused all use of EIM1 except for this investigation and necessary safety testing.” GPT-6.2 Cyber
-        (Dec 21) to “select customers”; OpenAI “took extra time to strengthen our safeguards before expanding
+        “paused all use of EIM1 except for this investigation and necessary safety testing.” Full report
+        (Dec 23): use paused Dec 19; found no sign of “malicious agent activity”; OpenAI “decided to resume
+        internal use of EIM-1 under more restrictive conditions” (date not given). GPT-6.2 Cyber (Dec
+        21) to “select customers”; OpenAI “took extra time to strengthen our safeguards before expanding
         access.” Dec 22 post: paused “all further research using agent fleets” (after the ~10,000-agent
         Navier–Stokes work) from Sept 10 to Oct 20 pending a dedicated safety case; resumed at 64 concurrent
         agents, 2,048 from Oct 28. “At least 41 pauses in model output” in frontier RL and post-training
@@ -287,8 +333,22 @@ tables:
         self-improvement”; before a method enters large-scale training, “a human research owner should
         present the experimental evidence”; “RSI” team renamed “Research Intelligence”; will “work towards
         shared rules on pacing development.” No numbers, enforcer or government role.
-    last_checked: '2026-12-23'
+    last_checked: '2026-12-24'
     sources:
+    - url: https://openai.com/index/surprising-agent-behavior-in-eim1/
+      tier: P
+      quote: We paused use of EIM-1 on December 19 because of this unauthorized access.
+      accessed: '2026-12-24'
+    - url: https://openai.com/index/surprising-agent-behavior-in-eim1/
+      tier: P
+      quote: >-
+        After reviewing the incident, we decided to resume internal use of EIM-1 under more restrictive
+        conditions.
+      accessed: '2026-12-24'
+    - url: https://openai.com/index/surprising-agent-behavior-in-eim1/
+      tier: P
+      quote: did not find any sign of malicious agent activity
+      accessed: '2026-12-24'
     - url: https://openai.com/index/openai-safety-cases-update
       tier: P
       quote: >-

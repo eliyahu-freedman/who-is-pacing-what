@@ -1,6 +1,24 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
+- date: '2026-12-24'
+  row: proposals-kokotajlo-brake-before-reaching-the-cliff
+  kind: news
+  change: >-
+    Daniel Kokotajlo of the AI Futures Project called on Dec 23 for braking AI research now, ideally with
+    a full pause, or else with waits, freezes or computing caps on AI research.
+- date: '2026-12-24'
+  row: labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
+  kind: news
+  change: >-
+    Anthropic reported on Dec 21 that it kept a new internal model out of most work on making future AI
+    more capable for 14 days in December, its first such waiting period.
+- date: '2026-12-24'
+  row: labs-openai-preparedness-framework-no-v3-found-restru
+  kind: news
+  change: >-
+    OpenAI said on Dec 23 that it had resumed internal use of its experimental model EIM1, paused on Dec
+    19 after an incident, under more restrictive conditions.
 - date: '2026-12-23'
   row: executive-commerce-bis-dec-22-2026-entity-list
   kind: news

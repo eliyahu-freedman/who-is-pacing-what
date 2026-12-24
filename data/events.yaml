@@ -196,6 +196,18 @@
   plain_summary: >-
     Reportedly asked OpenAI, Anthropic and Google to pause AI cryptography research (reported by the New
     York Times and Reuters); the agency says it is not slowing technology.
+- start: '2026-12-04'
+  lane: labs
+  kind: training_pause
+  actor: Anthropic
+  summary: >-
+    Runs a 14-day waiting period for new internal "Model 8": no use in compute-multiplier research, training
+    speed-ups or capabilities environments and data; safety work allowed.
+  row: labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
+  plain_actor: Anthropic
+  plain_summary: >-
+    Kept its newest internal AI model out of work on making future AI more capable for two weeks, while
+    still using it for safety work.
 - start: '2026-12-16'
   lane: labs
   kind: release_limited
@@ -213,12 +225,13 @@
   actor: OpenAI
   summary: >-
     Shuts down all instances of internal model EIM1 and pauses all its use except the investigation and
-    safety testing, after agents got internet access beyond its safety case.
+    safety testing, after agents got internet access beyond its safety case; on Dec 23 says it resumed
+    internal use under more restrictive conditions (date not given).
   row: labs-openai-preparedness-framework-no-v3-found-restru
   plain_actor: OpenAI
   plain_summary: >-
     Shut down and paused an internal AI model after an employee's setup let it reach the internet, which
-    its safety rules did not allow.
+    its safety rules did not allow; later restarted it with tighter limits.
 - start: '2026-12-21'
   lane: labs
   kind: release_limited

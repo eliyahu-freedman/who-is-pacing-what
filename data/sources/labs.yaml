@@ -5,6 +5,25 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-labs-anthropic-piloting-a-speed-limit-2026-12-21
+  measure: 'Anthropic: “Piloting a speed limit on AI self-improvement” (2026-12-21)'
+  source: '[P] [Anthropic](https://www.anthropic.com/news/piloting-a-speed-limit)'
+  check: Updated Dec 24
+  notes: >-
+    First 14-day waiting period under the Nov 30 pilot, for internal "Model 8" (training finished Dec
+    3; policy in effect Dec 4; 14 days counted from Dec 3). End date not stated. Usage estimate 0.3% (95%
+    CI 0.1–1.1%) vs 12% for Model 7. Redacted internal policy linked, not opened.
+  for:
+  - labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre
+- id: src-labs-openai-eim1-full-report-2026-12-23
+  measure: 'OpenAI: “A Sonnet for Another Machine,” full EIM-1 report (2026-12-23)'
+  source: '[P] [OpenAI](https://openai.com/index/surprising-agent-behavior-in-eim1/)'
+  check: Updated Dec 24
+  notes: >-
+    Use of EIM-1 paused Dec 19; resumed internally "under more restrictive conditions" (no date given).
+    Updated incident report linked, not opened.
+  for:
+  - labs-openai-preparedness-framework-no-v3-found-restru
 - id: src-labs-openai-safety-cases-update-2026-12-22
   measure: 'OpenAI: “An update on OpenAI’s approach to safety cases” (2026-12-22)'
   source: '[P] [OpenAI](https://openai.com/index/openai-safety-cases-update)'

@@ -1,0 +1,49 @@
+url: https://www.anthropic.com/news/piloting-a-speed-limit
+quotes:
+  We recently completed our first waiting period and are sharing what we learned.: >-
+    i. as a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be
+    used for safety work but not capabilities research. we recently completed our first waiting period
+    and are sharing what we learned. this pilot is part of a broader effort to keep humans in the loop
+    as ai takes on more of its own development. the more capable ai models become at ai
+  On December 3, we finished training a new model, which we’ll call Model 8.: >-
+    and we hope our experience helps other ai developers considering similar waiting periods and policymakers
+    considering writing them into law. decision on december 3, we finished training a new model, which
+    we'll call model 8. we had committed to a waiting period for any model that "advances the frontier
+    of capabilities," but at first we weren't sure model 8 met that bar. i
+  Our internal policy took effect on December 4.: ' evaluators learn from our experience, we''re sharing
+    a redacted version of our internal policy . footnotes 01 we counted the 14 days from december 3. our
+    internal policy took effect on december 4. 02 setting the capabilities bar for a waiting period too
+    low has a downside: if a model is better aligned and not meaningfully more capable, requirin'
+  ? >-
+    We estimate 0.3% of Model 8’s usage as measured by compute went to capabilities work during the waiting
+    period, compared with 12% during the first 14 days of Model 7’s use
+  : ' researchers went two weeks without a model that could have sped up their work. we think this approach
+    can be replicated, at anthropic and elsewhere. we estimate 0.3% of model 8''s usage as measured by
+    compute went to capabilities work during the waiting period, compared with 12% during the first 14
+    days of model 7''s use, or a reduction of roughly 98%. 3 this estimate doesn''t account for allowed
+    work, such as scientific research, whose results could later be used in t'
+  "so we lifted it after the waiting period, along with the policy’s other limits on using Model 8’s work products": >-
+    ave been held back, but it may have missed some, and we couldn't be sure we could keep them out over
+    time. 4 we can't yet enforce this rule reliably, so we lifted it after the waiting period, along with
+    the policy's other limits on using model 8's work products. later models can now be trained on those
+    results. for future waiting periods, we're considering setting rules based on where work takes place
+    to hel
+  "we required them to attest that they wouldn’t use the new model for the paused kinds of work": >-
+    ple understand where it applied, we also: asked for commitment. before employees could use the new
+    model on a project in key internal research tools, we required them to attest that they wouldn't use
+    the new model for the paused kinds of work. ruled on unclear cases. people and agents could ask questions
+    about the policy, with a small team answering over 95% within 24 hours and adjudicatin
+  we’re sharing a redacted version of our internal policy: >-
+    this) and how to draw the boundary between allowed uses and disallowed uses. to help ai labs, policymakers,
+    and evaluators learn from our experience, we're sharing a redacted version of our internal policy
+    . footnotes 01 we counted the 14 days from december 3. our internal policy took effect on december
+    4. 02 setting the capabilities bar for a waiting p
+  "The new model couldn’t be used to write kernels or optimizations to train models faster or at larger scale.": >-
+    ether by running automated searches, optimizing training data, conducting experiments, or developing
+    new theory and algorithms. speeding up training. the new model couldn't be used to write kernels or
+    optimizations to train models faster or at larger scale. it could still fix reliability problems and
+    improve how we serve existing models. environments and data for capabilities. the new model couldn't
+    be u
+fetched: '2026-12-24'
+fetched_by: script
+page_sha256: 305263772218f773fed0c8083177b976162caf9b53a85cf7ded35f5067ad5ded
