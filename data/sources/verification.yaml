@@ -287,3 +287,12 @@ rows:
   notes: Definitions only; no assurance tiers or link to pause decisions.
   for:
   - verification-confidential-third-party-evals
+- id: src-verification-anthropic-progress-on-flashprove-2026-12-17
+  measure: Anthropic et al., “Progress on FlashProve” (2026-12-17)
+  source: '[P] [Anthropic](https://www.anthropic.com/research/progress-on-flashprove)'
+  check: Updated Dec 25
+  notes: >-
+    Authors from Anthropic, EPFL, MIT. Up to 3,680 tokens/sec per H100 at 1k tokens; overhead estimated
+    at 3–5x vLLM prefill. Research prototype; no independent security audit.
+  for:
+  - verification-zero-knowledge-proofs-of-inference

@@ -95,24 +95,47 @@ tables:
   - id: verification-zero-knowledge-proofs-of-inference
     headline: Cryptographic proofs can confirm which AI model answered without exposing it
     summary: >-
-      One method proved a small model's run in 19 minutes and rejected all 236 attacks; another proved
-      answers from standard serving, letting outsiders check declared AI use.
+      One method proved a small model's run in 19 minutes; Anthropic's Dec 17 FlashProve update proves
+      answers up to 30 times faster and can hide which model is used.
     actions:
     - deployment_limit
     status: Research
-    date_iso: 2026-11
+    date_iso: '2026-12-17'
     cells:
       Mechanism: Zero-knowledge proofs of inference
       Example work: >-
         Khodaiemehr, Bagheri, Feng, “Ziv Meets Sumcheck,” arXiv 2611.29188; Song, “FlashProve-Next,” arXiv
-        2611.33741
+        2611.33741; Anthropic et al., “Progress on FlashProve” (Dec 17, 2026)
       Makes checkable: Declared inference without revealing weights
       Key finding: >-
         Full GPT-2 small forward pass proved in 19 min on two CPU cores, verified in 21 s, all 236 attacks
         rejected. FlashProve-Next proves responses from unmodified bf16/fp8 serving; Qwen3-0.6B proof
-        450 s on GPU
+        450 s on GPU. Dec 17 FlashProve update: throughput “up to 30x higher”; can hide the architecture
+        (shown on Llama 4 Maverick and Nemotron 3 Super) and prove that safeguards ran; Anthropic says
+        it “could help verify AI development pacing”; no independent security audit yet
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-25'
+    sources:
+    - url: https://www.anthropic.com/research/progress-on-flashprove
+      tier: P
+      quote: Proving throughput is up to 30x higher than in our previous release
+      accessed: '2026-12-25'
+    - url: https://www.anthropic.com/research/progress-on-flashprove
+      tier: P
+      quote: which could help verify AI development pacing
+      accessed: '2026-12-25'
+    - url: https://www.anthropic.com/research/progress-on-flashprove
+      tier: P
+      quote: Llama 4 Maverick
+      accessed: '2026-12-25'
+    - url: https://www.anthropic.com/research/progress-on-flashprove
+      tier: P
+      quote: letting the provider prove that safeguards ran on the request and reply
+      accessed: '2026-12-25'
+    - url: https://www.anthropic.com/research/progress-on-flashprove
+      tier: P
+      quote: have not had an independent security audit
+      accessed: '2026-12-25'
   - id: verification-power-and-side-channels
     headline: Power and signal readings can tell AI training from other work
     summary: >-

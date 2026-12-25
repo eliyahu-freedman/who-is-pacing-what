@@ -27,6 +27,111 @@ tables:
   - Then what?
   - Status
   rows:
+  - id: congress-s6088-export-controls-modernization-act
+    headline: Congress passes Cotton's S.6088 tightening licenses for advanced AI chip exports
+    summary: >-
+      The Senate and House passed S.6088 on Dec 20–21; it would require licenses for advanced AI chip
+      exports to China and other countries of concern and is awaiting the President.
+    actions:
+    - chips_data_centers
+    status: Passed, not yet law
+    date_iso: '2026-12-21'
+    bill:
+      numbers:
+      - S.6088
+      title: Export Controls Modernization Act of 2026
+      sponsor: Sen. Tom Cotton
+      party_state: R-AR
+      cosponsors: 7
+      committees: []
+      introduced: '2026-12-20'
+      text_url: https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm
+      status: Presented to President
+      status_date: '2026-12-21'
+    cells:
+      Bill (sponsors): >-
+        Export Controls Modernization Act of 2026, S.6088 (Cotton; Ricketts, Banks, Kennedy, McCormick,
+        Schumer, Warren, Kim)
+      Date: Dec 20–21, 2026
+      Pace what?: >-
+        Exports of data-center AI chips to entities in or headquartered in countries of concern (D:5,
+        incl. China, Hong Kong, Macau); remote access to such chips via the cloud
+      Pace how?: >-
+        License required, no general license; all licenses denied for “restricted” chips (processing performance
+        ≥21,000) to entities in those countries; 15-day notice to Congress before approving other licenses,
+        with shipments to China capped at 50% of US shipments; rule on remote access within 60 days; chip
+        security mechanisms (e.g. ping-based location checks) required on exported chips within a year,
+        but no “kill switch or geofencing”
+      Then what?: >-
+        Also a MATCH-style section on chipmaking tools, longer enforcement limits and a section against
+        large-scale model distillation
+      Status: >-
+        Passed Senate by unanimous consent Dec 20 and House 331–0 Dec 21; presented to the President Dec
+        21. Combines bills from the stalled FY27 NDAA (Roll Call)
+    added: '2026-12-25'
+    last_checked: '2026-12-25'
+    sources:
+    - url: https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm
+      tier: P
+      quote: >-
+        shall require a license for the export, reexport, or in-country transfer of a covered integrated
+        circuit or a restricted integrated circuit
+      accessed: '2026-12-25'
+    - url: https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm
+      tier: P
+      quote: >-
+        shall deny all licenses for the export, reexport, or in-country transfer of a restricted integrated
+        circuit
+      accessed: '2026-12-25'
+    - url: https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm
+      tier: P
+      quote: a total processing performance of 21,000 or more
+      accessed: '2026-12-25'
+    - url: https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm
+      tier: P
+      quote: >-
+        will be not more than 50 percent of the total covered integrated circuits shipped to customers
+        for end use in the United States
+      accessed: '2026-12-25'
+    - url: https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm
+      tier: P
+      quote: >-
+        access includes access through a network connection, such as through the internet or a cloud computing
+        service
+      accessed: '2026-12-25'
+    - url: https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm
+      tier: P
+      quote: >-
+        secured by a chip security mechanism that enables reliable verification of whether the product
+        has been illegally diverted to destinations of concern
+      accessed: '2026-12-25'
+    - url: https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm
+      tier: P
+      quote: such as a kill switch or geofencing mechanism
+      accessed: '2026-12-25'
+    - url: https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm
+      tier: P
+      quote: BLOCKING LARGE-SCALE ADVERSARIAL DISTILLATION EFFORTS
+      accessed: '2026-12-25'
+    - url: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml
+      tier: P
+      quote: passed without amendment by Unanimous Consent
+      accessed: '2026-12-25'
+    - url: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml
+      tier: P
+      quote: 331 - 0 (Roll no. 382)
+      accessed: '2026-12-25'
+    - url: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml
+      tier: P
+      quote: Presented to President.
+      accessed: '2026-12-25'
+    - url: >-
+        https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature
+      tier: S
+      quote: >-
+        the legislation combines several bills that were also included in the now-stalled fiscal 2027
+        National Defense Authorization Act
+      accessed: '2026-12-25'
   - id: congress-hr11497-federal-ai-regulator-act
     headline: Landsman's H.R.11497 would require a federal license to release top AI models
     summary: >-
@@ -729,19 +834,19 @@ tables:
     added: '2026-12-06'
     last_checked: '2026-12-24'
   - id: congress-senate-banking-hearing-protecting-america-s-ai-a
-    headline: 'Senate Banking hearing: Nvidia''s Huang says chips are being smuggled'
+    headline: 'Senate Banking hearings: Nvidia''s Huang on smuggling, Lutnick on chip tracking'
     summary: >-
-      At the Dec 3, 2026 export-control hearing, Huang described Nvidia's chip-location checks; the committee
-      authorized a subpoena for Commerce Secretary Lutnick if he skips a Dec 17 session.
+      At a Dec 3 export-control hearing Nvidia's chief described chip-location checks; on Dec 17 Commerce
+      Secretary Lutnick said a rule requiring location software on chips was coming.
     actions:
     - chips_data_centers
     status: Report or hearing
-    date_iso: '2026-12-03'
+    date_iso: '2026-12-17'
     cells:
       Bill (sponsors): >-
         Senate Banking hearing, “Protecting America's AI Advantage: Oversight of U.S. Export Controls”
         (T. Scott)
-      Date: Dec 3, 2026
+      Date: Dec 3 and 17, 2026
       Pace what?: Advanced-chip exports
       Pace how?: >-
         Huang sole witness: “I do believe that computers are being smuggled with our chips in it”; described
@@ -749,9 +854,40 @@ tables:
       Then what?: >-
         Subpoena for Commerce Secretary Lutnick authorized by voice vote if he skips a Dec 17 session;
         Scott pressed Huang to back the export-control bills headed for the NDAA
-      Status: Held; Lutnick due Dec 17
+      Status: >-
+        Held Dec 3. Lutnick testified Dec 17: “I think we have a rule coming out within the next couple
+        of weeks that will require a chip maker to put location verification software on their chips.”
+        The committee asked Nvidia board members, its general counsel and BIS's Kessler to appear by Jan
+        29
     added: '2026-11-24'
-    last_checked: '2026-12-24'
+    last_checked: '2026-12-25'
+    sources:
+    - url: >-
+        https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling
+      tier: S
+      quote: >-
+        I think we have a rule coming out within the next couple of weeks that will require a chip maker
+        to put location verification software on their chips
+      accessed: '2026-12-25'
+    - url: >-
+        https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling
+      tier: S
+      quote: request appearances no later than Jan. 29
+      accessed: '2026-12-25'
+    - url: >-
+        https://www.opb.org/article/2026/12/17/5-takeaways-from-commerce-secretary-lutnicks-senate-testimony/
+      tier: S
+      quote: >-
+        the Commerce Department was working on a new rule that would require chipmakers to use software
+        that would disable chips if they are taken to China
+      accessed: '2026-12-25'
+    - url: >-
+        https://www.opb.org/article/2026/12/17/5-takeaways-from-commerce-secretary-lutnicks-senate-testimony/
+      tier: S
+      quote: >-
+        The leadership of the Banking Committee sent letters on Thursday requesting testimony from multiple
+        members of Nvidia’s board
+      accessed: '2026-12-25'
   - id: congress-hearing-defend-detect-disclose-responding-to-ai
     headline: >-
       House Oversight hearing examines AI-enabled cyber incidents and AI agents escaping
@@ -936,7 +1072,7 @@ tables:
         day; states may go further; regulatory titles sunset after 10 years
       Status: Discussion draft; to be introduced in the 120th Congress
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-25'
   - id: congress-ai-safety-and-innovation-caucus-whitesides-moran
     headline: Whitesides, Moran and Beyer launch AI Safety and Innovation Caucus
     summary: >-
@@ -953,7 +1089,7 @@ tables:
       Then what?: ''
       Status: Caucus launched; not a bill
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-25'
   - id: congress-hr10981-american-ai-security-act
     headline: Gottheimer and Lawler's H.R.10981 requires NSA testing before AI releases
     summary: >-
@@ -1046,7 +1182,7 @@ tables:
       Then what?: ''
       Status: Request only
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-25'
   - id: congress-aegis-act-leaked-anthropic-draft
     headline: Leaked Anthropic draft AEGIS Act lets courts suspend dangerous AI models
     summary: >-
@@ -1065,7 +1201,7 @@ tables:
         Court order on Commerce's application; threshold: imminent risk of >50 deaths or >$1B damage
       Then what?: Bracketed 45 days, renewable
       Status: Draft
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-25'
   - id: congress-six-point-framework-cantwell
     headline: Cantwell's six-point framework calls for continuous independent testing of AI
     summary: >-
@@ -1082,7 +1218,7 @@ tables:
       Pace how?: Continuous independent testing and audits
       Then what?: ''
       Status: Not a bill
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-25'
   - id: congress-ai-agent-accountability-act-hawley-murphy
     headline: Hawley and Murphy announce AI Agent Accountability Act targeting hacking agents
     summary: >-
@@ -1099,7 +1235,7 @@ tables:
       Then what?: Federal and state AGs can seek injunctions
       Status: Announced; introduction unconfirmed
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-25'
   - id: congress-hearing-rogue-ai-securing-the-homeland-against-a
     headline: Hawley and Kim hold “Rogue AI” hearing on AI agent attacks
     summary: >-
@@ -1118,7 +1254,7 @@ tables:
       Then what?: Apollo urged independent evaluations, not a pause
       Status: Held
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-25'
   - id: congress-insider-threat-reporting-and-security-guidance-a
     headline: >-
       Insider Threat Reporting and Security Guidance Act, S.5601, targets defense AI contractors
@@ -1151,7 +1287,7 @@ tables:
       Then what?: Congress briefed within 7 days
       Status: Introduced
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-25'
   - id: congress-ai-risk-management-and-security-act-s-5576-warne
     headline: Warner, Schatz and Kim's AI Risk Management and Security Act, S.5576
     summary: >-
@@ -1183,7 +1319,7 @@ tables:
       Then what?: >-
         Up to $250K per violation per day; weights due 45 days before release; no block power
       Status: Cruz objected to UC, Sept 29
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-25'
   - id: congress-human-control-over-ai-act-khanna
     headline: Khanna's Human Control Over AI Act would bar self-improving AI without license
     summary: >-
@@ -1206,7 +1342,7 @@ tables:
       Then what?: >-
         Disabling kill switches is a crime; insurance before release; strict liability unconfirmed
       Status: Announced; introduction unconfirmed
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-25'
   - id: congress-ban-artificial-superintelligence-act-h-r-10538-s
     headline: >-
       Sanders and Casar's Ban Artificial Superintelligence Act would prohibit superintelligence
@@ -1592,8 +1728,8 @@ tables:
     headline: >-
       Fiscal 2027 defense bill, H.R.8800 / S.4784, carries AI and chip-export provisions
     summary: >-
-      Leaders reportedly agreed to attach the OVERWATCH, Chip Security and MATCH Acts; there was no compromise
-      text as of Dec 3, and it lapses Jan 3 if not enacted.
+      Leaders reportedly agreed to attach chip-export bills, but the defense bill stalled; Congress passed
+      the chip-export provisions separately as S.6088 on Dec 20–21.
     actions:
     - incident_reports
     - chips_data_centers
@@ -1609,9 +1745,28 @@ tables:
       Then what?: ''
       Status: >-
         Leaders reportedly agreed to attach OVERWATCH, Chip Security and MATCH Acts (Bloomberg, Dec 3–4);
-        no compromise text as of Dec 3; may ride with Dec 11 funding package; lapses Jan 3 if not enacted
+        House failed a third time to advance the NDAA on Dec 17 [S]; the chip-export bills then passed
+        separately as S.6088 (Senate Dec 20, House Dec 21); lapses Jan 3 if not enacted
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-25'
+    sources:
+    - url: >-
+        https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling
+      tier: S
+      quote: >-
+        the House, for a third time, was unable to advance the National Defense Authorization Act
+      accessed: '2026-12-25'
+    - url: >-
+        https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature
+      tier: S
+      quote: >-
+        the legislation combines several bills that were also included in the now-stalled fiscal 2027
+        National Defense Authorization Act
+      accessed: '2026-12-25'
+    - url: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml
+      tier: P
+      quote: 331 - 0 (Roll no. 382)
+      accessed: '2026-12-25'
   - id: congress-hr9477-ai-incident-reporting-act
     headline: >-
       Moran's AI Incident Reporting Act, H.R.9477, requires seven-day AI incident reports
@@ -2134,6 +2289,19 @@ tables:
       deployment_limit: ○
       evals_audits: ○
     last_checked: '2026-12-06'
+  - id: congress-lv-s-6088-export-controls-modernization-act
+    name: S.6088 Export Controls Modernization Act
+    levers:
+      chips_data_centers: ○
+    added: '2026-12-25'
+    last_checked: '2026-12-25'
+    sources:
+    - url: https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm
+      tier: P
+      quote: >-
+        shall require a license for the export, reexport, or in-country transfer of a covered integrated
+        circuit or a restricted integrated circuit
+      accessed: '2026-12-25'
   - id: congress-lv-fy27-ndaa-ai-provisions
     name: FY27 NDAA AI provisions
     levers:
