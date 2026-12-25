@@ -1,0 +1,19 @@
+url: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml
+quotes:
+  331 - 0 (Roll no. 382): >-
+    oor h38310 2 house floor actions 2026-12-21 16:34:23 on motion to suspend the rules and pass the bill
+    agreed to by the yeas and nays: (2/3 required): 331 - 0 (roll no. 382). (text: cr h8119-8129) floor
+    h37300 2 house floor actions 382 https://clerk.house.gov/evs/2026/roll382.xml house 119 2026-12-21t21:34:23z
+    2 2026-12-2
+  passed without amendment by Unanimous Consent: >-
+    eceived in the house. floor h14000 2 house floor actions 2026-12-20 senate introduced in the senate,
+    read twice, considered, read the third time, and passed without amendment by unanimous consent. floor
+    2026-12-20 passed senate: introduced in the senate, read twice, considered, read the third time, and
+    passed without amendment by unanimous con
+  Presented to President.: "0.0 6088 2026-12-23t09:06:01z 2026-12-24t07:48:22z senate s s 2026-12-20 119\
+    \ https://www.congress.gov/bill/119th-congress/senate-bill/6088 2026-12-21 presented to president.\
+    \ floor e20000 2 house floor actions 2026-12-21 presented to president. president 28000 9 library\
+    \ of congress 2026-12-21 16:34:25 motion to reconsider "
+fetched: '2026-12-25'
+fetched_by: script
+page_sha256: 1569b703b7cc9a865501530190c6ab744fafa07ab019da062e113a720bef1a27

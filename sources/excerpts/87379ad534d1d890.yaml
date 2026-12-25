@@ -1,0 +1,30 @@
+url: https://www.anthropic.com/research/progress-on-flashprove
+quotes:
+  Proving throughput is up to 30x higher than in our previous release: >-
+    prove more efficient, brought it closer to native inference, and strengthened the formal guarantees
+    of the executable verifiers: improved efficiency. proving throughput is up to 30x higher than in our
+    previous release: up to 3,680 tokens/sec per h100 on 1k-token requests (2,900 tokens/sec with architecture
+    hiding), up from 110 tokens/sec. we attained this speedup d
+  which could help verify AI development pacing: >-
+    e model , and limit how much data can be exfiltrated in replies . they could also help a service provider
+    show that it is serving a particular model, which could help verify ai development pacing. these proofs
+    are typically expensive to compute. to be broadly useful, they must be cheap enough to run on real
+    workloads without giving up the prop
+  Llama 4 Maverick: >-
+    uage combines common blocks such as attention, mixtures of experts, and state-space layers. as a proof
+    of concept, we hid two quite different models, llama 4 maverick and nvidia's nemotron 3 super. proof
+    of safeguards. the same domain-specific language also allows specifying safeguard constraints on the
+    inference c
+  have not had an independent security audit: >-
+    nd timing can still identify a model, and flashcard covers only the blocks our prover supports ( section
+    4 ). the protocol, lean statements, and code have not had an independent security audit, and conditions
+    under which fiat-shamir is provably safe remain an active research direction ( section 8 ). beyond
+    these limitations, much of what wo
+  letting the provider prove that safeguards ran on the request and reply: >-
+    s nemotron 3 super. proof of safeguards. the same domain-specific language also allows specifying
+    safeguard constraints on the inference computation, letting the provider prove that safeguards ran
+    on the request and reply. the provider commits to both a model specification and a safeguard specification
+    , then proves the result of an inference computation and the safegu
+fetched: '2026-12-25'
+fetched_by: script
+page_sha256: 4136a422fae1f22b76d6ddb8d2b61027ac8c399ea2d0af4fe5d4981f21b694c1

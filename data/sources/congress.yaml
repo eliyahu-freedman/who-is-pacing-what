@@ -541,3 +541,43 @@ rows:
     gives S.3592; its link and the GovInfo text are S.3952.
   for:
   - congress-s3952-future-of-ai-innovation-act
+- id: src-congress-s6088-export-controls-modernization-act-2026-12-21
+  measure: Export Controls Modernization Act, S.6088 (Cotton) (2026-12-20/21)
+  source: >-
+    [P] [GovInfo enrolled text](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm);
+    [P] [GovInfo bill status](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml);
+    [S] [Roll Call](https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature)
+  check: Added Dec 25
+  notes: >-
+    Introduced and passed by the Senate the same day (Dec 20, unanimous consent, no committee); House
+    passed it under suspension 331–0 on Dec 21; presented to the President Dec 21. No signature or veto
+    on whitehouse.gov as of Dec 25. Sec. 2 license rule (OVERWATCH-style), Sec. 3 MATCH-style tool controls,
+    Sec. 4 chip security (Chip Security Act-style), Sec. 5 enforcement, Sec. 6 distillation, Sec. 7 fentanyl
+    sanctions extension. Found via Zvi Mowshowitz, “AI #200” (Dec 24). Not scored: no chip-export bill
+    is scored in the tracker.
+  for:
+  - congress-s6088-export-controls-modernization-act
+- id: src-congress-fy27-ndaa-stalled-update-2026-12-25
+  measure: FY27 NDAA stalled; chip bills moved to S.6088 (update) (2026-12-17/21)
+  source: >-
+    [S] [Roll Call, Dec 17](https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling);
+    [S] [Roll Call, Dec 21](https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature);
+    [P] [GovInfo bill status, S.6088](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml)
+  check: Updated Dec 25
+  notes: >-
+    “Third time” House failure is from Roll Call only, marked [S]. Fate of the AGI Preparedness Initiative
+    and DoD incident reporting still unknown.
+  for:
+  - congress-fy27-ndaa-ai-provisions-h-r-8800-s-4784
+- id: src-congress-senate-banking-lutnick-hearing-2026-12-17
+  measure: Senate Banking hearing with Lutnick (update) (2026-12-17)
+  source: >-
+    [S] [Roll Call](https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling);
+    [S] [OPB/NPR](https://www.opb.org/article/2026/12/17/5-takeaways-from-commerce-secretary-lutnicks-senate-testimony/)
+  check: Updated Dec 25
+  notes: >-
+    banking.senate.gov returned an empty page. Lutnick described the rule as a GPS-like check that would
+    disable chips in China (OPB); no such rule in the Federal Register as of Dec 25. Letters to Nvidia's
+    board, Teter and Kessler ask for appearances by Jan 29.
+  for:
+  - congress-senate-banking-hearing-protecting-america-s-ai-a

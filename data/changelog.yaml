@@ -1,6 +1,36 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
+- date: '2026-12-25'
+  row: congress-s6088-export-controls-modernization-act
+  kind: news
+  change: >-
+    Congress passed the Export Controls Modernization Act, S.6088, on Dec 20–21; it would require licenses
+    for advanced AI chip exports to China and other countries of concern and now awaits the President.
+- date: '2026-12-25'
+  row: congress-lv-s-6088-export-controls-modernization-act
+  kind: news
+  change: >-
+    The Export Controls Modernization Act is added to the Congress control-surface table as a passed,
+    not yet signed, measure on AI chip exports.
+- date: '2026-12-25'
+  row: congress-fy27-ndaa-ai-provisions-h-r-8800-s-4784
+  kind: news
+  change: >-
+    The chip-export provisions planned for the stalled annual defense bill passed separately as S.6088
+    on Dec 20–21.
+- date: '2026-12-25'
+  row: congress-senate-banking-hearing-protecting-america-s-ai-a
+  kind: news
+  change: >-
+    Commerce Secretary Lutnick told the Senate Banking Committee on Dec 17 that a rule requiring location
+    software on AI chips was coming within weeks.
+- date: '2026-12-25'
+  row: verification-zero-knowledge-proofs-of-inference
+  kind: news
+  change: >-
+    Anthropic released an update to FlashProve on Dec 17, making cryptographic proofs of which AI model
+    answered up to 30 times faster; it says this could help verify pacing.
 - date: '2026-12-24'
   row: proposals-kokotajlo-brake-before-reaching-the-cliff
   kind: news

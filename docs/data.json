@@ -1,7 +1,7 @@
 {
- "as_of": "Dec 24, 2026",
+ "as_of": "Dec 25, 2026",
  "lede": "New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what.\n",
- "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 24, 2026) and the pacing levers each group holds:\n",
+ "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 25, 2026) and the pacing levers each group holds:\n",
  "summary": {
   "legend": "● in force or used · ◐ voluntary or partial · ○ proposed only · blank = nothing in the tracker",
   "columns": [
@@ -6162,6 +6162,134 @@
      ],
      "rows": [
       {
+       "id": "congress-s6088-export-controls-modernization-act",
+       "headline": "Congress passes Cotton's S.6088 tightening licenses for advanced AI chip exports",
+       "summary": "The Senate and House passed S.6088 on Dec 20–21; it would require licenses for advanced AI chip exports to China and other countries of concern and is awaiting the President.",
+       "actions": [
+        "chips_data_centers"
+       ],
+       "status": "Passed, not yet law",
+       "date_iso": "2026-12-21",
+       "bill": {
+        "numbers": [
+         "S.6088"
+        ],
+        "title": "Export Controls Modernization Act of 2026",
+        "sponsor": "Sen. Tom Cotton",
+        "party_state": "R-AR",
+        "cosponsors": 7,
+        "committees": [],
+        "introduced": "2026-12-20",
+        "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+        "status": "Presented to President",
+        "status_date": "2026-12-21"
+       },
+       "cells": {
+        "Bill (sponsors)": "Export Controls Modernization Act of 2026, S.6088 (Cotton; Ricketts, Banks, Kennedy, McCormick, Schumer, Warren, Kim)",
+        "Date": "Dec 20–21, 2026",
+        "Pace what?": "Exports of data-center AI chips to entities in or headquartered in countries of concern (D:5, incl. China, Hong Kong, Macau); remote access to such chips via the cloud",
+        "Pace how?": "License required, no general license; all licenses denied for “restricted” chips (processing performance ≥21,000) to entities in those countries; 15-day notice to Congress before approving other licenses, with shipments to China capped at 50% of US shipments; rule on remote access within 60 days; chip security mechanisms (e.g. ping-based location checks) required on exported chips within a year, but no “kill switch or geofencing”",
+        "Then what?": "Also a MATCH-style section on chipmaking tools, longer enforcement limits and a section against large-scale model distillation",
+        "Status": "Passed Senate by unanimous consent Dec 20 and House 331–0 Dec 21; presented to the President Dec 21. Combines bills from the stalled FY27 NDAA (Roll Call)"
+       },
+       "added": "2026-12-25",
+       "last_checked": "2026-12-25",
+       "sources": [
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+         "tier": "P",
+         "quote": "shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit",
+         "accessed": "2026-12-25"
+        },
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+         "tier": "P",
+         "quote": "shall deny all licenses for the export, reexport, or in-country transfer of a restricted integrated circuit",
+         "accessed": "2026-12-25"
+        },
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+         "tier": "P",
+         "quote": "a total processing performance of 21,000 or more",
+         "accessed": "2026-12-25"
+        },
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+         "tier": "P",
+         "quote": "will be not more than 50 percent of the total covered integrated circuits shipped to customers for end use in the United States",
+         "accessed": "2026-12-25"
+        },
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+         "tier": "P",
+         "quote": "access includes access through a network connection, such as through the internet or a cloud computing service",
+         "accessed": "2026-12-25"
+        },
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+         "tier": "P",
+         "quote": "secured by a chip security mechanism that enables reliable verification of whether the product has been illegally diverted to destinations of concern",
+         "accessed": "2026-12-25"
+        },
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+         "tier": "P",
+         "quote": "such as a kill switch or geofencing mechanism",
+         "accessed": "2026-12-25"
+        },
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+         "tier": "P",
+         "quote": "BLOCKING LARGE-SCALE ADVERSARIAL DISTILLATION EFFORTS",
+         "accessed": "2026-12-25"
+        },
+        {
+         "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
+         "tier": "P",
+         "quote": "passed without amendment by Unanimous Consent",
+         "accessed": "2026-12-25"
+        },
+        {
+         "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
+         "tier": "P",
+         "quote": "331 - 0 (Roll no. 382)",
+         "accessed": "2026-12-25"
+        },
+        {
+         "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
+         "tier": "P",
+         "quote": "Presented to President.",
+         "accessed": "2026-12-25"
+        },
+        {
+         "url": "https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature",
+         "tier": "S",
+         "quote": "the legislation combines several bills that were also included in the now-stalled fiscal 2027 National Defense Authorization Act",
+         "accessed": "2026-12-25"
+        }
+       ],
+       "fn": [
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+         "tier": "P",
+         "label": "govinfo.gov"
+        },
+        {
+         "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
+         "tier": "P",
+         "label": "govinfo.gov"
+        },
+        {
+         "url": "https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature",
+         "tier": "S",
+         "label": "rollcall.com"
+        }
+       ],
+       "title": "Export Controls Modernization Act of 2026, S.6088 (Cotton; Ricketts, Banks, Kennedy, McCormick, Schumer, Warren, Kim)",
+       "date": "Dec 20–21, 2026",
+       "blurb": "Exports of data-center AI chips to entities in or headquartered in countries of concern (D:5, incl. China, Hong Kong, Macau); remote access to such chips via the cloud"
+      },
+      {
        "id": "congress-hr11497-federal-ai-regulator-act",
        "headline": "Landsman's H.R.11497 would require a federal license to release top AI models",
        "summary": "A new five-member federal AI commission would license the riskiest AI models before public release, investigate AI incidents and could revoke licenses, with fines up to $10 million.",
@@ -7010,24 +7138,60 @@
       },
       {
        "id": "congress-senate-banking-hearing-protecting-america-s-ai-a",
-       "headline": "Senate Banking hearing: Nvidia's Huang says chips are being smuggled",
-       "summary": "At the Dec 3, 2026 export-control hearing, Huang described Nvidia's chip-location checks; the committee authorized a subpoena for Commerce Secretary Lutnick if he skips a Dec 17 session.",
+       "headline": "Senate Banking hearings: Nvidia's Huang on smuggling, Lutnick on chip tracking",
+       "summary": "At a Dec 3 export-control hearing Nvidia's chief described chip-location checks; on Dec 17 Commerce Secretary Lutnick said a rule requiring location software on chips was coming.",
        "actions": [
         "chips_data_centers"
        ],
        "status": "Report or hearing",
-       "date_iso": "2026-12-03",
+       "date_iso": "2026-12-17",
        "cells": {
         "Bill (sponsors)": "Senate Banking hearing, “Protecting America's AI Advantage: Oversight of U.S. Export Controls” (T. Scott)",
-        "Date": "Dec 3, 2026",
+        "Date": "Dec 3 and 17, 2026",
         "Pace what?": "Advanced-chip exports",
         "Pace how?": "Huang sole witness: “I do believe that computers are being smuggled with our chips in it”; described Nvidia chip-location verification, which “Not all of them will accept”",
         "Then what?": "Subpoena for Commerce Secretary Lutnick authorized by voice vote if he skips a Dec 17 session; Scott pressed Huang to back the export-control bills headed for the NDAA",
-        "Status": "Held; Lutnick due Dec 17"
+        "Status": "Held Dec 3. Lutnick testified Dec 17: “I think we have a rule coming out within the next couple of weeks that will require a chip maker to put location verification software on their chips.” The committee asked Nvidia board members, its general counsel and BIS's Kessler to appear by Jan 29"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-24",
+       "last_checked": "2026-12-25",
+       "sources": [
+        {
+         "url": "https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling",
+         "tier": "S",
+         "quote": "I think we have a rule coming out within the next couple of weeks that will require a chip maker to put location verification software on their chips",
+         "accessed": "2026-12-25"
+        },
+        {
+         "url": "https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling",
+         "tier": "S",
+         "quote": "request appearances no later than Jan. 29",
+         "accessed": "2026-12-25"
+        },
+        {
+         "url": "https://www.opb.org/article/2026/12/17/5-takeaways-from-commerce-secretary-lutnicks-senate-testimony/",
+         "tier": "S",
+         "quote": "the Commerce Department was working on a new rule that would require chipmakers to use software that would disable chips if they are taken to China",
+         "accessed": "2026-12-25"
+        },
+        {
+         "url": "https://www.opb.org/article/2026/12/17/5-takeaways-from-commerce-secretary-lutnicks-senate-testimony/",
+         "tier": "S",
+         "quote": "The leadership of the Banking Committee sent letters on Thursday requesting testimony from multiple members of Nvidia’s board",
+         "accessed": "2026-12-25"
+        }
+       ],
        "fn": [
+        {
+         "url": "https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling",
+         "tier": "S",
+         "label": "rollcall.com"
+        },
+        {
+         "url": "https://www.opb.org/article/2026/12/17/5-takeaways-from-commerce-secretary-lutnicks-senate-testimony/",
+         "tier": "S",
+         "label": "opb.org"
+        },
         {
          "url": "https://www.yahoo.com/news/politics/articles/nvidias-huang-face-senate-hearing-203939124.html",
          "tier": "S",
@@ -7055,7 +7219,7 @@
         }
        ],
        "title": "Senate Banking hearing, “Protecting America's AI Advantage: Oversight of U.S. Export Controls” (T. Scott)",
-       "date": "Dec 3, 2026",
+       "date": "Dec 3 and 17, 2026",
        "blurb": "Huang sole witness: “I do believe that computers are being smuggled with our chips in it”; described Nvidia chip-location verification, which “Not all of them will accept”"
       },
       {
@@ -7267,7 +7431,7 @@
         "Status": "Discussion draft; to be introduced in the 120th Congress"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-25",
        "fn": [
         {
          "url": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9310",
@@ -7320,7 +7484,7 @@
         "Status": "Caucus launched; not a bill"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-25",
        "fn": [
         {
          "url": "https://therecord.media/lawmakers-launch-new-ai-safety-caucus",
@@ -7424,7 +7588,7 @@
         "Status": "Request only"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-25",
        "fn": [
         {
          "url": "https://democrats-energycommerce.house.gov/media/press-releases/house-democratic-committee-leaders-request-frontier-ai-companies-report",
@@ -7454,7 +7618,7 @@
         "Then what?": "Bracketed 45 days, renewable",
         "Status": "Draft"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-25",
        "fn": [
         {
          "url": "https://ppc.land/draft-bill-tied-to-anthropic-would-let-courts-halt-ai-models-for-45-days/",
@@ -7483,7 +7647,7 @@
         "Then what?": "",
         "Status": "Not a bill"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-25",
        "fn": [
         {
          "url": "https://theoutpost.ai/news-story/maria-cantwell-unveils-six-point-ai-regulation-framework-as-frontier-ai-threats-escalate-31862/",
@@ -7511,7 +7675,7 @@
         "Status": "Announced; introduction unconfirmed"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-25",
        "fn": [
         {
          "url": "https://www.legistorm.com/stormfeed/view_rss/2903032/member/3348/title/senators-hawley-murphy-announce-bipartisan-ai-agent-accountability-act.html",
@@ -7546,7 +7710,7 @@
         "Status": "Held"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-25",
        "fn": [
         {
          "url": "https://techpolicy.press/senate-hearing-on-rogue-ai-securing-the-homeland-against-ai-agent-attacks",
@@ -7597,7 +7761,7 @@
         "Status": "Introduced"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-25",
        "fn": [
         {
          "url": "https://defensescoop.com/2026/10/08/senate-bill-expand-dod-oversight-commercial-frontier-ai-models/",
@@ -7648,7 +7812,7 @@
         "Then what?": "Up to $250K per violation per day; weights due 45 days before release; no block power",
         "Status": "Cruz objected to UC, Sept 29"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-25",
        "fn": [
         {
          "url": "https://fastdemocracy.com/bill-search/us/119/bills/USB00108702/",
@@ -7686,7 +7850,7 @@
         "Then what?": "Disabling kill switches is a crime; insurance before release; strict liability unconfirmed",
         "Status": "Announced; introduction unconfirmed"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-25",
        "fn": [
         {
          "url": "https://thenextweb.com/news/human-control-over-ai-act-khanna-self-improving-ai",
@@ -8264,7 +8428,7 @@
       {
        "id": "congress-fy27-ndaa-ai-provisions-h-r-8800-s-4784",
        "headline": "Fiscal 2027 defense bill, H.R.8800 / S.4784, carries AI and chip-export provisions",
-       "summary": "Leaders reportedly agreed to attach the OVERWATCH, Chip Security and MATCH Acts; there was no compromise text as of Dec 3, and it lapses Jan 3 if not enacted.",
+       "summary": "Leaders reportedly agreed to attach chip-export bills, but the defense bill stalled; Congress passed the chip-export provisions separately as S.6088 on Dec 20–21.",
        "actions": [
         "incident_reports",
         "chips_data_centers"
@@ -8277,11 +8441,46 @@
         "Pace what?": "DoD AI; chip exports",
         "Pace how?": "House: AGI Preparedness Initiative, DoD AI incident reporting. Senate package: OVERWATCH, Chip Security, MATCH, antitrust carve-out",
         "Then what?": "",
-        "Status": "Leaders reportedly agreed to attach OVERWATCH, Chip Security and MATCH Acts (Bloomberg, Dec 3–4); no compromise text as of Dec 3; may ride with Dec 11 funding package; lapses Jan 3 if not enacted"
+        "Status": "Leaders reportedly agreed to attach OVERWATCH, Chip Security and MATCH Acts (Bloomberg, Dec 3–4); House failed a third time to advance the NDAA on Dec 17 [S]; the chip-export bills then passed separately as S.6088 (Senate Dec 20, House Dec 21); lapses Jan 3 if not enacted"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-25",
+       "sources": [
+        {
+         "url": "https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling",
+         "tier": "S",
+         "quote": "the House, for a third time, was unable to advance the National Defense Authorization Act",
+         "accessed": "2026-12-25"
+        },
+        {
+         "url": "https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature",
+         "tier": "S",
+         "quote": "the legislation combines several bills that were also included in the now-stalled fiscal 2027 National Defense Authorization Act",
+         "accessed": "2026-12-25"
+        },
+        {
+         "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
+         "tier": "P",
+         "quote": "331 - 0 (Roll no. 382)",
+         "accessed": "2026-12-25"
+        }
+       ],
        "fn": [
+        {
+         "url": "https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling",
+         "tier": "S",
+         "label": "rollcall.com"
+        },
+        {
+         "url": "https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature",
+         "tier": "S",
+         "label": "rollcall.com"
+        },
+        {
+         "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
+         "tier": "P",
+         "label": "govinfo.gov"
+        },
         {
          "url": null,
          "tier": "S",
@@ -9008,6 +9207,23 @@
         "evals_audits": "○"
        },
        "last_checked": "2026-12-06"
+      },
+      {
+       "id": "congress-lv-s-6088-export-controls-modernization-act",
+       "name": "S.6088 Export Controls Modernization Act",
+       "levers": {
+        "chips_data_centers": "○"
+       },
+       "added": "2026-12-25",
+       "last_checked": "2026-12-25",
+       "sources": [
+        {
+         "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+         "tier": "P",
+         "quote": "shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit",
+         "accessed": "2026-12-25"
+        }
+       ]
       },
       {
        "id": "congress-lv-fy27-ndaa-ai-provisions",
@@ -13279,21 +13495,58 @@
       {
        "id": "verification-zero-knowledge-proofs-of-inference",
        "headline": "Cryptographic proofs can confirm which AI model answered without exposing it",
-       "summary": "One method proved a small model's run in 19 minutes and rejected all 236 attacks; another proved answers from standard serving, letting outsiders check declared AI use.",
+       "summary": "One method proved a small model's run in 19 minutes; Anthropic's Dec 17 FlashProve update proves answers up to 30 times faster and can hide which model is used.",
        "actions": [
         "deployment_limit"
        ],
        "status": "Research",
-       "date_iso": "2026-11",
+       "date_iso": "2026-12-17",
        "cells": {
         "Mechanism": "Zero-knowledge proofs of inference",
-        "Example work": "Khodaiemehr, Bagheri, Feng, “Ziv Meets Sumcheck,” arXiv 2611.29188; Song, “FlashProve-Next,” arXiv 2611.33741",
+        "Example work": "Khodaiemehr, Bagheri, Feng, “Ziv Meets Sumcheck,” arXiv 2611.29188; Song, “FlashProve-Next,” arXiv 2611.33741; Anthropic et al., “Progress on FlashProve” (Dec 17, 2026)",
         "Makes checkable": "Declared inference without revealing weights",
-        "Key finding": "Full GPT-2 small forward pass proved in 19 min on two CPU cores, verified in 21 s, all 236 attacks rejected. FlashProve-Next proves responses from unmodified bf16/fp8 serving; Qwen3-0.6B proof 450 s on GPU"
+        "Key finding": "Full GPT-2 small forward pass proved in 19 min on two CPU cores, verified in 21 s, all 236 attacks rejected. FlashProve-Next proves responses from unmodified bf16/fp8 serving; Qwen3-0.6B proof 450 s on GPU. Dec 17 FlashProve update: throughput “up to 30x higher”; can hide the architecture (shown on Llama 4 Maverick and Nemotron 3 Super) and prove that safeguards ran; Anthropic says it “could help verify AI development pacing”; no independent security audit yet"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-25",
+       "sources": [
+        {
+         "url": "https://www.anthropic.com/research/progress-on-flashprove",
+         "tier": "P",
+         "quote": "Proving throughput is up to 30x higher than in our previous release",
+         "accessed": "2026-12-25"
+        },
+        {
+         "url": "https://www.anthropic.com/research/progress-on-flashprove",
+         "tier": "P",
+         "quote": "which could help verify AI development pacing",
+         "accessed": "2026-12-25"
+        },
+        {
+         "url": "https://www.anthropic.com/research/progress-on-flashprove",
+         "tier": "P",
+         "quote": "Llama 4 Maverick",
+         "accessed": "2026-12-25"
+        },
+        {
+         "url": "https://www.anthropic.com/research/progress-on-flashprove",
+         "tier": "P",
+         "quote": "letting the provider prove that safeguards ran on the request and reply",
+         "accessed": "2026-12-25"
+        },
+        {
+         "url": "https://www.anthropic.com/research/progress-on-flashprove",
+         "tier": "P",
+         "quote": "have not had an independent security audit",
+         "accessed": "2026-12-25"
+        }
+       ],
        "fn": [
+        {
+         "url": "https://www.anthropic.com/research/progress-on-flashprove",
+         "tier": "P",
+         "label": "anthropic.com"
+        },
         {
          "url": "https://arxiv.org/abs/2611.29188",
          "tier": "P",
@@ -13307,7 +13560,7 @@
        ],
        "title": "Zero-knowledge proofs of inference",
        "date": "",
-       "blurb": "Khodaiemehr, Bagheri, Feng, “Ziv Meets Sumcheck,” arXiv 2611.29188; Song, “FlashProve-Next,” arXiv 2611.33741"
+       "blurb": "Khodaiemehr, Bagheri, Feng, “Ziv Meets Sumcheck,” arXiv 2611.29188; Song, “FlashProve-Next,” arXiv 2611.33741; Anthropic et al., “Progress on FlashProve” (Dec 17, 2026)"
       },
       {
        "id": "verification-power-and-side-channels",
@@ -14930,6 +15183,30 @@
  ],
  "new": [
   {
+   "row": "congress-s6088-export-controls-modernization-act",
+   "date": "2026-12-25",
+   "change": "Congress passed the Export Controls Modernization Act, S.6088, on Dec 20–21; it would require licenses for advanced AI chip exports to China and other countries of concern and now awaits the President.",
+   "status": "new"
+  },
+  {
+   "row": "congress-fy27-ndaa-ai-provisions-h-r-8800-s-4784",
+   "date": "2026-12-25",
+   "change": "The chip-export provisions planned for the stalled annual defense bill passed separately as S.6088 on Dec 20–21.",
+   "status": "updated"
+  },
+  {
+   "row": "congress-senate-banking-hearing-protecting-america-s-ai-a",
+   "date": "2026-12-25",
+   "change": "Commerce Secretary Lutnick told the Senate Banking Committee on Dec 17 that a rule requiring location software on AI chips was coming within weeks.",
+   "status": "updated"
+  },
+  {
+   "row": "verification-zero-knowledge-proofs-of-inference",
+   "date": "2026-12-25",
+   "change": "Anthropic released an update to FlashProve on Dec 17, making cryptographic proofs of which AI model answered up to 30 times faster; it says this could help verify pacing.",
+   "status": "updated"
+  },
+  {
    "row": "proposals-kokotajlo-brake-before-reaching-the-cliff",
    "date": "2026-12-24",
    "change": "Daniel Kokotajlo of the AI Futures Project called on Dec 23 for braking AI research now, ideally with a full pause, or else with waits, freezes or computing caps on AI research.",
@@ -14952,33 +15229,9 @@
    "date": "2026-12-23",
    "change": "The Commerce Department added 47 companies and people to its export blacklist, effective Dec 18, some for diverting advanced AI chips to develop superintelligence or for renting large amounts of computing power to buyers of concern.",
    "status": "new"
-  },
-  {
-   "row": "congress-hr11453-ai-safety-commission-act",
-   "date": "2026-12-22",
-   "change": "Representative Rob Menendez introduced H.R.11453 on Dec 15; it would create a federal AI commission that requires outside audits before the riskiest AI systems are released and can temporarily suspend their deployment in an emergency.",
-   "status": "new"
-  },
-  {
-   "row": "executive-nsa-late-nov-dec-3-2026",
-   "date": "2026-12-21",
-   "change": "In a Dec 5 joint statement, Anthropic and OpenAI said they restricted access to cryptography weaknesses their models found and tightened safeguards; the statement does not mention pausing that research.",
-   "status": "updated"
-  },
-  {
-   "row": "proposals-anthropic-institute-jones-et-al-rsi-pace-of-ai-progress",
-   "date": "2026-12-20",
-   "change": "A Dec 10 Anthropic Institute working paper estimates that freezing AI research computing and staff would delay a benchmark capability level by about a year at the median, and 1–3 month waits before using new models for AI research by about 3–9 months.",
-   "status": "new"
-  },
-  {
-   "row": "states-aug-3-nov-13-2026",
-   "date": "2026-12-20",
-   "change": "Texas's grid operator said on Dec 17 that large data centers that passed its review and meet its conditions can again be connected to the grid; its Batch Zero grid studies run April to October 2027.",
-   "status": "updated"
   }
  ],
- "new_total": 44,
+ "new_total": 48,
  "picks": [],
  "sources": [
   {
@@ -17505,6 +17758,36 @@
      "for": [
       "congress-s3952-future-of-ai-innovation-act"
      ]
+    },
+    {
+     "id": "src-congress-s6088-export-controls-modernization-act-2026-12-21",
+     "measure": "Export Controls Modernization Act, S.6088 (Cotton) (2026-12-20/21)",
+     "source": "[P] [GovInfo enrolled text](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm); [P] [GovInfo bill status](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml); [S] [Roll Call](https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature)",
+     "check": "Added Dec 25",
+     "notes": "Introduced and passed by the Senate the same day (Dec 20, unanimous consent, no committee); House passed it under suspension 331–0 on Dec 21; presented to the President Dec 21. No signature or veto on whitehouse.gov as of Dec 25. Sec. 2 license rule (OVERWATCH-style), Sec. 3 MATCH-style tool controls, Sec. 4 chip security (Chip Security Act-style), Sec. 5 enforcement, Sec. 6 distillation, Sec. 7 fentanyl sanctions extension. Found via Zvi Mowshowitz, “AI #200” (Dec 24). Not scored: no chip-export bill is scored in the tracker.",
+     "for": [
+      "congress-s6088-export-controls-modernization-act"
+     ]
+    },
+    {
+     "id": "src-congress-fy27-ndaa-stalled-update-2026-12-25",
+     "measure": "FY27 NDAA stalled; chip bills moved to S.6088 (update) (2026-12-17/21)",
+     "source": "[S] [Roll Call, Dec 17](https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling); [S] [Roll Call, Dec 21](https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature); [P] [GovInfo bill status, S.6088](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml)",
+     "check": "Updated Dec 25",
+     "notes": "“Third time” House failure is from Roll Call only, marked [S]. Fate of the AGI Preparedness Initiative and DoD incident reporting still unknown.",
+     "for": [
+      "congress-fy27-ndaa-ai-provisions-h-r-8800-s-4784"
+     ]
+    },
+    {
+     "id": "src-congress-senate-banking-lutnick-hearing-2026-12-17",
+     "measure": "Senate Banking hearing with Lutnick (update) (2026-12-17)",
+     "source": "[S] [Roll Call](https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling); [S] [OPB/NPR](https://www.opb.org/article/2026/12/17/5-takeaways-from-commerce-secretary-lutnicks-senate-testimony/)",
+     "check": "Updated Dec 25",
+     "notes": "banking.senate.gov returned an empty page. Lutnick described the rule as a GPS-like check that would disable chips in China (OPB); no such rule in the Federal Register as of Dec 25. Letters to Nvidia's board, Teter and Kessler ask for appearances by Jan 29.",
+     "for": [
+      "congress-senate-banking-hearing-protecting-america-s-ai-a"
+     ]
     }
    ]
   },
@@ -19015,6 +19298,16 @@
      "for": [
       "verification-confidential-third-party-evals"
      ]
+    },
+    {
+     "id": "src-verification-anthropic-progress-on-flashprove-2026-12-17",
+     "measure": "Anthropic et al., “Progress on FlashProve” (2026-12-17)",
+     "source": "[P] [Anthropic](https://www.anthropic.com/research/progress-on-flashprove)",
+     "check": "Updated Dec 25",
+     "notes": "Authors from Anthropic, EPFL, MIT. Up to 3,680 tokens/sec per H100 at 1k tokens; overhead estimated at 3–5x vLLM prefill. Research prototype; no independent security audit.",
+     "for": [
+      "verification-zero-knowledge-proofs-of-inference"
+     ]
     }
    ]
   },
@@ -19301,6 +19594,36 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-25",
+   "row": "congress-s6088-export-controls-modernization-act",
+   "kind": "news",
+   "change": "Congress passed the Export Controls Modernization Act, S.6088, on Dec 20–21; it would require licenses for advanced AI chip exports to China and other countries of concern and now awaits the President."
+  },
+  {
+   "date": "2026-12-25",
+   "row": "congress-lv-s-6088-export-controls-modernization-act",
+   "kind": "news",
+   "change": "The Export Controls Modernization Act is added to the Congress control-surface table as a passed, not yet signed, measure on AI chip exports."
+  },
+  {
+   "date": "2026-12-25",
+   "row": "congress-fy27-ndaa-ai-provisions-h-r-8800-s-4784",
+   "kind": "news",
+   "change": "The chip-export provisions planned for the stalled annual defense bill passed separately as S.6088 on Dec 20–21."
+  },
+  {
+   "date": "2026-12-25",
+   "row": "congress-senate-banking-hearing-protecting-america-s-ai-a",
+   "kind": "news",
+   "change": "Commerce Secretary Lutnick told the Senate Banking Committee on Dec 17 that a rule requiring location software on AI chips was coming within weeks."
+  },
+  {
+   "date": "2026-12-25",
+   "row": "verification-zero-knowledge-proofs-of-inference",
+   "kind": "news",
+   "change": "Anthropic released an update to FlashProve on Dec 17, making cryptographic proofs of which AI model answered up to 30 times faster; it says this could help verify pacing."
+  },
   {
    "date": "2026-12-24",
    "row": "proposals-kokotajlo-brake-before-reaching-the-cliff",
@@ -24952,9 +25275,9 @@
   "data_center_pauses": 4,
   "state_laws_enacted": 3,
   "state_bills_pending": 11,
-  "congress_items": 42,
+  "congress_items": 43,
   "proposals": 72,
-  "rows": 324
+  "rows": 325
  },
  "analysed": [
   "congress-hr11406-international-ai-safety-act",
@@ -24964,6 +25287,7 @@
   "congress-s5889-moratorium-on-ai-data-centers-act",
   "congress-s5953-frontier-model-visibility-act",
   "congress-s6004-independent-ai-examiner-act",
+  "congress-s6088-export-controls-modernization-act",
   "congress-slotkin-ai-plan-frontier-pause",
   "executive-commerce-bis-dec-22-2026-entity-list",
   "labs-deepseek-risk-management-framework-dec-3-the-fir",
@@ -27369,6 +27693,42 @@
  "ticker": {
   "news": [
    {
+    "date": "2026-12-25",
+    "text": "Congress passed the Export Controls Modernization Act, S.6088, on Dec 20–21; it would require licenses for advanced AI chip exports to China and other countries of concern and now awaits the President.",
+    "row": "congress-s6088-export-controls-modernization-act",
+    "page": "congress.html",
+    "headline": "Congress passes Cotton's S.6088 tightening licenses for advanced AI chip exports",
+    "section": "Congress",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-25",
+    "text": "The chip-export provisions planned for the stalled annual defense bill passed separately as S.6088 on Dec 20–21.",
+    "row": "congress-fy27-ndaa-ai-provisions-h-r-8800-s-4784",
+    "page": "congress.html",
+    "headline": "Fiscal 2027 defense bill, H.R.8800 / S.4784, carries AI and chip-export provisions",
+    "section": "Congress",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-25",
+    "text": "Commerce Secretary Lutnick told the Senate Banking Committee on Dec 17 that a rule requiring location software on AI chips was coming within weeks.",
+    "row": "congress-senate-banking-hearing-protecting-america-s-ai-a",
+    "page": "congress.html",
+    "headline": "Senate Banking hearings: Nvidia's Huang on smuggling, Lutnick on chip tracking",
+    "section": "Congress",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-25",
+    "text": "Anthropic released an update to FlashProve on Dec 17, making cryptographic proofs of which AI model answered up to 30 times faster; it says this could help verify pacing.",
+    "row": "verification-zero-knowledge-proofs-of-inference",
+    "page": "verification.html",
+    "headline": "Cryptographic proofs can confirm which AI model answered without exposing it",
+    "section": "Verification technology",
+    "type": "tracker"
+   },
+   {
     "date": "2026-12-24",
     "text": "Daniel Kokotajlo of the AI Futures Project called on Dec 23 for braking AI research now, ideally with a full pause, or else with waits, freezes or computing caps on AI research.",
     "row": "proposals-kokotajlo-brake-before-reaching-the-cliff",
@@ -27690,42 +28050,6 @@
     "page": "congress.html",
     "headline": "Senator Slotkin's AI plan calls for pausing frontier AI development",
     "section": "Congress",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-14",
-    "text": "On Dec 10 the incoming Senate Democratic caucus voted to create Senator Slotkin's proposed joint House-Senate committee on AI; it still needs Senate Republicans and the House.",
-    "row": "congress-joint-select-committee-on-ai-slotkin",
-    "page": "congress.html",
-    "headline": "Senate Democrats vote for Slotkin's proposed joint congressional committee on AI",
-    "section": "Congress",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-14",
-    "text": "New York's bill for a one-year pause on data-center permits, passed in June, was sent to Governor Hochul on Dec 11.",
-    "row": "states-ny-responsible-data-center-development-act-s1064",
-    "page": "states.html",
-    "headline": "New York's Responsible Data Center Development Act passes both houses",
-    "section": "US states",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-14",
-    "text": "OpenAI's report to California's emergency office says new training runs expected to substantially advance capabilities need sign-off from its head of safety, chief scientist and safety advisory group.",
-    "row": "labs-openai-preparedness-framework-no-v3-found-restru",
-    "page": "labs.html",
-    "headline": "OpenAI resumes restricted use of internal model EIM1 after an incident",
-    "section": "Frontier AI companies",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-13",
-    "text": "On Dec 10 Anthropic said the risk from AI models helping build their successors is now \"uncertain\" rather than \"low,\" and that training of its next model stays delayed until January.",
-    "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
-    "page": "labs.html",
-    "headline": "Anthropic reports its first 14-day wait before using a new model for research",
-    "section": "Frontier AI companies",
     "type": "tracker"
    }
   ],
