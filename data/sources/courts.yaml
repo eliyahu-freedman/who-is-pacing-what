@@ -13,13 +13,18 @@ rows:
     [S] [The Record](https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models);
     [S] [Ocean State Media](https://www.oceanstatemedia.org/technology/2026-12-16/they-cant-control-it-rhode-island-ag-takes-aim-at-ai-giants);
     [S] [AP via NBC 10](https://turnto10.com/news/instagram/rhode-island-among-4-states-suing-ai-companies-over-safety-measures);
-    [P] [Complaint, D.R.I. 1:26-cv-00944, via CourtListener (PDF)](https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.1.0.pdf)
-  check: Updated Dec 19
+    [P] [Complaint, D.R.I. 1:26-cv-00944, via CourtListener (PDF)](https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.1.0.pdf);
+    [P] [PI motion, Dkt. 2, via CourtListener (PDF)](https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.2.0.pdf);
+    [P] [Notice of exhibits, Dkt. 4, via CourtListener (PDF)](https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.4.0.pdf)
+  check: Updated Dec 26
   notes: >-
     Filed Wed Dec 16, 2026 in the US District Court for the District of Rhode Island; PI motion covers
     the five US companies only. Relief terms now checked against the complaint (para. 13 and the Prayer
     for Relief): the 10% safety-research floor is paired with a cap of 10% of computing power on capability
-    R&D. No ruling or hearing date found as of Dec 19.
+    R&D. No ruling or hearing date found as of Dec 19. Dec 26: PI motion (Dkt. 2) and exhibit notice (Dkt.
+    4, Exhibits 1-133) read; the index lists 8 expert declarations (Ex. 1-8) and civil investigative demand
+    responses from 7 former company staff to the Kentucky AG (Ex. 9-16). CourtListener docket page not
+    reachable (403), so later filings were not checked.
   for:
   - states-dec-16-2026-ri-ky-nh-nm-ags-high-risk-ai
 - id: src-courts-texas-ag-texas-v-openai-altman-injunction-barrin

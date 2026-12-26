@@ -1,7 +1,7 @@
 {
- "as_of": "Dec 25, 2026",
+ "as_of": "Dec 26, 2026",
  "lede": "New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what.\n",
- "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 25, 2026) and the pacing levers each group holds:\n",
+ "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 26, 2026) and the pacing levers each group holds:\n",
  "summary": {
   "legend": "● in force or used · ◐ voluntary or partial · ○ proposed only · blank = nothing in the tracker",
   "columns": [
@@ -1040,7 +1040,7 @@
         "Actor": "RI, KY, NH, NM AGs (bipartisan)",
         "Action": "Suit in US District Court for RI vs OpenAI, Anthropic, Google/Alphabet, Meta, SpaceX, Alibaba, DeepSeek, Moonshot AI, Z.ai; preliminary-injunction motion vs the five US companies",
         "Lever": "Case 1:26-cv-00944. Stop developing and releasing “high-risk” AI until court-approved third-party monitors verify it is reasonably safe; incident and near-miss reports; no relying on AI to lead or replace people developing high-risk AI; at least 10% of computing power for safety research and no more than 10% for capability R&D",
-        "Status": "Filed; no ruling"
+        "Status": "Filed; PI motion asks for expedited consideration and an evidentiary hearing, with 133 exhibits incl. expert declarations and CID responses of former company staff; no ruling"
        },
        "sources": [
         {
@@ -1102,10 +1102,34 @@
          "tier": "P",
          "quote": "enjoin Defendants from relying on AI to lead or fully replace humans in developing High-Risk AI unless and until Defendants establish that such practices do not pose a meaningful risk to public safety",
          "accessed": "2026-12-19"
+        },
+        {
+         "url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.2.0.pdf",
+         "tier": "P",
+         "quote": "Plaintiffs respectfully request expedited consideration of this Motion",
+         "accessed": "2026-12-26"
+        },
+        {
+         "url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.2.0.pdf",
+         "tier": "P",
+         "quote": "Plaintiffs request oral argument and an evidentiary hearing on this Motion",
+         "accessed": "2026-12-26"
+        },
+        {
+         "url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.2.0.pdf",
+         "tier": "P",
+         "quote": "including the declarations from a host of highly knowledgeable experts and whistleblowers with first-hand knowledge",
+         "accessed": "2026-12-26"
+        },
+        {
+         "url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.4.0.pdf",
+         "tier": "P",
+         "quote": "Attached are true and correct copies of the documents identified as Exhibits 1-133.",
+         "accessed": "2026-12-26"
         }
        ],
        "added": "2026-12-17",
-       "last_checked": "2026-12-19",
+       "last_checked": "2026-12-26",
        "fn": [
         {
          "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
@@ -1124,6 +1148,16 @@
         },
         {
          "url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.1.0.pdf",
+         "tier": "P",
+         "label": "storage.courtlistener.com"
+        },
+        {
+         "url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.2.0.pdf",
+         "tier": "P",
+         "label": "storage.courtlistener.com"
+        },
+        {
+         "url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.4.0.pdf",
          "tier": "P",
          "label": "storage.courtlistener.com"
         }
@@ -7897,7 +7931,7 @@
         "Then what?": "Dec 2 speech: pause on advanced AI until federal safety rules exist; cabinet-level Department of AI; international agreements",
         "Status": "Introduced; Sanders floor speech calls AI a “national emergency” (Dec 2); reintroduction planned for 2027"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-26",
        "fn": [
         {
          "url": "https://digitalpolicyalert.org/change/21622-artificial-intelligence-authority-governance-in-ban-artificial-superintelligence-act-of-2026-hb-10538",
@@ -7954,7 +7988,7 @@
         "Then what?": "",
         "Status": "Senate UC blocked by Paul (Sept 16); House companion introduced Sept 24"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-26",
        "fn": [
         {
          "url": "https://justthenews.com/government/congress/senate-attempt-require-kill-switch-ai-shot-down-rand-paul",
@@ -8016,7 +8050,7 @@
         "Status": "Op-ed; no bill"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-26",
        "fn": [
         {
          "url": null,
@@ -8063,7 +8097,7 @@
         "Status": "Introduced"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-26",
        "fn": [
         {
          "url": "https://www.govinfo.gov/app/details/BILLS-119hr10180ih",
@@ -8107,7 +8141,7 @@
         "Then what?": "",
         "Status": "Introduced"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-26",
        "fn": [
         {
          "url": "https://casar.house.gov/media/press-releases/news-casar-leads-introduction-new-bill-protect-workers-threat-ai-mass",
@@ -8136,7 +8170,7 @@
         "Then what?": "No duration stated; preempts some state law",
         "Status": "No text; markup postponed"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-26",
        "fn": [
         {
          "url": "https://www.techlicious.com/blog/a-senate-bill-could-block-risky-models-and-override-state-law/",
@@ -8253,7 +8287,7 @@
         "Then what?": "",
         "Status": "Introduced"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-26",
        "fn": [
         {
          "url": "https://rollcall.com/2026/07/23/ai-companies-would-need-kill-switch-under-new-bipartisan-bill/",
@@ -8303,7 +8337,7 @@
         "Then what?": "Provisional orders 45 days, final 90 days, renewable; up to $10M per violation",
         "Status": "Introduced; text read. Trahan revision (Nov 19): embedded IVO access, RSI risk category, state-law floor; no text yet"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-26",
        "fn": [
         {
          "url": "https://policyrisk.com/legislation/HR9925",
@@ -8362,7 +8396,7 @@
         "Status": "Introduced; narrow carve-out in proposed Senate NDAA package"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-26",
        "fn": [
         {
          "url": "https://www.govinfo.gov/app/details/BILLS-119hr9914ih",
@@ -8413,7 +8447,7 @@
         "Then what?": "Fixed wait, no approval",
         "Status": "Introduced"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-26",
        "fn": [
         {
          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5061is/html/BILLS-119s5061is.htm",
@@ -15183,6 +15217,12 @@
  ],
  "new": [
   {
+   "row": "states-dec-16-2026-ri-ky-nh-nm-ags-high-risk-ai",
+   "date": "2026-12-26",
+   "change": "The four states' request for a court order pausing high-risk AI asks for a fast-tracked hearing and is backed by 133 exhibits, including sworn statements from experts and former AI company staff.",
+   "status": "updated"
+  },
+  {
    "row": "congress-s6088-export-controls-modernization-act",
    "date": "2026-12-25",
    "change": "Congress passed the Export Controls Modernization Act, S.6088, on Dec 20–21; it would require licenses for advanced AI chip exports to China and other countries of concern and now awaits the President.",
@@ -15223,12 +15263,6 @@
    "date": "2026-12-24",
    "change": "OpenAI said on Dec 23 that it had resumed internal use of its experimental model EIM1, paused on Dec 19 after an incident, under more restrictive conditions.",
    "status": "updated"
-  },
-  {
-   "row": "executive-commerce-bis-dec-22-2026-entity-list",
-   "date": "2026-12-23",
-   "change": "The Commerce Department added 47 companies and people to its export blacklist, effective Dec 18, some for diverting advanced AI chips to develop superintelligence or for renting large amounts of computing power to buyers of concern.",
-   "status": "new"
   }
  ],
  "new_total": 48,
@@ -18870,9 +18904,9 @@
     {
      "id": "src-courts-ri-ky-nh-nm-ags-high-risk-ai-suit-2026-12-16",
      "measure": "RI, KY, NH, NM AGs: federal suit and preliminary-injunction motion to pause training and release of high-risk AI (2026-12-16)",
-     "source": "[S] [The Record](https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models); [S] [Ocean State Media](https://www.oceanstatemedia.org/technology/2026-12-16/they-cant-control-it-rhode-island-ag-takes-aim-at-ai-giants); [S] [AP via NBC 10](https://turnto10.com/news/instagram/rhode-island-among-4-states-suing-ai-companies-over-safety-measures); [P] [Complaint, D.R.I. 1:26-cv-00944, via CourtListener (PDF)](https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.1.0.pdf)",
-     "check": "Updated Dec 19",
-     "notes": "Filed Wed Dec 16, 2026 in the US District Court for the District of Rhode Island; PI motion covers the five US companies only. Relief terms now checked against the complaint (para. 13 and the Prayer for Relief): the 10% safety-research floor is paired with a cap of 10% of computing power on capability R&D. No ruling or hearing date found as of Dec 19.",
+     "source": "[S] [The Record](https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models); [S] [Ocean State Media](https://www.oceanstatemedia.org/technology/2026-12-16/they-cant-control-it-rhode-island-ag-takes-aim-at-ai-giants); [S] [AP via NBC 10](https://turnto10.com/news/instagram/rhode-island-among-4-states-suing-ai-companies-over-safety-measures); [P] [Complaint, D.R.I. 1:26-cv-00944, via CourtListener (PDF)](https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.1.0.pdf); [P] [PI motion, Dkt. 2, via CourtListener (PDF)](https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.2.0.pdf); [P] [Notice of exhibits, Dkt. 4, via CourtListener (PDF)](https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.4.0.pdf)",
+     "check": "Updated Dec 26",
+     "notes": "Filed Wed Dec 16, 2026 in the US District Court for the District of Rhode Island; PI motion covers the five US companies only. Relief terms now checked against the complaint (para. 13 and the Prayer for Relief): the 10% safety-research floor is paired with a cap of 10% of computing power on capability R&D. No ruling or hearing date found as of Dec 19. Dec 26: PI motion (Dkt. 2) and exhibit notice (Dkt. 4, Exhibits 1-133) read; the index lists 8 expert declarations (Ex. 1-8) and civil investigative demand responses from 7 former company staff to the Kentucky AG (Ex. 9-16). CourtListener docket page not reachable (403), so later filings were not checked.",
      "for": [
       "states-dec-16-2026-ri-ky-nh-nm-ags-high-risk-ai"
      ]
@@ -19594,6 +19628,12 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-26",
+   "row": "states-dec-16-2026-ri-ky-nh-nm-ags-high-risk-ai",
+   "kind": "news",
+   "change": "The four states' request for a court order pausing high-risk AI asks for a fast-tracked hearing and is backed by 133 exhibits, including sworn statements from experts and former AI company staff."
+  },
   {
    "date": "2026-12-25",
    "row": "congress-s6088-export-controls-modernization-act",
@@ -27693,6 +27733,15 @@
  "ticker": {
   "news": [
    {
+    "date": "2026-12-26",
+    "text": "The four states' request for a court order pausing high-risk AI asks for a fast-tracked hearing and is backed by 133 exhibits, including sworn statements from experts and former AI company staff.",
+    "row": "states-dec-16-2026-ri-ky-nh-nm-ags-high-risk-ai",
+    "page": "states.html",
+    "headline": "Four states sue AI companies to pause high-risk AI training and release",
+    "section": "US states",
+    "type": "tracker"
+   },
+   {
     "date": "2026-12-25",
     "text": "Congress passed the Export Controls Modernization Act, S.6088, on Dec 20–21; it would require licenses for advanced AI chip exports to China and other countries of concern and now awaits the President.",
     "row": "congress-s6088-export-controls-modernization-act",
@@ -28041,15 +28090,6 @@
     "page": "proposals.html",
     "headline": "Dean Ball proposes required insurance for AI tested inside companies",
     "section": "Non-governmental proposals",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-14",
-    "text": "On Dec 7 Senator Elissa Slotkin released an AI plan calling for an immediate pause on frontier AI development, on new data centers until states set rules, and on top chip sales to China.",
-    "row": "congress-slotkin-ai-plan-frontier-pause",
-    "page": "congress.html",
-    "headline": "Senator Slotkin's AI plan calls for pausing frontier AI development",
-    "section": "Congress",
     "type": "tracker"
    }
   ],
