@@ -1,6 +1,12 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
+- date: '2026-12-26'
+  row: states-dec-16-2026-ri-ky-nh-nm-ags-high-risk-ai
+  kind: news
+  change: >-
+    The four states' request for a court order pausing high-risk AI asks for a fast-tracked hearing and
+    is backed by 133 exhibits, including sworn statements from experts and former AI company staff.
 - date: '2026-12-25'
   row: congress-s6088-export-controls-modernization-act
   kind: news

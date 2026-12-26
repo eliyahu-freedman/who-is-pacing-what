@@ -588,7 +588,9 @@ tables:
         monitors verify it is reasonably safe; incident and near-miss reports; no relying on AI to lead
         or replace people developing high-risk AI; at least 10% of computing power for safety research
         and no more than 10% for capability R&D
-      Status: Filed; no ruling
+      Status: >-
+        Filed; PI motion asks for expedited consideration and an evidentiary hearing, with 133 exhibits
+        incl. expert declarations and CID responses of former company staff; no ruling
     sources:
     - url: https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models
       tier: S
@@ -657,8 +659,31 @@ tables:
         unless and until Defendants establish that such practices do not pose a meaningful risk to public
         safety
       accessed: '2026-12-19'
+    - url: >-
+        https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.2.0.pdf
+      tier: P
+      quote: Plaintiffs respectfully request expedited consideration of this Motion
+      accessed: '2026-12-26'
+    - url: >-
+        https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.2.0.pdf
+      tier: P
+      quote: Plaintiffs request oral argument and an evidentiary hearing on this Motion
+      accessed: '2026-12-26'
+    - url: >-
+        https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.2.0.pdf
+      tier: P
+      quote: >-
+        including the declarations from a host of highly knowledgeable experts and whistleblowers with
+        first-hand knowledge
+      accessed: '2026-12-26'
+    - url: >-
+        https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.4.0.pdf
+      tier: P
+      quote: >-
+        Attached are true and correct copies of the documents identified as Exhibits 1-133.
+      accessed: '2026-12-26'
     added: '2026-12-17'
-    last_checked: '2026-12-19'
+    last_checked: '2026-12-26'
   - id: states-dec-11-2026-gov-newsom-ca-eo-n-16-26
     headline: >-
       Governor Newsom orders California agencies to prepare an AI shutdown and self-improvement cap
