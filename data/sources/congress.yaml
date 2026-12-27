@@ -242,11 +242,13 @@ rows:
   - congress-ai-tax-and-work-protection-act-h-r-10044-casar-f
 - id: src-congress-ai-risk-evaluation-act-hawley-blumenthal-2025-09
   measure: AI Risk Evaluation Act (Hawley, Blumenthal) (2025-09-29)
-  source: '[P] [GovInfo](https://www.govinfo.gov/app/details/BILLS-119s2938is)'
-  check: Matches
+  source: >-
+    [P] [GovInfo](https://www.govinfo.gov/app/details/BILLS-119s2938is); [P] [GovInfo bill status](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2938.xml)
+  check: Updated Dec 27
   notes: >-
     S.2938, Artificial Intelligence Risk Evaluation Act of 2025, introduced Sep 29 2025 (Hawley; Blumenthal
-    cosponsor)
+    cosponsor). Bill status record lists "Committee on Homeland Security and Governmental Affairs. Hearings
+    held." on Sept 30, 2026.
   for:
   - congress-ai-risk-evaluation-act-s-2938-hawley-blumenthal
 - id: src-congress-safe-ai-act-outline-beyer-jacobs-maloy-2026-11-1

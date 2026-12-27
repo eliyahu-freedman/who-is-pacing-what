@@ -1,6 +1,12 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
+- date: '2026-12-27'
+  row: congress-ai-risk-evaluation-act-s-2938-hawley-blumenthal
+  kind: news
+  change: >-
+    The congressional record shows a Senate Homeland Security committee hearing on the AI Risk Evaluation
+    Act, S.2938, on Sept 30, 2026; the bill had not moved since its introduction in Sept 2025.
 - date: '2026-12-26'
   row: states-dec-16-2026-ri-ky-nh-nm-ags-high-risk-ai
   kind: news
