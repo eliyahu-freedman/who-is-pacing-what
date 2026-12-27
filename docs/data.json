@@ -1,7 +1,7 @@
 {
- "as_of": "Dec 26, 2026",
+ "as_of": "Dec 27, 2026",
  "lede": "New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what.\n",
- "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 26, 2026) and the pacing levers each group holds:\n",
+ "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 27, 2026) and the pacing levers each group holds:\n",
  "summary": {
   "legend": "● in force or used · ◐ voluntary or partial · ○ proposed only · blank = nothing in the tracker",
   "columns": [
@@ -8720,7 +8720,7 @@
         "Then what?": "",
         "Status": "Introduced"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-27",
        "fn": [
         {
          "url": "https://rollcall.com/2026/03/25/data-center-moratorium-pitched-as-counter-to-ai-impacts/",
@@ -8863,7 +8863,7 @@
         "Then what?": "",
         "Status": "HFAC markup Jan 21, 2026 (42–2); reportedly agreed for final NDAA (Bloomberg, Dec 4); not yet in published text"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-27",
        "fn": [
         {
          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-hfac-advances-ai-overwatch-act",
@@ -8878,7 +8878,7 @@
       {
        "id": "congress-ai-risk-evaluation-act-s-2938-hawley-blumenthal",
        "headline": "Hawley and Blumenthal introduce AI Risk Evaluation Act, S.2938",
-       "summary": "Introduced Sept 29, 2025, the bill concerns evaluating AI; no further details are recorded here.",
+       "summary": "Introduced Sept 29, 2025, the bill concerns evaluating AI; the congressional record lists a Senate Homeland Security committee hearing on it on Sept 30, 2026.",
        "actions": [
         "evals_audits"
        ],
@@ -8893,12 +8893,13 @@
         "party_state": "R-MO",
         "cosponsors": 2,
         "committees": [
-         "Senate Commerce, Science, and Transportation"
+         "Senate Commerce, Science, and Transportation",
+         "Senate Homeland Security and Governmental Affairs"
         ],
         "introduced": "2025-09-29",
         "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s2938is/html/BILLS-119s2938is.htm",
-        "status": "Introduced",
-        "status_date": "2025-09-29"
+        "status": "Hearings held (Homeland Security and Governmental Affairs)",
+        "status_date": "2026-09-30"
        },
        "cells": {
         "Bill (sponsors)": "AI Risk Evaluation Act, S.2938 (Hawley, Blumenthal)",
@@ -8906,10 +8907,23 @@
         "Pace what?": "Evaluation",
         "Pace how?": "",
         "Then what?": "",
-        "Status": "Introduced"
+        "Status": "Introduced; Homeland Security and Governmental Affairs hearing held Sept 30, 2026"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-27",
+       "sources": [
+        {
+         "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2938.xml",
+         "tier": "P",
+         "quote": "Committee on Homeland Security and Governmental Affairs. Hearings held.",
+         "accessed": "2026-12-27"
+        }
+       ],
        "fn": [
+        {
+         "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2938.xml",
+         "tier": "P",
+         "label": "govinfo.gov"
+        },
         {
          "url": "https://www.govinfo.gov/app/details/BILLS-119s2938is",
          "tier": "P",
@@ -8918,7 +8932,7 @@
        ],
        "title": "AI Risk Evaluation Act, S.2938 (Hawley, Blumenthal)",
        "date": "Sept 29, 2025",
-       "blurb": ""
+       "blurb": "Introduced; Homeland Security and Governmental Affairs hearing held Sept 30, 2026"
       }
      ]
     },
@@ -9092,7 +9106,7 @@
         "incident_reports": "○",
         "halt_pause": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-27"
       },
       {
        "id": "congress-lv-wiener-rutinel-compute-cap",
@@ -9102,7 +9116,7 @@
         "internal_ai_rd": "○",
         "evals_audits": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-27"
       },
       {
        "id": "congress-lv-safe-ai-act-draft",
@@ -9116,7 +9130,7 @@
         "incident_reports": "○",
         "halt_pause": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-27"
       },
       {
        "id": "congress-lv-aegis-act-draft",
@@ -9125,7 +9139,7 @@
         "deployment_limit": "○",
         "halt_pause": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-27"
       },
       {
        "id": "congress-lv-khanna-human-control-over-ai",
@@ -9137,7 +9151,7 @@
         "evals_audits": "○",
         "halt_pause": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-27"
       },
       {
        "id": "congress-lv-s-5576-warner-schatz-kim",
@@ -9146,7 +9160,7 @@
         "evals_audits": "○",
         "incident_reports": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-27"
       },
       {
        "id": "congress-lv-hawley-murphy-agent-liability",
@@ -9154,7 +9168,7 @@
        "levers": {
         "deployment_limit": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-27"
       },
       {
        "id": "congress-lv-s-5601-banks-gillibrand",
@@ -15217,6 +15231,12 @@
  ],
  "new": [
   {
+   "row": "congress-ai-risk-evaluation-act-s-2938-hawley-blumenthal",
+   "date": "2026-12-27",
+   "change": "The congressional record shows a Senate Homeland Security committee hearing on the AI Risk Evaluation Act, S.2938, on Sept 30, 2026; the bill had not moved since its introduction in Sept 2025.",
+   "status": "updated"
+  },
+  {
    "row": "states-dec-16-2026-ri-ky-nh-nm-ags-high-risk-ai",
    "date": "2026-12-26",
    "change": "The four states' request for a court order pausing high-risk AI asks for a fast-tracked hearing and is backed by 133 exhibits, including sworn statements from experts and former AI company staff.",
@@ -15257,15 +15277,9 @@
    "date": "2026-12-24",
    "change": "Anthropic reported on Dec 21 that it kept a new internal model out of most work on making future AI more capable for 14 days in December, its first such waiting period.",
    "status": "new"
-  },
-  {
-   "row": "labs-openai-preparedness-framework-no-v3-found-restru",
-   "date": "2026-12-24",
-   "change": "OpenAI said on Dec 23 that it had resumed internal use of its experimental model EIM1, paused on Dec 19 after an incident, under more restrictive conditions.",
-   "status": "updated"
   }
  ],
- "new_total": 48,
+ "new_total": 45,
  "picks": [],
  "sources": [
   {
@@ -17505,9 +17519,9 @@
     {
      "id": "src-congress-ai-risk-evaluation-act-hawley-blumenthal-2025-09",
      "measure": "AI Risk Evaluation Act (Hawley, Blumenthal) (2025-09-29)",
-     "source": "[P] [GovInfo](https://www.govinfo.gov/app/details/BILLS-119s2938is)",
-     "check": "Matches",
-     "notes": "S.2938, Artificial Intelligence Risk Evaluation Act of 2025, introduced Sep 29 2025 (Hawley; Blumenthal cosponsor)",
+     "source": "[P] [GovInfo](https://www.govinfo.gov/app/details/BILLS-119s2938is); [P] [GovInfo bill status](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2938.xml)",
+     "check": "Updated Dec 27",
+     "notes": "S.2938, Artificial Intelligence Risk Evaluation Act of 2025, introduced Sep 29 2025 (Hawley; Blumenthal cosponsor). Bill status record lists \"Committee on Homeland Security and Governmental Affairs. Hearings held.\" on Sept 30, 2026.",
      "for": [
       "congress-ai-risk-evaluation-act-s-2938-hawley-blumenthal"
      ]
@@ -19628,6 +19642,12 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-27",
+   "row": "congress-ai-risk-evaluation-act-s-2938-hawley-blumenthal",
+   "kind": "news",
+   "change": "The congressional record shows a Senate Homeland Security committee hearing on the AI Risk Evaluation Act, S.2938, on Sept 30, 2026; the bill had not moved since its introduction in Sept 2025."
+  },
   {
    "date": "2026-12-26",
    "row": "states-dec-16-2026-ri-ky-nh-nm-ags-high-risk-ai",
@@ -27733,6 +27753,15 @@
  "ticker": {
   "news": [
    {
+    "date": "2026-12-27",
+    "text": "The congressional record shows a Senate Homeland Security committee hearing on the AI Risk Evaluation Act, S.2938, on Sept 30, 2026; the bill had not moved since its introduction in Sept 2025.",
+    "row": "congress-ai-risk-evaluation-act-s-2938-hawley-blumenthal",
+    "page": "congress.html",
+    "headline": "Hawley and Blumenthal introduce AI Risk Evaluation Act, S.2938",
+    "section": "Congress",
+    "type": "tracker"
+   },
+   {
     "date": "2026-12-26",
     "text": "The four states' request for a court order pausing high-risk AI asks for a fast-tracked hearing and is backed by 133 exhibits, including sworn statements from experts and former AI company staff.",
     "row": "states-dec-16-2026-ri-ky-nh-nm-ags-high-risk-ai",
@@ -28081,15 +28110,6 @@
     "page": "labs.html",
     "headline": "OpenAI resumes restricted use of internal model EIM1 after an incident",
     "section": "Frontier AI companies",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-15",
-    "text": "In a Dec 14 essay, Dean Ball proposed that AI companies carry insurance against losing control of AI systems they test internally, so that uninsurable risks would slow development.",
-    "row": "proposals-dean-ball-is-insurance-the-answer",
-    "page": "proposals.html",
-    "headline": "Dean Ball proposes required insurance for AI tested inside companies",
-    "section": "Non-governmental proposals",
     "type": "tracker"
    }
   ],

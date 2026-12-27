@@ -1925,7 +1925,7 @@ tables:
         No new data centers until federal AI safeguards; export ban to countries without such laws
       Then what?: ''
       Status: Introduced
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-27'
   - id: congress-s3952-future-of-ai-innovation-act
     headline: Young and Cantwell's S.3952 writes the federal AI testing center into law
     summary: >-
@@ -2017,11 +2017,12 @@ tables:
       Status: >-
         HFAC markup Jan 21, 2026 (42–2); reportedly agreed for final NDAA (Bloomberg, Dec 4); not yet
         in published text
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-27'
   - id: congress-ai-risk-evaluation-act-s-2938-hawley-blumenthal
     headline: Hawley and Blumenthal introduce AI Risk Evaluation Act, S.2938
     summary: >-
-      Introduced Sept 29, 2025, the bill concerns evaluating AI; no further details are recorded here.
+      Introduced Sept 29, 2025, the bill concerns evaluating AI; the congressional record lists a Senate
+      Homeland Security committee hearing on it on Sept 30, 2026.
     actions:
     - evals_audits
     status: Introduced bill
@@ -2035,18 +2036,25 @@ tables:
       cosponsors: 2
       committees:
       - Senate Commerce, Science, and Transportation
+      - Senate Homeland Security and Governmental Affairs
       introduced: '2025-09-29'
       text_url: https://www.govinfo.gov/content/pkg/BILLS-119s2938is/html/BILLS-119s2938is.htm
-      status: Introduced
-      status_date: '2025-09-29'
+      status: Hearings held (Homeland Security and Governmental Affairs)
+      status_date: '2026-09-30'
     cells:
       Bill (sponsors): AI Risk Evaluation Act, S.2938 (Hawley, Blumenthal)
       Date: Sept 29, 2025
       Pace what?: Evaluation
       Pace how?: ''
       Then what?: ''
-      Status: Introduced
-    last_checked: '2026-12-06'
+      Status: >-
+        Introduced; Homeland Security and Governmental Affairs hearing held Sept 30, 2026
+    last_checked: '2026-12-27'
+    sources:
+    - url: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2938.xml
+      tier: P
+      quote: Committee on Homeland Security and Governmental Affairs. Hearings held.
+      accessed: '2026-12-27'
 - id: congress-t2
   title: Control surfaces
   kind: levers
@@ -2185,14 +2193,14 @@ tables:
       evals_audits: ○
       incident_reports: ○
       halt_pause: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-27'
   - id: congress-lv-wiener-rutinel-compute-cap
     name: Wiener–Rutinel compute cap
     levers:
       compute_cap: ○
       internal_ai_rd: ○
       evals_audits: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-27'
   - id: congress-lv-safe-ai-act-draft
     name: SAFE AI Act draft
     levers:
@@ -2203,13 +2211,13 @@ tables:
       evals_audits: ○
       incident_reports: ○
       halt_pause: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-27'
   - id: congress-lv-aegis-act-draft
     name: AEGIS Act draft
     levers:
       deployment_limit: ○
       halt_pause: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-27'
   - id: congress-lv-khanna-human-control-over-ai
     name: Khanna, Human Control Over AI
     levers:
@@ -2218,18 +2226,18 @@ tables:
       internal_ai_rd: ○
       evals_audits: ○
       halt_pause: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-27'
   - id: congress-lv-s-5576-warner-schatz-kim
     name: S.5576 Warner–Schatz–Kim
     levers:
       evals_audits: ○
       incident_reports: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-27'
   - id: congress-lv-hawley-murphy-agent-liability
     name: Hawley–Murphy agent liability
     levers:
       deployment_limit: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-27'
   - id: congress-lv-s-5601-banks-gillibrand
     name: S.5601 Banks–Gillibrand
     levers:
