@@ -571,6 +571,17 @@ rows:
     and DoD incident reporting still unknown.
   for:
   - congress-fy27-ndaa-ai-provisions-h-r-8800-s-4784
+- id: src-congress-fy27-ndaa-senate-cloture-update-2026-12-28
+  measure: FY27 NDAA Senate cloture vote fails (update) (2026-12-20)
+  source: >-
+    [P] [GovInfo bill status, S.4784](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4784.xml)
+  check: Updated Dec 28
+  notes: >-
+    Record lists cloture on the motion to proceed to S.4784 not invoked, 56–42 (Record Vote 340), on Dec
+    20, after Thune moved to reconsider an earlier failed cloture vote. H.R.8800 last action Sept 14 (received
+    in the Senate).
+  for:
+  - congress-fy27-ndaa-ai-provisions-h-r-8800-s-4784
 - id: src-congress-senate-banking-lutnick-hearing-2026-12-17
   measure: Senate Banking hearing with Lutnick (update) (2026-12-17)
   source: >-

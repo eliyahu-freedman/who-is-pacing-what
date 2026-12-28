@@ -1,0 +1,33 @@
+url: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+quotes:
+  started rolling out safeguards on our latest Gemini models: >-
+    t even more explicit that using our models to reduce the security of widely used cryptography is prohibited.
+    in line with this policy update, we have started rolling out safeguards on our latest gemini models
+    (presently carbon and neon) intended to prevent using gemini to break widely used cryptographic schemes,
+    weaken hardness assumptions underlying crypt
+  "using our models to reduce the security of widely used cryptography is prohibited": "l, biological,\
+    \ radiological, or nuclear (cbrn) misuse, we will be updating our generative ai prohibited use policy\
+    \ to make it even more explicit that using our models to reduce the security of widely used cryptography\
+    \ is prohibited. in line with this policy update, we have started rolling out safeguards on our latest\
+    \ gemini models (presently carbon and neon) intended to prevent "
+  a limited number of very specific requests: >-
+    e the impact of our new safeguards on defensive security, education, and other parts of science. with
+    these steps, we expect the guardrails to affect a limited number of very specific requests. in particular,
+    defenders engaging in cybersecurity work can still use gemini to port their code to post-quantum cryptography
+    and to secure their sof
+  Carbon and Neon: "idely used cryptography is prohibited. in line with this policy update, we have started\
+    \ rolling out safeguards on our latest gemini models (presently carbon and neon) intended to prevent\
+    \ using gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying\
+    \ cryptography, or reduce the gap "
+  December 27, 2026: "agentic development platform gemini for business use gemini grounded in your business\
+    \ data models research science about build with gemini try gemini december 27, 2026 models dedicated\
+    \ cryptanalysis safeguards for gemini share copied preventing the use of gemini for breaking widely\
+    \ used cryptographic schemes modern "
+  "we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon)": >-
+    o make it even more explicit that using our models to reduce the security of widely used cryptography
+    is prohibited. in line with this policy update, we have started rolling out safeguards on our latest
+    gemini models (presently carbon and neon) intended to prevent using gemini to break widely used cryptographic
+    schemes, weaken hardness assumptions underlying cryptography, or reduce the gap b
+fetched: '2026-12-28'
+fetched_by: script
+page_sha256: 97427620e89eea8ed6ed54546d6cf667736bdbb65e6b4638fe9a1e5202dc35a4

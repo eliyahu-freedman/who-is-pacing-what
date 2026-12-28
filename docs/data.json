@@ -1,7 +1,7 @@
 {
- "as_of": "Dec 27, 2026",
+ "as_of": "Dec 28, 2026",
  "lede": "New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what.\n",
- "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 27, 2026) and the pacing levers each group holds:\n",
+ "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 28, 2026) and the pacing levers each group holds:\n",
  "summary": {
   "legend": "● in force or used · ◐ voluntary or partial · ○ proposed only · blank = nothing in the tracker",
   "columns": [
@@ -2866,17 +2866,17 @@
       {
        "id": "labs-google-deepmind",
        "headline": "Google DeepMind gives cyber defenders first access to new Gemini 4 models",
-       "summary": "Gemini 4 Argon (Sept 30) and Gemini Titanium (Dec 16) went only to vetted cyber-defense partners; Carbon went to defenders first, then general release Nov 10.",
+       "summary": "Gemini 4 Argon (Sept 30) and Titanium (Dec 16) went only to vetted cyber-defense partners; Carbon went to defenders first; Dec 27 safeguards block requests to weaken widely used encryption.",
        "actions": [
         "deployment_limit"
        ],
        "status": "Voluntary commitment",
-       "date_iso": "2026-12-16",
+       "date_iso": "2026-12-27",
        "cells": {
         "Lab": "Google DeepMind",
         "Framework and pause commitment": "Frontier Safety Framework v3.1 (Apr 17), with Tracked Capability Levels.",
         "Embedded or third-party evaluators": "None recorded.",
-        "Pauses and withheld releases (2026)": "Gemini 4 “Argon” restricted to vetted cyber-defense partners, Sept 30. Gemini 4 Carbon to cyber defenders first (Fairwind), Oct 28; general availability Nov 10. Gemini Titanium (cyber defense) “available to approved partners through the new Fairwind Beacon tier”, limited to vetted organizations, Dec 16. FSF still v3.1.",
+        "Pauses and withheld releases (2026)": "Gemini 4 “Argon” restricted to vetted cyber-defense partners, Sept 30. Gemini 4 Carbon to cyber defenders first (Fairwind), Oct 28; general availability Nov 10. Gemini Titanium (cyber defense) “available to approved partners through the new Fairwind Beacon tier”, limited to vetted organizations, Dec 16. Cryptanalysis safeguards rolling out on Carbon and Neon; policy says using its models “to reduce the security of widely used cryptography is prohibited”, Dec 27. FSF still v3.1.",
         "Stance on coordinated pacing": "Hassabis: “direction is correct.” Proposed a FINRA-style standards body that could coordinate a slowdown (Jul 14). Pichai signed the WH accord. Google did not sign the Paris Call (Nov 9)."
        },
        "sources": [
@@ -2903,14 +2903,37 @@
          "tier": "P",
          "quote": "Dec 16, 2026",
          "accessed": "2026-12-17"
+        },
+        {
+         "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+         "tier": "P",
+         "quote": "we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon)",
+         "accessed": "2026-12-28"
+        },
+        {
+         "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+         "tier": "P",
+         "quote": "using our models to reduce the security of widely used cryptography is prohibited",
+         "accessed": "2026-12-28"
+        },
+        {
+         "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+         "tier": "P",
+         "quote": "December 27, 2026",
+         "accessed": "2026-12-28"
         }
        ],
-       "last_checked": "2026-12-17",
+       "last_checked": "2026-12-28",
        "fn": [
         {
          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
          "tier": "P",
          "label": "blog.google"
+        },
+        {
+         "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+         "tier": "P",
+         "label": "deepmind.google"
         },
         {
          "url": "https://deepmind.google/frontier-safety/",
@@ -8462,7 +8485,7 @@
       {
        "id": "congress-fy27-ndaa-ai-provisions-h-r-8800-s-4784",
        "headline": "Fiscal 2027 defense bill, H.R.8800 / S.4784, carries AI and chip-export provisions",
-       "summary": "Leaders reportedly agreed to attach chip-export bills, but the defense bill stalled; Congress passed the chip-export provisions separately as S.6088 on Dec 20–21.",
+       "summary": "Leaders reportedly agreed to attach chip-export bills, but the defense bill stalled, failing a Senate vote on Dec 20; Congress passed the chip-export provisions separately as S.6088.",
        "actions": [
         "incident_reports",
         "chips_data_centers"
@@ -8475,10 +8498,10 @@
         "Pace what?": "DoD AI; chip exports",
         "Pace how?": "House: AGI Preparedness Initiative, DoD AI incident reporting. Senate package: OVERWATCH, Chip Security, MATCH, antitrust carve-out",
         "Then what?": "",
-        "Status": "Leaders reportedly agreed to attach OVERWATCH, Chip Security and MATCH Acts (Bloomberg, Dec 3–4); House failed a third time to advance the NDAA on Dec 17 [S]; the chip-export bills then passed separately as S.6088 (Senate Dec 20, House Dec 21); lapses Jan 3 if not enacted"
+        "Status": "Leaders reportedly agreed to attach OVERWATCH, Chip Security and MATCH Acts (Bloomberg, Dec 3–4); House failed a third time to advance the NDAA on Dec 17 [S]; Senate cloture on proceeding to S.4784 failed 56–42 on Dec 20; the chip-export bills then passed separately as S.6088 (Senate Dec 20, House Dec 21); lapses Jan 3 if not enacted"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-25",
+       "last_checked": "2026-12-28",
        "sources": [
         {
          "url": "https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling",
@@ -8497,6 +8520,12 @@
          "tier": "P",
          "quote": "331 - 0 (Roll no. 382)",
          "accessed": "2026-12-25"
+        },
+        {
+         "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4784.xml",
+         "tier": "P",
+         "quote": "cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42",
+         "accessed": "2026-12-28"
         }
        ],
        "fn": [
@@ -8512,6 +8541,11 @@
         },
         {
          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
+         "tier": "P",
+         "label": "govinfo.gov"
+        },
+        {
+         "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4784.xml",
          "tier": "P",
          "label": "govinfo.gov"
         },
@@ -9177,7 +9211,7 @@
         "evals_audits": "○",
         "incident_reports": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-28"
       },
       {
        "id": "congress-lv-sanders-casar-asi-ban",
@@ -9186,7 +9220,7 @@
         "compute_cap": "○",
         "training_gate": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-28"
       },
       {
        "id": "congress-lv-kennedy-lieu-moran-kill-switches",
@@ -9194,7 +9228,7 @@
        "levers": {
         "halt_pause": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-28"
       },
       {
        "id": "congress-lv-whitesides-stand-down",
@@ -9204,7 +9238,7 @@
         "internal_ai_rd": "○",
         "halt_pause": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-28"
       },
       {
        "id": "congress-lv-thune-cruz-klobuchar-draft",
@@ -9213,7 +9247,7 @@
         "deployment_limit": "○",
         "evals_audits": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-28"
       },
       {
        "id": "congress-lv-h-r-10180-whitesides-harrigan",
@@ -9222,7 +9256,7 @@
         "internal_ai_rd": "○",
         "evals_audits": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-28"
       },
       {
        "id": "congress-lv-frontier-act",
@@ -9235,7 +9269,7 @@
         "incident_reports": "○",
         "halt_pause": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-28"
       },
       {
        "id": "congress-lv-h-r-9914-s-5105-antitrust-safe-harbor",
@@ -9245,7 +9279,7 @@
         "deployment_limit": "○",
         "halt_pause": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-28"
       },
       {
        "id": "congress-lv-s-5061-secure-a-i-development",
@@ -9254,7 +9288,7 @@
         "deployment_limit": "○",
         "evals_audits": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-28"
       },
       {
        "id": "congress-lv-s-6088-export-controls-modernization-act",
@@ -9280,7 +9314,7 @@
         "incident_reports": "○",
         "chips_data_centers": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-28"
       },
       {
        "id": "congress-lv-ai-overwatch-data-center-moratorium",
@@ -15231,6 +15265,18 @@
  ],
  "new": [
   {
+   "row": "labs-google-deepmind",
+   "date": "2026-12-28",
+   "change": "Google DeepMind said on Dec 27 it has started adding safeguards to its latest Gemini models to block their use in weakening widely used encryption, and updated its usage policy to prohibit it.",
+   "status": "new"
+  },
+  {
+   "row": "congress-fy27-ndaa-ai-provisions-h-r-8800-s-4784",
+   "date": "2026-12-28",
+   "change": "The Senate failed, 56 to 42, to end debate on taking up the fiscal 2027 defense bill, S.4784, on Dec 20; the bill lapses on Jan 3 if not enacted.",
+   "status": "updated"
+  },
+  {
    "row": "congress-ai-risk-evaluation-act-s-2938-hawley-blumenthal",
    "date": "2026-12-27",
    "change": "The congressional record shows a Senate Homeland Security committee hearing on the AI Risk Evaluation Act, S.2938, on Sept 30, 2026; the bill had not moved since its introduction in Sept 2025.",
@@ -15249,12 +15295,6 @@
    "status": "new"
   },
   {
-   "row": "congress-fy27-ndaa-ai-provisions-h-r-8800-s-4784",
-   "date": "2026-12-25",
-   "change": "The chip-export provisions planned for the stalled annual defense bill passed separately as S.6088 on Dec 20–21.",
-   "status": "updated"
-  },
-  {
    "row": "congress-senate-banking-hearing-protecting-america-s-ai-a",
    "date": "2026-12-25",
    "change": "Commerce Secretary Lutnick told the Senate Banking Committee on Dec 17 that a rule requiring location software on AI chips was coming within weeks.",
@@ -15270,12 +15310,6 @@
    "row": "proposals-kokotajlo-brake-before-reaching-the-cliff",
    "date": "2026-12-24",
    "change": "Daniel Kokotajlo of the AI Futures Project called on Dec 23 for braking AI research now, ideally with a full pause, or else with waits, freezes or computing caps on AI research.",
-   "status": "new"
-  },
-  {
-   "row": "labs-anthropic-rsp-v3-0-feb-24-v3-4-jul-8-still-curre",
-   "date": "2026-12-24",
-   "change": "Anthropic reported on Dec 21 that it kept a new internal model out of most work on making future AI more capable for 14 days in December, its first such waiting period.",
    "status": "new"
   }
  ],
@@ -16360,6 +16394,16 @@
      "source": "[S] Unite.ai; TestingCatalog; letsdatascience — https://letsdatascience.com/news/google-rolls-out-gemini-4-carbon-to-general-public-9b41bcb4 ; [P] Google November recap (Dec 3) — https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
      "check": "Added Dec 6",
      "notes": "Missed Nov 24. Google's Nov 10 post not opened. Link to US government pre-release testing is from coverage. Nov recap has no FSF mention.",
+     "for": [
+      "labs-google-deepmind"
+     ]
+    },
+    {
+     "id": "src-labs-google-deepmind-cryptanalysis-safeguards-2026-12-27",
+     "measure": "Google DeepMind cryptanalysis safeguards for Gemini (2026-12-27)",
+     "source": "[P] [Google DeepMind](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)",
+     "check": "Updated Dec 28",
+     "notes": "Safeguards on Carbon and Neon and a Prohibited Use Policy update against weakening widely used cryptography; defensive work (post-quantum migration, security review) still allowed. Post cites the Dec 2 NSA/CISA/ONCD advisory. No FSF threshold mentioned.",
      "for": [
       "labs-google-deepmind"
      ]
@@ -17823,6 +17867,16 @@
      "source": "[S] [Roll Call, Dec 17](https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling); [S] [Roll Call, Dec 21](https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature); [P] [GovInfo bill status, S.6088](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml)",
      "check": "Updated Dec 25",
      "notes": "“Third time” House failure is from Roll Call only, marked [S]. Fate of the AGI Preparedness Initiative and DoD incident reporting still unknown.",
+     "for": [
+      "congress-fy27-ndaa-ai-provisions-h-r-8800-s-4784"
+     ]
+    },
+    {
+     "id": "src-congress-fy27-ndaa-senate-cloture-update-2026-12-28",
+     "measure": "FY27 NDAA Senate cloture vote fails (update) (2026-12-20)",
+     "source": "[P] [GovInfo bill status, S.4784](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4784.xml)",
+     "check": "Updated Dec 28",
+     "notes": "Record lists cloture on the motion to proceed to S.4784 not invoked, 56–42 (Record Vote 340), on Dec 20, after Thune moved to reconsider an earlier failed cloture vote. H.R.8800 last action Sept 14 (received in the Senate).",
      "for": [
       "congress-fy27-ndaa-ai-provisions-h-r-8800-s-4784"
      ]
@@ -19642,6 +19696,18 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-28",
+   "row": "labs-google-deepmind",
+   "kind": "news",
+   "change": "Google DeepMind said on Dec 27 it has started adding safeguards to its latest Gemini models to block their use in weakening widely used encryption, and updated its usage policy to prohibit it."
+  },
+  {
+   "date": "2026-12-28",
+   "row": "congress-fy27-ndaa-ai-provisions-h-r-8800-s-4784",
+   "kind": "news",
+   "change": "The Senate failed, 56 to 42, to end debate on taking up the fiscal 2027 defense bill, S.4784, on Dec 20; the bill lapses on Jan 3 if not enacted."
+  },
   {
    "date": "2026-12-27",
    "row": "congress-ai-risk-evaluation-act-s-2938-hawley-blumenthal",
@@ -27753,6 +27819,24 @@
  "ticker": {
   "news": [
    {
+    "date": "2026-12-28",
+    "text": "Google DeepMind said on Dec 27 it has started adding safeguards to its latest Gemini models to block their use in weakening widely used encryption, and updated its usage policy to prohibit it.",
+    "row": "labs-google-deepmind",
+    "page": "labs.html",
+    "headline": "Google DeepMind gives cyber defenders first access to new Gemini 4 models",
+    "section": "Frontier AI companies",
+    "type": "tracker"
+   },
+   {
+    "date": "2026-12-28",
+    "text": "The Senate failed, 56 to 42, to end debate on taking up the fiscal 2027 defense bill, S.4784, on Dec 20; the bill lapses on Jan 3 if not enacted.",
+    "row": "congress-fy27-ndaa-ai-provisions-h-r-8800-s-4784",
+    "page": "congress.html",
+    "headline": "Fiscal 2027 defense bill, H.R.8800 / S.4784, carries AI and chip-export provisions",
+    "section": "Congress",
+    "type": "tracker"
+   },
+   {
     "date": "2026-12-27",
     "text": "The congressional record shows a Senate Homeland Security committee hearing on the AI Risk Evaluation Act, S.2938, on Sept 30, 2026; the bill had not moved since its introduction in Sept 2025.",
     "row": "congress-ai-risk-evaluation-act-s-2938-hawley-blumenthal",
@@ -28092,24 +28176,6 @@
     "page": "proposals.html",
     "headline": "IAPS lays out a plan for an emergency US halt of frontier AI",
     "section": "Non-governmental proposals",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-15",
-    "text": "Added the Oct 9 report by a Berkeley-led working group that studies a pause of at least ten years on frontier AI training, enforced by halting production of chips that can train AI.",
-    "row": "proposals-hardwired-pause-working-group-feasibility",
-    "page": "proposals.html",
-    "headline": "Berkeley-led working group studies a decade-long pause enforced through AI chips",
-    "section": "Non-governmental proposals",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-15",
-    "text": "On Dec 14 OpenAI said it is not pursuing full recursive self-improvement, in which AI builds its successors without human review, and will work toward shared industry rules on pacing.",
-    "row": "labs-openai-preparedness-framework-no-v3-found-restru",
-    "page": "labs.html",
-    "headline": "OpenAI resumes restricted use of internal model EIM1 after an incident",
-    "section": "Frontier AI companies",
     "type": "tracker"
    }
   ],
