@@ -1728,8 +1728,8 @@ tables:
     headline: >-
       Fiscal 2027 defense bill, H.R.8800 / S.4784, carries AI and chip-export provisions
     summary: >-
-      Leaders reportedly agreed to attach chip-export bills, but the defense bill stalled; Congress passed
-      the chip-export provisions separately as S.6088 on Dec 20–21.
+      Leaders reportedly agreed to attach chip-export bills, but the defense bill stalled, failing a Senate
+      vote on Dec 20; Congress passed the chip-export provisions separately as S.6088.
     actions:
     - incident_reports
     - chips_data_centers
@@ -1745,10 +1745,11 @@ tables:
       Then what?: ''
       Status: >-
         Leaders reportedly agreed to attach OVERWATCH, Chip Security and MATCH Acts (Bloomberg, Dec 3–4);
-        House failed a third time to advance the NDAA on Dec 17 [S]; the chip-export bills then passed
-        separately as S.6088 (Senate Dec 20, House Dec 21); lapses Jan 3 if not enacted
+        House failed a third time to advance the NDAA on Dec 17 [S]; Senate cloture on proceeding to S.4784
+        failed 56–42 on Dec 20; the chip-export bills then passed separately as S.6088 (Senate Dec 20,
+        House Dec 21); lapses Jan 3 if not enacted
     added: '2026-11-24'
-    last_checked: '2026-12-25'
+    last_checked: '2026-12-28'
     sources:
     - url: >-
         https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling
@@ -1767,6 +1768,11 @@ tables:
       tier: P
       quote: 331 - 0 (Roll no. 382)
       accessed: '2026-12-25'
+    - url: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4784.xml
+      tier: P
+      quote: >-
+        cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42
+      accessed: '2026-12-28'
   - id: congress-hr9477-ai-incident-reporting-act
     headline: >-
       Moran's AI Incident Reporting Act, H.R.9477, requires seven-day AI incident reports
@@ -2243,37 +2249,37 @@ tables:
     levers:
       evals_audits: ○
       incident_reports: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-28'
   - id: congress-lv-sanders-casar-asi-ban
     name: Sanders–Casar ASI ban
     levers:
       compute_cap: ○
       training_gate: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-28'
   - id: congress-lv-kennedy-lieu-moran-kill-switches
     name: Kennedy; Lieu–Moran kill switches
     levers:
       halt_pause: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-28'
   - id: congress-lv-whitesides-stand-down
     name: Whitesides stand-down
     levers:
       training_gate: ○
       internal_ai_rd: ○
       halt_pause: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-28'
   - id: congress-lv-thune-cruz-klobuchar-draft
     name: Thune–Cruz–Klobuchar draft
     levers:
       deployment_limit: ○
       evals_audits: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-28'
   - id: congress-lv-h-r-10180-whitesides-harrigan
     name: H.R.10180 Whitesides–Harrigan
     levers:
       internal_ai_rd: ○
       evals_audits: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-28'
   - id: congress-lv-frontier-act
     name: FRONTIER Act
     levers:
@@ -2283,20 +2289,20 @@ tables:
       evals_audits: ○
       incident_reports: ○
       halt_pause: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-28'
   - id: congress-lv-h-r-9914-s-5105-antitrust-safe-harbor
     name: H.R.9914 / S.5105 antitrust safe harbor
     levers:
       training_gate: ○
       deployment_limit: ○
       halt_pause: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-28'
   - id: congress-lv-s-5061-secure-a-i-development
     name: S.5061 Secure A.I. Development
     levers:
       deployment_limit: ○
       evals_audits: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-28'
   - id: congress-lv-s-6088-export-controls-modernization-act
     name: S.6088 Export Controls Modernization Act
     levers:
@@ -2315,7 +2321,7 @@ tables:
     levers:
       incident_reports: ○
       chips_data_centers: ○
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-28'
   - id: congress-lv-ai-overwatch-data-center-moratorium
     name: AI OVERWATCH; Data Center Moratorium
     levers:

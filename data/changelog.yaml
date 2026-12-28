@@ -1,6 +1,18 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
+- date: '2026-12-28'
+  row: labs-google-deepmind
+  kind: news
+  change: >-
+    Google DeepMind said on Dec 27 it has started adding safeguards to its latest Gemini models to block
+    their use in weakening widely used encryption, and updated its usage policy to prohibit it.
+- date: '2026-12-28'
+  row: congress-fy27-ndaa-ai-provisions-h-r-8800-s-4784
+  kind: news
+  change: >-
+    The Senate failed, 56 to 42, to end debate on taking up the fiscal 2027 defense bill, S.4784, on Dec
+    20; the bill lapses on Jan 3 if not enacted.
 - date: '2026-12-27'
   row: congress-ai-risk-evaluation-act-s-2938-hawley-blumenthal
   kind: news

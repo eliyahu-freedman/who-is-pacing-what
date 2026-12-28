@@ -501,12 +501,12 @@ tables:
   - id: labs-google-deepmind
     headline: Google DeepMind gives cyber defenders first access to new Gemini 4 models
     summary: >-
-      Gemini 4 Argon (Sept 30) and Gemini Titanium (Dec 16) went only to vetted cyber-defense partners;
-      Carbon went to defenders first, then general release Nov 10.
+      Gemini 4 Argon (Sept 30) and Titanium (Dec 16) went only to vetted cyber-defense partners; Carbon
+      went to defenders first; Dec 27 safeguards block requests to weaken widely used encryption.
     actions:
     - deployment_limit
     status: Voluntary commitment
-    date_iso: '2026-12-16'
+    date_iso: '2026-12-27'
     cells:
       Lab: Google DeepMind
       Framework and pause commitment: Frontier Safety Framework v3.1 (Apr 17), with Tracked Capability
@@ -516,7 +516,8 @@ tables:
         Gemini 4 “Argon” restricted to vetted cyber-defense partners, Sept 30. Gemini 4 Carbon to cyber
         defenders first (Fairwind), Oct 28; general availability Nov 10. Gemini Titanium (cyber defense)
         “available to approved partners through the new Fairwind Beacon tier”, limited to vetted organizations,
-        Dec 16. FSF still v3.1.
+        Dec 16. Cryptanalysis safeguards rolling out on Carbon and Neon; policy says using its models
+        “to reduce the security of widely used cryptography is prohibited”, Dec 27. FSF still v3.1.
       Stance on coordinated pacing: >-
         Hassabis: “direction is correct.” Proposed a FINRA-style standards body that could coordinate
         a slowdown (Jul 14). Pichai signed the WH accord. Google did not sign the Paris Call (Nov 9).
@@ -544,7 +545,21 @@ tables:
       tier: P
       quote: Dec 16, 2026
       accessed: '2026-12-17'
-    last_checked: '2026-12-17'
+    - url: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+      tier: P
+      quote: >-
+        we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon)
+      accessed: '2026-12-28'
+    - url: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+      tier: P
+      quote: >-
+        using our models to reduce the security of widely used cryptography is prohibited
+      accessed: '2026-12-28'
+    - url: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+      tier: P
+      quote: December 27, 2026
+      accessed: '2026-12-28'
+    last_checked: '2026-12-28'
   - id: labs-meta-superintelligence-scaling-framework-updated
     headline: Meta's updated framework lets automated monitors halt high-risk training runs
     summary: >-

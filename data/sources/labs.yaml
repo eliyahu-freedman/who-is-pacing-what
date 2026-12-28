@@ -603,6 +603,17 @@ rows:
     coverage. Nov recap has no FSF mention.
   for:
   - labs-google-deepmind
+- id: src-labs-google-deepmind-cryptanalysis-safeguards-2026-12-27
+  measure: Google DeepMind cryptanalysis safeguards for Gemini (2026-12-27)
+  source: >-
+    [P] [Google DeepMind](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
+  check: Updated Dec 28
+  notes: >-
+    Safeguards on Carbon and Neon and a Prohibited Use Policy update against weakening widely used cryptography;
+    defensive work (post-quantum migration, security review) still allowed. Post cites the Dec 2 NSA/CISA/ONCD
+    advisory. No FSF threshold mentioned.
+  for:
+  - labs-google-deepmind
 - id: src-labs-meta-wang-superintelligence-is-arriving-2026-11
   measure: 'Meta: Wang, “Superintelligence is Arriving” (2026-11-22)'
   source: >-
