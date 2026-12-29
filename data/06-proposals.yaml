@@ -14,6 +14,85 @@ tables:
   - Pace how?
   - Then what?
   rows:
+  - id: proposals-westover-thoughts-on-anthropic-waiting-period-pilot
+    headline: Westover proposes broader, stricter rules for AI company waiting periods
+    summary: >-
+      Reviewing Anthropic's 14-day pilot, he argues a waiting period should cover all work that makes
+      AI more capable, apply to more models and keep a model's research out of its own training.
+    actions:
+    - internal_ai_rd
+    - evals_audits
+    status: Proposal
+    date_iso: '2026-12-28'
+    cells:
+      Proposal: Alek Westover, “Thoughts on Anthropic's Waiting Period Pilot,” LessWrong
+      Date: Dec 28, 2026
+      Pace what?: >-
+        Use of a new model for any work that increases capabilities, incl. during its own training
+      Pace how?: >-
+        Response to Anthropic's 14-day pilot (§2). Lag all capability-raising work, not just “target activities”;
+        lag all models, or any that might push the frontier, or any better than the best of two months
+        earlier; “information boundaries” (e.g. a “sanitization agent”) so a model's AI R&D output does
+        not feed its own training
+      Then what?: >-
+        Auditors to inspect training before exempting “safety patches”; a lag in law must resist gaming.
+        Trigger: new models; exit: not addressed
+    added: '2026-12-29'
+    last_checked: '2026-12-29'
+    sources:
+    - url: >-
+        https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot
+      tier: P
+      quote: 28th Dec 2026
+      accessed: '2026-12-29'
+    - url: >-
+        https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot
+      tier: P
+      quote: >-
+        Deployment lags (aka waiting periods) are a good pacing mechanism, and I’m quite glad that Anthropic
+        is practicing them.
+      accessed: '2026-12-29'
+    - url: >-
+        https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot
+      tier: P
+      quote: >-
+        a deployment lag would ideally restrict using the new model on all work that increases capabilities,
+        not just target activities
+      accessed: '2026-12-29'
+    - url: >-
+        https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot
+      tier: P
+      quote: >-
+        (1) all models must receive lags, (2) any model that might plausibly push the frontier receives
+        a lag, (3) any model better than the best model as of two months ago receives a lag
+      accessed: '2026-12-29'
+    - url: >-
+        https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot
+      tier: P
+      quote: >-
+        instituting information boundaries that prevent “AI R&D intellectual labor” from influencing the
+        training process
+      accessed: '2026-12-29'
+    - url: >-
+        https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot
+      tier: P
+      quote: >-
+        they could have a “sanitization agent” first redact ideas or intellectual work product that might
+        help improve capabilities from the model’s work transcripts
+      accessed: '2026-12-29'
+    - url: >-
+        https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot
+      tier: P
+      quote: >-
+        a rule that allows safety patches should involve having auditors inspect the training process
+      accessed: '2026-12-29'
+    - url: >-
+        https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot
+      tier: P
+      quote: >-
+        A deployment lag in law would need to be more robust to companies trying to game it than Anthropic’s
+        pilot policy
+      accessed: '2026-12-29'
   - id: proposals-kokotajlo-brake-before-reaching-the-cliff
     headline: AI Futures Project's Kokotajlo urges braking AI research now
     summary: >-
@@ -446,7 +525,7 @@ tables:
         Restrict “the buildup of unused algorithmic progress.” Trigger: modeled from Jan 2027; exit: limits
         “could be lifted gradually”
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-29'
   - id: proposals-dwarkesh-patel-anthropic-openai-should-release-t
     headline: Dwarkesh Patel urges 90 days of public use before models build successors
     summary: >-
@@ -467,7 +546,7 @@ tables:
       Then what?: >-
         No enforcer or verifier named. Trigger: none, clock starts at public release; exit: fixed 90 days
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-29'
   - id: proposals-ai-futures-project-lifland-reacting-to-dario-s-w
     headline: AI Futures Project's Lifland says Amodei's proposed 60–90-day wait is too short
     summary: >-
@@ -494,7 +573,7 @@ tables:
         If a deal fails and China races: “resume development as slowly as possible without losing to China.”
         Trigger: pre-emptive; exit: “high confidence” of safe development
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-29'
   - id: proposals-westover-sheffield-safety-case-based-pacing-is-n
     headline: Westover and Sheffield argue against pacing based on companies' safety arguments
     summary: >-
@@ -519,7 +598,7 @@ tables:
         Meanwhile security, alignment work, risk-assessment science; then an international ban or Plan
         B. Trigger: start now; exit: “a science of how to safely build powerful AI”
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-29'
   - id: proposals-govai-charnock-verifying-frontier-ai-pause-claim
     headline: GovAI's Charnock proposes onsite evaluators to verify company-declared AI pauses
     summary: >-
@@ -542,7 +621,7 @@ tables:
         No consequence for a failed claim. Trigger: company-declared; exit: company-stated criteria, verified
         by evaluators
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-29'
   - id: proposals-iaps-ensure-oversight-of-high-risk-ai-developmen
     headline: IAPS memo urges prior federal approval for high-risk AI development
     summary: >-
@@ -571,7 +650,7 @@ tables:
         Corrective orders; DOJ civil penalties and injunctions; criminal liability for willful violations
         if Congress provides. Trigger: 10²⁵ FLOP or capability thresholds; exit: not addressed
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-29'
   - id: proposals-ai-futures-project-larsen-dean-pacing-ai-via-com
     headline: >-
       AI Futures Project proposes capping computing power for capabilities research at 15%
@@ -593,7 +672,7 @@ tables:
         then top 5, all US, international
       Then what?: Cap later tied to safety triggers; buys about a year to build “Plan A or Plan S”
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-29'
   - id: proposals-westover-sheffield-redwood-how-should-we-define
     headline: Westover and Sheffield define which computing power counts as capabilities work
     summary: >-
@@ -616,7 +695,7 @@ tables:
       Then what?: >-
         Definition updated as companies game it; no cap size See also Nov 30 AI Futures Project post.
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-29'
   - id: proposals-ai-futures-project-lifland-verified-compute-allo
     headline: AI Futures Project's Lifland proposes audited disclosures of computing power use
     summary: >-

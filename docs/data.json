@@ -1,7 +1,7 @@
 {
- "as_of": "Dec 28, 2026",
+ "as_of": "Dec 29, 2026",
  "lede": "New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what.\n",
- "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 28, 2026) and the pacing levers each group holds:\n",
+ "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 29, 2026) and the pacing levers each group holds:\n",
  "summary": {
   "legend": "● in force or used · ◐ voluntary or partial · ○ proposed only · blank = nothing in the tracker",
   "columns": [
@@ -9322,7 +9322,7 @@
        "levers": {
         "chips_data_centers": "○"
        },
-       "last_checked": "2026-12-06"
+       "last_checked": "2026-12-29"
       },
       {
        "id": "congress-lv-h-r-11157-rsi-safety-act",
@@ -9532,6 +9532,86 @@
       "Then what?"
      ],
      "rows": [
+      {
+       "id": "proposals-westover-thoughts-on-anthropic-waiting-period-pilot",
+       "headline": "Westover proposes broader, stricter rules for AI company waiting periods",
+       "summary": "Reviewing Anthropic's 14-day pilot, he argues a waiting period should cover all work that makes AI more capable, apply to more models and keep a model's research out of its own training.",
+       "actions": [
+        "internal_ai_rd",
+        "evals_audits"
+       ],
+       "status": "Proposal",
+       "date_iso": "2026-12-28",
+       "cells": {
+        "Proposal": "Alek Westover, “Thoughts on Anthropic's Waiting Period Pilot,” LessWrong",
+        "Date": "Dec 28, 2026",
+        "Pace what?": "Use of a new model for any work that increases capabilities, incl. during its own training",
+        "Pace how?": "Response to Anthropic's 14-day pilot (§2). Lag all capability-raising work, not just “target activities”; lag all models, or any that might push the frontier, or any better than the best of two months earlier; “information boundaries” (e.g. a “sanitization agent”) so a model's AI R&D output does not feed its own training",
+        "Then what?": "Auditors to inspect training before exempting “safety patches”; a lag in law must resist gaming. Trigger: new models; exit: not addressed"
+       },
+       "added": "2026-12-29",
+       "last_checked": "2026-12-29",
+       "sources": [
+        {
+         "url": "https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot",
+         "tier": "P",
+         "quote": "28th Dec 2026",
+         "accessed": "2026-12-29"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot",
+         "tier": "P",
+         "quote": "Deployment lags (aka waiting periods) are a good pacing mechanism, and I’m quite glad that Anthropic is practicing them.",
+         "accessed": "2026-12-29"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot",
+         "tier": "P",
+         "quote": "a deployment lag would ideally restrict using the new model on all work that increases capabilities, not just target activities",
+         "accessed": "2026-12-29"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot",
+         "tier": "P",
+         "quote": "(1) all models must receive lags, (2) any model that might plausibly push the frontier receives a lag, (3) any model better than the best model as of two months ago receives a lag",
+         "accessed": "2026-12-29"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot",
+         "tier": "P",
+         "quote": "instituting information boundaries that prevent “AI R&D intellectual labor” from influencing the training process",
+         "accessed": "2026-12-29"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot",
+         "tier": "P",
+         "quote": "they could have a “sanitization agent” first redact ideas or intellectual work product that might help improve capabilities from the model’s work transcripts",
+         "accessed": "2026-12-29"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot",
+         "tier": "P",
+         "quote": "a rule that allows safety patches should involve having auditors inspect the training process",
+         "accessed": "2026-12-29"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot",
+         "tier": "P",
+         "quote": "A deployment lag in law would need to be more robust to companies trying to game it than Anthropic’s pilot policy",
+         "accessed": "2026-12-29"
+        }
+       ],
+       "fn": [
+        {
+         "url": "https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot",
+         "tier": "P",
+         "label": "lesswrong.com"
+        }
+       ],
+       "title": "Alek Westover, “Thoughts on Anthropic's Waiting Period Pilot,” LessWrong",
+       "date": "Dec 28, 2026",
+       "blurb": "Use of a new model for any work that increases capabilities, incl. during its own training"
+      },
       {
        "id": "proposals-kokotajlo-brake-before-reaching-the-cliff",
        "headline": "AI Futures Project's Kokotajlo urges braking AI research now",
@@ -10005,7 +10085,7 @@
         "Then what?": "Restrict “the buildup of unused algorithmic progress.” Trigger: modeled from Jan 2027; exit: limits “could be lifted gradually”"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-29",
        "fn": [
         {
          "url": "https://blog.aifutures.org/p/analysis-of-limiting-pre-training",
@@ -10034,7 +10114,7 @@
         "Then what?": "No enforcer or verifier named. Trigger: none, clock starts at public release; exit: fixed 90 days"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-29",
        "fn": [
         {
          "url": "https://www.dwarkesh.com/no-internal-external-gap",
@@ -10072,7 +10152,7 @@
         "Then what?": "If a deal fails and China races: “resume development as slowly as possible without losing to China.” Trigger: pre-emptive; exit: “high confidence” of safe development"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-29",
        "fn": [
         {
          "url": "https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the",
@@ -10102,7 +10182,7 @@
         "Then what?": "Meanwhile security, alignment work, risk-assessment science; then an international ban or Plan B. Trigger: start now; exit: “a science of how to safely build powerful AI”"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-29",
        "fn": [
         {
          "url": "https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the",
@@ -10132,7 +10212,7 @@
         "Then what?": "No consequence for a failed claim. Trigger: company-declared; exit: company-stated criteria, verified by evaluators"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-29",
        "fn": [
         {
          "url": "https://www.governance.ai/analysis/verifying-frontier-ai-pause-claims-through-embedded-assessments",
@@ -10164,7 +10244,7 @@
         "Then what?": "Corrective orders; DOJ civil penalties and injunctions; criminal liability for willful violations if Congress provides. Trigger: 10²⁵ FLOP or capability thresholds; exit: not addressed"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-29",
        "fn": [
         {
          "url": "https://www.iaps.ai/research/ensure-oversight-of-high-risk-ai-development",
@@ -10194,7 +10274,7 @@
         "Then what?": "Cap later tied to safety triggers; buys about a year to build “Plan A or Plan S”"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-29",
        "fn": [
         {
          "url": "https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation",
@@ -10229,7 +10309,7 @@
         "Then what?": "Definition updated as companies game it; no cap size See also Nov 30 AI Futures Project post."
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-29",
        "fn": [
         {
          "url": "https://blog.redwoodresearch.org/p/how-should-we-define-capabilities",
@@ -15265,6 +15345,12 @@
  ],
  "new": [
   {
+   "row": "proposals-westover-thoughts-on-anthropic-waiting-period-pilot",
+   "date": "2026-12-29",
+   "change": "Researcher Alek Westover proposed on Dec 28 that AI companies' waiting periods before using new models should cover all work that makes AI more capable and apply to more models than Anthropic's pilot did.",
+   "status": "new"
+  },
+  {
    "row": "labs-google-deepmind",
    "date": "2026-12-28",
    "change": "Google DeepMind said on Dec 27 it has started adding safeguards to its latest Gemini models to block their use in weakening widely used encryption, and updated its usage policy to prohibit it.",
@@ -15305,15 +15391,9 @@
    "date": "2026-12-25",
    "change": "Anthropic released an update to FlashProve on Dec 17, making cryptographic proofs of which AI model answered up to 30 times faster; it says this could help verify pacing.",
    "status": "updated"
-  },
-  {
-   "row": "proposals-kokotajlo-brake-before-reaching-the-cliff",
-   "date": "2026-12-24",
-   "change": "Daniel Kokotajlo of the AI Futures Project called on Dec 23 for braking AI research now, ideally with a full pause, or else with waits, freezes or computing caps on AI research.",
-   "status": "new"
   }
  ],
- "new_total": 45,
+ "new_total": 31,
  "picks": [],
  "sources": [
   {
@@ -17903,6 +17983,16 @@
    ],
    "rows": [
     {
+     "id": "src-proposals-westover-waiting-period-pilot-2026-12-28",
+     "measure": "Alek Westover, “Thoughts on Anthropic's Waiting Period Pilot,” LessWrong (2026-12-28)",
+     "source": "[P] [LessWrong](https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot)",
+     "check": "Added Dec 29",
+     "notes": "Blog post responding to Anthropic's Dec 21 “Piloting a speed limit” report. Proposes broader activity coverage, clearer rules on which models get a lag, information boundaries during training and auditor review of safety-patch exemptions; no enforcer or length of lag set. Found by the collector (LessWrong).",
+     "for": [
+      "proposals-westover-thoughts-on-anthropic-waiting-period-pilot"
+     ]
+    },
+    {
      "id": "src-proposals-kokotajlo-brake-before-reaching-the-cliff-2026-12-23",
      "measure": "Daniel Kokotajlo (AI Futures Project), “Brake before reaching the cliff” (2026-12-23)",
      "source": "[P] [AI Futures Project blog](https://blog.aifutures.org/p/brake-before-reaching-the-cliff)",
@@ -19696,6 +19786,12 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-29",
+   "row": "proposals-westover-thoughts-on-anthropic-waiting-period-pilot",
+   "kind": "news",
+   "change": "Researcher Alek Westover proposed on Dec 28 that AI companies' waiting periods before using new models should cover all work that makes AI more capable and apply to more models than Anthropic's pilot did."
+  },
   {
    "date": "2026-12-28",
    "row": "labs-google-deepmind",
@@ -25402,8 +25498,8 @@
   "state_laws_enacted": 3,
   "state_bills_pending": 11,
   "congress_items": 43,
-  "proposals": 72,
-  "rows": 325
+  "proposals": 73,
+  "rows": 326
  },
  "analysed": [
   "congress-hr11406-international-ai-safety-act",
@@ -25424,6 +25520,7 @@
   "proposals-iaps-break-glass-plan-halt-secure-frontier",
   "proposals-kokotajlo-brake-before-reaching-the-cliff",
   "proposals-sam-marks-why-i-like-input-controls",
+  "proposals-westover-thoughts-on-anthropic-waiting-period-pilot",
   "states-aug-24-2026-alabama-ag-marshall",
   "states-aug-3-nov-13-2026",
   "states-ca-ab-1-assure-act-bauer-kahan",
@@ -25948,6 +26045,17 @@
    "url": "https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the",
    "row": "proposals-ai-futures-project-lifland-reacting-to-dario-s-w",
    "work": "“Reacting to Dario’s ‘We Must Pace the Frontier, Part 2’” (Lifland)"
+  },
+  {
+   "who": "Alek Westover",
+   "type": "research",
+   "design": "deployment_gap",
+   "stance": "proposes",
+   "specifics": "Lag all capability-raising work and all (or all plausibly frontier) models; information boundaries during training",
+   "date": "2026-12-28",
+   "url": "https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot",
+   "row": "proposals-westover-thoughts-on-anthropic-waiting-period-pilot",
+   "work": "“Thoughts on Anthropic's Waiting Period Pilot” (LessWrong)"
   },
   {
    "who": "Westover & Sheffield",
@@ -27819,6 +27927,15 @@
  "ticker": {
   "news": [
    {
+    "date": "2026-12-29",
+    "text": "Researcher Alek Westover proposed on Dec 28 that AI companies' waiting periods before using new models should cover all work that makes AI more capable and apply to more models than Anthropic's pilot did.",
+    "row": "proposals-westover-thoughts-on-anthropic-waiting-period-pilot",
+    "page": "proposals.html",
+    "headline": "Westover proposes broader, stricter rules for AI company waiting periods",
+    "section": "Non-governmental proposals",
+    "type": "tracker"
+   },
+   {
     "date": "2026-12-28",
     "text": "Google DeepMind said on Dec 27 it has started adding safeguards to its latest Gemini models to block their use in weakening widely used encryption, and updated its usage policy to prohibit it.",
     "row": "labs-google-deepmind",
@@ -28167,15 +28284,6 @@
     "page": "states.html",
     "headline": "Governor Newsom orders California agencies to prepare an AI shutdown and self-improvement cap",
     "section": "US states",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-15",
-    "text": "Added a Dec 15 report from the Institute for AI Policy and Strategy on how the US government could halt frontier AI development in an emergency and restart it in stages.",
-    "row": "proposals-iaps-break-glass-plan-halt-secure-frontier",
-    "page": "proposals.html",
-    "headline": "IAPS lays out a plan for an emergency US halt of frontier AI",
-    "section": "Non-governmental proposals",
     "type": "tracker"
    }
   ],
