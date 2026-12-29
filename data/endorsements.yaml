@@ -196,6 +196,18 @@
   url: https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the
   row: proposals-ai-futures-project-lifland-reacting-to-dario-s-w
   work: “Reacting to Dario’s ‘We Must Pace the Frontier, Part 2’” (Lifland)
+- who: Alek Westover
+  type: research
+  design: deployment_gap
+  stance: proposes
+  specifics: >-
+    Lag all capability-raising work and all (or all plausibly frontier) models; information boundaries
+    during training
+  date: '2026-12-28'
+  url: >-
+    https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot
+  row: proposals-westover-thoughts-on-anthropic-waiting-period-pilot
+  work: “Thoughts on Anthropic's Waiting Period Pilot” (LessWrong)
 - who: Westover & Sheffield
   type: research
   design: deployment_gap

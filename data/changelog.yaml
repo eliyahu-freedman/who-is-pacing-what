@@ -1,6 +1,12 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
+- date: '2026-12-29'
+  row: proposals-westover-thoughts-on-anthropic-waiting-period-pilot
+  kind: news
+  change: >-
+    Researcher Alek Westover proposed on Dec 28 that AI companies' waiting periods before using new models
+    should cover all work that makes AI more capable and apply to more models than Anthropic's pilot did.
 - date: '2026-12-28'
   row: labs-google-deepmind
   kind: news

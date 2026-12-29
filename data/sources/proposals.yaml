@@ -5,6 +5,18 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-proposals-westover-waiting-period-pilot-2026-12-28
+  measure: >-
+    Alek Westover, “Thoughts on Anthropic's Waiting Period Pilot,” LessWrong (2026-12-28)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot)
+  check: Added Dec 29
+  notes: >-
+    Blog post responding to Anthropic's Dec 21 “Piloting a speed limit” report. Proposes broader activity
+    coverage, clearer rules on which models get a lag, information boundaries during training and auditor
+    review of safety-patch exemptions; no enforcer or length of lag set. Found by the collector (LessWrong).
+  for:
+  - proposals-westover-thoughts-on-anthropic-waiting-period-pilot
 - id: src-proposals-kokotajlo-brake-before-reaching-the-cliff-2026-12-23
   measure: >-
     Daniel Kokotajlo (AI Futures Project), “Brake before reaching the cliff” (2026-12-23)
