@@ -1,6 +1,13 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
+- date: '2026-12-30'
+  row: proposals-jurkovic-against-safety-case-based-pacing
+  kind: news
+  change: >-
+    Researcher Nikola Jurkovic argued on Dec 29 that AI companies' safety arguments should not be the
+    main way to pace AI, and that caps on computing power or waiting periods for AI research should come
+    first.
 - date: '2026-12-29'
   row: proposals-westover-thoughts-on-anthropic-waiting-period-pilot
   kind: news

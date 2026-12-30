@@ -196,6 +196,28 @@
   url: https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the
   row: proposals-ai-futures-project-lifland-reacting-to-dario-s-w
   work: “Reacting to Dario’s ‘We Must Pace the Frontier, Part 2’” (Lifland)
+- who: Nikola Jurkovic
+  type: research
+  design: allocation
+  stance: proposes
+  specifics: >-
+    An AI R&D compute cap as a primary pacing mechanism, with safety cases gating single runs on top
+  date: '2026-12-29'
+  url: >-
+    https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing
+  row: proposals-jurkovic-against-safety-case-based-pacing
+  work: “Against safety case based pacing” (LessWrong)
+- who: Nikola Jurkovic
+  type: research
+  design: deployment_gap
+  stance: proposes
+  specifics: >-
+    AI R&D deployment lags as a primary pacing mechanism (alternative to a compute cap)
+  date: '2026-12-29'
+  url: >-
+    https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing
+  row: proposals-jurkovic-against-safety-case-based-pacing
+  work: “Against safety case based pacing” (LessWrong)
 - who: Alek Westover
   type: research
   design: deployment_gap
