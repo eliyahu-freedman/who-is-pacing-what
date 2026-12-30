@@ -1,7 +1,7 @@
 {
- "as_of": "Dec 29, 2026",
+ "as_of": "Dec 30, 2026",
  "lede": "New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what.\n",
- "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 29, 2026) and the pacing levers each group holds:\n",
+ "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 30, 2026) and the pacing levers each group holds:\n",
  "summary": {
   "legend": "● in force or used · ◐ voluntary or partial · ○ proposed only · blank = nothing in the tracker",
   "columns": [
@@ -9533,6 +9533,99 @@
      ],
      "rows": [
       {
+       "id": "proposals-jurkovic-against-safety-case-based-pacing",
+       "headline": "Jurkovic argues safety arguments should not be the main way to pace AI",
+       "summary": "He argues company safety arguments are hard to enforce across companies and young as a science, and should only add to caps on computing power or waiting periods for AI research.",
+       "actions": [
+        "compute_cap",
+        "internal_ai_rd",
+        "training_gate"
+       ],
+       "status": "Proposal",
+       "date_iso": "2026-12-29",
+       "cells": {
+        "Proposal": "Nikola Jurkovic, “Against safety case based pacing,” LessWrong",
+        "Date": "Dec 29, 2026",
+        "Pace what?": "AI capabilities progress at companies; argues against safety cases before each training run as the main pacing mechanism",
+        "Pace how?": "Primary: “an AI R&D compute cap or AI R&D deployment lags.” Safety cases gate single training runs and deployments “on top”; companies write holistic “risk reports.” Reasons: hard to enforce across companies, young science, evaluator choice, “algorithmic overhangs”",
+        "Then what?": "Less worried if California, rather than the federal government, mandates reviews. No cap size, lag length, trigger or exit"
+       },
+       "added": "2026-12-30",
+       "last_checked": "2026-12-30",
+       "sources": [
+        {
+         "url": "https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing",
+         "tier": "P",
+         "quote": "29th Dec 2026",
+         "accessed": "2026-12-30"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing",
+         "tier": "P",
+         "quote": "a regime where, before each model is trained, there is a safety case for why that training will be safe",
+         "accessed": "2026-12-30"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing",
+         "tier": "P",
+         "quote": "While safety cases seem valuable as a supplement to pacing, they are extremely flawed as a primary pacing mechanism.",
+         "accessed": "2026-12-30"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing",
+         "tier": "P",
+         "quote": "They are difficult to consistently enforce across companies.",
+         "accessed": "2026-12-30"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing",
+         "tier": "P",
+         "quote": "Without government intervention, companies will likely have a hard time agreeing on evaluators",
+         "accessed": "2026-12-30"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing",
+         "tier": "P",
+         "quote": "Using safety cases as a primary pacing mechanism would likely cause massive algorithmic overhangs",
+         "accessed": "2026-12-30"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing",
+         "tier": "P",
+         "quote": "I’m somewhat less worried about the scenario where the California government mandates safety case based pacing.",
+         "accessed": "2026-12-30"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing",
+         "tier": "P",
+         "quote": "Use an input-based pacing mechanism as the primary one, such as an AI R&D compute cap or AI R&D deployment lags.",
+         "accessed": "2026-12-30"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing",
+         "tier": "P",
+         "quote": "have them gate specific training runs and deployments on top of the input-based pacing mechanism",
+         "accessed": "2026-12-30"
+        },
+        {
+         "url": "https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing",
+         "tier": "P",
+         "quote": "Write risk reports that talk about all of the evidence available",
+         "accessed": "2026-12-30"
+        }
+       ],
+       "fn": [
+        {
+         "url": "https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing",
+         "tier": "P",
+         "label": "lesswrong.com"
+        }
+       ],
+       "title": "Nikola Jurkovic, “Against safety case based pacing,” LessWrong",
+       "date": "Dec 29, 2026",
+       "blurb": "AI capabilities progress at companies; argues against safety cases before each training run as the main pacing mechanism"
+      },
+      {
        "id": "proposals-westover-thoughts-on-anthropic-waiting-period-pilot",
        "headline": "Westover proposes broader, stricter rules for AI company waiting periods",
        "summary": "Reviewing Anthropic's 14-day pilot, he argues a waiting period should cover all work that makes AI more capable, apply to more models and keep a model's research out of its own training.",
@@ -10053,7 +10146,7 @@
         "Then what?": "Labs to publish in advance the thresholds at which waits lengthen, and define “internal R&D.” Trigger: lab-published capability thresholds; exit: not addressed"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-30",
        "fn": [
         {
          "url": "https://lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days",
@@ -10339,7 +10432,7 @@
         "Then what?": "Basis for reallocation, R&D compute caps, internal-deployment lags"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-30",
        "fn": [
         {
          "url": "https://blog.aifutures.org/p/verified-compute-allocation-disclosures",
@@ -10369,7 +10462,7 @@
         "Then what?": "Halts lapse after 30 or 60 days unless renewed"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-30",
        "fn": [
         {
          "url": "https://newsletter.ai-frontiers.org/p/instead-of-nationalizing-ai-give",
@@ -10400,7 +10493,7 @@
         "Then what?": "Pull, root-cause and retrain on any significant issue"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-30",
        "fn": [
         {
          "url": "https://www.lesswrong.com/posts/ZWSstGSwmaxTjQ8W7/minimum-required-pacing-finish-aligning-it-before-you-train-it",
@@ -10430,7 +10523,7 @@
         "Pace how?": "Cal OES sets a Fed-like “maximum safe rate”; independent verification organizations check",
         "Then what?": ""
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-30",
        "fn": [
         {
          "url": "https://secureaiproject.org/california-policy/pacing-the-frontier/",
@@ -10460,7 +10553,7 @@
         "Then what?": "One lab can start alone; shared contract and legislation later"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-30",
        "fn": [
         {
          "url": "https://arxiv.org/abs/2610.13340",
@@ -10504,7 +10597,7 @@
         "Then what?": "Common rule stretches takeoff from 18 to 69 months in one calibration"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-30",
        "fn": [
         {
          "url": "https://arxiv.org/abs/2610.13340",
@@ -10545,7 +10638,7 @@
         "Pace how?": "Representative standard-setting body supervised by state enforcers, instead of an antitrust waiver",
         "Then what?": ""
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-30",
        "fn": [
         {
          "url": "https://washingtonmonthly.com/2026/10/07/how-to-govern-the-pacing-of-the-ai-frontier/",
@@ -10576,7 +10669,7 @@
         "Then what?": "Work pauses until remediated; escalating consequences"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-30",
        "fn": [
         {
          "url": "https://arxiv.org/abs/2610.13340",
@@ -10618,7 +10711,7 @@
         "Then what?": "V&E: an exemption needs public notice and a sunset"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-30",
        "fn": [
         {
          "url": "https://www.velaw.com/insights/four-antitrust-pathways-to-ai-lab-coordination/",
@@ -15345,6 +15438,12 @@
  ],
  "new": [
   {
+   "row": "proposals-jurkovic-against-safety-case-based-pacing",
+   "date": "2026-12-30",
+   "change": "Researcher Nikola Jurkovic argued on Dec 29 that AI companies' safety arguments should not be the main way to pace AI, and that caps on computing power or waiting periods for AI research should come first.",
+   "status": "new"
+  },
+  {
    "row": "proposals-westover-thoughts-on-anthropic-waiting-period-pilot",
    "date": "2026-12-29",
    "change": "Researcher Alek Westover proposed on Dec 28 that AI companies' waiting periods before using new models should cover all work that makes AI more capable and apply to more models than Anthropic's pilot did.",
@@ -15385,15 +15484,9 @@
    "date": "2026-12-25",
    "change": "Commerce Secretary Lutnick told the Senate Banking Committee on Dec 17 that a rule requiring location software on AI chips was coming within weeks.",
    "status": "updated"
-  },
-  {
-   "row": "verification-zero-knowledge-proofs-of-inference",
-   "date": "2026-12-25",
-   "change": "Anthropic released an update to FlashProve on Dec 17, making cryptographic proofs of which AI model answered up to 30 times faster; it says this could help verify pacing.",
-   "status": "updated"
   }
  ],
- "new_total": 31,
+ "new_total": 28,
  "picks": [],
  "sources": [
   {
@@ -17983,6 +18076,16 @@
    ],
    "rows": [
     {
+     "id": "src-proposals-jurkovic-against-safety-case-based-pacing-2026-12-29",
+     "measure": "Nikola Jurkovic, “Against safety case based pacing,” LessWrong (2026-12-29)",
+     "source": "[P] [LessWrong](https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing)",
+     "check": "Added Dec 30",
+     "notes": "Blog post arguing that safety cases should supplement, not replace, an input-based pacing mechanism (AI R&D compute cap or deployment lags). No cap size, lag length or enforcer set. Found by the collector (LessWrong).",
+     "for": [
+      "proposals-jurkovic-against-safety-case-based-pacing"
+     ]
+    },
+    {
      "id": "src-proposals-westover-waiting-period-pilot-2026-12-28",
      "measure": "Alek Westover, “Thoughts on Anthropic's Waiting Period Pilot,” LessWrong (2026-12-28)",
      "source": "[P] [LessWrong](https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot)",
@@ -19786,6 +19889,12 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-30",
+   "row": "proposals-jurkovic-against-safety-case-based-pacing",
+   "kind": "news",
+   "change": "Researcher Nikola Jurkovic argued on Dec 29 that AI companies' safety arguments should not be the main way to pace AI, and that caps on computing power or waiting periods for AI research should come first."
+  },
   {
    "date": "2026-12-29",
    "row": "proposals-westover-thoughts-on-anthropic-waiting-period-pilot",
@@ -25498,8 +25607,8 @@
   "state_laws_enacted": 3,
   "state_bills_pending": 11,
   "congress_items": 43,
-  "proposals": 73,
-  "rows": 326
+  "proposals": 74,
+  "rows": 327
  },
  "analysed": [
   "congress-hr11406-international-ai-safety-act",
@@ -25518,6 +25627,7 @@
   "proposals-gould-bostock-a-60-day-waiting-period-would-dela",
   "proposals-hardwired-pause-working-group-feasibility",
   "proposals-iaps-break-glass-plan-halt-secure-frontier",
+  "proposals-jurkovic-against-safety-case-based-pacing",
   "proposals-kokotajlo-brake-before-reaching-the-cliff",
   "proposals-sam-marks-why-i-like-input-controls",
   "proposals-westover-thoughts-on-anthropic-waiting-period-pilot",
@@ -26045,6 +26155,28 @@
    "url": "https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the",
    "row": "proposals-ai-futures-project-lifland-reacting-to-dario-s-w",
    "work": "“Reacting to Dario’s ‘We Must Pace the Frontier, Part 2’” (Lifland)"
+  },
+  {
+   "who": "Nikola Jurkovic",
+   "type": "research",
+   "design": "allocation",
+   "stance": "proposes",
+   "specifics": "An AI R&D compute cap as a primary pacing mechanism, with safety cases gating single runs on top",
+   "date": "2026-12-29",
+   "url": "https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing",
+   "row": "proposals-jurkovic-against-safety-case-based-pacing",
+   "work": "“Against safety case based pacing” (LessWrong)"
+  },
+  {
+   "who": "Nikola Jurkovic",
+   "type": "research",
+   "design": "deployment_gap",
+   "stance": "proposes",
+   "specifics": "AI R&D deployment lags as a primary pacing mechanism (alternative to a compute cap)",
+   "date": "2026-12-29",
+   "url": "https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing",
+   "row": "proposals-jurkovic-against-safety-case-based-pacing",
+   "work": "“Against safety case based pacing” (LessWrong)"
   },
   {
    "who": "Alek Westover",
@@ -27927,6 +28059,15 @@
  "ticker": {
   "news": [
    {
+    "date": "2026-12-30",
+    "text": "Researcher Nikola Jurkovic argued on Dec 29 that AI companies' safety arguments should not be the main way to pace AI, and that caps on computing power or waiting periods for AI research should come first.",
+    "row": "proposals-jurkovic-against-safety-case-based-pacing",
+    "page": "proposals.html",
+    "headline": "Jurkovic argues safety arguments should not be the main way to pace AI",
+    "section": "Non-governmental proposals",
+    "type": "tracker"
+   },
+   {
     "date": "2026-12-29",
     "text": "Researcher Alek Westover proposed on Dec 28 that AI companies' waiting periods before using new models should cover all work that makes AI more capable and apply to more models than Anthropic's pilot did.",
     "row": "proposals-westover-thoughts-on-anthropic-waiting-period-pilot",
@@ -28276,15 +28417,6 @@
     "headline": "Google DeepMind",
     "section": "Frontier AI companies",
     "type": "event"
-   },
-   {
-    "date": "2026-12-15",
-    "text": "On Dec 11 Governor Newsom ordered California agencies to prepare ways to measure AI-driven AI research and guidance for emergency shutdowns of AI models, ready for bills now before the Legislature.",
-    "row": "states-dec-11-2026-gov-newsom-ca-eo-n-16-26",
-    "page": "states.html",
-    "headline": "Governor Newsom orders California agencies to prepare an AI shutdown and self-improvement cap",
-    "section": "US states",
-    "type": "tracker"
    }
   ],
   "context": [

@@ -14,6 +14,94 @@ tables:
   - Pace how?
   - Then what?
   rows:
+  - id: proposals-jurkovic-against-safety-case-based-pacing
+    headline: Jurkovic argues safety arguments should not be the main way to pace AI
+    summary: >-
+      He argues company safety arguments are hard to enforce across companies and young as a science,
+      and should only add to caps on computing power or waiting periods for AI research.
+    actions:
+    - compute_cap
+    - internal_ai_rd
+    - training_gate
+    status: Proposal
+    date_iso: '2026-12-29'
+    cells:
+      Proposal: Nikola Jurkovic, “Against safety case based pacing,” LessWrong
+      Date: Dec 29, 2026
+      Pace what?: >-
+        AI capabilities progress at companies; argues against safety cases before each training run as
+        the main pacing mechanism
+      Pace how?: >-
+        Primary: “an AI R&D compute cap or AI R&D deployment lags.” Safety cases gate single training
+        runs and deployments “on top”; companies write holistic “risk reports.” Reasons: hard to enforce
+        across companies, young science, evaluator choice, “algorithmic overhangs”
+      Then what?: >-
+        Less worried if California, rather than the federal government, mandates reviews. No cap size,
+        lag length, trigger or exit
+    added: '2026-12-30'
+    last_checked: '2026-12-30'
+    sources:
+    - url: >-
+        https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing
+      tier: P
+      quote: 29th Dec 2026
+      accessed: '2026-12-30'
+    - url: >-
+        https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing
+      tier: P
+      quote: >-
+        a regime where, before each model is trained, there is a safety case for why that training will
+        be safe
+      accessed: '2026-12-30'
+    - url: >-
+        https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing
+      tier: P
+      quote: >-
+        While safety cases seem valuable as a supplement to pacing, they are extremely flawed as a primary
+        pacing mechanism.
+      accessed: '2026-12-30'
+    - url: >-
+        https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing
+      tier: P
+      quote: They are difficult to consistently enforce across companies.
+      accessed: '2026-12-30'
+    - url: >-
+        https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing
+      tier: P
+      quote: >-
+        Without government intervention, companies will likely have a hard time agreeing on evaluators
+      accessed: '2026-12-30'
+    - url: >-
+        https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing
+      tier: P
+      quote: >-
+        Using safety cases as a primary pacing mechanism would likely cause massive algorithmic overhangs
+      accessed: '2026-12-30'
+    - url: >-
+        https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing
+      tier: P
+      quote: >-
+        I’m somewhat less worried about the scenario where the California government mandates safety case
+        based pacing.
+      accessed: '2026-12-30'
+    - url: >-
+        https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing
+      tier: P
+      quote: >-
+        Use an input-based pacing mechanism as the primary one, such as an AI R&D compute cap or AI R&D
+        deployment lags.
+      accessed: '2026-12-30'
+    - url: >-
+        https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing
+      tier: P
+      quote: >-
+        have them gate specific training runs and deployments on top of the input-based pacing mechanism
+      accessed: '2026-12-30'
+    - url: >-
+        https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing
+      tier: P
+      quote: Write risk reports that talk about all of the evidence available
+      accessed: '2026-12-30'
   - id: proposals-westover-thoughts-on-anthropic-waiting-period-pilot
     headline: Westover proposes broader, stricter rules for AI company waiting periods
     summary: >-
@@ -497,7 +585,7 @@ tables:
         Labs to publish in advance the thresholds at which waits lengthen, and define “internal R&D.”
         Trigger: lab-published capability thresholds; exit: not addressed
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-30'
   - id: proposals-ai-futures-project-larsen-lifland-westover-analy
     headline: AI Futures Project weighs OpenAI's proposed limits on early model training
     summary: >-
@@ -715,7 +803,7 @@ tables:
         Congress
       Then what?: Basis for reallocation, R&D compute caps, internal-deployment lags
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-30'
   - id: proposals-arbel-goldstein-salib-instead-of-nationalizing-a
     headline: Arbel, Goldstein and Salib propose a government pause button for AI
     summary: >-
@@ -737,7 +825,7 @@ tables:
         deferential court review
       Then what?: Halts lapse after 30 or 60 days unless renewed
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-30'
   - id: proposals-orthonormal-minimum-required-pacing-finish-align
     headline: Orthonormal argues each model must be aligned before training the next
     summary: >-
@@ -758,7 +846,7 @@ tables:
         Independent orgs red-team checkpoints with full access; restricted deployment first
       Then what?: Pull, root-cause and retrain on any significant issue
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-30'
   - id: proposals-secure-ai-project-how-california-can-pace-the-fr
     headline: Secure AI Project proposes California set a “maximum safe rate” for AI
     summary: >-
@@ -777,7 +865,7 @@ tables:
       Pace how?: >-
         Cal OES sets a Fed-like “maximum safe rate”; independent verification organizations check
       Then what?: ''
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-30'
   - id: proposals-rosenbacke-et-al-who-can-say-no-arxiv-2610-13340
     headline: >-
       Rosenbacke and colleagues propose public clocks comparing AI building and checking
@@ -798,7 +886,7 @@ tables:
         stop authority
       Then what?: One lab can start alone; shared contract and legislation later
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-30'
   - id: proposals-li-gan-three-economics-papers-arxiv-2610-11093-2
     headline: Li Gan's economics papers model shared limits on research computing power
     summary: >-
@@ -817,7 +905,7 @@ tables:
         plus deadline
       Then what?: Common rule stretches takeoff from 18 to 69 months in one calibration
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-30'
   - id: proposals-hanley-rao-open-markets-washington-monthly
     headline: Open Markets' Hanley and Rao propose a state-supervised AI pacing standards body
     summary: >-
@@ -833,7 +921,7 @@ tables:
       Pace how?: >-
         Representative standard-setting body supervised by state enforcers, instead of an antitrust waiver
       Then what?: ''
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-30'
   - id: proposals-bodkin-sokhansanj-hadfield-comprehension-audits
     headline: >-
       Bodkin, Sokhansanj and Hadfield propose “comprehension audits” of AI-generated research
@@ -853,7 +941,7 @@ tables:
       Pace how?: Responsible humans must explain each contribution to auditors embedded in teams
       Then what?: Work pauses until remediated; escalating consequences
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-30'
   - id: proposals-antitrust-pathways-vinson-elkins-itif-american-a
     headline: Vinson & Elkins, ITIF and American Action Forum weigh antitrust paths
     summary: >-
@@ -872,7 +960,7 @@ tables:
         standards not inherently anticompetitive. AAF: no exemption; standards bodies and liability
       Then what?: 'V&E: an exemption needs public notice and a sunset'
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-30'
   - id: proposals-hastings-woodhouse-what-would-it-mean-to-ban-rsi
     headline: Hastings-Woodhouse examines what banning self-improving AI would mean
     summary: >-

@@ -1,0 +1,87 @@
+url: >-
+  https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing
+quotes:
+  29th Dec 2026: >-
+    against safety case based pacing - lesswrong x lesswrong lw login ai frontpage 27 against safety case
+    based pacing by nikola jurkovic 29th dec 2026 10 min read 2 27 ai companies are saying they want to
+    pace the frontier, but they have still not settled on a central pacing mechanism. there are var
+  "While safety cases seem valuable as a supplement to pacing, they are extremely flawed as a primary pacing mechanism.": >-
+    run," and that "the industry should move together on this, with shared standards across ai labs for
+    what constitutes sufficient evidence to proceed." while safety cases seem valuable as a supplement
+    to pacing, they are extremely flawed as a primary pacing mechanism. i think this for a number of reasons:
+    they are difficult to consistently enforce across companies. making them more consistently enforceable
+    across c
+  They are difficult to consistently enforce across companies.: " safety cases seem valuable as a supplement\
+    \ to pacing, they are extremely flawed as a primary pacing mechanism. i think this for a number of\
+    \ reasons: they are difficult to consistently enforce across companies. making them more consistently\
+    \ enforceable across companies would make them less faithfully represent the views of risk assessment\
+    \ staff. the science "
+  "Without government intervention, companies will likely have a hard time agreeing on evaluators": >-
+    ssessment staff. the science of both alignment and control safety cases is very young, and we have
+    no indication that such safety cases are reliable. without government intervention, companies will
+    likely have a hard time agreeing on evaluators, which would drag out the time until the pacing regime
+    goes into effect and make it harder to practice this regime while stakes are relatively low. u
+  "Using safety cases as a primary pacing mechanism would likely cause massive algorithmic overhangs": >-
+    s, which would drag out the time until the pacing regime goes into effect and make it harder to practice
+    this regime while stakes are relatively low. using safety cases as a primary pacing mechanism would
+    likely cause massive algorithmic overhangs, and risk extremely fast ai progress if the pacing regime
+    ends or a model is approved by mistake. in the rest of this post, i describe each of my wor
+  "I think safety cases should supplement an input-based pacing mechanism, like AI R&D compute caps or AI R&D usage lags.": " enforceable.\
+    \ sam marks has a post explaining why input-based pacing mechanisms seem like a good way forward,\
+    \ and i basically agree with it. overall, i think safety cases should supplement an input-based pacing\
+    \ mechanism, like ai r&d compute caps or ai r&d usage lags. they should be used before every training\
+    \ run and act as an additional pacing mechanism. ideally, they would be built off of risk reports\
+    \ which more "
+  "Use an input-based pacing mechanism as the primary one, such as an AI R&D compute cap or AI R&D deployment lags.": >-
+    rts that talk about all of the evidence available and how it adds up to form a coherent picture about
+    the risk and safety of the company's practices. use an input-based pacing mechanism as the primary
+    one, such as an ai r&d compute cap or ai r&d deployment lags. have safety cases that make the case
+    that a specific training run or deployment is safe, and have them gate specific training runs and
+    deployments on
+  "have them gate specific training runs and deployments on top of the input-based pacing mechanism": >-
+    such as an ai r&d compute cap or ai r&d deployment lags. have safety cases that make the case that
+    a specific training run or deployment is safe, and have them gate specific training runs and deployments
+    on top of the input-based pacing mechanism. but do not use them as your primary pacing mechanism.
+    2 comments 2 ai frontpage 27 new comment submit 2 comments , sorted by top scoring click to hi
+  Write risk reports that talk about all of the evidence available: >-
+    f progress through an input-based pacing mechanism, and gate individual jumps in the graph with safety
+    cases. my overall recommendation to companies: write risk reports that talk about all of the evidence
+    available and how it adds up to form a coherent picture about the risk and safety of the company's
+    practices. use an input-based pacing mechanism as the primar
+  "I’m somewhat less worried about the scenario where the California government mandates safety case based pacing.": >-
+    ent will be very uncorrelated with the actual level of risk, which would be a mostly ineffective pacing
+    regime. california government mandates pacing i'm somewhat less worried about the scenario where the
+    california government mandates safety case based pacing. i think the california government, especially
+    oes, has a more sensible level of technical expertise and taste on ai safety questions. i think oes
+    cou
+  "a regime where, before each model is trained, there is a safety case for why that training will be safe": >-
+    ating around, including r&d compute caps or delays between training a model and using it for r&d.
+    among these proposals is safety case based pacing , a regime where, before each model is trained,
+    there is a safety case for why that training will be safe, and this is the main way that the company
+    paces ai capabilities progress. typically, people imagine that these safety cases will cover both
+    alignmen
+  ? >-
+    a third-party evaluator with employee-level access would review each safety case and have the ability
+    to stop a training run
+  : >-
+    ay that the company paces ai capabilities progress. typically, people imagine that these safety cases
+    will cover both alignment and control, and that a third-party evaluator with employee-level access
+    would review each safety case and have the ability to stop a training run if the safety case is inadequate.
+    openai seems to be actively promoting safety cases as a primary pacing mechanism. sam altman wrote
+    that "proceeding
+  Sam Marks has a: ' think they are better overall. capabilities r&d compute caps or ai r&d deployment
+    lags have the major upside of being more consistently enforceable. sam marks has a post explaining
+    why input-based pacing mechanisms seem like a good way forward, and i basically agree with it. overall,
+    i think safety cases should s'
+  and I basically agree with it: " major upside of being more consistently enforceable. sam marks has\
+    \ a post explaining why input-based pacing mechanisms seem like a good way forward, and i basically\
+    \ agree with it. overall, i think safety cases should supplement an input-based pacing mechanism,\
+    \ like ai r&d compute caps or ai r&d usage lags. they should be used "
+  stop a training run if the safety case is inadequate: >-
+    l cover both alignment and control, and that a third-party evaluator with employee-level access would
+    review each safety case and have the ability to stop a training run if the safety case is inadequate.
+    openai seems to be actively promoting safety cases as a primary pacing mechanism. sam altman wrote
+    that "proceeding with increasingly intelligent mo
+fetched: '2026-12-30'
+fetched_by: script
+page_sha256: 3eb18df8febbfa83bb288b85ed52ce9f6cb06f483f0a8784854cbffcab38ae4b

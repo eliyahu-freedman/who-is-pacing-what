@@ -5,6 +5,17 @@ columns:
 - Check
 - Notes
 rows:
+- id: src-proposals-jurkovic-against-safety-case-based-pacing-2026-12-29
+  measure: Nikola Jurkovic, “Against safety case based pacing,” LessWrong (2026-12-29)
+  source: >-
+    [P] [LessWrong](https://www.lesswrong.com/posts/5fsK2ZgdYiFucWEco/against-safety-case-based-pacing)
+  check: Added Dec 30
+  notes: >-
+    Blog post arguing that safety cases should supplement, not replace, an input-based pacing mechanism
+    (AI R&D compute cap or deployment lags). No cap size, lag length or enforcer set. Found by the collector
+    (LessWrong).
+  for:
+  - proposals-jurkovic-against-safety-case-based-pacing
 - id: src-proposals-westover-waiting-period-pilot-2026-12-28
   measure: >-
     Alek Westover, “Thoughts on Anthropic's Waiting Period Pilot,” LessWrong (2026-12-28)
