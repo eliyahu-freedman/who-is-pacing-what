@@ -979,7 +979,7 @@ tables:
         9-month lag rule (from AI Futures Project); caps on autonomous agent-hours; caps on compute for
         autonomous R&D
       Then what?: ''
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-31'
   - id: proposals-cambridge-casp-chan-pachocki-hinton-bengio-clark
     headline: >-
       Cambridge researchers including Hinton and Bengio examine an AI intelligence explosion
@@ -1002,7 +1002,7 @@ tables:
         Embedded auditors; mandatory reporting of R&D-automation indicators; monitoring that can shut
         experiments down
       Then what?: Possible limits on capability growth
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-31'
   - id: proposals-trout-kvist-dattani-bootstrapping-frontier-ai-go
     headline: Trout, Kvist and Dattani propose an insurer owned by AI companies
     summary: >-
@@ -1024,7 +1024,7 @@ tables:
         third-party evaluators; uses the McCarran-Ferguson antitrust carve-out
       Then what?: Coverage suspension or expulsion; mandatory insurance could follow
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-31'
   - id: proposals-ezra-klein-nyt
     headline: Ezra Klein calls for banning AI that improves itself
     summary: >-
@@ -1041,7 +1041,7 @@ tables:
       Pace what?: Recursive self-improvement
       Pace how?: Ban
       Then what?: ''
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-31'
   - id: proposals-pacing-tech-douglas-dillon-leech-avin-kulveit-du
     headline: Pacing.tech researchers publish a framework and research agenda for pacing AI
     summary: >-
@@ -1061,7 +1061,7 @@ tables:
         liability, taxes
       Then what?: Map how interventions end; dry runs and wargames
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-31'
   - id: proposals-wheeler-brookings-why-ai-safety-requires-more-th
     headline: Brookings' Wheeler argues AI safety needs more than industry self-regulation
     summary: >-
@@ -1081,7 +1081,7 @@ tables:
         delay or deny release
       Then what?: US–China coordination on release schedules
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-31'
   - id: proposals-leicht-singer-carnegie-what-would-need-to-happen
     headline: Carnegie's Leicht and Singer outline what slowing AI development would take
     summary: >-
@@ -1102,7 +1102,7 @@ tables:
         reporting
       Then what?: Government endorses, codifies against defectors, then internationalizes
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-31'
   - id: proposals-dario-amodei-we-must-pace-the-frontier
     headline: Dario Amodei calls for regulating the pace of AI self-improvement
     summary: >-
@@ -1121,7 +1121,7 @@ tables:
       Then what?: >-
         Part 2 (Nov 30) adds a 60–90-day wait before new models are used for AI R&D, extendable by an
         agency
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-31'
   - id: proposals-iaps-priorities-for-frontier-ai-policy
     headline: IAPS priorities include an antitrust safe harbor and shutdown drills
     summary: >-
@@ -1140,7 +1140,7 @@ tables:
       Pace how?: >-
         Antitrust safe harbor; industry limits; mandatory evaluation before consequential internal deployment
       Then what?: Rehearsed shutdown drills
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-31'
   - id: proposals-institute-for-progress-23-recommendations
     headline: Institute for Progress issues 23 recommendations on automated AI research
     summary: >-
@@ -1160,7 +1160,7 @@ tables:
       Then what?: >-
         If thresholds are crossed, compute and researchers move to diffusion and safety; CAISI co-leads
         an AI Verification Consortium
-    last_checked: '2026-12-06'
+    last_checked: '2026-12-31'
   - id: proposals-ai-futures-project-how-to-pace-the-us-frontier
     headline: AI Futures Project lays out four federal options to pace AI
     summary: >-
