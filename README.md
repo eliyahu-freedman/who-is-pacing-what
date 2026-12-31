@@ -14,7 +14,7 @@ New pacing proposals are being published everyday. Here is a guide to keep track
 - **RI, KY, NH, NM AGs (bipartisan): Suit in US District Court for RI vs OpenAI, Anthropic, Google/Alphabet, Meta, SpaceX…** (US states). The four states' request for a court order pausing high-risk AI asks for a fast-tracked hearing and is backed by 133 exhibits, including sworn statements from experts and former AI company staff.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-dec-16-2026-ri-ky-nh-nm-ags-high-risk-ai)
 - **Export Controls Modernization Act of 2026, S.6088 (Cotton; Ricketts, Banks, Kennedy, McCormick, Schumer, Warren, Kim)** (Congress). Congress passed the Export Controls Modernization Act, S.6088, on Dec 20–21; it would require licenses for advanced AI chip exports to China and other countries of concern and now awaits the President.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-s6088-export-controls-modernization-act)
 - **Senate Banking hearing, “Protecting America's AI Advantage: Oversight of U.S. Export Controls” (T. Scott)** (Congress). Commerce Secretary Lutnick told the Senate Banking Committee on Dec 17 that a rule requiring location software on AI chips was coming within weeks.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-senate-banking-hearing-protecting-america-s-ai-a)
-- …and 20 more: [what changed](https://eliyahu-freedman.github.io/who-is-pacing-what/changes.html)
+- …and 19 more: [what changed](https://eliyahu-freedman.github.io/who-is-pacing-what/changes.html)
 
 ## Who holds which pacing levers
 
@@ -47,7 +47,7 @@ New pacing proposals are being published everyday. Here is a guide to keep track
 
 ## How this is kept up to date
 
-Last checked: **Dec 30, 2026** · 327 rows.
+Last checked: **Dec 31, 2026** · 327 rows.
 
 An AI agent (Claude) checks for new pacing measures every day and opens a pull request. A change is merged automatically only if every new or changed row cites a primary source (or two independent secondary ones) and each cited quote is found on the source page by `scripts/check.py`. Deletions and leads it cannot confirm wait for a human. The lede, introduction and picks are written by hand and never edited by the agent.
 

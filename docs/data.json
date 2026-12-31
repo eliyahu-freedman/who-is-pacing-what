@@ -1,7 +1,7 @@
 {
- "as_of": "Dec 30, 2026",
+ "as_of": "Dec 31, 2026",
  "lede": "New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what.\n",
- "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 30, 2026) and the pacing levers each group holds:\n",
+ "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 31, 2026) and the pacing levers each group holds:\n",
  "summary": {
   "legend": "● in force or used · ◐ voluntary or partial · ○ proposed only · blank = nothing in the tracker",
   "columns": [
@@ -10755,7 +10755,7 @@
         "Pace how?": "9-month lag rule (from AI Futures Project); caps on autonomous agent-hours; caps on compute for autonomous R&D",
         "Then what?": ""
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-31",
        "fn": [
         {
          "url": "https://www.lesswrong.com/posts/ZT2rKu3Z6RaargYYF/what-is-recursive-self-improvement-and-what-would-it-mean-to",
@@ -10785,7 +10785,7 @@
         "Pace how?": "Embedded auditors; mandatory reporting of R&D-automation indicators; monitoring that can shut experiments down",
         "Then what?": "Possible limits on capability growth"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-31",
        "fn": [
         {
          "url": "https://casp.ac/reports/intelligence-explosion",
@@ -10816,7 +10816,7 @@
         "Then what?": "Coverage suspension or expulsion; mandatory insurance could follow"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-31",
        "fn": [
         {
          "url": "https://www.lawfaremedia.org/article/bootstrapping-frontier-ai-governance-by-mutualizing-risk",
@@ -10845,7 +10845,7 @@
         "Pace how?": "Ban",
         "Then what?": ""
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-31",
        "fn": [
         {
          "url": "https://aiweekly.co/alerts/nyts-klein-urges-regulatory-ban-on-recursive-ai-self-improvement",
@@ -10872,7 +10872,7 @@
         "Then what?": "Map how interventions end; dry runs and wargames"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-31",
        "fn": [
         {
          "url": "https://www.lesswrong.com/posts/E5SmpFsGPNpYjf92c/pacing-the-frontier-a-framework-and-research-agenda",
@@ -10917,7 +10917,7 @@
         "Then what?": "US–China coordination on release schedules"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-31",
        "fn": [
         {
          "url": "https://www.lesswrong.com/posts/E5SmpFsGPNpYjf92c/pacing-the-frontier-a-framework-and-research-agenda",
@@ -10963,7 +10963,7 @@
         "Then what?": "Government endorses, codifies against defectors, then internationalizes"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-31",
        "fn": [
         {
          "url": "https://www.lesswrong.com/posts/E5SmpFsGPNpYjf92c/pacing-the-frontier-a-framework-and-research-agenda",
@@ -11006,7 +11006,7 @@
         "Pace how?": "Regulation of all US frontier companies; “checkpoints”; a “speed limit” in an international agreement",
         "Then what?": "Part 2 (Nov 30) adds a 60–90-day wait before new models are used for AI R&D, extendable by an agency"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-31",
        "fn": [
         {
          "url": "https://darioamodei.com/post/we-must-pace-the-frontier",
@@ -11036,7 +11036,7 @@
         "Pace how?": "Antitrust safe harbor; industry limits; mandatory evaluation before consequential internal deployment",
         "Then what?": "Rehearsed shutdown drills"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-31",
        "fn": [
         {
          "url": "https://www.iaps.ai/research/priorities-for-frontier-ai-policy",
@@ -11066,7 +11066,7 @@
         "Pace how?": "If-then thresholds; infrastructure built now",
         "Then what?": "If thresholds are crossed, compute and researchers move to diffusion and safety; CAISI co-leads an AI Verification Consortium"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2026-12-31",
        "fn": [
         {
          "url": "https://www.noahpinion.blog/p/23-low-regret-recommendations-for",
@@ -15486,7 +15486,7 @@
    "status": "updated"
   }
  ],
- "new_total": 28,
+ "new_total": 27,
  "picks": [],
  "sources": [
   {
