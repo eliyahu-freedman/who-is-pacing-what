@@ -29,11 +29,13 @@ rows:
   - states-ny-responsible-data-center-development-act-s1064
 - id: src-states-ny-raise-act-chapter-amendment-s8828-a9449-ch-96
   measure: 'NY: RAISE Act chapter amendment, S8828/A9449 (Ch. 96 of 2026) (2026-03-27)'
-  source: '[P] [NY Senate](https://www.nysenate.gov/legislation/bills/2025/S8828)'
-  check: Matches
+  source: >-
+    [P] [NY Senate](https://www.nysenate.gov/legislation/bills/2025/S8828); [NY Assembly](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08828&term=2025&Summary=Y&Actions=Y&Text=Y)
+  check: Updated Jan 1
   notes: >-
     Signed chap.96 on Mar 27, 2026; substituted for A9449; DFS office; effective Jan 1, 2027. Primary
-    replaces Cooley.
+    replaces Cooley. Jan 1, 2027: bill text § 3 sets the RAISE Act's effective date to January 1, 2027
+    and § 5 makes sections 1, 2 and 4 take effect on the same date; stage changed to In force.
   for:
   - states-ny-raise-act-chapter-amendment-s8828-a9449-ch-96
 - id: src-states-il-sb-315-ai-safety-measures-act-2026-07-06

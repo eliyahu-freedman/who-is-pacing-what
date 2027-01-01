@@ -2,7 +2,7 @@
 
 | State | Measure | Stage | Date and next step |
 |---|---|---|---|
-| NY | RAISE Act chapter amendment, S8828/A9449 (Ch. 96 of 2026) | Enacted | Signed Mar 27, 2026; effective Jan 1, 2027 Sources: [1](https://www.nysenate.gov/legislation/bills/2025/S8828) |
+| NY | RAISE Act chapter amendment, S8828/A9449 (Ch. 96 of 2026) | In force | Signed Mar 27, 2026; in effect from Jan 1, 2027 Sources: [1](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08828&term=2025&Summary=Y&Actions=Y&Text=Y) [2](https://www.nysenate.gov/legislation/bills/2025/S8828) |
 | IL | SB 315, AI Safety Measures Act | Enacted | Signed Jul 6, 2026; most provisions effective Jan 1, 2027, framework and audit duties Jan 1, 2028 Sources: [1](https://capitolnewsillinois.com/news/pritzker-signs-landmark-ai-regulation-bill-that-aims-to-mitigate-risks/) |
 | CA | SB 813 / AB 1405, verification organizations and auditor registry | Enacted | Signed Sept 9, 2026 Sources: [1](https://www.gov.ca.gov/2026/09/09/governor-newsom-signs-first-in-the-nation-ai-safeguards-to-protect-californians-calls-on-the-federal-government-to-do-its-part/) |
 | CA | AB 1, ASSURE Act (Bauer-Kahan) | Introduced | Dec 7, 2026, first day of the 2027–28 session. Amends SB 53: state-assigned embedded evaluators at large frontier developers; no internal use or release until the evaluator's report is filed with OES; 24-hr incident reports; OES emergency orders, incl. to stop work on, use or release of a model Sources: [1](https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act) |

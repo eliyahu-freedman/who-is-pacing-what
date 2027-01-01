@@ -1,7 +1,7 @@
 {
- "as_of": "Dec 31, 2026",
+ "as_of": "Jan 1, 2027",
  "lede": "New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what.\n",
- "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Dec 31, 2026) and the pacing levers each group holds:\n",
+ "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Jan 1, 2027) and the pacing levers each group holds:\n",
  "summary": {
   "legend": "● in force or used · ◐ voluntary or partial · ○ proposed only · blank = nothing in the tracker",
   "columns": [
@@ -145,21 +145,34 @@
      "rows": [
       {
        "id": "states-ny-raise-act-chapter-amendment-s8828-a9449-ch-96",
-       "headline": "New York enacts RAISE Act chapter amendment S8828/A9449",
-       "summary": "Signed Mar 27, 2026, the amendment to New York's RAISE Act becomes Chapter 96 of 2026 and takes effect Jan 1, 2027.",
+       "headline": "New York's RAISE Act, as amended by S8828/A9449, takes effect",
+       "summary": "Signed Mar 27, 2026, the amendment to New York's RAISE Act became Chapter 96 of 2026; the amended law took effect Jan 1, 2027.",
        "actions": [
         "deployment_limit"
        ],
-       "status": "Enacted, not yet in effect",
+       "status": "In force",
        "date_iso": "2026-03-27",
        "cells": {
         "State": "NY",
         "Measure": "RAISE Act chapter amendment, S8828/A9449 (Ch. 96 of 2026)",
-        "Stage": "Enacted",
-        "Date and next step": "Signed Mar 27, 2026; effective Jan 1, 2027"
+        "Stage": "In force",
+        "Date and next step": "Signed Mar 27, 2026; in effect from Jan 1, 2027"
        },
-       "last_checked": "2026-12-11",
+       "last_checked": "2027-01-01",
+       "sources": [
+        {
+         "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08828&term=2025&Summary=Y&Actions=Y&Text=Y",
+         "tier": "P",
+         "quote": "§ 3. This act shall take effect [ on the ninetieth day after it shall 32 have become a law ] January 1, 2027",
+         "accessed": "2027-01-01"
+        }
+       ],
        "fn": [
+        {
+         "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08828&term=2025&Summary=Y&Actions=Y&Text=Y",
+         "tier": "P",
+         "label": "nyassembly.gov"
+        },
         {
          "url": "https://www.nysenate.gov/legislation/bills/2025/S8828",
          "tier": "P",
@@ -168,7 +181,7 @@
        ],
        "title": "NY: RAISE Act chapter amendment, S8828/A9449 (Ch. 96 of 2026)",
        "date": "",
-       "blurb": "Signed Mar 27, 2026; effective Jan 1, 2027"
+       "blurb": "Signed Mar 27, 2026; in effect from Jan 1, 2027"
       },
       {
        "id": "states-il-sb-315-ai-safety-measures-act",
@@ -11102,7 +11115,7 @@
         "Pace how?": "Four federal options: temporary pause; compute shares (~70% inference, ~25% safety); 9-month lag rule for AI R&D; risk cap (~1%/month) set by third-party assessors; embedded auditors verify",
         "Then what?": "Pace aggressively at “Automated Coder”; move to an international deal as early as possible"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2027-01-01",
        "fn": [
         {
          "url": "https://blog.aifutures.org/p/how-to-pace-the-us-frontier",
@@ -11139,7 +11152,7 @@
         "Then what?": "Start with “minimum viable slapdash deals”"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2027-01-01",
        "fn": [
         {
          "url": "https://www.lesswrong.com/posts/E5SmpFsGPNpYjf92c/pacing-the-frontier-a-framework-and-research-agenda",
@@ -11184,7 +11197,7 @@
         "Pace how?": "Models submitted 30 days before release",
         "Then what?": "Body can escalate to “coordinating a slowdown”"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2027-01-01",
        "fn": [
         {
          "url": "https://thenextweb.com/news/demis-hassabis-frontier-ai-standards-body-finra",
@@ -11213,7 +11226,7 @@
         "Pace how?": "Keep the option to slow or pause; Anthropic would pause if others verifiably did; verification research",
         "Then what?": "No concrete pause mechanism"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2027-01-01",
        "fn": [
         {
          "url": "https://www.anthropic.com/institute/recursive-self-improvement",
@@ -11241,7 +11254,7 @@
         "Pace how?": "Antitrust analysis; Miazad et al.: a bare slowdown agreement is “clearly precluded”",
         "Then what?": ""
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2027-01-01",
        "fn": [
         {
          "url": "https://lawfaremedia.org/article/can-frontier-ai-labs-lawfully-agree-to-pause",
@@ -11268,7 +11281,7 @@
         "Then what?": "Safety goals can be pursued under existing law; a broad antitrust exemption is unnecessary"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2027-01-01",
        "fn": [
         {
          "url": "https://law.stanford.edu/wp-content/uploads/2026/11/TTLF-WP-164-Richert.pdf",
@@ -11297,7 +11310,7 @@
         "Pace how?": "Staged drills Q1 2027–Q1 2028: third-party checks, then cross-company, then US–China",
         "Then what?": "Resumption not addressed"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2027-01-01",
        "fn": [
         {
          "url": "https://nikolajurkovic.substack.com/p/we-urgently-need-to-practice-before",
@@ -11342,7 +11355,7 @@
         "Then what?": "Release delays mainly preserve the gap; antitrust guidance for lab coordination (per IFP). Trigger: phased start; exit: not addressed"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2027-01-01",
        "fn": [
         {
          "url": "https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens",
@@ -11371,7 +11384,7 @@
         "Then what?": "7-measure package cuts China’s 2030 compute from 45M to 23M B300e; 17-measure package to ~4.2M. Does not discuss pacing"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2027-01-01",
        "fn": [
         {
          "url": "https://techstatecraft.org/compute",
@@ -11403,7 +11416,7 @@
         "Then what?": "China joining a US pacing arrangement “far-fetched” for now"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2027-01-01",
        "fn": [
         {
          "url": "https://carnegieendowment.org/research/2026/11/what-does-china-think-about-an-ai-slowdown",
@@ -15438,6 +15451,12 @@
  ],
  "new": [
   {
+   "row": "states-ny-raise-act-chapter-amendment-s8828-a9449-ch-96",
+   "date": "2027-01-01",
+   "change": "New York's RAISE Act, the state's law on the largest AI models as amended in March 2026, took effect on Jan 1, 2027.",
+   "status": "new"
+  },
+  {
    "row": "proposals-jurkovic-against-safety-case-based-pacing",
    "date": "2026-12-30",
    "change": "Researcher Nikola Jurkovic argued on Dec 29 that AI companies' safety arguments should not be the main way to pace AI, and that caps on computing power or waiting periods for AI research should come first.",
@@ -15478,15 +15497,9 @@
    "date": "2026-12-25",
    "change": "Congress passed the Export Controls Modernization Act, S.6088, on Dec 20–21; it would require licenses for advanced AI chip exports to China and other countries of concern and now awaits the President.",
    "status": "new"
-  },
-  {
-   "row": "congress-senate-banking-hearing-protecting-america-s-ai-a",
-   "date": "2026-12-25",
-   "change": "Commerce Secretary Lutnick told the Senate Banking Committee on Dec 17 that a rule requiring location software on AI chips was coming within weeks.",
-   "status": "updated"
   }
  ],
- "new_total": 27,
+ "new_total": 28,
  "picks": [],
  "sources": [
   {
@@ -15521,9 +15534,9 @@
     {
      "id": "src-states-ny-raise-act-chapter-amendment-s8828-a9449-ch-96",
      "measure": "NY: RAISE Act chapter amendment, S8828/A9449 (Ch. 96 of 2026) (2026-03-27)",
-     "source": "[P] [NY Senate](https://www.nysenate.gov/legislation/bills/2025/S8828)",
-     "check": "Matches",
-     "notes": "Signed chap.96 on Mar 27, 2026; substituted for A9449; DFS office; effective Jan 1, 2027. Primary replaces Cooley.",
+     "source": "[P] [NY Senate](https://www.nysenate.gov/legislation/bills/2025/S8828); [NY Assembly](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08828&term=2025&Summary=Y&Actions=Y&Text=Y)",
+     "check": "Updated Jan 1",
+     "notes": "Signed chap.96 on Mar 27, 2026; substituted for A9449; DFS office; effective Jan 1, 2027. Primary replaces Cooley. Jan 1, 2027: bill text § 3 sets the RAISE Act's effective date to January 1, 2027 and § 5 makes sections 1, 2 and 4 take effect on the same date; stage changed to In force.",
      "for": [
       "states-ny-raise-act-chapter-amendment-s8828-a9449-ch-96"
      ]
@@ -19889,6 +19902,12 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-01",
+   "row": "states-ny-raise-act-chapter-amendment-s8828-a9449-ch-96",
+   "kind": "news",
+   "change": "New York's RAISE Act, the state's law on the largest AI models as amended in March 2026, took effect on Jan 1, 2027."
+  },
   {
    "date": "2026-12-30",
    "row": "proposals-jurkovic-against-safety-case-based-pacing",
@@ -25604,8 +25623,8 @@
   "lab_pauses": 7,
   "gov_actions": 4,
   "data_center_pauses": 4,
-  "state_laws_enacted": 3,
-  "state_bills_pending": 11,
+  "state_laws_enacted": 2,
+  "state_bills_pending": 12,
   "congress_items": 43,
   "proposals": 74,
   "rows": 327
@@ -28059,6 +28078,15 @@
  "ticker": {
   "news": [
    {
+    "date": "2027-01-01",
+    "text": "New York's RAISE Act, the state's law on the largest AI models as amended in March 2026, took effect on Jan 1, 2027.",
+    "row": "states-ny-raise-act-chapter-amendment-s8828-a9449-ch-96",
+    "page": "states.html",
+    "headline": "New York's RAISE Act, as amended by S8828/A9449, takes effect",
+    "section": "US states",
+    "type": "tracker"
+   },
+   {
     "date": "2026-12-30",
     "text": "Researcher Nikola Jurkovic argued on Dec 29 that AI companies' safety arguments should not be the main way to pace AI, and that caps on computing power or waiting periods for AI research should come first.",
     "row": "proposals-jurkovic-against-safety-case-based-pacing",
@@ -28408,15 +28436,6 @@
     "headline": "G20 leaders embrace rapid AI development in the Miami Doral Declaration",
     "section": "International",
     "type": "tracker"
-   },
-   {
-    "date": "2026-12-16",
-    "text": "Google DeepMind: Gave its new Gemini Titanium cyber-defense model only to vetted organizations such as infrastructure operators and allied governments.",
-    "row": "labs-google-deepmind",
-    "page": "labs.html",
-    "headline": "Google DeepMind",
-    "section": "Frontier AI companies",
-    "type": "event"
    }
   ],
   "context": [

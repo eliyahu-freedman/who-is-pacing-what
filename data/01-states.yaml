@@ -13,20 +13,28 @@ tables:
   - Date and next step
   rows:
   - id: states-ny-raise-act-chapter-amendment-s8828-a9449-ch-96
-    headline: New York enacts RAISE Act chapter amendment S8828/A9449
+    headline: New York's RAISE Act, as amended by S8828/A9449, takes effect
     summary: >-
-      Signed Mar 27, 2026, the amendment to New York's RAISE Act becomes Chapter 96 of 2026 and takes
-      effect Jan 1, 2027.
+      Signed Mar 27, 2026, the amendment to New York's RAISE Act became Chapter 96 of 2026; the amended
+      law took effect Jan 1, 2027.
     actions:
     - deployment_limit
-    status: Enacted, not yet in effect
+    status: In force
     date_iso: '2026-03-27'
     cells:
       State: NY
       Measure: RAISE Act chapter amendment, S8828/A9449 (Ch. 96 of 2026)
-      Stage: Enacted
-      Date and next step: Signed Mar 27, 2026; effective Jan 1, 2027
-    last_checked: '2026-12-11'
+      Stage: In force
+      Date and next step: Signed Mar 27, 2026; in effect from Jan 1, 2027
+    last_checked: '2027-01-01'
+    sources:
+    - url: >-
+        https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08828&term=2025&Summary=Y&Actions=Y&Text=Y
+      tier: P
+      quote: >-
+        § 3. This act shall take effect [ on the ninetieth day after it shall 32 have become a law ] January
+        1, 2027
+      accessed: '2027-01-01'
   - id: states-il-sb-315-ai-safety-measures-act
     headline: Illinois enacts SB 315, the AI Safety Measures Act
     summary: >-
