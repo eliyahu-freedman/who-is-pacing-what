@@ -1182,7 +1182,7 @@ tables:
         rule for AI R&D; risk cap (~1%/month) set by third-party assessors; embedded auditors verify
       Then what?: >-
         Pace aggressively at “Automated Coder”; move to an international deal as early as possible
-    last_checked: '2026-12-06'
+    last_checked: '2027-01-01'
   - id: proposals-wildeford-pacing-the-frontier-the-power-law
     headline: Wildeford proposes computing thresholds and monitoring to pace self-improving AI
     summary: >-
@@ -1204,7 +1204,7 @@ tables:
         attestation; DARPA and NIST verification R&D
       Then what?: Start with “minimum viable slapdash deals”
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2027-01-01'
   - id: proposals-hassabis-finra-style-standards-body
     headline: >-
       Hassabis proposes an industry standards body, modeled on FINRA, reviewing releases
@@ -1223,7 +1223,7 @@ tables:
       Pace what?: Release
       Pace how?: Models submitted 30 days before release
       Then what?: Body can escalate to “coordinating a slowdown”
-    last_checked: '2026-12-06'
+    last_checked: '2027-01-01'
   - id: proposals-anthropic-clark-favaro-when-ai-builds-itself
     headline: Anthropic's Clark and Favaro say Anthropic would pause if others did
     summary: >-
@@ -1242,7 +1242,7 @@ tables:
         Keep the option to slow or pause; Anthropic would pause if others verifiably did; verification
         research
       Then what?: No concrete pause mechanism
-    last_checked: '2026-12-06'
+    last_checked: '2027-01-01'
   - id: proposals-felstead-lawfare-miazad-orbach-patel-cls-blue-sk
     headline: Felstead and Miazad, Orbach and Patel analyze antitrust law on pause agreements
     summary: >-
@@ -1259,7 +1259,7 @@ tables:
       Pace how?: >-
         Antitrust analysis; Miazad et al.: a bare slowdown agreement is “clearly precluded”
       Then what?: ''
-    last_checked: '2026-12-06'
+    last_checked: '2027-01-01'
   - id: proposals-richert-stanford-vienna-ttlf-working-paper-no-16
     headline: Richert finds AI pacing agreements likely unlawful under EU and US antitrust
     summary: >-
@@ -1281,7 +1281,7 @@ tables:
       Then what?: >-
         Safety goals can be pursued under existing law; a broad antitrust exemption is unnecessary
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2027-01-01'
   - id: proposals-jurkovic-we-urgently-need-to-practice-before-we
     headline: Jurkovic urges staged practice drills before any AI pause
     summary: >-
@@ -1299,7 +1299,7 @@ tables:
       Pace how?: >-
         Staged drills Q1 2027–Q1 2028: third-party checks, then cross-company, then US–China
       Then what?: Resumption not addressed
-    last_checked: '2026-12-06'
+    last_checked: '2027-01-01'
 - id: proposals-t2
   title: International and treaty designs
   columns:
@@ -1334,7 +1334,7 @@ tables:
         Release delays mainly preserve the gap; antitrust guidance for lab coordination (per IFP). Trigger:
         phased start; exit: not addressed
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2027-01-01'
   - id: proposals-pilz-khan-center-for-technology-statecraft-a-us
     headline: Pilz and Khan assess the US-China gap in AI computing power
     summary: >-
@@ -1357,7 +1357,7 @@ tables:
         7-measure package cuts China’s 2030 compute from 45M to 23M B300e; 17-measure package to ~4.2M.
         Does not discuss pacing
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2027-01-01'
   - id: proposals-sheehan-zhuang-carnegie-what-does-china-think-ab
     headline: Carnegie's Sheehan and Zhuang assess Chinese views on an AI slowdown
     summary: >-
@@ -1375,7 +1375,7 @@ tables:
         Xiao Qian (Tsinghua): “How would compliance be verified and who would do it?”
       Then what?: China joining a US pacing arrangement “far-fetched” for now
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2027-01-01'
   - id: proposals-chinese-ai-advisers-at-the-international-ai-coop
     headline: Chinese AI advisers reportedly favor targeted limits over slowing AI progress
     summary: >-

@@ -1,6 +1,12 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
+- date: '2027-01-01'
+  row: states-ny-raise-act-chapter-amendment-s8828-a9449-ch-96
+  kind: news
+  change: >-
+    New York's RAISE Act, the state's law on the largest AI models as amended in March 2026, took effect
+    on Jan 1, 2027.
 - date: '2026-12-30'
   row: proposals-jurkovic-against-safety-case-based-pacing
   kind: news
