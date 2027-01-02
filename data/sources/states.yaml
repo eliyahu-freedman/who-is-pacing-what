@@ -509,6 +509,20 @@ rows:
     SB 315 found. NY S10642 still shows only Jun 4 actions.
   for:
   - states-oct-14-2026-eight-ags-az-ar-id-ia-ks-mt-ne-wv
+- id: src-states-ca-sb-11-rsi-moratorium-2026-12-07
+  measure: 'CA: SB 11, moratorium on recursive self-improvement (McNerney) (2026-12-07)'
+  source: >-
+    [P] [Sen. McNerney](https://sd05.senate.ca.gov/news/mcnerney-introduce-bills-pause-self-improving-ai-strengthen-human-oversight-ai-development);
+    [S] [Digital Policy Alert](https://digitalpolicyalert.org/event/46671-bill-on-a-moratorium-on-automated-self-improvement-of-frontier-artificial-intelligence-models-sb-11-was-introduced-to-the-california-state-senate);
+    [S] [KQED](https://www.kqed.org/news/12113018/california-lawmakers-look-to-pace-ai-development-amid-concerns-over-explosive-growth)
+  check: Added Jan 2
+  notes: >-
+    Author's Dec 7 release announces SB 11 with SB 13 (AI Safety Act: IVO oversight, safety standards,
+    RSI shutdown protocols; not yet a row). Digital Policy Alert gives the Dec 7 introduction and the
+    leginfo title. Bill text on leginfo not read (403 to this run's scripts); duration of the moratorium
+    and the safeguards that end it are not in the release. Found via a Redwood Research post (Jan 2).
+  for:
+  - states-ca-sb-11-rsi-moratorium-mcnerney
 - id: src-states-ca-ab-1-assure-act-2026-12-07
   measure: 'CA: AB 1, ASSURE Act (Bauer-Kahan) (2026-12-07)'
   source: >-

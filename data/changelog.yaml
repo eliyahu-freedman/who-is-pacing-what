@@ -1,6 +1,18 @@
 # Newest first. One entry per new or changed row: date, row (its id), change (plain, factual).
 # Optional: section, source (url), kind: news (default) | correction (source or wording fixes; kept off the front page).
 # Write `change` in plain words for a general reader.
+- date: '2027-01-02'
+  row: states-ca-sb-11-rsi-moratorium-mcnerney
+  kind: news
+  change: >-
+    California State Senator Jerry McNerney's SB 11, introduced on Dec 7, 2026, would temporarily pause
+    AI systems that improve themselves until safeguards are in place.
+- date: '2027-01-02'
+  row: states-lv-ca-sb-11-rsi-moratorium-introduced
+  kind: news
+  change: >-
+    California's SB 11 is added to the state control-surface table as a proposed pause on AI that improves
+    itself.
 - date: '2027-01-01'
   row: states-ny-raise-act-chapter-amendment-s8828-a9449-ch-96
   kind: news

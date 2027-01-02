@@ -6,6 +6,7 @@ New pacing proposals are being published everyday. Here is a guide to keep track
 
 ## New
 
+- **CA: SB 11, moratorium on recursive self-improvement (McNerney)** (US states). California State Senator Jerry McNerney's SB 11, introduced on Dec 7, 2026, would temporarily pause AI systems that improve themselves until safeguards are in place.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-ca-sb-11-rsi-moratorium-mcnerney)
 - **NY: RAISE Act chapter amendment, S8828/A9449 (Ch. 96 of 2026)** (US states). New York's RAISE Act, the state's law on the largest AI models as amended in March 2026, took effect on Jan 1, 2027.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-ny-raise-act-chapter-amendment-s8828-a9449-ch-96)
 - **Nikola Jurkovic, “Against safety case based pacing,” LessWrong** (Non-governmental proposals). Researcher Nikola Jurkovic argued on Dec 29 that AI companies' safety arguments should not be the main way to pace AI, and that caps on computing power or waiting periods for AI research should come first.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/proposals.html#proposals-jurkovic-against-safety-case-based-pacing)
 - **Alek Westover, “Thoughts on Anthropic's Waiting Period Pilot,” LessWrong** (Non-governmental proposals). Researcher Alek Westover proposed on Dec 28 that AI companies' waiting periods before using new models should cover all work that makes AI more capable and apply to more models than Anthropic's pilot did.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/proposals.html#proposals-westover-thoughts-on-anthropic-waiting-period-pilot)
@@ -13,8 +14,7 @@ New pacing proposals are being published everyday. Here is a guide to keep track
 - **FY27 NDAA AI provisions, H.R.8800 / S.4784** (Congress). The Senate failed, 56 to 42, to end debate on taking up the fiscal 2027 defense bill, S.4784, on Dec 20; the bill lapses on Jan 3 if not enacted.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-fy27-ndaa-ai-provisions-h-r-8800-s-4784)
 - **AI Risk Evaluation Act, S.2938 (Hawley, Blumenthal)** (Congress). The congressional record shows a Senate Homeland Security committee hearing on the AI Risk Evaluation Act, S.2938, on Sept 30, 2026; the bill had not moved since its introduction in Sept 2025.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-ai-risk-evaluation-act-s-2938-hawley-blumenthal)
 - **RI, KY, NH, NM AGs (bipartisan): Suit in US District Court for RI vs OpenAI, Anthropic, Google/Alphabet, Meta, SpaceX…** (US states). The four states' request for a court order pausing high-risk AI asks for a fast-tracked hearing and is backed by 133 exhibits, including sworn statements from experts and former AI company staff.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/states.html#states-dec-16-2026-ri-ky-nh-nm-ags-high-risk-ai)
-- **Export Controls Modernization Act of 2026, S.6088 (Cotton; Ricketts, Banks, Kennedy, McCormick, Schumer, Warren, Kim)** (Congress). Congress passed the Export Controls Modernization Act, S.6088, on Dec 20–21; it would require licenses for advanced AI chip exports to China and other countries of concern and now awaits the President.. [More](https://eliyahu-freedman.github.io/who-is-pacing-what/congress.html#congress-s6088-export-controls-modernization-act)
-- …and 20 more: [what changed](https://eliyahu-freedman.github.io/who-is-pacing-what/changes.html)
+- …and 12 more: [what changed](https://eliyahu-freedman.github.io/who-is-pacing-what/changes.html)
 
 ## Who holds which pacing levers
 
@@ -33,7 +33,7 @@ New pacing proposals are being published everyday. Here is a guide to keep track
 
 ## The full tracker
 
-- [1. US states](tables/01-states.md) (45 rows)
+- [1. US states](tables/01-states.md) (46 rows)
 - [2. Frontier AI companies](tables/02-labs.md) (10 rows)
 - [3. Compute supply chain](tables/03-compute.md) (8 rows)
 - [4. US executive branch, by agency](tables/04-executive.md) (59 rows)
@@ -47,7 +47,7 @@ New pacing proposals are being published everyday. Here is a guide to keep track
 
 ## How this is kept up to date
 
-Last checked: **Jan 1, 2027** · 327 rows.
+Last checked: **Jan 2, 2027** · 328 rows.
 
 An AI agent (Claude) checks for new pacing measures every day and opens a pull request. A change is merged automatically only if every new or changed row cites a primary source (or two independent secondary ones) and each cited quote is found on the source page by `scripts/check.py`. Deletions and leads it cannot confirm wait for a human. The lede, introduction and picks are written by hand and never edited by the agent.
 

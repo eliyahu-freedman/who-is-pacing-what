@@ -1,7 +1,7 @@
 {
- "as_of": "Jan 1, 2027",
+ "as_of": "Jan 2, 2027",
  "lede": "New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what.\n",
- "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Jan 1, 2027) and the pacing levers each group holds:\n",
+ "intro": "# Pacing the Frontier: Who Is Pacing What\n\n_New pacing proposals are being published everyday. Here is a guide to keep track of who is pacing what._\n\n## Introduction\n\nSince Dario Amodei’s public call to “pace the frontier” in September, a broad consensus was reached that this is a good idea --- but no particular pacing proposal has been adopted. Truthfully, the frontier was already being haphazardly paced, with several training runs paused ([OpenAI, Aug](https://virtualizationreview.com/articles/2026/08/21/openai-slows-frontier-ai-training-after-hugging-face-breach-adds-new-safeguards.aspx) and [Sept–Oct](https://winbuzzer.com/2026/10/24/openai-takes-its-most-advanced-ai-offline-for-training-xcxwbn/); [Anthropic's pretraining, to January](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)), model releases delayed ([Claude Mythos Preview](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm); [GPT-6.1 Astra](https://www.aljazeera.com/economy/2026/9/29/openai-scraps-release-of-latest-ai-model-over-safety-concerns)), and the Commerce Department directing Anthropic to take two of its models offline in June for about 18 days ([CRS](https://www.everycrsreport.com/files/2026-07-31_IF13217_f173f382a81a70a361e3fcb013ab08058bb4106d.html)). Several labs are also experimenting with embedded evaluators as a kind of voluntary pacing reform that could become required.\n\nState governments, attorney generals and Congress are also getting more involved. This post zooms out, to consider pacing efforts from eight groups of actors, each with their own incentives and unique abilities to pace the frontier:\n\n1. US states\n2. Frontier AI companies\n3. Compute supply chain\n4. The executive branch\n5. Congress\n6. Outside proposals\n7. International\n8. Verification\n9. Online discourse\n\nTLDR: Here is where things stand as of today (Jan 2, 2027) and the pacing levers each group holds:\n",
  "summary": {
   "legend": "● in force or used · ◐ voluntary or partial · ○ proposed only · blank = nothing in the tracker",
   "columns": [
@@ -358,6 +358,71 @@
        "title": "CA: SB 27, Keeping Human Control of AI Act (Becker; co-sponsored by AG Bonta)",
        "date": "Dec 7, 2026",
        "blurb": "Dec 7, 2026, first day of the 2027–28 session. Monthly, independently verified compute-allocation reports; CalOES could limit compute for frontier R&D, delay internal deployment of new models to…"
+      },
+      {
+       "id": "states-ca-sb-11-rsi-moratorium-mcnerney",
+       "headline": "California SB 11 would temporarily pause AI that improves itself",
+       "summary": "Introduced Dec 7, 2026 by State Senator Jerry McNerney, it would place a temporary moratorium on self-improving AI until safeguards are in place.",
+       "actions": [
+        "internal_ai_rd",
+        "halt_pause"
+       ],
+       "status": "Introduced bill",
+       "date_iso": "2026-12-07",
+       "cells": {
+        "State": "CA",
+        "Measure": "SB 11, moratorium on recursive self-improvement (McNerney)",
+        "Stage": "Introduced",
+        "Date and next step": "Dec 7, 2026, first day of the 2027–28 session. Temporary moratorium on recursive self-improvement (RSI) until safeguards are in place, incl. SB 813, McNerney's SB 13 and other RSI bills; bill text not yet read"
+       },
+       "added": "2027-01-02",
+       "last_checked": "2027-01-02",
+       "sources": [
+        {
+         "url": "https://sd05.senate.ca.gov/news/mcnerney-introduce-bills-pause-self-improving-ai-strengthen-human-oversight-ai-development",
+         "tier": "P",
+         "quote": "The first bill in the package, SB 11, would temporarily halt self-improving AI – also known as recursive self-improvement (RSI) – that poses serious risks.",
+         "accessed": "2027-01-02"
+        },
+        {
+         "url": "https://sd05.senate.ca.gov/news/mcnerney-introduce-bills-pause-self-improving-ai-strengthen-human-oversight-ai-development",
+         "tier": "P",
+         "quote": "SB 11, on self-improving AI would establish a temporary moratorium on RSI until adequate safeguards are in place",
+         "accessed": "2027-01-02"
+        },
+        {
+         "url": "https://digitalpolicyalert.org/event/46671-bill-on-a-moratorium-on-automated-self-improvement-of-frontier-artificial-intelligence-models-sb-11-was-introduced-to-the-california-state-senate",
+         "tier": "S",
+         "quote": "On 7 December 2026, the Bill on a moratorium on automated self-improvement of frontier artificial intelligence models (SB 11) was introduced to the California State Senate",
+         "accessed": "2027-01-02"
+        },
+        {
+         "url": "https://www.kqed.org/news/12113018/california-lawmakers-look-to-pace-ai-development-amid-concerns-over-explosive-growth",
+         "tier": "S",
+         "quote": "would place a temporary moratorium on the use of recursive self-improvement",
+         "accessed": "2027-01-02"
+        }
+       ],
+       "fn": [
+        {
+         "url": "https://sd05.senate.ca.gov/news/mcnerney-introduce-bills-pause-self-improving-ai-strengthen-human-oversight-ai-development",
+         "tier": "P",
+         "label": "sd05.senate.ca.gov"
+        },
+        {
+         "url": "https://digitalpolicyalert.org/event/46671-bill-on-a-moratorium-on-automated-self-improvement-of-frontier-artificial-intelligence-models-sb-11-was-introduced-to-the-california-state-senate",
+         "tier": "S",
+         "label": "digitalpolicyalert.org"
+        },
+        {
+         "url": "https://www.kqed.org/news/12113018/california-lawmakers-look-to-pace-ai-development-amid-concerns-over-explosive-growth",
+         "tier": "S",
+         "label": "kqed.org"
+        }
+       ],
+       "title": "CA: SB 11, moratorium on recursive self-improvement (McNerney)",
+       "date": "Dec 7, 2026",
+       "blurb": "Dec 7, 2026, first day of the 2027–28 session. Temporary moratorium on recursive self-improvement (RSI) until safeguards are in place, incl. SB 813, McNerney's SB 13 and other RSI bills; bill text…"
       },
       {
        "id": "states-ny-responsible-data-center-development-act-s1064",
@@ -841,6 +906,24 @@
          "tier": "P",
          "quote": "Establish limits on computing resources dedicated to frontier AI research and development. Delay or limit the internal deployment of new frontier AI models to automate AI research and development.",
          "accessed": "2026-12-11"
+        }
+       ]
+      },
+      {
+       "id": "states-lv-ca-sb-11-rsi-moratorium-introduced",
+       "name": "CA SB 11 RSI moratorium (introduced)",
+       "levers": {
+        "internal_ai_rd": "○",
+        "halt_pause": "○"
+       },
+       "added": "2027-01-02",
+       "last_checked": "2027-01-02",
+       "sources": [
+        {
+         "url": "https://sd05.senate.ca.gov/news/mcnerney-introduce-bills-pause-self-improving-ai-strengthen-human-oversight-ai-development",
+         "tier": "P",
+         "quote": "SB 11, on self-improving AI would establish a temporary moratorium on RSI until adequate safeguards are in place",
+         "accessed": "2027-01-02"
         }
        ]
       },
@@ -11445,7 +11528,7 @@
         "Then what?": "Back US–China cooperation on common AI-accident definitions and reportable incidents; status of the Sept dialogue and channel unclear"
        },
        "added": "2026-12-06",
-       "last_checked": "2026-12-06",
+       "last_checked": "2027-01-02",
        "fn": [
         {
          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/04/chinese-ai-experts-reject-anthropic-and-openai-calls-to-pace-frontier-research",
@@ -11477,7 +11560,7 @@
         "Then what?": "Holds to month 18.9; 25.5 with matched safety research; 31.8 with monitoring cost halved"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2027-01-02",
        "fn": [
         {
          "url": "https://arxiv.org/abs/2611.04272",
@@ -11612,7 +11695,7 @@
         "Pace how?": "US lifts chip throttling in exchange for China pacing",
         "Then what?": ""
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2027-01-02",
        "fn": [
         {
          "url": "https://www.lawfaremedia.org/article/how-to-make-an-ai-deal-with-china--trade-throttling-for-pacing",
@@ -11643,7 +11726,7 @@
         "Then what?": "Rejects a jointly monitored cap on self-improvement as unverifiable"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2027-01-02",
        "fn": [
         {
          "url": "https://arxiv.org/abs/2611.04272",
@@ -11685,7 +11768,7 @@
         "Then what?": "Hidden internal capabilities make pacing harder"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2027-01-02",
        "fn": [
         {
          "url": "https://arxiv.org/abs/2611.04272",
@@ -11731,7 +11814,7 @@
         "Then what?": "Asks Trump and Xi for a joint loss-of-control statement and a verification working group"
        },
        "added": "2026-11-24",
-       "last_checked": "2026-12-06",
+       "last_checked": "2027-01-02",
        "fn": [
         {
          "url": "https://arxiv.org/abs/2611.04272",
@@ -11775,7 +11858,7 @@
         "Pace how?": "Layered verification for US–China limits",
         "Then what?": ""
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2027-01-02",
        "fn": [
         {
          "url": "https://www.cnas.org/publications/cnas-insights/cnas-insights-u-s-china-ai-agreements-need-verification-not-trust",
@@ -11801,7 +11884,7 @@
         "Pace how?": "Use the US–China dialogue to explore pacing",
         "Then what?": ""
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2027-01-02",
        "fn": [
         {
          "url": "https://www.americanprogress.org/article/the-u-s-and-china-must-explore-pacing-the-frontier-during-september-ai-dialogue/",
@@ -11829,7 +11912,7 @@
         "Pace how?": "Inspectors inside frontier labs",
         "Then what?": ""
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2027-01-02",
        "fn": [
         {
          "url": "https://ai-frontiers.org/articles/an-international-ai-slowdown-is-ready-whenever-politicians-are",
@@ -11855,7 +11938,7 @@
         "Pace how?": "International agreement",
         "Then what?": "Sets out objectives and exit"
        },
-       "last_checked": "2026-12-06",
+       "last_checked": "2027-01-02",
        "fn": [
         {
          "url": "https://arxiv.org/abs/2607.16224",
@@ -15451,6 +15534,12 @@
  ],
  "new": [
   {
+   "row": "states-ca-sb-11-rsi-moratorium-mcnerney",
+   "date": "2027-01-02",
+   "change": "California State Senator Jerry McNerney's SB 11, introduced on Dec 7, 2026, would temporarily pause AI systems that improve themselves until safeguards are in place.",
+   "status": "new"
+  },
+  {
    "row": "states-ny-raise-act-chapter-amendment-s8828-a9449-ch-96",
    "date": "2027-01-01",
    "change": "New York's RAISE Act, the state's law on the largest AI models as amended in March 2026, took effect on Jan 1, 2027.",
@@ -15491,15 +15580,9 @@
    "date": "2026-12-26",
    "change": "The four states' request for a court order pausing high-risk AI asks for a fast-tracked hearing and is backed by 133 exhibits, including sworn statements from experts and former AI company staff.",
    "status": "updated"
-  },
-  {
-   "row": "congress-s6088-export-controls-modernization-act",
-   "date": "2026-12-25",
-   "change": "Congress passed the Export Controls Modernization Act, S.6088, on Dec 20–21; it would require licenses for advanced AI chip exports to China and other countries of concern and now awaits the President.",
-   "status": "new"
   }
  ],
- "new_total": 28,
+ "new_total": 20,
  "picks": [],
  "sources": [
   {
@@ -15959,6 +16042,16 @@
      "notes": "No rulings, hearings or removals found for CA, TX, OR; no hearing on FL's Sept 28 motion. No court ruling against a state frontier law; no DOJ AI Litigation Task Force suit against SB 53, RAISE or SB 315 found. NY S10642 still shows only Jun 4 actions.",
      "for": [
       "states-oct-14-2026-eight-ags-az-ar-id-ia-ks-mt-ne-wv"
+     ]
+    },
+    {
+     "id": "src-states-ca-sb-11-rsi-moratorium-2026-12-07",
+     "measure": "CA: SB 11, moratorium on recursive self-improvement (McNerney) (2026-12-07)",
+     "source": "[P] [Sen. McNerney](https://sd05.senate.ca.gov/news/mcnerney-introduce-bills-pause-self-improving-ai-strengthen-human-oversight-ai-development); [S] [Digital Policy Alert](https://digitalpolicyalert.org/event/46671-bill-on-a-moratorium-on-automated-self-improvement-of-frontier-artificial-intelligence-models-sb-11-was-introduced-to-the-california-state-senate); [S] [KQED](https://www.kqed.org/news/12113018/california-lawmakers-look-to-pace-ai-development-amid-concerns-over-explosive-growth)",
+     "check": "Added Jan 2",
+     "notes": "Author's Dec 7 release announces SB 11 with SB 13 (AI Safety Act: IVO oversight, safety standards, RSI shutdown protocols; not yet a row). Digital Policy Alert gives the Dec 7 introduction and the leginfo title. Bill text on leginfo not read (403 to this run's scripts); duration of the moratorium and the safeguards that end it are not in the release. Found via a Redwood Research post (Jan 2).",
+     "for": [
+      "states-ca-sb-11-rsi-moratorium-mcnerney"
      ]
     },
     {
@@ -19902,6 +19995,18 @@
   }
  ],
  "changelog": [
+  {
+   "date": "2027-01-02",
+   "row": "states-ca-sb-11-rsi-moratorium-mcnerney",
+   "kind": "news",
+   "change": "California State Senator Jerry McNerney's SB 11, introduced on Dec 7, 2026, would temporarily pause AI systems that improve themselves until safeguards are in place."
+  },
+  {
+   "date": "2027-01-02",
+   "row": "states-lv-ca-sb-11-rsi-moratorium-introduced",
+   "kind": "news",
+   "change": "California's SB 11 is added to the state control-surface table as a proposed pause on AI that improves itself."
+  },
   {
    "date": "2027-01-01",
    "row": "states-ny-raise-act-chapter-amendment-s8828-a9449-ch-96",
@@ -25624,10 +25729,10 @@
   "gov_actions": 4,
   "data_center_pauses": 4,
   "state_laws_enacted": 2,
-  "state_bills_pending": 12,
+  "state_bills_pending": 13,
   "congress_items": 43,
   "proposals": 74,
-  "rows": 327
+  "rows": 328
  },
  "analysed": [
   "congress-hr11406-international-ai-safety-act",
@@ -25654,6 +25759,7 @@
   "states-aug-3-nov-13-2026",
   "states-ca-ab-1-assure-act-bauer-kahan",
   "states-ca-keeping-human-control-of-ai-act-becker",
+  "states-ca-sb-11-rsi-moratorium-mcnerney",
   "states-dec-11-2026-gov-newsom-ca-eo-n-16-26",
   "states-dec-16-2026-ri-ky-nh-nm-ags-high-risk-ai",
   "states-me-ld-307-data-center-moratorium"
@@ -28078,6 +28184,15 @@
  "ticker": {
   "news": [
    {
+    "date": "2027-01-02",
+    "text": "California State Senator Jerry McNerney's SB 11, introduced on Dec 7, 2026, would temporarily pause AI systems that improve themselves until safeguards are in place.",
+    "row": "states-ca-sb-11-rsi-moratorium-mcnerney",
+    "page": "states.html",
+    "headline": "California SB 11 would temporarily pause AI that improves itself",
+    "section": "US states",
+    "type": "tracker"
+   },
+   {
     "date": "2027-01-01",
     "text": "New York's RAISE Act, the state's law on the largest AI models as amended in March 2026, took effect on Jan 1, 2027.",
     "row": "states-ny-raise-act-chapter-amendment-s8828-a9449-ch-96",
@@ -28426,15 +28541,6 @@
     "page": "labs.html",
     "headline": "Anthropic reports its first 14-day wait before using a new model for research",
     "section": "Frontier AI companies",
-    "type": "tracker"
-   },
-   {
-    "date": "2026-12-16",
-    "text": "G20 leaders meeting in Miami adopted the Doral Declaration on Dec 15, embracing rapid AI development and leaving AI governance to each country, with no new international body.",
-    "row": "international-g20-us-presidency",
-    "page": "international.html",
-    "headline": "G20 leaders embrace rapid AI development in the Miami Doral Declaration",
-    "section": "International",
     "type": "tracker"
    }
   ],

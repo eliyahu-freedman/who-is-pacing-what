@@ -156,6 +156,53 @@ tables:
       tier: P
       quote: SB 27 INT Introduced by Senator Becker
       accessed: '2026-12-11'
+  - id: states-ca-sb-11-rsi-moratorium-mcnerney
+    headline: California SB 11 would temporarily pause AI that improves itself
+    summary: >-
+      Introduced Dec 7, 2026 by State Senator Jerry McNerney, it would place a temporary moratorium on
+      self-improving AI until safeguards are in place.
+    actions:
+    - internal_ai_rd
+    - halt_pause
+    status: Introduced bill
+    date_iso: '2026-12-07'
+    cells:
+      State: CA
+      Measure: SB 11, moratorium on recursive self-improvement (McNerney)
+      Stage: Introduced
+      Date and next step: >-
+        Dec 7, 2026, first day of the 2027–28 session. Temporary moratorium on recursive self-improvement
+        (RSI) until safeguards are in place, incl. SB 813, McNerney's SB 13 and other RSI bills; bill
+        text not yet read
+    added: '2027-01-02'
+    last_checked: '2027-01-02'
+    sources:
+    - url: >-
+        https://sd05.senate.ca.gov/news/mcnerney-introduce-bills-pause-self-improving-ai-strengthen-human-oversight-ai-development
+      tier: P
+      quote: >-
+        The first bill in the package, SB 11, would temporarily halt self-improving AI – also known as
+        recursive self-improvement (RSI) – that poses serious risks.
+      accessed: '2027-01-02'
+    - url: >-
+        https://sd05.senate.ca.gov/news/mcnerney-introduce-bills-pause-self-improving-ai-strengthen-human-oversight-ai-development
+      tier: P
+      quote: >-
+        SB 11, on self-improving AI would establish a temporary moratorium on RSI until adequate safeguards
+        are in place
+      accessed: '2027-01-02'
+    - url: >-
+        https://digitalpolicyalert.org/event/46671-bill-on-a-moratorium-on-automated-self-improvement-of-frontier-artificial-intelligence-models-sb-11-was-introduced-to-the-california-state-senate
+      tier: S
+      quote: >-
+        On 7 December 2026, the Bill on a moratorium on automated self-improvement of frontier artificial
+        intelligence models (SB 11) was introduced to the California State Senate
+      accessed: '2027-01-02'
+    - url: >-
+        https://www.kqed.org/news/12113018/california-lawmakers-look-to-pace-ai-development-amid-concerns-over-explosive-growth
+      tier: S
+      quote: would place a temporary moratorium on the use of recursive self-improvement
+      accessed: '2027-01-02'
   - id: states-ny-responsible-data-center-development-act-s1064
     headline: New York's Responsible Data Center Development Act passes both houses
     summary: >-
@@ -439,6 +486,21 @@ tables:
         Establish limits on computing resources dedicated to frontier AI research and development. Delay
         or limit the internal deployment of new frontier AI models to automate AI research and development.
       accessed: '2026-12-11'
+  - id: states-lv-ca-sb-11-rsi-moratorium-introduced
+    name: CA SB 11 RSI moratorium (introduced)
+    levers:
+      internal_ai_rd: ○
+      halt_pause: ○
+    added: '2027-01-02'
+    last_checked: '2027-01-02'
+    sources:
+    - url: >-
+        https://sd05.senate.ca.gov/news/mcnerney-introduce-bills-pause-self-improving-ai-strengthen-human-oversight-ai-development
+      tier: P
+      quote: >-
+        SB 11, on self-improving AI would establish a temporary moratorium on RSI until adequate safeguards
+        are in place
+      accessed: '2027-01-02'
   - id: states-lv-ca-govops-report-nov-18-needs-legislation
     name: CA GovOps report (Nov 18; needs legislation)
     levers:

@@ -1400,7 +1400,7 @@ tables:
         Back US–China cooperation on common AI-accident definitions and reportable incidents; status of
         the Sept dialogue and channel unclear
     added: '2026-12-06'
-    last_checked: '2026-12-06'
+    last_checked: '2027-01-02'
   - id: proposals-li-gan-agreements-have-a-clock-arxiv-2611-04272
     headline: Li Gan models how long AI restraint agreements can hold
     summary: >-
@@ -1418,7 +1418,7 @@ tables:
       Then what?: >-
         Holds to month 18.9; 25.5 with matched safety research; 31.8 with monitoring cost halved
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2027-01-02'
   - id: proposals-hardwired-pause-working-group-feasibility
     headline: Berkeley-led working group studies a decade-long pause enforced through AI chips
     summary: >-
@@ -1513,7 +1513,7 @@ tables:
       Pace what?: AI-automated AI R&D (joint ban)
       Pace how?: US lifts chip throttling in exchange for China pacing
       Then what?: ''
-    last_checked: '2026-12-06'
+    last_checked: '2027-01-02'
   - id: proposals-hsu-hudson-why-the-us-should-pace-the-risk-but-n
     headline: Hudson's Hsu urges the US to pace AI risk, not speed
     summary: >-
@@ -1535,7 +1535,7 @@ tables:
         deals
       Then what?: Rejects a jointly monitored cap on self-improvement as unverifiable
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2027-01-02'
   - id: proposals-fudenberg-koh-cooperating-against-catastrophe-ar
     headline: Fudenberg and Koh model when rival AI companies can sustain pacing
     summary: >-
@@ -1551,7 +1551,7 @@ tables:
       Pace how?: 'Game-theory model: pacing equilibria hold at high payoffs or high risk'
       Then what?: Hidden internal capabilities make pacing harder
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2027-01-02'
   - id: proposals-pauseai-the-us-china-pause-button
     headline: PauseAI proposes a US-China pause button on AI training
     summary: >-
@@ -1572,7 +1572,7 @@ tables:
       Then what?: >-
         Asks Trump and Xi for a joint loss-of-control statement and a verification working group
     added: '2026-11-24'
-    last_checked: '2026-12-06'
+    last_checked: '2027-01-02'
   - id: proposals-cnas-scanlon-egan
     headline: CNAS's Scanlon and Egan propose layered verification for US-China limits
     summary: >-
@@ -1588,7 +1588,7 @@ tables:
       Pace what?: Compute thresholds
       Pace how?: Layered verification for US–China limits
       Then what?: ''
-    last_checked: '2026-12-06'
+    last_checked: '2027-01-02'
   - id: proposals-center-for-american-progress-conner-murphy-fritz
     headline: Center for American Progress urges using US-China dialogue to explore pacing
     summary: >-
@@ -1602,7 +1602,7 @@ tables:
       Pace what?: ''
       Pace how?: Use the US–China dialogue to explore pacing
       Then what?: ''
-    last_checked: '2026-12-06'
+    last_checked: '2027-01-02'
   - id: proposals-choussat-khoja-ai-frontiers
     headline: Choussat and Khoja propose inspectors inside leading AI companies
     summary: >-
@@ -1618,7 +1618,7 @@ tables:
       Pace what?: Lab activity
       Pace how?: Inspectors inside frontier labs
       Then what?: ''
-    last_checked: '2026-12-06'
+    last_checked: '2027-01-02'
   - id: proposals-finke-international-agreements-to-limit-frontier
     headline: Finke sets out objectives and exit for international AI limits
     summary: >-
@@ -1633,7 +1633,7 @@ tables:
       Pace what?: Frontier capabilities
       Pace how?: International agreement
       Then what?: Sets out objectives and exit
-    last_checked: '2026-12-06'
+    last_checked: '2027-01-02'
   - id: proposals-ai-futures-project-ai-2040-plan-a
     headline: 'AI Futures Project''s “AI 2040: Plan A” envisions US-China research deal'
     summary: >-
